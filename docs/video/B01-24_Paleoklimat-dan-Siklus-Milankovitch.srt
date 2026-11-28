@@ -1,0 +1,284 @@
+1
+00:00:03,000 --> 00:00:07,800
+Dua puluh ribu tahun lalu, kamu bisa berjalan kaki dari Sumatra ke Kalimantan,
+
+2
+00:00:07,850 --> 00:00:08,890
+lalu ke Jawa, tanpa menyeberangi laut.
+
+3
+00:00:08,970 --> 00:00:10,360
+Bagaimana mungkin?
+
+4
+00:00:10,810 --> 00:00:14,520
+Karena saat itu bumi sedang berada di puncak zaman es.
+
+5
+00:00:14,540 --> 00:00:20,880
+Pertanyaannya, bagaimana kita tahu iklim masa lalu, padahal belum ada termometer?
+
+6
+00:00:21,380 --> 00:00:27,070
+Ilmu yang mempelajari iklim masa lalu disebut paleoklimatologi, atau paleoclimatology.
+
+7
+00:00:27,290 --> 00:00:31,810
+Para ilmuwan membaca petunjuk yang tersimpan di alam, yang disebut proksi
+
+8
+00:00:31,860 --> 00:00:33,900
+iklim, atau climate proxy.
+
+9
+00:00:34,070 --> 00:00:37,840
+Proksi paling terkenal adalah inti es, atau ice core.
+
+10
+00:00:37,860 --> 00:00:42,570
+Di Antartika, salju menumpuk setiap tahun dan memadat menjadi es.
+
+11
+00:00:42,860 --> 00:00:45,620
+Di dalamnya terperangkap gelembung udara purba.
+
+12
+00:00:45,690 --> 00:00:50,610
+Dengan mengebor es sedalam tiga kilometer, ilmuwan bisa membaca kadar karbon
+
+13
+00:00:50,660 --> 00:00:54,900
+dioksida dan suhu selama sekitar delapan ratus ribu tahun terakhir.
+
+14
+00:00:54,920 --> 00:00:57,840
+Suhu dibaca dari perbandingan isotop oksigen.
+
+15
+00:00:57,920 --> 00:01:01,420
+Proksi lain adalah lingkaran tahun pohon, karang, serbuk sari, dan endapan
+
+16
+00:01:01,470 --> 00:01:02,330
+di dasar laut.
+
+17
+00:01:02,350 --> 00:01:03,930
+Hasilnya mengejutkan.
+
+18
+00:01:04,140 --> 00:01:06,170
+Bumi tidak selalu sehangat sekarang.
+
+19
+00:01:06,270 --> 00:01:11,770
+Iklim bergantian antara zaman es, atau glacial period, dan masa hangat,
+
+20
+00:01:11,820 --> 00:01:17,410
+atau interglacial period, kira-kira setiap seratus ribu tahun.
+
+21
+00:01:17,690 --> 00:01:20,440
+Sekarang kita hidup di masa hangat.
+
+22
+00:01:20,700 --> 00:01:22,510
+Apa yang mengatur irama ini?
+
+23
+00:01:22,790 --> 00:01:27,240
+Seorang ilmuwan Serbia, Milutin Milankovitch, menemukan jawabannya pada
+
+24
+00:01:27,290 --> 00:01:28,720
+gerakan bumi sendiri.
+
+25
+00:01:28,930 --> 00:01:33,390
+Bayangkan tiga jarum jam raksasa yang berputar dengan kecepatan berbeda.
+
+26
+00:01:33,620 --> 00:01:37,430
+Jarum pertama adalah eksentrisitas, atau eccentricity.
+
+27
+00:01:37,560 --> 00:01:41,820
+Orbit bumi berubah dari hampir bulat menjadi sedikit lonjong, lalu kembali
+
+28
+00:01:41,870 --> 00:01:44,360
+lagi, dengan siklus sekitar seratus ribu tahun.
+
+29
+00:01:44,380 --> 00:01:48,480
+Jarum kedua adalah kemiringan sumbu bumi, atau obliquity.
+
+30
+00:01:48,500 --> 00:01:52,430
+Kemiringannya berubah antara dua puluh dua koma satu dan dua puluh empat
+
+31
+00:01:52,480 --> 00:01:56,140
+koma lima derajat, dengan siklus sekitar empat puluh satu ribu tahun.
+
+32
+00:01:56,460 --> 00:01:59,640
+Makin miring, musim panas dan musim dingin makin ekstrem.
+
+33
+00:02:00,120 --> 00:02:03,400
+Jarum ketiga adalah presesi, atau precession.
+
+34
+00:02:03,670 --> 00:02:07,170
+Sumbu bumi bergoyang seperti gasing yang hampir berhenti, dengan siklus
+
+35
+00:02:07,220 --> 00:02:09,210
+sekitar dua puluh enam ribu tahun.
+
+36
+00:02:09,360 --> 00:02:13,030
+Presesi menentukan musim apa yang terjadi saat bumi paling dekat dengan
+
+37
+00:02:13,080 --> 00:02:13,920
+matahari.
+
+38
+00:02:14,200 --> 00:02:17,130
+Ketiga siklus ini disebut siklus Milankovitch.
+
+39
+00:02:17,260 --> 00:02:21,060
+Ketiganya mengubah sebaran sinar matahari yang diterima belahan bumi utara
+
+40
+00:02:21,110 --> 00:02:22,160
+pada musim panas.
+
+41
+00:02:22,340 --> 00:02:25,840
+Kalau musim panas di lintang tinggi terlalu sejuk, salju musim dingin tidak
+
+42
+00:02:25,890 --> 00:02:26,740
+sempat mencair.
+
+43
+00:02:26,920 --> 00:02:31,660
+Lapisan es menumpuk, albedo naik, bumi makin dingin, dan zaman es dimulai.
+
+44
+00:02:32,000 --> 00:02:35,780
+Saat zaman es, banyak air laut terkunci menjadi es di daratan.
+
+45
+00:02:36,310 --> 00:02:38,640
+Muka laut turun sekitar seratus dua puluh meter.
+
+46
+00:02:38,900 --> 00:02:43,000
+Laut dangkal di sekitar Indonesia pun berubah menjadi daratan.
+
+47
+00:02:43,110 --> 00:02:46,990
+Di barat, Sumatra, Jawa, dan Kalimantan menyatu dengan Asia di Paparan Sunda,
+
+48
+00:02:47,040 --> 00:02:48,190
+atau Sunda Shelf.
+
+49
+00:02:48,290 --> 00:02:52,720
+Di timur, Papua menyatu dengan Australia di Paparan Sahul, atau Sahul Shelf.
+
+50
+00:02:52,980 --> 00:02:57,470
+Di antaranya, wilayah Wallacea seperti Sulawesi dan Nusa Tenggara tetap
+
+51
+00:02:57,520 --> 00:02:59,160
+terpisah oleh laut dalam.
+
+52
+00:02:59,190 --> 00:03:03,010
+Inilah salah satu penjelasan mengapa hewan di barat Indonesia mirip Asia,
+
+53
+00:03:03,060 --> 00:03:04,780
+dan di timur mirip Australia.
+
+54
+00:03:05,010 --> 00:03:06,890
+Sekarang, coba kerjakan soal ini.
+
+55
+00:03:11,600 --> 00:03:15,690
+Selat antara Kalimantan dan Jawa adalah laut dangkal di atas Paparan Sunda.
+
+56
+00:03:15,850 --> 00:03:19,890
+Saat muka laut turun seratus dua puluh meter, keduanya menyatu menjadi daratan.
+
+57
+00:03:20,300 --> 00:03:24,110
+Sulawesi dipisahkan oleh Selat Makassar yang dalam, jadi tetap terpisah.
+
+58
+00:03:24,420 --> 00:03:25,240
+Jawabannya A.
+
+59
+00:03:25,570 --> 00:03:26,820
+Ada dua jebakan.
+
+60
+00:03:26,990 --> 00:03:31,390
+Pertama, siklus Milankovitch berlangsung puluhan sampai ratusan ribu tahun,
+
+61
+00:03:31,440 --> 00:03:34,960
+sehingga tidak bisa menjelaskan pemanasan cepat sejak revolusi industri.
+
+62
+00:03:35,100 --> 00:03:38,910
+Pemanasan sekarang disebabkan oleh gas rumah kaca dari aktivitas manusia.
+
+63
+00:03:39,080 --> 00:03:43,200
+Kedua, Paparan Sunda menghubungkan Indonesia barat dengan Asia, sedangkan
+
+64
+00:03:43,250 --> 00:03:45,180
+Paparan Sahul menghubungkan Papua dengan Australia.
+
+65
+00:03:45,200 --> 00:03:46,270
+Jangan tertukar.
+
+66
+00:03:46,310 --> 00:03:47,200
+Ringkasnya:
+
+67
+00:03:47,480 --> 00:03:52,700
+iklim masa lalu dibaca dari proksi seperti inti es, zaman es datang dan
+
+68
+00:03:52,750 --> 00:03:57,000
+pergi mengikuti tiga siklus Milankovitch, dan saat zaman es muka laut turun
+
+69
+00:03:57,050 --> 00:03:59,690
+sehingga Paparan Sunda dan Sahul menjadi daratan.
+
+70
+00:04:00,050 --> 00:04:02,850
+Berikutnya, evapotranspirasi dan neraca air.
+
+71
+00:04:02,930 --> 00:04:06,050
+Latihan soalnya ada di OSNGEO.id.
+

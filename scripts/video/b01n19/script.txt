@@ -1,0 +1,25 @@
+Arus yang kita bahas sebelumnya hanya menggerakkan lapisan atas laut, beberapa ratus meter saja. Padahal laut rata-rata dalamnya hampir empat kilometer. Apakah air di kedalaman diam saja? Ternyata tidak. Air di sana juga bergerak, sangat lambat, dan penggeraknya bukan angin.
+
+Coba ingat percobaan sederhana. Minyak mengapung di atas air karena lebih ringan. Air laut juga begitu. Air yang lebih berat, atau lebih padat, akan tenggelam. Ada dua hal yang membuat air laut makin padat: makin dingin, dan makin asin. Dingin dalam bahasa Yunani disebut thermo, dan garam disebut haline. Karena itu, sirkulasi laut dalam ini disebut sirkulasi termohalin, atau thermohaline circulation.
+
+Di mana air laut paling dingin dan paling asin? Di Atlantik Utara dekat Greenland. Di sana air permukaan sangat dingin. Saat air laut membeku menjadi es, garamnya tertinggal di air sekitarnya, sehingga air itu makin asin. Air yang dingin dan asin ini sangat berat, lalu tenggelam ke dasar laut.
+
+Air yang tenggelam harus pergi ke suatu tempat. Ia mengalir di dasar laut ke selatan, menyusuri Atlantik sampai Antartika, lalu masuk ke Samudra Hindia dan Pasifik. Di sana, air perlahan naik lagi ke permukaan, lalu kembali ke Atlantik sebagai arus permukaan yang hangat. Lingkaran raksasa ini disebut sabuk konveyor global, atau global conveyor belt. Satu putaran penuh bisa memakan waktu sekitar seribu tahun.
+
+Bagian di Samudra Atlantik punya nama khusus: AMOC, singkatan dari Atlantic Meridional Overturning Circulation. AMOC membawa panas dari daerah tropis ke utara. Itulah salah satu alasan Eropa barat lebih hangat daripada wilayah lain di lintang yang sama.
+
+Ada yang mengkhawatirkan. Es Greenland yang mencair menambah air tawar ke Atlantik Utara. Air tawar lebih ringan, sehingga sulit tenggelam. Kalau air permukaan tidak lagi tenggelam, sabuk konveyor bisa melemah.
+
+Sekarang lihat Indonesia. Kepulauan kita berada tepat di pertemuan Samudra Pasifik dan Samudra Hindia. Angin pasat mendorong air ke barat Pasifik, sehingga permukaan laut di sisi Pasifik sedikit lebih tinggi daripada di sisi Hindia. Bayangkan dua bak mandi dengan ketinggian air berbeda yang dihubungkan pipa. Air pasti mengalir dari yang tinggi ke yang rendah.
+
+Pipa itu adalah perairan Indonesia. Air Pasifik masuk terutama lewat Selat Makassar, melewati Laut Flores dan Laut Banda, lalu keluar ke Samudra Hindia melalui Selat Lombok, Selat Ombai, dan Laut Timor. Aliran ini disebut Arus Lintas Indonesia, disingkat Arlindo, atau Indonesian Throughflow.
+
+Jumlahnya sangat besar, sekitar lima belas sverdrup. Satu sverdrup sama dengan satu juta meter kubik air per detik. Jadi Arlindo memindahkan sekitar lima belas juta meter kubik air setiap detik, dan sebagian besar lewat Selat Makassar. Arlindo adalah satu-satunya jalur penghubung antarsamudra di daerah tropis, sehingga menjadi bagian penting sabuk konveyor global. Saat El Nino, Arlindo cenderung melemah.
+
+Sekarang, coba kerjakan soal ini.
+
+Arlindo mengalir dari Pasifik ke Hindia karena permukaan laut Pasifik lebih tinggi. Pintu masuk utamanya Selat Makassar, dan pintu keluarnya Selat Lombok, Selat Ombai, dan Laut Timor. Jawabannya A.
+
+Ada dua jebakan. Pertama, sirkulasi termohalin digerakkan oleh perbedaan kepadatan air, yaitu suhu dan salinitas, bukan oleh angin. Arus permukaanlah yang digerakkan angin. Kedua, Arlindo mengalir dari Pasifik ke Samudra Hindia, bukan sebaliknya.
+
+Ringkasnya: air yang dingin dan asin tenggelam lalu menggerakkan sabuk konveyor global, AMOC membawa panas ke utara, dan Arlindo mengalirkan air Pasifik ke Samudra Hindia lewat perairan Indonesia. Berikutnya, El Nino, La Nina, dan IOD. Latihan soalnya ada di O S N Geo titik I D.

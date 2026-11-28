@@ -75,7 +75,7 @@ CFG = {
    formal="Kebijakan Iklim: IPCC, Kyoto, Paris, dan NDC Indonesia", desc="Peran IPCC dan UNFCCC, perbedaan Protokol Kyoto dan Persetujuan Paris, target NDC Indonesia, FOLU Net Sink, dan Nilai Ekonomi Karbon.",
    q=["KYOTO VS PARIS:", "APA BEDANYA?"], tag="IPCC · Kyoto · Paris · NDC",
    a=("t134.000.png", (0, 60, 1920, 1080)), f=("t150.000.png", (0, 0, 1920, 1080)), u=("t5.000.png", (0, 0, 1920, 1080))),
- "b01n24": dict(no=24, osn=["PALEOKLIMAT &", "MILANKOVITCH"], hl="Inti es · Zaman es · Sundaland", badge="9 ISTILAH ASING OSN", osnsub="ice core · eccentricity · obliquity · precession",
+ "b01n24": dict(no=24, osn=["PALEOKLIMAT &", "MILANKOVITCH"], hl="Inti es · Zaman es · Sunda", badge="9 ISTILAH ASING OSN", osnsub="ice core · eccentricity · obliquity · precession",
    formal="Paleoklimat dan Siklus Milankovitch", desc="Membaca iklim masa lalu dari inti es, siklus eksentrisitas–obliquity–presesi, dan Paparan Sunda–Sahul saat muka laut turun 120 meter.",
    q=["JALAN KAKI DARI", "SUMATRA KE JAWA?"], tag="Inti es · Milankovitch · Sunda–Sahul",
    a=("t172.000.png", (0, 0, 1920, 1080)), f=("t92.000.png", (0, 0, 1920, 1000)), u=("t16.000.png", (0, 0, 1920, 1080))),
