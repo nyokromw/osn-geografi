@@ -114,7 +114,7 @@ export function globeProj(lon0, lat0, R, cx, cy) {
   const p0 = lat0 * D2R, sp0 = Math.sin(p0), cp0 = Math.cos(p0);
   const raw = (lo, la) => { const l = (lo - lon0) * D2R, p = la * D2R; const cp = Math.cos(p), sp = Math.sin(p), cl = Math.cos(l); const cosc = sp0 * sp + cp0 * cp * cl; return [cx + R * cp * Math.sin(l), cy - R * (cp0 * sp - sp0 * cp * cl), cosc]; };
   const f = (lo, la) => { const r = raw(lo, la); return r[2] < 0 ? null : [r[0], r[1]]; };
-  f.raw = raw; f.R = R; f.cx = cx; f.cy = cy; return f;
+  f.raw = raw; f.R = R; f.cx = cx; f.cy = cy; f.lon0 = lon0; f.lat0 = lat0; return f;
 }
 export function drawGlobe(ctx, rings, g, { sea = '#7fb3d5', land = '#f3e6c4', edge = '#a8916a', grid = true, glow = true, shade = true } = {}) {
   const { R, cx, cy } = g;
@@ -125,7 +125,12 @@ export function drawGlobe(ctx, rings, g, { sea = '#7fb3d5', land = '#f3e6c4', ed
   if (grid) { ctx.strokeStyle = 'rgba(255,255,255,0.18)'; ctx.lineWidth = 1.2; for (let lo = -180; lo < 180; lo += 30) { ctx.beginPath(); let s = false; for (let la = -90; la <= 90; la += 5) { const p = g(lo, la); if (!p) { s = false; continue; } s ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); s = true; } ctx.stroke(); } for (let la = -60; la <= 60; la += 30) { ctx.beginPath(); let s = false; for (let lo = -180; lo <= 180; lo += 4) { const p = g(lo, la); if (!p) { s = false; continue; } s ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); s = true; } ctx.stroke(); } }
   ctx.beginPath();
   for (const r of rings) {
-    let any = false; const pts = r.map(([lo, la]) => { const q = g.raw(lo, la); if (q[2] >= 0) { any = true; return [q[0], q[1]]; } const dx = q[0] - cx, dy = q[1] - cy, m = Math.hypot(dx, dy) || 1; return [cx + dx / m * R, cy + dy / m * R]; });
+    let any = false; const pts = []; let pa = null;
+    if (g.lon0 !== undefined) { let alo = ((g.lon0 + 360) % 360) - 180, ala = -g.lat0, ins = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > ala) !== (yj > ala) && alo < (xj - xi) * (ala - yi) / (yj - yi) + xi) ins = !ins; } if (ins) continue; }
+    const rr = []; for (let i = 0; i < r.length; i++) { const A = r[i], B = r[(i + 1) % r.length]; rr.push(A); const n = Math.floor(Math.max(Math.abs(B[0] - A[0]), Math.abs(B[1] - A[1])) / 1.5); if (Math.abs(B[0] - A[0]) < 90) for (let j = 1; j < n; j++) rr.push([A[0] + (B[0] - A[0]) * j / n, A[1] + (B[1] - A[1]) * j / n]); }
+    for (const [lo, la] of rr) { const q = g.raw(lo, la); if (q[2] >= 0) { any = true; pts.push([q[0], q[1]]); pa = null; continue; } const an = Math.atan2(q[1] - cy, q[0] - cx);
+      if (pa !== null) { let d = an - pa; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; const n = Math.ceil(Math.abs(d) / 0.05); for (let i = 1; i < n; i++) { const aa = pa + d * i / n; pts.push([cx + Math.cos(aa) * R, cy + Math.sin(aa) * R]); } }
+      pts.push([cx + Math.cos(an) * R, cy + Math.sin(an) * R]); pa = an; }
     if (!any) continue; pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.closePath();
   }
   ctx.fillStyle = land; ctx.fill(); ctx.strokeStyle = edge; ctx.lineWidth = 1.2; ctx.stroke();

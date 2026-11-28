@@ -1,0 +1,308 @@
+1
+00:00:03,000 --> 00:00:07,430
+Setiap bulan Juli, nelayan di pantai selatan Jawa sampai Nusa Tenggara sering
+
+2
+00:00:07,480 --> 00:00:09,340
+pulang dengan perahu penuh ikan.
+
+3
+00:00:09,660 --> 00:00:11,140
+Padahal lautnya sama.
+
+4
+00:00:11,450 --> 00:00:12,500
+Apa yang berubah?
+
+5
+00:00:12,830 --> 00:00:15,170
+Jawabannya ada di bawah permukaan laut.
+
+6
+00:00:15,950 --> 00:00:17,660
+Mulai dari pertanyaan sederhana:
+
+7
+00:00:17,940 --> 00:00:21,290
+mengapa air laut bisa mengalir seperti sungai raksasa?
+
+8
+00:00:21,550 --> 00:00:23,650
+Penggerak utamanya adalah angin.
+
+9
+00:00:23,740 --> 00:00:27,850
+Angin pasat dan angin barat bertiup terus-menerus di atas laut, lalu menyeret
+
+10
+00:00:27,900 --> 00:00:29,440
+lapisan air paling atas.
+
+11
+00:00:29,670 --> 00:00:33,210
+Aliran air ini disebut arus laut, atau ocean current.
+
+12
+00:00:33,900 --> 00:00:35,360
+Ingat gaya Coriolis.
+
+13
+00:00:35,510 --> 00:00:39,840
+Arus juga dibelokkan, ke kanan di belahan bumi utara dan ke kiri di belahan
+
+14
+00:00:39,890 --> 00:00:40,850
+bumi selatan.
+
+15
+00:00:41,190 --> 00:00:45,090
+Ditambah benua yang menghalangi, arus di setiap samudra akhirnya berputar
+
+16
+00:00:45,140 --> 00:00:46,730
+membentuk lingkaran raksasa.
+
+17
+00:00:47,050 --> 00:00:48,970
+Lingkaran ini disebut gyre.
+
+18
+00:00:49,380 --> 00:00:52,670
+Di belahan bumi utara, gyre berputar searah jarum jam.
+
+19
+00:00:52,900 --> 00:00:55,760
+Di belahan bumi selatan, berlawanan arah jarum jam.
+
+20
+00:00:56,510 --> 00:00:58,390
+Perhatikan sisi barat setiap samudra.
+
+21
+00:00:58,700 --> 00:01:03,030
+Di sana air mengalir dari khatulistiwa menuju kutub, membawa air hangat.
+
+22
+00:01:03,290 --> 00:01:08,170
+Inilah arus hangat, atau warm current, seperti Arus Teluk dan Arus Kuroshio.
+
+23
+00:01:08,640 --> 00:01:13,230
+Sebaliknya di sisi timur samudra, air mengalir dari kutub menuju khatulistiwa.
+
+24
+00:01:13,510 --> 00:01:18,380
+Inilah arus dingin, atau cold current, seperti Arus Humboldt di Peru, Arus
+
+25
+00:01:18,430 --> 00:01:21,030
+Benguela di Namibia, dan Arus California.
+
+26
+00:01:21,650 --> 00:01:23,630
+Arus dingin punya efek yang menarik.
+
+27
+00:01:23,930 --> 00:01:28,550
+Udara di atasnya ikut dingin dan stabil, sulit naik, sehingga sulit membentuk
+
+28
+00:01:28,600 --> 00:01:29,480
+awan hujan.
+
+29
+00:01:29,780 --> 00:01:33,930
+Akibatnya, di pantai yang dilewati arus dingin muncul gurun pesisir.
+
+30
+00:01:34,120 --> 00:01:37,530
+Contohnya Gurun Atacama di Chile dan Gurun Namib di Afrika.
+
+31
+00:01:38,320 --> 00:01:41,100
+Sekarang bagian yang paling sering muncul di OSN.
+
+32
+00:01:41,410 --> 00:01:43,290
+Bayangkan setumpuk kartu remi.
+
+33
+00:01:43,660 --> 00:01:47,630
+Kalau kartu paling atas didorong, kartu di bawahnya ikut bergeser, tetapi
+
+34
+00:01:47,680 --> 00:01:49,600
+sedikit berbelok dan makin lambat.
+
+35
+00:01:50,030 --> 00:01:51,870
+Air laut berperilaku seperti itu.
+
+36
+00:01:52,070 --> 00:01:54,920
+Setiap lapisan dibelokkan sedikit oleh Coriolis.
+
+37
+00:01:55,230 --> 00:01:59,510
+Hasil akhirnya, gerakan total air permukaan tidak searah angin, melainkan
+
+38
+00:01:59,560 --> 00:02:01,330
+menyimpang sembilan puluh derajat.
+
+39
+00:02:01,490 --> 00:02:05,000
+Ke kanan di belahan bumi utara, ke kiri di belahan bumi selatan.
+
+40
+00:02:05,210 --> 00:02:08,440
+Ini disebut transpor Ekman, atau Ekman transport.
+
+41
+00:02:08,500 --> 00:02:12,730
+Kalau transpor Ekman mendorong air permukaan menjauhi pantai, ada ruang
+
+42
+00:02:12,780 --> 00:02:14,130
+kosong yang harus diisi.
+
+43
+00:02:14,490 --> 00:02:16,620
+Air dari kedalaman naik ke atas.
+
+44
+00:02:16,810 --> 00:02:19,400
+Air dalam ini dingin dan kaya nutrien.
+
+45
+00:02:19,560 --> 00:02:23,090
+Peristiwa naiknya air dalam ke permukaan disebut upwelling.
+
+46
+00:02:23,430 --> 00:02:28,000
+Kebalikannya, saat air permukaan menumpuk dan tenggelam, disebut downwelling.
+
+47
+00:02:28,460 --> 00:02:31,340
+Nutrien membuat fitoplankton tumbuh subur.
+
+48
+00:02:31,550 --> 00:02:34,480
+Fitoplankton dimakan ikan kecil, lalu ikan besar.
+
+49
+00:02:34,500 --> 00:02:39,020
+Karena itu, wilayah upwelling adalah ladang ikan dunia, misalnya pantai
+
+50
+00:02:39,070 --> 00:02:40,990
+Peru yang terkenal dengan ikan teri.
+
+51
+00:02:41,400 --> 00:02:43,240
+Kembali ke pantai selatan Jawa.
+
+52
+00:02:43,460 --> 00:02:47,960
+Saat musim kemarau, angin muson timur bertiup dari tenggara, menyusuri pantai
+
+53
+00:02:48,010 --> 00:02:48,950
+ke arah barat.
+
+54
+00:02:49,230 --> 00:02:53,820
+Ini belahan bumi selatan, jadi transpor Ekman berbelok ke kiri angin, yaitu
+
+55
+00:02:53,870 --> 00:02:55,820
+menjauhi pantai ke arah selatan.
+
+56
+00:02:56,070 --> 00:02:57,310
+Air dalam pun naik.
+
+57
+00:02:57,590 --> 00:03:02,350
+Upwelling terjadi di selatan Jawa, Bali, Nusa Tenggara, dan Laut Banda,
+
+58
+00:03:02,400 --> 00:03:04,130
+sekitar Juni sampai September.
+
+59
+00:03:04,330 --> 00:03:06,910
+Inilah rahasia perahu penuh ikan tadi.
+
+60
+00:03:07,430 --> 00:03:09,140
+Sekarang, coba kerjakan soal ini.
+
+61
+00:03:13,570 --> 00:03:15,790
+Juli adalah musim muson timur.
+
+62
+00:03:15,980 --> 00:03:19,720
+Angin dari tenggara di belahan bumi selatan menghasilkan transpor Ekman
+
+63
+00:03:19,770 --> 00:03:22,080
+yang menjauhi pantai selatan Jawa.
+
+64
+00:03:22,200 --> 00:03:26,280
+Air dalam yang kaya nutrien naik, plankton melimpah, ikan berdatangan.
+
+65
+00:03:26,490 --> 00:03:27,650
+Jawabannya C.
+
+66
+00:03:28,080 --> 00:03:29,240
+Ada dua jebakan.
+
+67
+00:03:29,500 --> 00:03:32,410
+Pertama, transpor Ekman tidak searah angin.
+
+68
+00:03:32,480 --> 00:03:36,430
+Arahnya menyimpang sembilan puluh derajat, dan di belahan bumi selatan ke
+
+69
+00:03:36,480 --> 00:03:37,010
+kiri.
+
+70
+00:03:37,400 --> 00:03:40,610
+Kedua, air upwelling itu dingin, bukan hangat.
+
+71
+00:03:40,750 --> 00:03:43,000
+Yang membuatnya subur adalah nutriennya.
+
+72
+00:03:43,520 --> 00:03:44,310
+Ringkasnya:
+
+73
+00:03:44,390 --> 00:03:48,930
+angin menggerakkan arus dan membentuk gyre, arus dingin melahirkan gurun
+
+74
+00:03:48,980 --> 00:03:53,190
+pesisir, dan transpor Ekman yang menjauhi pantai memicu upwelling yang kaya
+
+75
+00:03:53,240 --> 00:03:53,820
+ikan.
+
+76
+00:03:54,120 --> 00:03:56,720
+Berikutnya, arus laut dalam dan Arlindo.
+
+77
+00:03:56,840 --> 00:03:59,870
+Latihan soalnya ada di OSNGEO.id.
+
