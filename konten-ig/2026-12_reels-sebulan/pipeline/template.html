@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Sans;src:url(FONT_SANS) format('woff2');font-weight:100 1000}
+@font-face{font-family:Serif;font-style:italic;src:url(FONT_SERIF_I) format('woff2')}
+:root{--f9:#162923;--f8:#1b322b;--f7:#1d4138;--f6:#244e43;--f5:#396957;--f4:#628775;--f2:#cadcd0;--f1:#e2ede4;--clay:#e0794f;--clay6:#983f29;--sand:#f7f1e8;--white:#fffefa;--ok:#5fbf7f;--blue:#7fb3d9}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--f8)}
+body{font-family:Sans,sans-serif;color:var(--white);-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+#bg,#stage{position:absolute;inset:0}
+em{font-family:Serif;font-style:italic;font-weight:400;color:var(--clay);letter-spacing:-.005em}
+.abs{position:absolute}
+.brand{left:72px;top:150px;display:flex;align-items:center;gap:14px;font-weight:800;font-size:34px;letter-spacing:-.03em}
+.brand img{width:58px;height:58px;border-radius:14px;box-shadow:0 0 0 2px rgba(255,254,250,.25)}
+.brand .id{color:var(--clay)}
+.badge{right:72px;top:158px;font-size:24px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:12px 20px;border-radius:999px;background:rgba(255,254,250,.1);border:2px solid rgba(255,254,250,.18)}
+.prog{left:72px;right:72px;top:96px;height:8px;border-radius:9px;background:rgba(255,254,250,.14);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--clay);border-radius:9px}
+.kicker{font-size:34px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--clay)}
+.h1{font-weight:850;font-size:118px;line-height:1;letter-spacing:-.045em}
+.h2{font-weight:850;font-size:84px;line-height:1.04;letter-spacing:-.04em}
+.card{border-radius:36px;background:rgba(255,254,250,.07);border:2px solid rgba(255,254,250,.14)}
+.cap{left:60px;right:60px;top:1420px;text-align:center;font-weight:800;font-size:62px;line-height:1.16;letter-spacing:-.02em}
+.cap span{background:rgba(22,41,35,.82);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:6px 18px;border-radius:16px}
+</style></head><body><div id="bg"></div><div id="stage"></div>
+<script>
+const LOGO='LOGO_SRC';
+let D=null, MAPS={};
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=clamp(x);return 1-Math.pow(1-x,3)};
+const easeIO=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const fmt=s=>s.replace(/\*(.+?)\*/g,'<em>$1</em>');
+function enter(lt,dur,delay=0,dist=60){const a=ease((lt-delay)/0.55);const out=dur-lt<0.35?clamp((dur-lt)/0.35):1;return `opacity:${a*out};transform:translateY(${(1-a)*dist}px)`}
+function pop(lt,delay=0){const a=clamp((lt-delay)/0.4);const s=a<1?0.6+0.4*ease(a)+Math.sin(a*Math.PI)*0.08:1;return `opacity:${clamp(a*2)};transform:scale(${s})`}
+// ---------- background
+function contours(t){let s=7*9301+49297;const rnd=()=>((s=(s*9301+49297)%233280)/233280);const ph=[rnd()*6,rnd()*6,rnd()*6];let p='';
+ const cx=860+Math.sin(t*0.13)*60, cy=380+Math.cos(t*0.11)*50;
+ for(let r=80;r<2300;r+=74){const pts=[];for(let i=0;i<=64;i++){const a=i/64*Math.PI*2;const k=1+.13*Math.sin(a*2+ph[0]+r/300+t*0.05)+.07*Math.sin(a*3+ph[1])+.04*Math.sin(a*5+ph[2]+r/200);pts.push((cx+Math.cos(a)*r*k*1.1).toFixed(1)+','+(cy+Math.sin(a)*r*k).toFixed(1))}p+=`<polygon points="${pts.join(' ')}"/>`}
+ return `<svg width="1080" height="1920" style="position:absolute;inset:0"><defs><radialGradient id="g" cx="75%" cy="20%" r="90%"><stop offset="0" stop-color="#244e43"/><stop offset="1" stop-color="#14251f"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#g)"/><g fill="none" stroke="#fffefa" stroke-opacity=".06" stroke-width="2">${p}</g></svg>`}
+function chrome(t,badge){return `<div class="abs prog"><i style="width:${(t/D.dur*100).toFixed(2)}%"></i></div>
+ <div class="abs brand"><img src="${LOGO}"><span>OSNGEO<span class="id">.id</span></span></div>${badge?`<div class="abs badge">${badge}</div>`:''}`}
+function caption(t){const c=D.captions.find(c=>t>=c[1]-0.04&&t<c[2]+0.04);if(!c)return '';const a=clamp((t-c[1]+0.04)/0.12);
+ return `<div class="abs cap" style="opacity:${a};transform:translateY(${(1-a)*14}px)"><span>${c[0]}</span></div>`}
+// ---------- scenes (viral)
+const SC={
+ title:(s,lt,dur)=>`<div class="abs" style="left:80px;right:80px;top:470px;${enter(lt,dur)}">${s.kicker?`<div class="kicker">${s.kicker}</div>`:''}<div class="h1" style="margin-top:26px">${fmt(s.text)}</div></div>`,
+ stat:(s,lt,dur)=>`<div class="abs" style="left:80px;right:80px;top:470px;text-align:left">
+   <div style="${pop(lt)};transform-origin:left center;font-weight:900;font-size:${s.big.length>8?150:210}px;line-height:.95;letter-spacing:-.05em;color:var(--clay)">${s.big}</div>
+   ${s.unit?`<div style="${enter(lt,dur,0.15)};font-size:58px;font-weight:800;margin-top:20px">${s.unit}</div>`:''}
+   ${s.text?`<div style="${enter(lt,dur,0.3)};font-size:46px;opacity:.85;margin-top:18px;line-height:1.3">${s.text}</div>`:''}</div>`,
+ list:(s,lt,dur,t)=>listLike(s,lt,dur,t,false),
+ steps:(s,lt,dur,t)=>listLike(s,lt,dur,t,true),
+ compare:(s,lt,dur)=>{const warm=s.tone==='warm',cool=s.tone==='cool';const c=warm?'var(--clay)':cool?'var(--blue)':'var(--clay)';
+   return `<div class="abs" style="left:72px;right:72px;top:420px"><div class="h2" style="${enter(lt,dur)};color:${c}">${s.title}</div>
+   <div style="display:grid;grid-template-columns:1fr;gap:28px;margin-top:44px">
+   ${[s.left,s.right].map((x,i)=>`<div class="card" style="${enter(lt,dur,0.25+i*0.9)};padding:40px 46px;${i?`border-color:${c}`:''}"><div style="font-size:60px;font-weight:850;letter-spacing:-.03em">${x.t}</div><div style="font-size:44px;opacity:.82;margin-top:10px">${x.d}</div></div>`).join('')}
+   </div></div>`},
+ map:(s,lt,dur,t)=>{const M=MAPS[s._k];const a=ease(lt/0.7);
+   let o=`<div class="abs" style="left:60px;top:400px;width:960px;height:860px;border-radius:40px;overflow:hidden;opacity:${a*(dur-lt<0.35?clamp((dur-lt)/.35):1)};transform:scale(${0.96+0.04*a})">
+   <svg width="960" height="860" viewBox="0 0 960 860"><rect width="960" height="860" fill="#17302a"/>`;
+   if(s.mode==='after'){o+=`<path d="${M.hull}" fill="var(--clay)" fill-opacity="${0.32*ease((lt-0.3)/0.8)}" stroke="var(--clay)" stroke-width="4" stroke-opacity="${ease((lt-0.3)/0.8)}"/>`}
+   if(s.mode==='before'){o+=`<path d="${M.idland}" fill="none" stroke="var(--blue)" stroke-opacity=".55" stroke-width="${10*ease(lt/0.8)}" stroke-linejoin="round"/>`}
+   o+=`<path d="${M.land}" fill="#628775" stroke="#8fb09d" stroke-width="1.2"/>`;
+   if(s.trench){const p=clamp((lt-0.6)/1.5);o+=`<path d="${M.trench}" fill="none" stroke="#e0794f" stroke-width="5" stroke-dasharray="14 10" opacity="${p}"/>`}
+   if(s.volcanoes){M.volc.forEach((v,i)=>{const p=clamp((lt-1.0-i*0.06)/0.3);o+=`<path d="M${v[0]-11},${v[1]+9}L${v[0]},${v[1]-12}L${v[0]+11},${v[1]+9}Z" fill="#e0794f" opacity="${p}" transform="translate(0 ${(1-p)*10})"/>`})}
+   (M.arrows||[]).forEach(ar=>{const st=(ar.t??0.5)-s.t0;const p=clamp((lt-st)/1.6);o+=`<path d="${ar.d}" fill="none" stroke="#fffefa" stroke-width="12" stroke-linecap="round" stroke-dasharray="${ar.len}" stroke-dashoffset="${ar.len*(1-p)}" opacity=".95"/>`;
+     if(p>0.95)o+=`<circle cx="${ar.end[0]}" cy="${ar.end[1]}" r="16" fill="#fffefa"/>`});
+   if(M.dot){const pr=(lt*1.2)%1;o+=`<circle cx="${M.dot[0]}" cy="${M.dot[1]}" r="${14+pr*60}" fill="none" stroke="#e0794f" stroke-width="5" opacity="${1-pr}"/><circle cx="${M.dot[0]}" cy="${M.dot[1]}" r="13" fill="#e0794f"/>`}
+   o+=`</svg>`;
+   (M.labels||[]).forEach((l,i)=>{o+=`<div class="abs" style="left:${l.x}px;top:${l.y}px;transform:translate(-50%,-50%)"><div style="${pop(lt,0.5+i*0.5)};text-align:center;white-space:nowrap">
+     <div style="font-size:34px;font-weight:850;padding:8px 18px;border-radius:14px;background:${l.c==='hi'?'var(--clay)':'var(--f1)'};color:var(--f9)">${l.t}</div>${l.sub?`<div style="font-size:28px;margin-top:6px;font-weight:700;text-shadow:0 2px 8px #000">${l.sub}</div>`:''}</div></div>`});
+   o+=`</div><div class="abs" style="left:80px;right:80px;top:1272px;text-align:left;font-size:40px;font-weight:800;${enter(lt,dur,0.3,20)};color:var(--f2)">${s.caption||''}</div>`;
+   return o},
+ volcano:(s,lt,dur)=>{const p=easeIO(lt/1.4);let path,extra='';
+   if(s.kind==='strato'){path='M60,520 C300,515 380,420 440,180 L470,150 L500,150 L530,180 C590,420 670,515 900,520';extra=[0,1,2,3].map(i=>`<path d="M${170+i*40},${505-i*80} C${330+i*30},${470-i*80} ${400},${420-i*90} ${445},${200}" fill="none" stroke="#fffefa" stroke-opacity=".15" stroke-width="3"/>`).join('')}
+   else if(s.kind==='perisai'){path='M20,520 C200,500 330,390 460,345 L500,345 C630,390 760,500 940,520'}
+   else{path='M40,520 C180,515 250,470 300,440 C340,420 360,470 400,480 L560,480 C600,470 620,420 660,440 C710,470 780,515 920,520';extra=`<path d="M400,480 C430,520 530,520 560,480 Z" fill="#7fb3d9" opacity="${clamp((lt-1.2)/0.6)}"/>`}
+   return `<div class="abs" style="left:80px;right:80px;top:430px;${enter(lt,dur)}"><div class="kicker">Bentuk gunung api</div><div class="h1" style="margin-top:14px">${s.name}</div></div>
+   <div class="abs" style="left:60px;top:690px;width:960px;height:560px"><svg width="960" height="560"><path d="${path} L940,560 L20,560 Z" fill="#628775" opacity="${p}"/>${extra}
+   <path d="${path}" fill="none" stroke="#e0794f" stroke-width="8" stroke-linecap="round" stroke-dasharray="2400" stroke-dashoffset="${2400*(1-p)}"/></svg></div>
+   <div class="abs" style="left:80px;right:80px;top:1275px;font-size:44px;font-weight:700;opacity:.9;${enter(lt,dur,0.6,20)}">${s.d}</div>`},
+ earth:(s,lt,dur)=>{const a=ease(lt/0.7);
+   return `<div class="abs" style="left:0;top:430px;width:1080px;height:820px;opacity:${a}"><svg width="1080" height="820">
+   <circle cx="90" cy="410" r="${120+Math.sin(lt*3)*4}" fill="#f2b84b"/><circle cx="90" cy="410" r="170" fill="#f2b84b" opacity=".18"/>
+   ${[-1,0,1].map(k=>`<line x1="230" y1="${410+k*120}" x2="${230+230*ease((lt-0.3)/1)}" y2="${410+k*120}" stroke="#f2b84b" stroke-width="5" stroke-dasharray="18 12" opacity=".7"/>`).join('')}
+   <circle cx="720" cy="410" r="260" fill="#244e43" stroke="#cadcd0" stroke-width="4"/>
+   <path d="M720,150 A260,260 0 0,1 720,670 Z" fill="#000" opacity=".38"/>
+   <g transform="translate(720 410) rotate(23.5)">
+   <line x1="0" y1="-330" x2="0" y2="330" stroke="#fffefa" stroke-width="4" stroke-dasharray="10 8"/>
+   <text x="0" y="-345" text-anchor="middle" font-size="34" font-weight="900" fill="#fffefa">U</text>
+   <line x1="-260" y1="0" x2="260" y2="0" stroke="#fffefa" stroke-width="4"/>
+   <line x1="-238" y1="104" x2="238" y2="104" stroke="#e0794f" stroke-width="7"/>
+   <line x1="-238" y1="-104" x2="238" y2="-104" stroke="#cadcd0" stroke-width="3" stroke-dasharray="8 8"/></g>
+   <text x="540" y="800" text-anchor="middle" font-size="32" font-weight="800" fill="#cadcd0">sumbu miring 23,5° · kutub utara menjauhi matahari</text></svg></div>
+   <div class="abs" style="left:80px;right:80px;top:1272px;font-size:42px;font-weight:800;color:var(--f2);${enter(lt,dur,0.4,20)}">${s.caption}</div>`},
+ cta:(s,lt,dur)=>ctaBlock(lt,dur),
+};
+function listLike(s,lt,dur,t,num){const rv=s.reveal_t||s.items.map((_,i)=>s.t0+0.4+i*0.9);
+ return `<div class="abs" style="left:72px;right:72px;top:400px"><div class="h2" style="${enter(lt,dur)}">${s.title}</div><div style="display:grid;gap:22px;margin-top:40px">
+ ${s.items.map((x,i)=>{const d=Math.max(0.2,rv[i]-s.t0);return `<div class="card" style="${enter(lt,dur,d,40)};display:flex;align-items:center;gap:28px;padding:30px 36px">
+  ${num?`<div style="flex:none;width:76px;height:76px;border-radius:50%;background:var(--clay);color:var(--f9);display:grid;place-items:center;font-size:42px;font-weight:900">${i+1}</div>`:`<div style="flex:none;width:22px;height:22px;border-radius:50%;background:var(--clay)"></div>`}
+  <div style="font-size:${s.items.length>4?48:52}px;font-weight:800;letter-spacing:-.02em;line-height:1.15">${x}</div></div>`}).join('')}</div></div>`}
+function ctaBlock(lt,dur){return `<div class="abs" style="left:72px;right:72px;top:430px;text-align:center">
+ <div class="kicker" style="${enter(lt,dur)}">Latihan gratis</div>
+ <div class="h1" style="${enter(lt,dur,0.1)};margin-top:20px;font-size:104px">Coba di <em>osngeo.id</em></div>
+ <div style="${enter(lt,dur,0.3)};display:grid;gap:18px;margin-top:50px;font-size:44px;font-weight:800">
+ <div class="card" style="padding:26px">✓ 5 tryout OSN gratis</div><div class="card" style="padding:26px">✓ Semua video belajar gratis</div><div class="card" style="padding:26px">✓ Paket mulai Rp10.000</div></div>
+ <div style="${pop(lt,0.6)};margin-top:46px;display:inline-block;background:var(--clay);color:var(--f9);font-weight:900;font-size:46px;padding:22px 44px;border-radius:999px">Link di bio</div></div>`}
+// ---------- soal
+function soal(t){const L='ABCD';let o='';const q=D;
+ const qa=ease(t/0.5)+ (t<0.05?1:0);
+ o+=`<div class="abs" style="left:72px;right:72px;top:300px;opacity:1"><div class="kicker">Soal OSN · ${q.judul}</div>
+   <div style="font-size:${q.q_text.length>140?58:q.q_text.length>100?64:70}px;font-weight:800;line-height:1.2;letter-spacing:-.02em;margin-top:20px">${q.q_text}</div></div>`;
+ const ans=t>=q.T2; const top=q.q_text.length>140?780:q.q_text.length>100?740:690;
+ o+=`<div class="abs" style="left:72px;right:72px;top:${top}px;display:grid;gap:20px">`;
+ q.opsi.forEach((x,i)=>{const d=q.opts_in+i*0.25;const a=1;const ok=i===q.kunci;const fade=ans?ease((t-q.T2)/0.4):0;
+   const bg=ans&&ok?`rgba(95,191,127,${0.25+0.6*fade})`:'rgba(255,254,250,.07)';const bd=ans&&ok?'var(--ok)':'rgba(255,254,250,.16)';
+   o+=`<div style="opacity:${a*(ans&&!ok?1-0.6*fade:1)};transform:translateX(${(1-a)*80}px) scale(${ans&&ok?1+0.03*Math.sin(clamp((t-q.T2)/0.5)*Math.PI):1});display:flex;align-items:center;gap:26px;padding:24px 30px;border-radius:28px;background:${bg};border:3px solid ${bd}">
+    <div style="flex:none;width:72px;height:72px;border-radius:20px;display:grid;place-items:center;font-size:40px;font-weight:900;background:${ans&&ok?'var(--ok)':'var(--clay)'};color:var(--f9)">${ans&&ok?'✓':L[i]}</div>
+    <div style="font-size:${x.length>26?42:52}px;font-weight:800;letter-spacing:-.02em">${x}</div></div>`});
+ o+=`</div>`;
+ // timer
+ if(t>=q.T1-0.3&&t<q.T2+0.5){const rem=Math.max(0,q.T2-t);const p=clamp((t-q.T1)/(q.T2-q.T1));const a=ease((t-q.T1+0.3)/0.4)*(t>q.T2?clamp(1-(t-q.T2)/0.5):1);
+   const R=118,C=2*Math.PI*R;const n=Math.ceil(rem-1e-6);const warn=rem<=3;
+   o+=`<div class="abs" style="left:0;right:0;top:1330px;display:flex;flex-direction:column;align-items:center;opacity:${a}">
+    <svg width="300" height="300"><circle cx="150" cy="150" r="${R}" fill="rgba(22,41,35,.8)" stroke="rgba(255,254,250,.15)" stroke-width="16"/>
+    <circle cx="150" cy="150" r="${R}" fill="none" stroke="${warn?'#e0794f':'#fffefa'}" stroke-width="16" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*p}" transform="rotate(-90 150 150)"/>
+    <text x="150" y="150" text-anchor="middle" dominant-baseline="central" font-size="${110+(warn?10*Math.max(0,1-((rem%1)||1)*3):0)}" font-weight="900" fill="${warn?'#e0794f':'#fffefa'}" font-family="Sans">${n}</text></svg>
+    <div style="font-size:40px;font-weight:800;margin-top:14px">Tulis jawabanmu di komentar 👇</div></div>`}
+ if(t>=q.a0-0.2 && t<q.cta-0.1) o+=caption(t);
+ if(t>=q.cta-0.1){const lt=t-q.cta+0.1;o=`<div style="opacity:${clamp(1-lt/0.3)}">${o}</div>`+ctaBlock(lt,999)}
+ return o}
+window.render=function(t){
+ document.getElementById('bg').innerHTML=contours(t);
+ let o='';
+ if(D.kind==='soal'){o=soal(t)+chrome(t,'15 detik')}
+ else{const s=D.scenes.find(s=>t>=s.t0&&t<s.t1)||D.scenes[D.scenes.length-1];const lt=s===D.scenes[0]?t+1:t-s.t0;
+  o=SC[s.type](s,lt,s.t1-s.t0+(s===D.scenes[0]?1:0),t)+chrome(t,'Geografi')+ (s.type==='cta'?'':caption(t));}
+ document.getElementById('stage').innerHTML=o;
+}
+window.setData=(d,maps)=>{D=d;MAPS=maps};
+</script></body></html>
