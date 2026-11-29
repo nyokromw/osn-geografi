@@ -1,0 +1,25 @@
+Sawah di Indramayu dan sawah di Kupang sama-sama mendapat hujan sekitar seribu lima ratus milimeter setahun. Tetapi sawah di Kupang jauh lebih sering kekeringan. Mengapa? Karena yang penting bukan hanya berapa air yang turun, tetapi juga berapa air yang hilang kembali ke udara.
+
+Air kembali ke udara lewat dua jalan. Dari permukaan tanah dan air, lewat penguapan, atau evaporasi. Dari daun tumbuhan, lewat transpirasi. Gabungan keduanya disebut evapotranspirasi, atau evapotranspiration.
+
+Bayangkan udara sebagai spons kering yang menyedot air dari bumi. Makin panas, makin kering udaranya, makin kencang anginnya, dan makin lama matahari bersinar, makin kuat spons itu menyedot.
+
+Ada dua ukuran yang harus dibedakan. Evapotranspirasi potensial, atau potential evapotranspiration, disingkat PET, adalah berapa air yang akan hilang kalau air selalu tersedia. Ini menggambarkan kebutuhan air. Evapotranspirasi aktual, atau actual evapotranspiration, adalah berapa air yang benar-benar hilang. Saat tanah kering, evapotranspirasi aktual lebih kecil daripada potensial, karena airnya memang tidak ada.
+
+Bagaimana menghitung evapotranspirasi potensial? Untuk OSN, ada dua metode yang sering muncul. Metode Thornthwaite hanya memakai suhu udara rata-rata bulanan, ditambah koreksi panjang hari menurut lintang. Metode Blaney Criddle memakai suhu dan persentase lama penyinaran siang hari. Keduanya populer karena datanya mudah didapat. Di dataran rendah Indonesia, evapotranspirasi potensial biasanya sekitar seratus dua puluh sampai seratus lima puluh milimeter per bulan.
+
+Sekarang kita susun neraca air, atau water balance. Air yang masuk adalah hujan. Air itu bisa menguap, mengalir di permukaan menjadi limpasan, atau runoff, dan tersimpan di dalam tanah. Bayangkan tanah sebagai ember. Ember ini bisa menampung sekitar seratus milimeter air.
+
+Di bulan basah, hujan lebih besar daripada evapotranspirasi potensial. Kelebihannya mengisi ember. Kalau ember sudah penuh, sisanya menjadi surplus air, atau water surplus, yang mengalir ke sungai dan mengisi air tanah.
+
+Di bulan kering, hujan lebih kecil daripada kebutuhan. Tumbuhan mengambil air dari ember. Kalau ember sudah kosong dan kebutuhan masih belum terpenuhi, kekurangannya disebut defisit air, atau water deficit. Inilah saat tanaman mulai layu dan petani harus mengairi sawah.
+
+Kembali ke Kupang. Hujannya terkumpul hanya di beberapa bulan, sehingga banyak air terbuang sebagai surplus. Lalu musim kemarau berlangsung panjang dengan evapotranspirasi tinggi. Ember cepat kosong, dan defisit berlangsung berbulan-bulan. Di Indramayu, hujan lebih tersebar dan irigasi membantu mengisi ember.
+
+Sekarang, coba kerjakan soal ini.
+
+Kebutuhan air bulan itu seratus tiga puluh milimeter, sedangkan hujan hanya empat puluh. Kekurangannya sembilan puluh milimeter. Ember tanah masih berisi enam puluh milimeter, jadi enam puluh dipakai dulu. Sisa kekurangan sembilan puluh dikurangi enam puluh, yaitu tiga puluh milimeter. Itulah defisit air. Jawabannya B.
+
+Ada dua jebakan. Pertama, defisit bukan sekadar hujan dikurangi kebutuhan. Air yang tersimpan di tanah harus dipakai dulu. Kedua, evapotranspirasi aktual tidak pernah lebih besar daripada potensial. Saat kering, aktual justru lebih kecil.
+
+Ringkasnya: evapotranspirasi adalah air yang kembali ke udara, potensial menunjukkan kebutuhan dan aktual menunjukkan yang benar-benar hilang, dan neraca air menunjukkan kapan terjadi surplus dan defisit. Berikutnya, nexus pangan, air, dan energi. Latihan soalnya ada di O S N Geo titik I D.

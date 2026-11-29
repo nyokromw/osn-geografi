@@ -1,0 +1,21 @@
+Satu waduk bisa sekaligus mengairi sawah, memberi air minum kota, dan menghasilkan listrik. Contohnya Waduk Jatiluhur di Sungai Citarum. Airnya mengairi sawah di Karawang dan Bekasi, menjadi air baku untuk Jakarta, dan memutar turbin pembangkit listrik tenaga air. Tetapi apa yang terjadi kalau airnya tidak cukup untuk semuanya?
+
+Pangan, air, dan energi saling terikat seperti tiga orang yang berbagi satu selimut. Kalau satu menarik terlalu kuat, yang lain kedinginan. Keterkaitan ini disebut nexus pangan, air, dan energi, atau water energy food nexus.
+
+Lihat hubungannya satu per satu. Pangan butuh air: padi sawah adalah salah satu tanaman paling haus air. Pangan juga butuh energi, misalnya untuk pompa irigasi, pupuk, dan mesin. Energi butuh air, misalnya untuk memutar turbin PLTA dan mendinginkan pembangkit listrik tenaga uap. Air juga butuh energi, untuk dipompa, diolah, dan dialirkan ke rumah.
+
+Sekarang masukkan iklim. Saat El Nino kuat, hujan di Jawa berkurang dan musim kemarau lebih panjang. Muka air waduk turun. Akibatnya terjadi efek berantai. Listrik dari PLTA berkurang. Jatah air irigasi dipotong. Petani terpaksa menunda tanam atau mengurangi luas tanam. Produksi beras turun, dan harga bisa naik.
+
+Di sinilah muncul pilihan sulit, atau trade off. Kalau air waduk dilepas untuk listrik saat kemarau, cadangan untuk sawah berkurang. Kalau ditahan untuk sawah, listrik berkurang. Karena itu pengelolaan waduk harus mempertimbangkan ketiganya sekaligus.
+
+Salah satu alatnya adalah kalender tanam. Kementerian Pertanian menyusun Kalender Tanam Terpadu, yang memakai prakiraan musim dari BMKG, untuk menentukan kapan sebaiknya petani mulai menanam di setiap kecamatan. Kalau prakiraan menunjukkan awal musim hujan mundur, jadwal tanam ikut digeser.
+
+Ada juga solusi yang menguntungkan lebih dari satu sektor. Pengairan berselang pada padi, yaitu sawah tidak terus digenangi, menghemat air dan sekaligus mengurangi emisi metana. Pompa irigasi tenaga surya mengurangi kebutuhan bahan bakar. Dan di Waduk Cirata, panel surya dipasang mengapung di atas air. Listriknya bertambah tanpa memakan lahan sawah, dan penguapan air waduk ikut berkurang.
+
+Sekarang, coba kerjakan soal ini.
+
+El Nino mengurangi hujan, sehingga muka air waduk turun. Air yang sedikit harus dibagi, sehingga produksi listrik PLTA turun dan jatah irigasi berkurang, lalu jadwal tanam mundur. Rantai yang urut dan lengkap ada di pilihan D. Jawabannya D.
+
+Ada dua jebakan. Pertama, nexus bukan tiga masalah yang terpisah. Kebijakan di satu sektor selalu berdampak pada dua sektor lainnya. Kedua, PLTA memang tidak menghabiskan air seperti irigasi, tetapi tetap bergantung pada muka air waduk, sehingga sangat rentan saat kemarau panjang.
+
+Ringkasnya: pangan, air, dan energi saling bergantung, iklim seperti El Nino memicu efek berantai di ketiganya, dan solusinya adalah pengelolaan terpadu, kalender tanam, serta teknologi yang menguntungkan lebih dari satu sektor. Berikutnya, membaca data iklim BMKG. Latihan soalnya ada di O S N Geo titik I D.

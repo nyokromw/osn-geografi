@@ -1,0 +1,280 @@
+1
+00:00:03,000 --> 00:00:07,230
+Sawah di Indramayu dan sawah di Kupang sama-sama mendapat hujan sekitar
+
+2
+00:00:07,280 --> 00:00:09,920
+seribu lima ratus milimeter setahun.
+
+3
+00:00:10,480 --> 00:00:13,370
+Tetapi sawah di Kupang jauh lebih sering kekeringan.
+
+4
+00:00:13,760 --> 00:00:14,760
+Mengapa?
+
+5
+00:00:15,100 --> 00:00:19,180
+Karena yang penting bukan hanya berapa air yang turun, tetapi juga berapa
+
+6
+00:00:19,230 --> 00:00:21,160
+air yang hilang kembali ke udara.
+
+7
+00:00:21,710 --> 00:00:24,180
+Air kembali ke udara lewat dua jalan.
+
+8
+00:00:24,550 --> 00:00:29,170
+Dari permukaan tanah dan air, lewat penguapan, atau evaporasi.
+
+9
+00:00:29,640 --> 00:00:32,340
+Dari daun tumbuhan, lewat transpirasi.
+
+10
+00:00:32,790 --> 00:00:37,470
+Gabungan keduanya disebut evapotranspirasi, atau evapotranspiration.
+
+11
+00:00:38,610 --> 00:00:42,540
+Bayangkan udara sebagai spons kering yang menyedot air dari bumi.
+
+12
+00:00:42,930 --> 00:00:47,870
+Makin panas, makin kering udaranya, makin kencang anginnya, dan makin lama
+
+13
+00:00:47,920 --> 00:00:51,170
+matahari bersinar, makin kuat spons itu menyedot.
+
+14
+00:00:51,770 --> 00:00:53,780
+Ada dua ukuran yang harus dibedakan.
+
+15
+00:00:54,340 --> 00:00:59,450
+Evapotranspirasi potensial, atau potential evapotranspiration, disingkat
+
+16
+00:00:59,500 --> 00:01:03,650
+PET, adalah berapa air yang akan hilang kalau air selalu tersedia.
+
+17
+00:01:03,980 --> 00:01:06,190
+Ini menggambarkan kebutuhan air.
+
+18
+00:01:06,760 --> 00:01:11,870
+Evapotranspirasi aktual, atau actual evapotranspiration, adalah berapa air
+
+19
+00:01:11,920 --> 00:01:13,210
+yang benar-benar hilang.
+
+20
+00:01:13,640 --> 00:01:18,160
+Saat tanah kering, evapotranspirasi aktual lebih kecil daripada potensial,
+
+21
+00:01:18,210 --> 00:01:20,150
+karena airnya memang tidak ada.
+
+22
+00:01:20,760 --> 00:01:23,390
+Bagaimana menghitung evapotranspirasi potensial?
+
+23
+00:01:23,790 --> 00:01:26,590
+Untuk OSN, ada dua metode yang sering muncul.
+
+24
+00:01:26,950 --> 00:01:31,060
+Metode Thornthwaite hanya memakai suhu udara rata-rata bulanan, ditambah
+
+25
+00:01:31,110 --> 00:01:33,130
+koreksi panjang hari menurut lintang.
+
+26
+00:01:33,560 --> 00:01:37,640
+Metode Blaney Criddle memakai suhu dan persentase lama penyinaran siang
+
+27
+00:01:37,690 --> 00:01:38,260
+hari.
+
+28
+00:01:38,610 --> 00:01:41,290
+Keduanya populer karena datanya mudah didapat.
+
+29
+00:01:41,750 --> 00:01:46,020
+Di dataran rendah Indonesia, evapotranspirasi potensial biasanya sekitar
+
+30
+00:01:46,070 --> 00:01:49,730
+seratus dua puluh sampai seratus lima puluh milimeter per bulan.
+
+31
+00:01:50,190 --> 00:01:53,980
+Sekarang kita susun neraca air, atau water balance.
+
+32
+00:01:54,310 --> 00:01:56,020
+Air yang masuk adalah hujan.
+
+33
+00:01:56,290 --> 00:02:00,920
+Air itu bisa menguap, mengalir di permukaan menjadi limpasan, atau runoff,
+
+34
+00:02:00,970 --> 00:02:02,690
+dan tersimpan di dalam tanah.
+
+35
+00:02:03,180 --> 00:02:04,990
+Bayangkan tanah sebagai ember.
+
+36
+00:02:05,280 --> 00:02:08,410
+Ember ini bisa menampung sekitar seratus milimeter air.
+
+37
+00:02:08,910 --> 00:02:13,490
+Di bulan basah, hujan lebih besar daripada evapotranspirasi potensial.
+
+38
+00:02:13,810 --> 00:02:15,370
+Kelebihannya mengisi ember.
+
+39
+00:02:15,850 --> 00:02:20,300
+Kalau ember sudah penuh, sisanya menjadi surplus air, atau water surplus,
+
+40
+00:02:20,350 --> 00:02:23,370
+yang mengalir ke sungai dan mengisi air tanah.
+
+41
+00:02:24,110 --> 00:02:27,220
+Di bulan kering, hujan lebih kecil daripada kebutuhan.
+
+42
+00:02:27,490 --> 00:02:29,410
+Tumbuhan mengambil air dari ember.
+
+43
+00:02:29,460 --> 00:02:33,510
+Kalau ember sudah kosong dan kebutuhan masih belum terpenuhi, kekurangannya
+
+44
+00:02:33,560 --> 00:02:36,140
+disebut defisit air, atau water deficit.
+
+45
+00:02:36,520 --> 00:02:40,370
+Inilah saat tanaman mulai layu dan petani harus mengairi sawah.
+
+46
+00:02:40,930 --> 00:02:41,910
+Kembali ke Kupang.
+
+47
+00:02:42,140 --> 00:02:45,930
+Hujannya terkumpul hanya di beberapa bulan, sehingga banyak air terbuang
+
+48
+00:02:45,980 --> 00:02:47,030
+sebagai surplus.
+
+49
+00:02:47,410 --> 00:02:51,280
+Lalu musim kemarau berlangsung panjang dengan evapotranspirasi tinggi.
+
+50
+00:02:51,870 --> 00:02:55,350
+Ember cepat kosong, dan defisit berlangsung berbulan-bulan.
+
+51
+00:02:55,940 --> 00:03:00,220
+Di Indramayu, hujan lebih tersebar dan irigasi membantu mengisi ember.
+
+52
+00:03:00,900 --> 00:03:02,990
+Sekarang, coba kerjakan soal ini.
+
+53
+00:03:07,480 --> 00:03:11,750
+Kebutuhan air bulan itu seratus tiga puluh milimeter, sedangkan hujan hanya
+
+54
+00:03:11,800 --> 00:03:12,630
+empat puluh.
+
+55
+00:03:13,050 --> 00:03:15,290
+Kekurangannya sembilan puluh milimeter.
+
+56
+00:03:15,840 --> 00:03:19,940
+Ember tanah masih berisi enam puluh milimeter, jadi enam puluh dipakai dulu.
+
+57
+00:03:20,520 --> 00:03:25,140
+Sisa kekurangan sembilan puluh dikurangi enam puluh, yaitu tiga puluh milimeter.
+
+58
+00:03:25,440 --> 00:03:26,680
+Itulah defisit air.
+
+59
+00:03:27,000 --> 00:03:28,140
+Jawabannya B.
+
+60
+00:03:28,760 --> 00:03:29,770
+Ada dua jebakan.
+
+61
+00:03:30,190 --> 00:03:33,560
+Pertama, defisit bukan sekadar hujan dikurangi kebutuhan.
+
+62
+00:03:34,030 --> 00:03:36,400
+Air yang tersimpan di tanah harus dipakai dulu.
+
+63
+00:03:36,870 --> 00:03:41,520
+Kedua, evapotranspirasi aktual tidak pernah lebih besar daripada potensial.
+
+64
+00:03:42,030 --> 00:03:44,580
+Saat kering, aktual justru lebih kecil.
+
+65
+00:03:45,130 --> 00:03:45,900
+Ringkasnya:
+
+66
+00:03:46,270 --> 00:03:50,940
+evapotranspirasi adalah air yang kembali ke udara, potensial menunjukkan
+
+67
+00:03:50,990 --> 00:03:55,040
+kebutuhan dan aktual menunjukkan yang benar-benar hilang, dan neraca air
+
+68
+00:03:55,090 --> 00:03:57,650
+menunjukkan kapan terjadi surplus dan defisit.
+
+69
+00:03:58,200 --> 00:04:01,370
+Berikutnya, nexus pangan, air, dan energi.
+
+70
+00:04:01,820 --> 00:04:05,430
+Latihan soalnya ada di OSNGEO.id.
+

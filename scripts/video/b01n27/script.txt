@@ -1,0 +1,23 @@
+Setiap tahun BMKG mengumumkan bahwa musim hujan di suatu daerah akan datang terlambat, atau bahwa hujannya bawah normal. Apa sebenarnya arti kata-kata itu? Di video ini kita belajar membaca bahasa data iklim, karena soal OSN sering memberikan tabel BMKG dan meminta kita menafsirkannya.
+
+Pertama, BMKG tidak membagi musim per provinsi. Indonesia dibagi menjadi ratusan zona musim, atau ZOM. Satu zona musim adalah wilayah yang pola hujannya mirip, sehingga awal musim hujan dan kemaraunya bisa berbeda dengan zona di sebelahnya, walaupun masih satu kabupaten.
+
+Kedua, BMKG memakai satuan waktu dasarian, yaitu sepuluh hari. Satu bulan terdiri dari tiga dasarian, jadi setahun ada tiga puluh enam dasarian.
+
+Ketiga, cara menentukan awal musim. Awal musim hujan adalah dasarian pertama yang curah hujannya lima puluh milimeter atau lebih, lalu diikuti dua dasarian berikutnya yang juga lima puluh milimeter atau lebih. Jadi satu dasarian basah saja belum cukup. Awal musim kemarau kebalikannya: dasarian pertama dengan hujan kurang dari lima puluh milimeter, diikuti dua dasarian berikutnya yang juga kurang dari lima puluh milimeter.
+
+Keempat, sifat hujan. Hujan dibandingkan dengan normalnya, yaitu rata-rata tiga puluh tahun. Kalau hujan lebih dari seratus lima belas persen normal, sifatnya atas normal. Antara delapan puluh lima sampai seratus lima belas persen, normal. Di bawah delapan puluh lima persen, bawah normal. Contoh, normal Januari tiga ratus milimeter, tetapi yang turun dua ratus sepuluh. Dua ratus sepuluh dibagi tiga ratus adalah tujuh puluh persen, jadi bawah normal. Selisihnya, minus sembilan puluh milimeter, disebut anomali, atau anomaly.
+
+Kelima, hari tanpa hujan berturut-turut. Satu sampai lima hari disebut sangat pendek, enam sampai sepuluh pendek, sebelas sampai dua puluh menengah, dua puluh satu sampai tiga puluh panjang, tiga puluh satu sampai enam puluh sangat panjang, dan lebih dari enam puluh hari disebut kekeringan ekstrem.
+
+Keenam, indeks kekeringan. Yang paling sering dipakai adalah Standardized Precipitation Index, disingkat SPI. Nilai nol berarti normal. Makin negatif, makin kering. Nilai minus dua atau lebih rendah berarti amat sangat kering.
+
+Terakhir, tren. Satu tahun kering belum tentu perubahan iklim. Perubahan iklim terlihat dari tren puluhan tahun, misalnya suhu rata-rata Indonesia yang terus naik dari dekade ke dekade.
+
+Sekarang, coba kerjakan soal ini.
+
+Oktober dasarian dua memang lima puluh lima milimeter, tetapi dasarian berikutnya hanya empat puluh, jadi belum memenuhi syarat. November dasarian satu enam puluh milimeter, lalu diikuti tujuh puluh dan delapan puluh lima, semuanya lima puluh atau lebih. Jadi awal musim hujan jatuh pada November dasarian satu. Jawabannya C.
+
+Ada dua jebakan. Pertama, satu dasarian basah belum berarti musim hujan dimulai. Syaratnya tiga dasarian berturut-turut. Kedua, bawah normal tidak sama dengan kemarau. Daerah yang biasanya sangat basah bisa bawah normal walaupun hujannya masih banyak.
+
+Ringkasnya: BMKG memakai zona musim dan dasarian, awal musim ditentukan oleh tiga dasarian berturut-turut, sifat hujan dibandingkan dengan normal tiga puluh tahun, dan kekeringan dibaca dari hari tanpa hujan serta indeks SPI. Dengan ini, Bab Iklim selesai. Latihan soalnya ada di O S N Geo titik I D. Sampai jumpa di bab berikutnya.

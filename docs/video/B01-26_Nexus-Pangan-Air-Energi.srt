@@ -1,0 +1,240 @@
+1
+00:00:03,000 --> 00:00:08,490
+Satu waduk bisa sekaligus mengairi sawah, memberi air minum kota, dan menghasilkan
+
+2
+00:00:08,540 --> 00:00:09,070
+listrik.
+
+3
+00:00:09,410 --> 00:00:12,100
+Contohnya Waduk Jatiluhur di Sungai Citarum.
+
+4
+00:00:12,530 --> 00:00:17,580
+Airnya mengairi sawah di Karawang dan Bekasi, menjadi air baku untuk Jakarta,
+
+5
+00:00:17,630 --> 00:00:20,010
+dan memutar turbin pembangkit listrik tenaga air.
+
+6
+00:00:20,630 --> 00:00:23,730
+Tetapi apa yang terjadi kalau airnya tidak cukup untuk semuanya?
+
+7
+00:00:24,300 --> 00:00:29,240
+Pangan, air, dan energi saling terikat seperti tiga orang yang berbagi satu
+
+8
+00:00:29,290 --> 00:00:30,120
+selimut.
+
+9
+00:00:30,330 --> 00:00:33,420
+Kalau satu menarik terlalu kuat, yang lain kedinginan.
+
+10
+00:00:33,730 --> 00:00:39,360
+Keterkaitan ini disebut nexus pangan, air, dan energi, atau water energy
+
+11
+00:00:39,410 --> 00:00:40,500
+food nexus.
+
+12
+00:00:41,150 --> 00:00:42,830
+Lihat hubungannya satu per satu.
+
+13
+00:00:43,300 --> 00:00:44,570
+Pangan butuh air:
+
+14
+00:00:44,830 --> 00:00:47,800
+padi sawah adalah salah satu tanaman paling haus air.
+
+15
+00:00:48,150 --> 00:00:52,870
+Pangan juga butuh energi, misalnya untuk pompa irigasi, pupuk, dan mesin.
+
+16
+00:00:53,390 --> 00:00:58,040
+Energi butuh air, misalnya untuk memutar turbin PLTA dan mendinginkan pembangkit
+
+17
+00:00:58,090 --> 00:00:59,580
+listrik tenaga uap.
+
+18
+00:01:00,040 --> 00:01:04,800
+Air juga butuh energi, untuk dipompa, diolah, dan dialirkan ke rumah.
+
+19
+00:01:05,460 --> 00:01:07,460
+Sekarang masukkan iklim.
+
+20
+00:01:07,780 --> 00:01:12,390
+Saat El Nino kuat, hujan di Jawa berkurang dan musim kemarau lebih panjang.
+
+21
+00:01:12,700 --> 00:01:14,200
+Muka air waduk turun.
+
+22
+00:01:14,570 --> 00:01:16,610
+Akibatnya terjadi efek berantai.
+
+23
+00:01:16,880 --> 00:01:18,740
+Listrik dari PLTA berkurang.
+
+24
+00:01:18,950 --> 00:01:20,790
+Jatah air irigasi dipotong.
+
+25
+00:01:21,060 --> 00:01:24,450
+Petani terpaksa menunda tanam atau mengurangi luas tanam.
+
+26
+00:01:24,830 --> 00:01:27,480
+Produksi beras turun, dan harga bisa naik.
+
+27
+00:01:28,040 --> 00:01:31,210
+Di sinilah muncul pilihan sulit, atau trade off.
+
+28
+00:01:31,630 --> 00:01:35,270
+Kalau air waduk dilepas untuk listrik saat kemarau, cadangan untuk sawah
+
+29
+00:01:35,320 --> 00:01:35,950
+berkurang.
+
+30
+00:01:36,380 --> 00:01:39,030
+Kalau ditahan untuk sawah, listrik berkurang.
+
+31
+00:01:39,570 --> 00:01:43,610
+Karena itu pengelolaan waduk harus mempertimbangkan ketiganya sekaligus.
+
+32
+00:01:44,150 --> 00:01:46,440
+Salah satu alatnya adalah kalender tanam.
+
+33
+00:01:46,830 --> 00:01:51,390
+Kementerian Pertanian menyusun Kalender Tanam Terpadu, yang memakai prakiraan
+
+34
+00:01:51,440 --> 00:01:55,160
+musim dari BMKG, untuk menentukan kapan sebaiknya petani mulai menanam di
+
+35
+00:01:55,210 --> 00:01:56,370
+setiap kecamatan.
+
+36
+00:01:56,920 --> 00:02:01,540
+Kalau prakiraan menunjukkan awal musim hujan mundur, jadwal tanam ikut digeser.
+
+37
+00:02:02,310 --> 00:02:05,480
+Ada juga solusi yang menguntungkan lebih dari satu sektor.
+
+38
+00:02:06,000 --> 00:02:09,990
+Pengairan berselang pada padi, yaitu sawah tidak terus digenangi, menghemat
+
+39
+00:02:10,040 --> 00:02:12,770
+air dan sekaligus mengurangi emisi metana.
+
+40
+00:02:13,370 --> 00:02:16,730
+Pompa irigasi tenaga surya mengurangi kebutuhan bahan bakar.
+
+41
+00:02:17,210 --> 00:02:21,110
+Dan di Waduk Cirata, panel surya dipasang mengapung di atas air.
+
+42
+00:02:21,380 --> 00:02:25,500
+Listriknya bertambah tanpa memakan lahan sawah, dan penguapan air waduk
+
+43
+00:02:25,550 --> 00:02:26,500
+ikut berkurang.
+
+44
+00:02:27,070 --> 00:02:29,220
+Sekarang, coba kerjakan soal ini.
+
+45
+00:02:33,810 --> 00:02:37,450
+El Nino mengurangi hujan, sehingga muka air waduk turun.
+
+46
+00:02:37,610 --> 00:02:41,820
+Air yang sedikit harus dibagi, sehingga produksi listrik PLTA turun dan
+
+47
+00:02:41,870 --> 00:02:45,410
+jatah irigasi berkurang, lalu jadwal tanam mundur.
+
+48
+00:02:45,670 --> 00:02:48,370
+Rantai yang urut dan lengkap ada di pilihan D.
+
+49
+00:02:48,590 --> 00:02:49,720
+Jawabannya D.
+
+50
+00:02:50,520 --> 00:02:51,500
+Ada dua jebakan.
+
+51
+00:02:51,780 --> 00:02:54,560
+Pertama, nexus bukan tiga masalah yang terpisah.
+
+52
+00:02:54,700 --> 00:02:58,460
+Kebijakan di satu sektor selalu berdampak pada dua sektor lainnya.
+
+53
+00:02:58,790 --> 00:03:03,310
+Kedua, PLTA memang tidak menghabiskan air seperti irigasi, tetapi tetap
+
+54
+00:03:03,360 --> 00:03:08,950
+bergantung pada muka air waduk, sehingga sangat rentan saat kemarau panjang.
+
+55
+00:03:08,990 --> 00:03:09,620
+Ringkasnya:
+
+56
+00:03:09,700 --> 00:03:13,830
+pangan, air, dan energi saling bergantung, iklim seperti El Nino memicu
+
+57
+00:03:13,880 --> 00:03:18,790
+efek berantai di ketiganya, dan solusinya adalah pengelolaan terpadu, kalender
+
+58
+00:03:18,840 --> 00:03:22,330
+tanam, serta teknologi yang menguntungkan lebih dari satu sektor.
+
+59
+00:03:22,700 --> 00:03:25,000
+Berikutnya, membaca data iklim BMKG.
+
+60
+00:03:25,230 --> 00:03:28,790
+Latihan soalnya ada di OSNGEO.id.
+
