@@ -1,10 +1,8 @@
 'use client'
 
 import Link from 'next/link'
-import { useEffect, useState } from 'react'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
-import { accessLabels, membershipFeatures, planWhatsAppLink, rupiah, type MembershipPlan } from '../lib/membership'
-import { paymentConfig } from '../lib/payments'
+import { accessLabels, adminWhatsApp, membershipFeatures, rupiah, type MembershipPlan } from '../lib/membership'
 
 export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
   plans: MembershipPlan[]
@@ -12,15 +10,6 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
   onFree?: () => void
   highlightPlanId?: number | null
 }) {
-  const [sandboxCheckout, setSandboxCheckout] = useState(false)
-  const inDashboard = !!onFree
-  useEffect(() => {
-    if (!inDashboard) return
-    let active = true
-    void paymentConfig().then(config => { if (active) setSandboxCheckout(config.test_available) })
-    return () => { active = false }
-  }, [inDashboard])
-
   if (!plans.length) {
     return <p className="mt-5 text-sm text-gray-600">{loading ? 'Memuat paket…' : 'Daftar paket belum tersedia.'}</p>
   }
@@ -30,6 +19,7 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
       <div className="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
         {plans.map(plan => {
           const free = plan.akses === 'gratis' && plan.harga === 0
+          const preparing = plan.aktif === false || plan.jenis === 'kelas'
           // Only compare a yearly individual plan with its monthly sibling (never the class package).
           const monthly = plan.durasi_hari === 365 && plan.jenis !== 'kelas'
             ? plans.find(item => item.akses === plan.akses && item.durasi_hari === 30 && item.jenis !== 'kelas')
@@ -43,8 +33,8 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
               className={`atlas-card plan-card flex flex-col p-4 sm:p-5 ${free ? 'sm:col-span-2 xl:col-span-1' : ''} ${highlighted ? 'scroll-mt-24 ring-2 ring-forest-500' : ''}`}>
               <span className="access-badge mb-3 self-start" data-access={plan.akses}>{accessLabels[plan.akses] ?? plan.akses}</span>
               <h3 className="font-bold text-forest-900">{plan.nama}</h3>
-              {plan.aktif === false && (
-                <p className="mt-1 text-xs font-semibold text-gray-600">Dalam persiapan</p>
+              {preparing && (
+                <p className="mt-1 text-sm font-semibold text-gray-600">Segera tersedia</p>
               )}
               <p className="mt-3 text-2xl font-bold tabular-nums text-forest-900">{rupiah(plan.harga)}</p>
               <p className="mt-1 text-xs text-gray-600">{free ? 'Tanpa batas waktu' : `Untuk ${plan.durasi_hari} hari`}</p>
@@ -72,22 +62,28 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
                       Mulai gratis <ArrowRight size={15} aria-hidden="true" />
                     </Link>
                   )
+                ) : preparing ? (
+                  <button type="button" disabled className="atlas-button w-full" aria-label={`${plan.nama} segera tersedia`}>
+                    Segera tersedia
+                  </button>
                 ) : (
-                  <a className="atlas-button w-full" href={planWhatsAppLink(plan)} target="_blank" rel="noreferrer"
-                    aria-label={`${plan.aktif ? 'Pesan' : 'Tanya'} ${plan.nama} via WhatsApp`}>
-                    <MessageCircle size={15} className="shrink-0" aria-hidden="true" />{plan.aktif ? 'Pesan via WhatsApp' : 'Tanya via WhatsApp'}
-                  </a>
+                  <Link className="atlas-button atlas-button--primary w-full" href={`/pembayaran?paket=${plan.id}`}
+                    aria-label={`Pilih ${plan.nama} dan lanjut ke checkout`}>
+                    Pilih paket
+                  </Link>
                 )}
-                {!free && plan.aktif && plan.jenis !== 'kelas' && sandboxCheckout && <Link href={`/pembayaran?paket=${plan.id}`}
-                  className="atlas-link mt-3 block text-center text-sm">Uji QRIS (admin)</Link>}
               </div>
             </article>
           )
         })}
       </div>
       <p className="mt-4 max-w-prose text-sm leading-relaxed text-gray-600">
-        Pemesanan paket melalui WhatsApp. Admin mengaktifkan akses setelah pembayaran diverifikasi.
+        Pilih paket individu dan lanjutkan ke checkout di website untuk pembayaran QRIS Midtrans.
+        Ketersediaan pembayaran online ditampilkan saat checkout. Paket kelas segera tersedia.
       </p>
+      <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-link mt-3 inline-flex items-center gap-2 text-sm">
+        <MessageCircle size={15} aria-hidden="true" />Bantuan WhatsApp
+      </a>
     </>
   )
 }

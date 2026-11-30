@@ -93,7 +93,7 @@ export default function PaymentPage() {
   }, [order?.expires_at, pending]) // eslint-disable-line react-hooks/exhaustive-deps
 
   async function createPayment() {
-    if (!plan || busy) return
+    if (!plan || busy || plan.jenis === 'kelas') return
     setBusy(true); setNotice('')
     try {
       const result = await paymentRequest<{ order: PaymentOrder }>({ action: 'create', paket_id: plan.id })
@@ -105,12 +105,13 @@ export default function PaymentPage() {
   }
 
   if (loading) return <PageLoading>Memuat pembayaran…</PageLoading>
-  const canPay = config?.available || config?.test_available
+  const classPlan = plan?.jenis === 'kelas'
+  const canPay = !classPlan && (config?.available || config?.test_available)
   const currentAccess = activeAccess(profile)
   const renewing = !!plan && currentAccess === plan.akses && !!profile?.status_expired
   const upgraded = !!plan && currentAccess !== 'gratis' && accessRank[plan.akses] > accessRank[currentAccess]
   const paid = order?.status === 'paid'
-  const sandbox = order?.environment === 'sandbox' || (!order && config?.test_available)
+  const sandbox = order?.environment === 'sandbox' || (!order && !classPlan && config?.test_available)
   const imageAllowed = order?.qr_url && (() => {
     try {
       const url = new URL(order.qr_url)
@@ -132,6 +133,9 @@ export default function PaymentPage() {
           <h1 id="payment-title" className="text-2xl font-bold text-forest-900">
             {paid ? 'Pembayaran berhasil' : order ? paymentStatusLabels[order.status] : 'Pembayaran paket'}
           </h1>
+          {!order && plan && !classPlan && <p className="mt-2 text-sm leading-relaxed text-gray-600">
+            Konfirmasi paket pilihanmu, lalu lanjutkan pembayaran melalui QRIS Midtrans.
+          </p>}
           {sandbox && <div className="mt-4"><Notice>Mode uji admin. Gunakan simulator Midtrans; pembayaran simulasi tidak mengubah akses akun.</Notice></div>}
           {(order || plan) && <div className="my-6 space-y-2 border-y border-gray-200 py-5 text-sm">
             <div className="flex justify-between gap-4"><span>Paket</span><strong>{order?.nama_paket ?? plan?.nama}</strong></div>
@@ -140,17 +144,19 @@ export default function PaymentPage() {
           </div>}
           {notice && <div className="my-4"><Notice error>{notice}</Notice></div>}
           {!order && plan && <>
-            <p className="mb-5 text-sm leading-relaxed text-gray-600">
+            {!classPlan && <p className="mb-5 text-sm leading-relaxed text-gray-600">
               {renewing ? `Masa aktif akan ditambahkan setelah ${paymentDate(new Date(membershipExpiry(profile!.status_expired!)).toISOString())}.`
                 : 'Masa aktif dimulai setelah pembayaran berhasil diverifikasi.'}
               {upgraded && ` Upgrade memulai masa aktif ${accessLabels[plan.akses]} yang baru. Sisa masa aktif ${accessLabels[currentAccess]} tidak dikonversi.`}
-            </p>
-            {canPay ? <button type="button" disabled={busy} onClick={createPayment}
+            </p>}
+            {classPlan ? <Notice>Pembelian paket kelas melalui website segera tersedia.</Notice> : canPay ? <button type="button" disabled={busy} onClick={createPayment}
               className="atlas-button atlas-button--primary w-full">
               <QrCode size={18} aria-hidden="true" />{busy ? 'Menyiapkan pembayaran…' : sandbox ? 'Buat QRIS uji' : 'Bayar dengan QRIS'}
             </button> : <>
-              <Notice>Pembayaran QRIS sedang disiapkan. Pemesanan paket tetap tersedia melalui admin.</Notice>
-              <a className="atlas-button atlas-button--primary mt-4 w-full" href={planWhatsAppLink(plan)} target="_blank" rel="noreferrer">Hubungi admin</a>
+              <Notice>{config?.booking_mode === 'whatsapp'
+                ? 'Pembayaran QRIS Midtrans sedang menunggu aktivasi. Selama proses ini, pemesanan manual dapat dibantu admin melalui WhatsApp.'
+                : 'Pembayaran online belum tersedia. Hubungi admin untuk bantuan pemesanan sementara.'}</Notice>
+              <a className="atlas-button mt-4 w-full" href={planWhatsAppLink(plan)} target="_blank" rel="noreferrer">Bantuan pemesanan sementara</a>
             </>}
           </>}
           {order && <>
@@ -159,7 +165,9 @@ export default function PaymentPage() {
               {imageAllowed && (remaining === null || remaining > 0) ? <div className="my-5 text-center">
                 {/* eslint-disable-next-line @next/next/no-img-element -- QRIS image is rendered by the payment provider. */}
                 <img src={order.qr_url!} width={340} height={400} className="mx-auto h-auto max-w-full" alt="Kode QRIS pembayaran pesanan OSNGEO.id" />
-                <p className="mt-3 text-sm text-gray-600">Pindai melalui aplikasi bank atau dompet digital yang mendukung QRIS.</p>
+                <p className="mt-3 text-sm text-gray-600">{sandbox
+                  ? 'Selesaikan melalui simulator Sandbox Midtrans. Jangan gunakan aplikasi bank atau uang sungguhan untuk transaksi uji.'
+                  : 'Pindai melalui aplikasi bank atau dompet digital yang mendukung QRIS.'}</p>
                 <a href={order.qr_url!} target="_blank" rel="noreferrer" className="atlas-link mt-3 inline-block text-sm">Buka gambar QRIS untuk disimpan</a>
               </div> : <p className="my-5 text-sm text-gray-600">{remaining === 0 ? 'Waktu pembayaran telah habis. Periksa status sebelum membuat pesanan baru.' : 'Kode pembayaran sedang disiapkan. Periksa status kembali dalam beberapa saat.'}</p>}
               {remaining !== null && remaining > 0 && <p className="my-4 text-center text-sm tabular-nums">Sisa waktu {Math.floor(remaining / 60)}:{String(remaining % 60).padStart(2, '0')}</p>}

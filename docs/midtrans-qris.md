@@ -1,6 +1,8 @@
 # Pembayaran QRIS otomatis OSNGEO.id
 
-**Status sementara:** pemesanan pelanggan menggunakan WhatsApp. `checkoutPaused = true` menghentikan checkout Production. Admin terautentikasi tetap dapat membuat transaksi Sandbox untuk pengujian dan dokumentasi onboarding; tautan **Uji QRIS (admin)** tersedia pada paket berbayar di dashboard jika kunci Sandbox terpasang dan mode lingkungan Sandbox. Sandbox tidak mengaktifkan keanggotaan sungguhan. Riwayat, pemeriksaan status, dan notifikasi pesanan lama tetap tersedia. Untuk melanjutkan QRIS pelanggan nanti, buka kembali gate Production dan pulihkan tombol checkout di `MembershipPlans` setelah merchant siap dan pengujian berhasil.
+**Alur pembelian:** tombol **Pilih paket** pada paket individu mengarah ke checkout di website, termasuk dari beranda dan dashboard. Jika pengguna belum masuk, halaman login menyimpan tujuan checkout. Paket kelas ditandai **Segera tersedia** dan belum dapat dipesan, termasuk jika URL checkout dibuka langsung.
+
+**Status sementara:** `checkoutPaused = true` tetap menghentikan pembayaran Production selama aktivasi Midtrans diproses. Halaman checkout menjelaskan status aktivasi dan menyediakan bantuan pemesanan manual sementara melalui WhatsApp. Admin terautentikasi tetap dapat membuat transaksi Sandbox menggunakan tombol **Buat QRIS uji** pada checkout jika kunci Sandbox terpasang dan lingkungan Sandbox. Sandbox tidak mengaktifkan keanggotaan sungguhan. Riwayat, pemeriksaan status, dan notifikasi pesanan lama tetap tersedia. Setelah merchant siap, buka kembali gate Production dan atur kunci serta secrets Production; tombol paket sudah menuju checkout.
 
 Integrasi menggunakan QRIS dinamis GoPay melalui Midtrans Core API. Checkout ada di `/pembayaran?paket=<id>`, riwayat siswa di dashboard **Paket dan akses**, dan riwayat admin di **Transaksi**.
 
@@ -15,10 +17,10 @@ Integrasi menggunakan QRIS dinamis GoPay melalui Midtrans Core API. Checkout ada
    https://lhzlcaxlemlmjhfmichz.supabase.co/functions/v1/midtrans-payment
    ```
 
-5. Masuk OSNGEO.id menggunakan akun admin. Buka **Dashboard → Paket dan akses → Uji QRIS (admin)** pada paket yang dipilih. Selesaikan pembayaran menggunakan [simulator Sandbox Midtrans](https://simulator.sandbox.midtrans.com/), bukan transfer uang sungguhan.
+5. Masuk OSNGEO.id menggunakan akun admin. Buka **Dashboard → Paket dan akses → Pilih paket**, lalu **Buat QRIS uji** pada checkout. Selesaikan pembayaran menggunakan [simulator Sandbox Midtrans](https://simulator.sandbox.midtrans.com/), bukan transfer uang sungguhan.
 6. Pastikan pesanan berubah menjadi **Lunas** dan diberi label **Simulasi**. Profil dan tanggal kedaluwarsa akun harus tetap sama.
 
-Sandbox hanya tersedia untuk akun dengan `profiles.role = 'admin'`. Pelanggan tetap menggunakan alur pemesanan WhatsApp sampai mode Production diaktifkan. Pembayaran Sandbox tidak pernah mengaktifkan keanggotaan sungguhan.
+Sandbox hanya tersedia untuk akun dengan `profiles.role = 'admin'`. Pelanggan dapat memilih paket dan membuka checkout; bantuan pemesanan manual sementara tersedia sampai mode Production diaktifkan. Pembayaran Sandbox tidak pernah mengaktifkan keanggotaan sungguhan.
 
 Server Key merupakan rahasia. Jangan masukkan di kode, GitHub, `NEXT_PUBLIC_*`, screenshot, atau percakapan. Tidak diperlukan Client Key untuk alur Core API ini. Kunci Supabase server sudah tersedia otomatis di Edge Functions dan tidak perlu dipasang ke Vercel.
 
