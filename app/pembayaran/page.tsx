@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { CheckCircle2, QrCode, RefreshCw } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
-import { accessLabels, activeAccess, adminWhatsApp, membershipExpiry, planWhatsAppLink, rupiah, type MembershipPlan, accessRank } from '../lib/membership'
+import { accessLabels, activeAccess, adminWhatsApp, membershipExpiry, rupiah, type MembershipPlan, accessRank } from '../lib/membership'
 import { paymentConfig, paymentDate, paymentRequest, paymentStatusLabels, type PaymentConfig, type PaymentOrder } from '../lib/payments'
 import { supabase } from '../lib/supabase'
 
@@ -154,9 +154,10 @@ export default function PaymentPage() {
               <QrCode size={18} aria-hidden="true" />{busy ? 'Menyiapkan pembayaran…' : sandbox ? 'Buat QRIS uji' : 'Bayar dengan QRIS'}
             </button> : <>
               <Notice>{config?.booking_mode === 'whatsapp'
-                ? 'Pembayaran QRIS Midtrans sedang menunggu aktivasi. Selama proses ini, pemesanan manual dapat dibantu admin melalui WhatsApp.'
-                : 'Pembayaran online belum tersedia. Hubungi admin untuk bantuan pemesanan sementara.'}</Notice>
-              <a className="atlas-button mt-4 w-full" href={planWhatsAppLink(plan)} target="_blank" rel="noreferrer">Bantuan pemesanan sementara</a>
+                ? 'Pembayaran QRIS Midtrans sedang menunggu aktivasi. Pembayaran paket dilakukan di website setelah layanan pembayaran online aktif.'
+                : 'Pembayaran online belum tersedia. Coba kembali nanti atau hubungi bantuan pembayaran.'}</Notice>
+              <button type="button" disabled className="atlas-button atlas-button--primary mt-4 w-full">Pembayaran online belum aktif</button>
+              <a className="atlas-link mt-4 inline-block text-sm" href={adminWhatsApp} target="_blank" rel="noreferrer">Bantuan pembayaran</a>
             </>}
           </>}
           {order && <>
