@@ -19,7 +19,7 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
       <div className="mt-6 grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
         {plans.map(plan => {
           const free = plan.akses === 'gratis' && plan.harga === 0
-          const preparing = plan.aktif === false || plan.jenis === 'kelas'
+          const preparing = plan.aktif === false
           // Only compare a yearly individual plan with its monthly sibling (never the class package).
           const monthly = plan.durasi_hari === 365 && plan.jenis !== 'kelas'
             ? plans.find(item => item.akses === plan.akses && item.durasi_hari === 30 && item.jenis !== 'kelas')
@@ -79,7 +79,7 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
       </div>
       <p className="mt-4 max-w-prose text-sm leading-relaxed text-gray-600">
         Pilih paket individu dan lanjutkan ke checkout di website melalui metode Midtrans yang tersedia.
-        Ketersediaan pembayaran online ditampilkan saat checkout. Paket kelas segera tersedia.
+        Ketersediaan pembayaran online ditampilkan saat checkout. Paket Kelas: akun guru dan 10 akun siswa dibuat otomatis setelah pembayaran.
       </p>
       <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-link mt-3 inline-flex items-center gap-2 text-sm">
         <MessageCircle size={15} aria-hidden="true" />Bantuan WhatsApp

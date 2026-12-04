@@ -111,7 +111,7 @@ export default function PaymentPage() {
   }, [order?.expires_at, pending]) // eslint-disable-line react-hooks/exhaustive-deps
 
   async function createPayment() {
-    if (!plan || busy || plan.jenis === 'kelas') return
+    if (!plan || busy) return
     setBusy(true); setNotice('')
     try {
       const result = await paymentRequest<{ order: PaymentOrder }>({ action: 'create', paket_id: plan.id, payment_method: method })
@@ -129,12 +129,13 @@ export default function PaymentPage() {
 
   if (loading) return <PageLoading>Memuat pembayaran…</PageLoading>
   const classPlan = plan?.jenis === 'kelas'
-  const canPay = !classPlan && (config?.available || config?.test_available)
+  const canPay = config?.available || config?.test_available
+  const classOrder = classPlan || !!order?.kelas_id || !!order?.nama_paket?.startsWith('Paket Kelas')
   const currentAccess = activeAccess(profile)
   const renewing = !!plan && currentAccess === plan.akses && !!profile?.status_expired
   const upgraded = !!plan && currentAccess !== 'gratis' && accessRank[plan.akses] > accessRank[currentAccess]
   const paid = order?.status === 'paid'
-  const sandbox = order?.environment === 'sandbox' || (!order && !classPlan && config?.test_available)
+  const sandbox = order?.environment === 'sandbox' || (!order && config?.test_available)
   const checkoutUrl = order ? safeCheckoutUrl(order.checkout_url, order.environment) : null
   const imageAllowed = order?.qr_url && (() => {
     try {
@@ -157,9 +158,17 @@ export default function PaymentPage() {
           <h1 id="payment-title" className="text-2xl font-bold text-forest-900">
             {paid ? 'Pembayaran berhasil' : order ? order.status === 'created' && checkoutUrl ? 'Selesaikan pembayaran' : paymentStatusLabels[order.status] : 'Pembayaran paket'}
           </h1>
-          {!order && plan && !classPlan && <p className="mt-2 text-sm leading-relaxed text-gray-600">
+          {!order && plan && <p className="mt-2 text-sm leading-relaxed text-gray-600">
             Konfirmasi paket pilihanmu, pilih metode pembayaran, lalu selesaikan pembayaran melalui Midtrans.
           </p>}
+          {!order && classPlan && <div className="mt-4 rounded-xl bg-forest-50 p-4 text-sm leading-relaxed text-forest-900">
+            <p className="font-semibold">Cara kerja Paket Kelas</p>
+            <ol className="mt-2 list-decimal space-y-1 pl-5">
+              <li>Bayar dengan akun ini. Akun ini menjadi <strong>akun guru</strong> dengan akses {accessLabels[plan!.akses]}.</li>
+              <li>Begitu pembayaran berhasil, <strong>{plan!.kuota_siswa ?? 10} akun siswa</strong> langsung dibuat otomatis.</li>
+              <li>Buka <strong>Dashboard → Kelas saya</strong>: cetak kartu login (username + kata sandi), bagikan ke siswa, lalu pantau nilai mereka.</li>
+            </ol>
+          </div>}
           {sandbox && <div className="mt-4"><Notice>Mode uji admin. Gunakan simulator Midtrans; pembayaran simulasi tidak mengubah akses akun.</Notice></div>}
           {(order || plan) && <div className="my-6 space-y-2 border-y border-gray-200 py-5 text-sm">
             <div className="flex justify-between gap-4"><span>Paket</span><strong>{order?.nama_paket ?? plan?.nama}</strong></div>
@@ -169,12 +178,12 @@ export default function PaymentPage() {
           </div>}
           {notice && <div className="my-4"><Notice error>{notice}</Notice></div>}
           {!order && plan && <>
-            {!classPlan && <p className="mb-5 text-sm leading-relaxed text-gray-600">
+            {!classPlan ? <p className="mb-5 text-sm leading-relaxed text-gray-600">
               {renewing ? `Masa aktif akan ditambahkan setelah ${paymentDate(new Date(membershipExpiry(profile!.status_expired!)).toISOString())}.`
                 : 'Masa aktif dimulai setelah pembayaran berhasil diverifikasi.'}
               {upgraded && ` Upgrade memulai masa aktif ${accessLabels[plan.akses]} yang baru. Sisa masa aktif ${accessLabels[currentAccess]} tidak dikonversi.`}
-            </p>}
-            {classPlan ? <Notice>Pembelian paket kelas melalui website segera tersedia.</Notice> : canPay ? <>
+            </p> : <p className="mb-5 text-sm leading-relaxed text-gray-600">Masa aktif guru dan semua akun siswa: {plan.durasi_hari} hari sejak pembayaran berhasil.</p>}
+            {canPay ? <>
               <fieldset className={styles.methods} disabled={busy}>
                 <legend className={styles.legend}>Metode pembayaran</legend>
                 <div className={styles.list}>
@@ -243,7 +252,13 @@ export default function PaymentPage() {
               <CheckCircle2 className="text-forest-600" size={32} aria-hidden="true" />
               <p>{sandbox ? 'Simulasi pembayaran berhasil. Akses akun tidak berubah.' : `Paket ${accessLabels[order.akses]} sudah aktif.`}</p>
               {order.membership_ends_at && <p>Berlaku hingga <strong>{paymentDate(order.membership_ends_at)}</strong>.</p>}
-              <Link className="atlas-button atlas-button--primary w-full" href="/dashboard?tab=paket">Buka dashboard</Link>
+              {classOrder ? <>
+                <p>{order.kelas_id ? 'Kelas dan akun siswa sudah dibuat. Cetak kartu login siswa dari dashboard guru.'
+                  : 'Akun siswa sedang dibuat. Tunggu sebentar, lalu cek status lagi atau buka dashboard guru.'}</p>
+                {!order.kelas_id && <button className="atlas-button w-full" type="button" disabled={busy}
+                  onClick={() => void checkStatus(order.order_id, true)}><RefreshCw size={16} aria-hidden="true" />Cek lagi</button>}
+                <Link className="atlas-button atlas-button--primary w-full" href="/dashboard?tab=kelas">Buka dashboard guru</Link>
+              </> : <Link className="atlas-button atlas-button--primary w-full" href="/dashboard?tab=paket">Buka dashboard</Link>}
             </div>}
             {order.review_reason && <div className="my-5"><Notice>{order.review_reason}</Notice>
               <a className="atlas-button mt-4" href={`${adminWhatsApp}?text=${encodeURIComponent('Halo, mohon bantu tinjau pesanan OSNGEO.id ' + order.order_id)}`} target="_blank" rel="noreferrer">Hubungi admin</a></div>}

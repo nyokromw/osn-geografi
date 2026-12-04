@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { ArrowLeft, ArrowRight, Check, Clock3, ListChecks, Maximize2, X } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Check, Clock3, CloudCheck, ListChecks, Maximize2, Save, X } from 'lucide-react'
 import { WorkspaceHeader } from './atlas'
 
 const options = ['a', 'b', 'c', 'd', 'e'] as const
@@ -18,8 +18,9 @@ export type Question = {
 export type ExamScore = { benar: number; salah: number; kosong: number; totalPoin: number }
 type ExamMode = 'Tryout' | 'Latihan'
 type Answers = Record<number, string>
+export type SaveState = { status: 'idle' | 'saving' | 'saved' | 'error'; at?: Date }
 
-function formatTime(seconds: number) {
+export function formatTime(seconds: number) {
   return [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60]
     .map(value => String(value).padStart(2, '0')).join(':')
 }
@@ -48,7 +49,7 @@ function ExamDialog({ title, close, children, large = false }: {
   )
 }
 
-export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, index, onNavigate, onAnswer, onFinish }: {
+export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, index, onNavigate, onAnswer, onFinish, onSaveExit, saveState }: {
   mode: ExamMode
   title: string
   topic?: string
@@ -59,8 +60,17 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
   onNavigate: (index: number) => void
   onAnswer: (questionId: number, answer: string) => void
   onFinish: () => Promise<void>
+  /** Tryout only: save answers + remaining time on the server and leave; resume later on any device. */
+  onSaveExit?: () => Promise<void>
+  saveState?: SaveState
 }) {
   const [zoom, setZoom] = useState(false)
+  const [leaving, setLeaving] = useState(false)
+  const saveAndExit = async () => {
+    if (!onSaveExit || leaving) return
+    setLeaving(true)
+    try { await onSaveExit() } finally { setLeaving(false) }
+  }
   const [confirm, setConfirm] = useState(false)
   const [saving, setSaving] = useState(false)
   const current = questions[index]
@@ -85,9 +95,15 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
     <div className="atlas-exam">
       <header className="atlas-topbar">
         <div className="atlas-container atlas-topbar-inner atlas-exam-top">
-          <Link href="/dashboard" className="atlas-link inline-flex items-center gap-1.5 whitespace-nowrap text-sm">
-            <ArrowLeft size={17} aria-hidden="true" /> Keluar
-          </Link>
+          {onSaveExit ? (
+            <button type="button" className="atlas-link inline-flex items-center gap-1.5 whitespace-nowrap text-sm" disabled={leaving} onClick={saveAndExit}>
+              <Save size={16} aria-hidden="true" /> {leaving ? 'Menyimpan…' : 'Simpan & keluar'}
+            </button>
+          ) : (
+            <Link href="/dashboard" className="atlas-link inline-flex items-center gap-1.5 whitespace-nowrap text-sm">
+              <ArrowLeft size={17} aria-hidden="true" /> Keluar
+            </Link>
+          )}
           <div className="min-w-0 border-l border-gray-200 pl-3">
             <p className="atlas-exam-name">{title}</p>
             {topic && <p className="text-xs text-gray-500">{topic}</p>}
@@ -170,7 +186,18 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
             ))}
           </div>
           <p className="mt-4 text-sm text-gray-600"><strong className="text-forest-800">{answered}</strong> dari {questions.length} terjawab</p>
-          <button className="atlas-button mt-4 w-full" type="button" onClick={() => setConfirm(true)}>
+          {onSaveExit && <>
+            <button className="atlas-button mt-4 w-full" type="button" disabled={leaving} onClick={saveAndExit}>
+              <Save size={16} aria-hidden="true" /> {leaving ? 'Menyimpan…' : 'Simpan & lanjut nanti'}
+            </button>
+            <p className="mt-2 flex items-center gap-1.5 text-xs text-gray-500" role="status">
+              {saveState?.status === 'error' ? <span className="text-red-700">Gagal menyimpan ke server. Jawaban tetap tersimpan di perangkat ini.</span>
+                : saveState?.status === 'saving' ? 'Menyimpan…'
+                : saveState?.at ? <><CloudCheck size={14} aria-hidden="true" /> Tersimpan otomatis {saveState.at.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })}</>
+                : 'Jawaban tersimpan otomatis. Waktu berhenti saat kamu keluar.'}
+            </p>
+          </>}
+          <button className={'atlas-button mt-4 w-full' + (onSaveExit ? ' atlas-button--primary' : '')} type="button" onClick={() => setConfirm(true)}>
             Selesaikan {mode.toLowerCase()}
           </button>
         </aside>

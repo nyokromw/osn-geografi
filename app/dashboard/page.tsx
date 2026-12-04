@@ -93,6 +93,8 @@ export default function DashboardPage() {
   const [riwayat, setRiwayat] = useState<StudyResult[]>([])
   const [practiceResults, setPracticeResults] = useState<StudyResult[]>([])
   const [practiceAll, setPracticeAll] = useState<PracticeRow[]>([])
+  const [savedTryouts, setSavedTryouts] = useState<Map<number, { answered: number; sisa: number }>>(new Map())
+  const [savedNotice, setSavedNotice] = useState(false)
   const [loadErrors, setLoadErrors] = useState({ tryout: false, latihan: false })
 
   const [paketTO, setPaketTO] = useState<TryoutPackage[]>([])
@@ -120,12 +122,13 @@ export default function DashboardPage() {
         setAccessDenied(true)
         setActiveTab('paket')
         window.history.replaceState({}, '', '/dashboard')
-      } else if (tab === 'modul' || tab === 'video' || tab === 'tryout' || tab === 'paket' || tab === 'kelas') {
+      } else if (tab === 'modul' || tab === 'video' || tab === 'tryout' || tab === 'paket' || tab === 'kelas' || tab === 'pendalaman') {
         setActiveTab(tab)
+        if (params.get('tersimpan')) setSavedNotice(true)
         window.history.replaceState({}, '', '/dashboard')
       }
 
-      const [account, tryouts, practices, pt, tp, pp, v, m, pg, mb, allPractices, teaching] = await Promise.all([
+      const [account, tryouts, practices, pt, tp, pp, v, m, pg, mb, allPractices, teaching, progress] = await Promise.all([
         supabase.from('profiles').select('nama, status, status_expired, role, username').eq('id', user.id).single(),
         supabase.from('hasil_to').select(resultColumns + ', paket_to(nama)')
           .eq('user_id', user.id).order('created_at', { ascending: true, nullsFirst: true }).order('id')
@@ -143,6 +146,7 @@ export default function DashboardPage() {
         supabase.from('hasil_pendalaman').select('paket_id, created_at, poin_benar, poin_salah, poin_kosong, total_soal, total_poin')
           .eq('user_id', user.id).overrideTypes<PracticeRow[], { merge: false }>(),
         supabase.from('kelas').select('id', { count: 'exact', head: true }).eq('guru_id', user.id),
+        supabase.from('progres_tryout').select('paket_id, jawaban, sisa_detik').eq('user_id', user.id),
       ])
       if (!active) return
 
@@ -151,6 +155,8 @@ export default function DashboardPage() {
       setRiwayat(tryouts.data ?? [])
       setPracticeResults((practices.data ?? []).slice().reverse())
       setPracticeAll(allPractices.data ?? [])
+      setSavedTryouts(new Map((progress.data ?? []).filter(row => row.sisa_detik > 0)
+        .map(row => [row.paket_id as number, { answered: Object.keys(row.jawaban ?? {}).length, sisa: row.sisa_detik as number }])))
       setLoadErrors({ tryout: !!tryouts.error, latihan: !!practices.error })
       setPaketTO(pt.data ?? [])
       setTopikList(tp.data ?? [])
@@ -343,7 +349,8 @@ export default function DashboardPage() {
         {/* ── TRYOUT ───────────────────────────────────────────── */}
         {activeTab === 'tryout' && (
           <div>
-            <SectionHead eyebrow="Ujian simulasi" title="Paket tryout" detail="Pilih paket tryout OSN Geografi yang ingin dikerjakan." />
+            <SectionHead eyebrow="Ujian simulasi" title="Paket tryout" detail="Pilih paket tryout OSN Geografi. Tidak sempat selesai? Simpan dan lanjutkan kapan saja, dari perangkat mana pun." />
+            {savedNotice && <div className="mb-4"><Notice>Tryout tersimpan. Waktu berhenti sampai kamu melanjutkan lewat tombol &ldquo;Lanjutkan tryout&rdquo;.</Notice></div>}
 
             {paketTO.length > 0 && (
               <div className="mb-2 flex flex-wrap gap-x-6">
@@ -391,6 +398,7 @@ export default function DashboardPage() {
                           const locked = !bisaAkses(learningAccess, access)
                           const done = tryoutByPackage.get(p.id) ?? []
                           const best = done.length ? Math.max(...done.map(row => row.total_poin ?? -Infinity)) : null
+                          const saved = savedTryouts.get(p.id)
                           return (
                             <article key={p.id} className="learn-card" data-locked={locked}>
                               <div className="learn-card-body">
@@ -405,6 +413,9 @@ export default function DashboardPage() {
                                   {done.length ? <><CheckCircle2 size={14} aria-hidden="true" /> Dikerjakan {done.length}× · terbaik {Number.isFinite(best) ? best : '—'} poin</>
                                     : <><CircleDashed size={14} aria-hidden="true" /> Belum dikerjakan</>}
                                 </span>
+                                {saved && !locked && <span className="tryout-saved">
+                                  Tersimpan: {saved.answered} soal dijawab · sisa {Math.floor(saved.sisa / 3600)}:{String(Math.floor(saved.sisa / 60) % 60).padStart(2, '0')}:{String(saved.sisa % 60).padStart(2, '0')}
+                                </span>}
                                 <div className="learn-card-foot">
                                   {locked ? (
                                     <button type="button" onClick={() => openUpgrade(access)} className="atlas-button w-full">
@@ -412,7 +423,7 @@ export default function DashboardPage() {
                                     </button>
                                   ) : (
                                     <Link href={`/tryout/${p.id}`} prefetch={false} className="atlas-button atlas-button--primary w-full">
-                                      {done.length ? 'Kerjakan lagi' : 'Mulai tryout'} <ArrowRight size={15} aria-hidden="true" />
+                                      {saved ? 'Lanjutkan tryout' : done.length ? 'Kerjakan lagi' : 'Mulai tryout'} <ArrowRight size={15} aria-hidden="true" />
                                     </Link>
                                   )}
                                 </div>

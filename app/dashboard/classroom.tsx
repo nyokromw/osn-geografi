@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { Copy, Eye, EyeOff, KeyRound, Printer, RotateCcw, Users } from 'lucide-react'
+import { Copy, Eye, EyeOff, KeyRound, Pencil, Printer, RotateCcw, Users } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { accessLabels } from '../lib/membership'
 import { kelasRequest, printLoginCards, type Kelas, type KelasAnggota } from '../lib/kelas'
@@ -97,8 +97,26 @@ export function ClassroomPanel({ userId }: { userId: string }) {
     } finally { setBusy(null) }
   }
 
+  const renameClass = async (kelas: Kelas) => {
+    const nama = window.prompt('Nama kelas / sekolah', kelas.nama)?.trim()
+    if (!nama || nama === kelas.nama) return
+    const { error } = await supabase.rpc('guru_ubah_nama_kelas', { p_kelas: kelas.id, p_nama: nama })
+    if (error) { setNotice(error.message); return }
+    setClasses(prev => prev?.map(c => c.kelas.id === kelas.id ? { ...c, kelas: { ...c.kelas, nama } } : c) ?? null)
+    setNotice('Nama kelas diperbarui.')
+  }
+
+  const renameStudent = async (student: Student) => {
+    const nama = window.prompt(`Nama siswa untuk ${student.username}`, placeholderName(student.nama) ? '' : student.nama ?? '')?.trim()
+    if (!nama || nama === student.nama) return
+    const { error } = await supabase.rpc('guru_ubah_nama_siswa', { p_user: student.user_id, p_nama: nama })
+    if (error) { setNotice(error.message); return }
+    setClasses(prev => prev?.map(c => ({ ...c, students: c.students.map(x => x.user_id === student.user_id ? { ...x, nama } : x) })) ?? null)
+    setNotice(`Nama ${student.username} diperbarui.`)
+  }
+
   if (classes === null) return <p className="text-sm text-gray-500" role="status">Memuat kelas…</p>
-  if (!classes.length) return <div className="learn-empty">Belum ada kelas. Kelas muncul di sini setelah Paket Kelas diaktifkan admin.</div>
+  if (!classes.length) return <div className="learn-empty">Belum ada kelas. Setelah Paket Kelas dibayar, kelas dan 10 akun siswa muncul di sini otomatis.</div>
 
   return (
     <div className="grid gap-8">
@@ -116,7 +134,11 @@ export function ClassroomPanel({ userId }: { userId: string }) {
             <header className="flex flex-wrap items-end justify-between gap-3">
               <div>
                 <span className="dash-eyebrow"><Users size={13} aria-hidden="true" className="mr-1 inline" />Paket Kelas · {accessLabels[kelas.akses]}</span>
-                <h3 id={'kelas-' + kelas.id} className="text-xl font-bold">{kelas.nama}</h3>
+                <h3 id={'kelas-' + kelas.id} className="flex items-center gap-2 text-xl font-bold">{kelas.nama}
+                  <button type="button" className="atlas-link text-sm font-semibold" onClick={() => void renameClass(kelas)} aria-label="Ganti nama kelas">
+                    <Pencil size={14} aria-hidden="true" />
+                  </button>
+                </h3>
                 <p className="text-sm text-gray-600">{students.length} siswa · berlaku sampai {fmtDate(kelas.berlaku_sampai)}</p>
               </div>
               <div className="flex flex-wrap gap-2">
@@ -170,6 +192,9 @@ export function ClassroomPanel({ userId }: { userId: string }) {
                       <tr key={s.user_id}>
                         <td>
                           <strong className={placeholderName(s.nama) ? 'font-normal italic text-gray-500' : ''}>{placeholderName(s.nama) ? 'Belum mengisi nama' : s.nama}</strong>
+                          <button type="button" className="atlas-link ml-1 inline-flex items-center gap-1 text-xs" onClick={() => void renameStudent(s)}>
+                            <Pencil size={12} aria-hidden="true" /> {placeholderName(s.nama) ? 'Isi nama' : 'Ubah'}
+                          </button>
                           {s.kelasSiswa && <span className="block text-xs text-gray-500">{s.kelasSiswa}</span>}
                         </td>
                         <td>
