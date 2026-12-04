@@ -1,6 +1,7 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.106.2'
 import { availablePaymentMethods, chargeMethod, configuredEnvironment, createSnapCheckout, gatewayRequest, hostedCheckoutMethod, isSnapOrder, midtransOrderTime, MidtransApiError, paymentInstructions, qrUrl, sandboxCheckoutEnabled, statusReference, usesHostedCheckout, usesSnap, validOrderId, validPaymentMethod, validSignature, validateGatewayStatus,
   type Environment, type GatewayStatus } from '../_shared/midtrans.ts'
+import { ensureClassForPayment } from '../_shared/kelas.ts'
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -20,7 +21,7 @@ function serverKey(environment: Environment) {
 function publicOrder(order: Record<string, unknown>) {
   // No customer information or provider payload is returned to the browser.
   const keys = ['order_id', 'environment', 'nama_paket', 'akses', 'durasi_hari', 'nominal', 'status',
-    'payment_method', 'checkout_url', 'va_number', 'biller_code', 'qr_url', 'expires_at', 'paid_at', 'fulfilled_at', 'membership_ends_at', 'review_reason', 'created_at']
+    'payment_method', 'checkout_url', 'va_number', 'biller_code', 'qr_url', 'expires_at', 'paid_at', 'fulfilled_at', 'membership_ends_at', 'review_reason', 'created_at', 'kelas_id']
   return Object.fromEntries(keys.map(key => [key, order[key]]))
 }
 
@@ -82,6 +83,14 @@ Deno.serve(async (req: Request) => {
           if (imageError) throw imageError
           payment.qr_url = image
         }
+      }
+      // Paket Kelas: once paid, create the class and its student accounts. A failure here must not
+      // hide the payment result; the next webhook or status check retries (idempotent per order).
+      try {
+        const kelasId = await ensureClassForPayment(db, payment)
+        if (kelasId) payment.kelas_id = kelasId
+      } catch (classError) {
+        console.error('Class fulfilment failed:', classError instanceof Error ? classError.name : 'UnknownError')
       }
       return payment
     }

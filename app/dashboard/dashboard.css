@@ -261,3 +261,8 @@
 .dash-hero-access { padding: .32rem .75rem; font-size: .75rem; }
 .dash-hero-access[data-access="platinum"] { background: linear-gradient(135deg, #f7f9fb, #c5d1da); border-color: #ffffff; color: #1e2a33; }
 .dash-hero-access[data-access="platinum"]::before { background: #43525e; box-shadow: none; }
+
+.tryout-saved {
+  display: block; padding: .45rem .65rem; border-radius: .6rem; background: var(--color-sand-100);
+  color: #7a4a1c; font-size: .75rem; font-weight: 650;
+}

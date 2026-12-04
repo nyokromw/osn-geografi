@@ -26,6 +26,8 @@ export type PaymentOrder = {
   membership_ends_at: string | null
   review_reason: string | null
   created_at: string
+  /** Paket Kelas: the class created for this order, once its student accounts exist. */
+  kelas_id?: string | null
 }
 
 export const paymentStatusLabels: Record<PaymentOrder['status'], string> = {
