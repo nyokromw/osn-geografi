@@ -2,14 +2,14 @@
 
 **Alur pembelian:** tombol **Pilih paket** pada paket individu mengarah ke checkout di website, termasuk dari beranda dan dashboard. Jika pengguna belum masuk, halaman login menyimpan tujuan checkout. Paket kelas ditandai **Segera tersedia** dan belum dapat dipesan, termasuk jika URL checkout dibuka langsung.
 
-**Aktivasi per metode:** Production memakai daftar bank yang disetujui di `MIDTRANS_VA_BANKS` dan sakelar QRIS terpisah `MIDTRANS_QRIS_ENABLED`. Persetujuan Bank Transfer tidak otomatis mengaktifkan QRIS. Pembayaran baru tetap nonaktif jika lingkungan/kunci/sakelar/daftar metode belum lengkap. WhatsApp hanya untuk bantuan. Admin dapat menguji QRIS dan VA dalam Sandbox; simulasi tidak mengubah keanggotaan sungguhan. Riwayat, pemeriksaan status, dan notifikasi pesanan lama tetap tersedia ketika pembelian baru dimatikan.
+**Aktivasi per metode:** Production memakai `MIDTRANS_SNAP_METHODS` untuk ShopeePay/DANA/SeaBank, `MIDTRANS_VA_BANKS` untuk bank Core API, dan sakelar QRIS terpisah `MIDTRANS_QRIS_ENABLED`. Persetujuan Bank Transfer tidak otomatis mengaktifkan QRIS. Pembayaran baru tetap nonaktif jika lingkungan/kunci/sakelar/daftar metode belum lengkap. WhatsApp hanya untuk bantuan. Admin dapat menguji seluruh metode dalam Sandbox; simulasi tidak mengubah keanggotaan sungguhan. Riwayat, pemeriksaan status, dan notifikasi pesanan lama tetap tersedia ketika pembelian baru dimatikan.
 
-Integrasi menggunakan Midtrans Core API: QRIS dinamis GoPay, BCA/BNI/BRI/Permata/CIMB VA, dan Mandiri Bill Payment. Checkout ada di `/pembayaran?paket=<id>`, riwayat siswa di dashboard **Paket dan akses**, dan riwayat admin di **Transaksi**. Nomor VA serta kode perusahaan Mandiri berasal dari Midtrans, bukan nomor rekening manual. BSI/SeaBank/Danamon belum diimplementasikan pada endpoint ini.
+ShopeePay, DANA, dan SeaBank VA memakai **Snap Checkout redirect**. Website membuat halaman Midtrans yang hanya mengizinkan metode yang dipilih, menyimpan URL-nya, lalu menyediakan tombol melanjutkan pembayaran. Pengguna kembali ke `/pembayaran?pesanan=<id>`; parameter hasil dari browser tidak dipakai untuk aktivasi. QRIS dinamis GoPay, BCA/BNI/BRI/Permata/CIMB VA, dan Mandiri Bill Payment tetap memakai Core API. Nomor VA serta kode perusahaan Mandiri berasal dari Midtrans, bukan rekening manual. BSI/Danamon belum diimplementasikan.
 
 ## Konfigurasi awal: Sandbox
 
 1. Buka Midtrans Dashboard, pilih **Sandbox**, lalu **Settings → Access Keys**.
-2. Buat **Server Key Sandbox** dengan izin **Core API: Write**; produk dan capability lainnya **None**. Salin langsung ke [Supabase Edge Functions Secrets](https://supabase.com/dashboard/project/lhzlcaxlemlmjhfmichz/functions/secrets), dengan nama `MIDTRANS_SANDBOX_SERVER_KEY`. Kunci baru hanya ditampilkan sekali.
+2. Untuk menguji seluruh metode, buat **Server Key Sandbox** dengan **Snap Checkout: Write** dan **Core API: Write**; produk/capability lain **None**. Untuk Snap saja, Core API **Read** cukup untuk GET Status. Salin langsung ke [Supabase Edge Functions Secrets](https://supabase.com/dashboard/project/lhzlcaxlemlmjhfmichz/functions/secrets), dengan nama `MIDTRANS_SANDBOX_SERVER_KEY`. Kunci baru hanya ditampilkan sekali. Kunci yang hanya mempunyai Core API Write tidak otomatis mempunyai Snap Checkout Write.
 3. Tambahkan `MIDTRANS_ENVIRONMENT` dengan nilai `sandbox`. Biarkan `MIDTRANS_PAYMENTS_ENABLED` bernilai `false` atau belum diisi.
 4. Di Midtrans Sandbox, isi **Payment Notification URL** pada pengaturan pembayaran/konfigurasi dengan:
 
@@ -30,8 +30,8 @@ Sesudah Midtrans menyetujui merchant dan metode Production yang akan dipakai akt
 
 1. Tambahkan **Server Key Production** sebagai `MIDTRANS_PRODUCTION_SERVER_KEY` di Supabase Secrets. Pertahankan kunci Sandbox agar pesanan uji lama masih dapat diperiksa.
 2. Isi **Payment Notification URL Production** dengan URL yang sama di atas.
-3. Pastikan **Core API Production** diizinkan Midtrans. Persetujuan metode pembayaran dan izin **Core API Write** pada Server Key belum tentu berarti produk Core API Production telah diaktifkan. Jika 403 tetap muncul, periksa aktivasi Core API melalui Midtrans.
-4. Isi `MIDTRANS_VA_BANKS` dengan kode bank yang benar-benar aktif, dipisah koma. Pilihan yang didukung: `bca,bni,bri,permata,mandiri,cimb`. Contoh `bni,bri` hanya bila kedua bank tersebut telah disetujui. Kosongkan jika belum ada bank aktif. Biarkan `MIDTRANS_QRIS_ENABLED=false` sampai GoPay Dynamic QRIS disetujui; setelah aktif, ubah menjadi `true` agar QRIS menjadi pilihan pertama.
+3. Pastikan **Snap Checkout Production** tersedia untuk ShopeePay/DANA/SeaBank. Jika memakai QRIS/VA langsung, pastikan pula **Core API Production** diaktifkan Midtrans. Persetujuan metode pembayaran dan izin pada Server Key adalah dua pemeriksaan yang terpisah; jika 403 masih muncul, periksa keduanya.
+4. Untuk tiga metode yang dikonfirmasi pemilik akun aktif, isi `MIDTRANS_SNAP_METHODS=shopeepay,dana,seabank_va`. Server Key Production membutuhkan **Snap Checkout Write** dan **Core API Read** untuk jalur ini. Biarkan `MIDTRANS_VA_BANKS` kosong/belum diisi kecuali bank Core API telah aktif; kode yang didukung adalah `bca,bni,bri,permata,mandiri,cimb`. Biarkan `MIDTRANS_QRIS_ENABLED=false` sampai GoPay Dynamic QRIS disetujui. Setelah QRIS aktif, ubah menjadi `true` dan pastikan kunci mempunyai **Core API Write**.
 5. Ubah `MIDTRANS_ENVIRONMENT=production` dan `MIDTRANS_PAYMENTS_ENABLED=true`. Muat ulang checkout: hanya metode aktif yang ditampilkan. Sebaiknya aktifkan terakhir setelah konfigurasi notifikasi dan bank benar.
 6. Pemilik akun melakukan satu transaksi nyata melalui akun siswa yang disiapkan untuk pengujian. Pastikan nominal, status **Lunas**, tingkat keanggotaan, masa berlaku, dan akses materi benar. Verifikasi juga saat tab pembayaran ditutup: webhook tetap harus mengaktifkan akun.
 
@@ -56,6 +56,8 @@ Pesanan berlaku 15 menit. Waktu untuk `custom_expiry` dikirim dalam GMT+7 sesuai
 
 Fungsi `midtrans-payment` memverifikasi login Supabase untuk checkout/pemeriksaan status. Notifikasi Midtrans tidak membutuhkan login pengguna: fungsi selalu mengambil **GET Transaction Status** langsung dari Midtrans dengan otorisasi Server Key, lalu mencocokkan identitas transaksi, nominal, metode pembayaran, dan mata uang dengan pesanan di database. Status/nominal dari notifikasi atau browser tidak dipakai untuk aktivasi. Ini mengikuti metode verifikasi status langsung yang digunakan library resmi Midtrans.
 
+Untuk Snap, webhook memberikan kandidat `transaction_id` yang diverifikasi lewat GET Status sebelum disimpan. DANA dan SeaBank memerlukan ID transaksi tersebut serta header `transaction-source: SNAP_API`; status belum tersedia sebelum pengguna mengonfirmasi metode di halaman Midtrans. URL checkout dibatasi ke host Midtrans yang sesuai lingkungan, path Snap resmi, dan token yang cocok. Setelah percobaan gagal, ID baru untuk retry Snap hanya boleh mengganti ID lama pada pesanan yang belum dipenuhi; transaksi yang masih pending/lunas tetap menolak pergantian ID.
+
 Sejak 28 Oktober 2026, Midtrans memisahkan **Signature Secret Key** dari Server Key. Jika ingin menambahkan pemeriksaan signature sebelum GET Status, simpan rahasia tersebut sebagai `MIDTRANS_SANDBOX_SIGNATURE_SECRET_KEY` dan/atau `MIDTRANS_PRODUCTION_SIGNATURE_SECRET_KEY`. Konfigurasi ini opsional; GET Status yang terautentikasi tetap wajib dijalankan. Jangan menggunakan Server Key baru sebagai pengganti Signature Secret Key. Dokumentasi: [Access Keys](https://docs.midtrans.com/docs/access-keys).
 
 RPC `midtrans_create_order_for_method`, wrapper QRIS `midtrans_create_order`, dan `midtrans_reconcile_order` memakai **SECURITY INVOKER**, dengan izin eksekusi hanya untuk `service_role`. Pesanan terbuka hanya dipakai ulang untuk pengguna, paket, lingkungan, dan metode yang sama. Tabel `pembayaran_midtrans` memakai RLS: siswa hanya membaca pesanan sendiri dan admin dapat membaca semua pesanan. Klien tidak dapat menyisipkan/mengubah pesanan atau memanggil RPC aktivasi.
@@ -69,7 +71,7 @@ deno test supabase/functions/_shared/midtrans_test.ts
 deno check supabase/functions/midtrans-payment/index.ts
 ```
 
-Pengujian transaksi database ada di `supabase/tests/midtrans_membership.sql` dan `supabase/tests/midtrans_virtual_accounts.sql`. Skrip menggunakan fixture sementara dan `ROLLBACK`, sehingga tidak menyimpan akun atau transaksi uji.
+Pengujian transaksi database ada di `supabase/tests/midtrans_membership.sql`, `supabase/tests/midtrans_virtual_accounts.sql`, dan `supabase/tests/midtrans_snap.sql`. Skrip menggunakan fixture sementara dan `ROLLBACK`, sehingga tidak menyimpan akun atau transaksi uji.
 
-Dokumentasi penyedia: [Bank Transfer Core API dan aktivasi Production](https://docs.midtrans.com/docs/coreapi-core-api-bank-transfer-integration), [QRIS Core API](https://docs.midtrans.com/reference/qris), [HTTP notifications](https://docs.midtrans.com/docs/https-notification-webhooks), [Get Transaction Status](https://docs.midtrans.com/reference/get-transaction-status).
+Dokumentasi penyedia: [Snap](https://docs.midtrans.com/reference/snap-api-overview), [DANA](https://docs.midtrans.com/reference/dana), [SeaBank VA](https://docs.midtrans.com/reference/seabank-virtual-account), [Bank Transfer Core API](https://docs.midtrans.com/docs/coreapi-core-api-bank-transfer-integration), [QRIS Core API](https://docs.midtrans.com/reference/qris), [HTTP notifications](https://docs.midtrans.com/docs/https-notification-webhooks), [Get Transaction Status](https://docs.midtrans.com/reference/get-transaction-status).
 

@@ -1,5 +1,5 @@
 import { strict as assert } from 'node:assert'
-import { availablePaymentMethods, chargeMethod, configuredEnvironment, gatewayRequest, midtransOrderTime, MidtransApiError, paymentInstructions, paymentMethods, qrUrl, sandboxCheckoutEnabled, validOrderId, validQrUrl, validSignature, validateGatewayStatus } from './midtrans.ts'
+import { availablePaymentMethods, chargeMethod, configuredEnvironment, createSnapCheckout, gatewayRequest, midtransOrderTime, MidtransApiError, paymentInstructions, paymentMethods, qrUrl, sandboxCheckoutEnabled, statusReference, usesSnap, validOrderId, validQrUrl, validSignature, validSnapUrl, validateGatewayStatus } from './midtrans.ts'
 
 Deno.test('onboarding checkout is restricted to admins with a Sandbox key in Sandbox', () => {
   for (const environment of ['sandbox', 'production'] as const) {
@@ -84,6 +84,51 @@ Deno.test('production exposes only approved banks and separately enabled QRIS', 
   assert.deepEqual(availablePaymentMethods('production', ' BNI, bri, bni, bsi, attacker ', false), ['bni_va', 'bri_va'])
   assert.deepEqual(availablePaymentMethods('production', 'bni', true), ['qris', 'bni_va'])
   assert.deepEqual(availablePaymentMethods('sandbox', undefined, false), paymentMethods)
+  assert.deepEqual(availablePaymentMethods('production', undefined, false, 'seabank_va,dana,shopeepay,credit_card'), ['shopeepay', 'dana', 'seabank_va'])
+})
+
+Deno.test('Snap methods cannot use direct charge and require matching verified payment types', () => {
+  for (const method of ['shopeepay','dana','seabank_va'] as const) {
+    assert.equal(usesSnap(method), true)
+    assert.throws(() => chargeMethod(method))
+    const payment_type = method === 'seabank_va' ? 'bank_transfer' : method
+    assert.equal(validateGatewayStatus({ ...status, payment_type }, { ...order, payment_method: method }).payment_type, payment_type)
+    assert.throws(() => validateGatewayStatus(status, { ...order, payment_method: method }))
+    assert.throws(() => validateGatewayStatus({ ...status, payment_type, gross_amount: '1.00' }, { ...order, payment_method: method }))
+    assert.equal(statusReference({ ...order, payment_method: method }), null)
+    assert.equal(statusReference({ ...order, payment_method: method }, 'A120240830074017NP16XMU4JTID'), 'A120240830074017NP16XMU4JTID')
+    assert.equal(statusReference({ ...order, payment_method: method }, '../../foreign'), null)
+    assert.equal(statusReference({ ...order, payment_method: method, midtrans_transaction_id: 'known-tx' }), 'known-tx')
+  }
+  assert.equal(statusReference({ ...order, payment_method:'qris' }, 'untrusted-id'), order.order_id)
+})
+
+Deno.test('Snap redirect is restricted to the matching Midtrans host, path and token', async () => {
+  const token = '01234567-89ab-cdef-0123-456789abcdef'
+  const redirect = `https://app.sandbox.midtrans.com/snap/v4/redirection/${token}`
+  assert.equal(validSnapUrl(redirect, 'sandbox'), true)
+  assert.equal(validSnapUrl(redirect, 'production'), false)
+  for (const url of [redirect.replace('app.sandbox.midtrans.com','evil.example'), redirect+'?next=https://evil.example', redirect+'#fake', redirect.replace('/snap/v4/redirection/','/anything/'), redirect.replace('https://','https://user:pass@')]) {
+    assert.equal(validSnapUrl(url,'sandbox'), false)
+  }
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = ((url: string | URL | Request, init?: RequestInit) => {
+    assert.equal(String(url), 'https://app.sandbox.midtrans.com/snap/v1/transactions')
+    assert.equal((init?.headers as Record<string,string>).Authorization, 'Basic '+btoa('test-key:'))
+    return Promise.resolve(Response.json({ token, redirect_url:redirect }))
+  }) as typeof fetch
+  try { assert.equal(await createSnapCheckout('sandbox','test-key',{enabled_payments:['dana']}), redirect) }
+  finally { globalThis.fetch = originalFetch }
+})
+
+Deno.test('Snap status requests send the source header required by DANA and SeaBank', async () => {
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = ((_url: string | URL | Request, init?: RequestInit) => {
+    assert.equal((init?.headers as Record<string,string>)['transaction-source'], 'SNAP_API')
+    return Promise.resolve(Response.json({ ...status, payment_type:'dana' }))
+  }) as typeof fetch
+  try { assert.equal((await gatewayRequest('sandbox','test-key','/v2/A120240830/status',undefined,true)).payment_type,'dana') }
+  finally { globalThis.fetch = originalFetch }
 })
 
 Deno.test('VA charges select the correct payment product and validate bank references', () => {

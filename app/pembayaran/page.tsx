@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { CheckCircle2, CreditCard, RefreshCw } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { accessLabels, activeAccess, adminWhatsApp, membershipExpiry, rupiah, type MembershipPlan, accessRank } from '../lib/membership'
-import { paymentConfig, paymentDate, paymentMethodLabels, paymentRequest, paymentStatusLabels, type PaymentConfig, type PaymentMethod, type PaymentOrder } from '../lib/payments'
+import { paymentConfig, paymentDate, paymentMethodLabels, paymentRequest, paymentStatusLabels, safeCheckoutUrl, type PaymentConfig, type PaymentMethod, type PaymentOrder } from '../lib/payments'
 import { supabase } from '../lib/supabase'
 
 export default function PaymentPage() {
@@ -120,6 +120,7 @@ export default function PaymentPage() {
   const upgraded = !!plan && currentAccess !== 'gratis' && accessRank[plan.akses] > accessRank[currentAccess]
   const paid = order?.status === 'paid'
   const sandbox = order?.environment === 'sandbox' || (!order && !classPlan && config?.test_available)
+  const checkoutUrl = order ? safeCheckoutUrl(order.checkout_url, order.environment) : null
   const imageAllowed = order?.qr_url && (() => {
     try {
       const url = new URL(order.qr_url)
@@ -139,7 +140,7 @@ export default function PaymentPage() {
             {order ? accessLabels[order.akses] : plan ? accessLabels[plan.akses] : 'OSNGEO.id'}
           </span>
           <h1 id="payment-title" className="text-2xl font-bold text-forest-900">
-            {paid ? 'Pembayaran berhasil' : order ? paymentStatusLabels[order.status] : 'Pembayaran paket'}
+            {paid ? 'Pembayaran berhasil' : order ? order.status === 'created' && checkoutUrl ? 'Selesaikan pembayaran' : paymentStatusLabels[order.status] : 'Pembayaran paket'}
           </h1>
           {!order && plan && !classPlan && <p className="mt-2 text-sm leading-relaxed text-gray-600">
             Konfirmasi paket pilihanmu, pilih metode pembayaran, lalu selesaikan pembayaran melalui Midtrans.
@@ -176,7 +177,11 @@ export default function PaymentPage() {
           {order && <>
             <p className="break-all text-xs text-gray-500">Nomor pesanan: {order.order_id}</p>
             {pending && <>
-              {order.va_number && (remaining === null || remaining > 0) ? <div className="my-5 space-y-4 rounded-xl bg-gray-50 p-4">
+              {checkoutUrl && (remaining === null || remaining > 0) ? <div className="my-5 space-y-4">
+                <p className="text-sm leading-relaxed text-gray-600">Lanjutkan ke halaman pembayaran Midtrans untuk menyelesaikan pembayaran melalui {paymentMethodLabels[order.payment_method]}. Setelah selesai, kembali ke halaman ini untuk melihat statusnya.</p>
+                <a href={checkoutUrl} className="atlas-button atlas-button--primary w-full">{sandbox ? 'Buka pembayaran uji Midtrans' : `Bayar dengan ${paymentMethodLabels[order.payment_method]}`}</a>
+                {sandbox && <p className="text-sm text-gray-600">Gunakan simulator Sandbox. Jangan gunakan uang sungguhan.</p>}
+              </div> : order.va_number && (remaining === null || remaining > 0) ? <div className="my-5 space-y-4 rounded-xl bg-gray-50 p-4">
                 <p className="font-semibold text-forest-900">{paymentMethodLabels[order.payment_method]}</p>
                 {order.biller_code && <div>
                   <p className="text-xs text-gray-600">Kode perusahaan</p>

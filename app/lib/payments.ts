@@ -1,7 +1,8 @@
 import { supabase } from './supabase'
 
 export const paymentMethodLabels = {
-  qris: 'QRIS', bca_va: 'BCA Virtual Account', bni_va: 'BNI Virtual Account', bri_va: 'BRI Virtual Account',
+  qris: 'QRIS', shopeepay: 'ShopeePay', dana: 'DANA', seabank_va: 'SeaBank Virtual Account',
+  bca_va: 'BCA Virtual Account', bni_va: 'BNI Virtual Account', bri_va: 'BRI Virtual Account',
   permata_va: 'Permata Virtual Account', mandiri_va: 'Mandiri Bill Payment', cimb_va: 'CIMB Virtual Account',
 }
 export type PaymentMethod = keyof typeof paymentMethodLabels
@@ -15,6 +16,7 @@ export type PaymentOrder = {
   nominal: number
   status: 'created' | 'pending' | 'paid' | 'expired' | 'failed' | 'review' | 'refunded'
   payment_method: PaymentMethod
+  checkout_url: string | null
   va_number: string | null
   biller_code: string | null
   qr_url: string | null
@@ -56,5 +58,15 @@ export function paymentDate(value: string) {
 export function safePaymentReturn(value: string | null) {
   if (!value || !value.startsWith('/pembayaran?') || value.includes('\\')) return '/dashboard'
   return value
+}
+
+export function safeCheckoutUrl(value: string | null, environment: 'sandbox' | 'production') {
+  if (!value) return null
+  try {
+    const url = new URL(value)
+    return url.origin === (environment === 'production' ? 'https://app.midtrans.com' : 'https://app.sandbox.midtrans.com')
+      && !url.username && !url.password && !url.search && !url.hash
+      && /^\/snap\/(?:v2\/vtweb|v4\/redirection)\/[a-zA-Z0-9-]{20,100}$/.test(url.pathname) ? value : null
+  } catch { return null }
 }
 

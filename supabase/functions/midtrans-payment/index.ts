@@ -1,5 +1,5 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.106.2'
-import { availablePaymentMethods, chargeMethod, configuredEnvironment, gatewayRequest, midtransOrderTime, MidtransApiError, paymentInstructions, qrUrl, sandboxCheckoutEnabled, validOrderId, validPaymentMethod, validSignature, validateGatewayStatus,
+import { availablePaymentMethods, chargeMethod, configuredEnvironment, createSnapCheckout, gatewayRequest, midtransOrderTime, MidtransApiError, paymentInstructions, qrUrl, sandboxCheckoutEnabled, statusReference, usesSnap, validOrderId, validPaymentMethod, validSignature, validateGatewayStatus,
   type Environment, type GatewayStatus } from '../_shared/midtrans.ts'
 
 const corsHeaders = {
@@ -20,7 +20,7 @@ function serverKey(environment: Environment) {
 function publicOrder(order: Record<string, unknown>) {
   // No customer information or provider payload is returned to the browser.
   const keys = ['order_id', 'environment', 'nama_paket', 'akses', 'durasi_hari', 'nominal', 'status',
-    'payment_method', 'va_number', 'biller_code', 'qr_url', 'expires_at', 'paid_at', 'fulfilled_at', 'membership_ends_at', 'review_reason', 'created_at']
+    'payment_method', 'checkout_url', 'va_number', 'biller_code', 'qr_url', 'expires_at', 'paid_at', 'fulfilled_at', 'membership_ends_at', 'review_reason', 'created_at']
   return Object.fromEntries(keys.map(key => [key, order[key]]))
 }
 
@@ -49,6 +49,13 @@ Deno.serve(async (req: Request) => {
       const { data, error } = await query.maybeSingle()
       if (error) throw error
       return data
+    }
+
+    async function gatewayStatus(order: NonNullable<Awaited<ReturnType<typeof findOrder>>>, candidate?: unknown) {
+      const reference = statusReference(order, candidate)
+      // Snap has no status before the customer confirms a method. DANA/SeaBank require the webhook transaction ID.
+      if (!reference) return null
+      return await gatewayRequest(order.environment, serverKey(order.environment), `/v2/${encodeURIComponent(reference)}/status`, undefined, usesSnap(order.payment_method))
     }
 
     async function reconcile(order: NonNullable<Awaited<ReturnType<typeof findOrder>>>, data: GatewayStatus) {
@@ -95,14 +102,14 @@ Deno.serve(async (req: Request) => {
         return json({ error: 'Notifikasi tidak valid.' }, 401)
       }
       // Never use a status or amount supplied by the caller to grant access.
-      const status = await gatewayRequest(order.environment, key, `/v2/${encodeURIComponent(order.order_id)}/status`)
+      const status = await gatewayStatus(order, body.transaction_id)
       if (!status) return json({ error: 'Status transaksi belum tersedia.' }, 503)
       await reconcile(order, status)
       return json({ received: true })
     }
 
     const environment = configuredEnvironment(Deno.env.get('MIDTRANS_ENVIRONMENT'))
-    const methods = availablePaymentMethods(environment, Deno.env.get('MIDTRANS_VA_BANKS'), Deno.env.get('MIDTRANS_QRIS_ENABLED') === 'true')
+    const methods = availablePaymentMethods(environment, Deno.env.get('MIDTRANS_VA_BANKS'), Deno.env.get('MIDTRANS_QRIS_ENABLED') === 'true', Deno.env.get('MIDTRANS_SNAP_METHODS'))
     const live = environment === 'production' && Deno.env.get('MIDTRANS_PAYMENTS_ENABLED') === 'true'
       && !!serverKey('production') && methods.length > 0
     const authorization = req.headers.get('Authorization') ?? ''
@@ -134,10 +141,10 @@ Deno.serve(async (req: Request) => {
       })
       if (error) return json({ error: error.message }, 400)
       const order = created.order
-      if (order.qr_url || order.va_number) return json({ order: publicOrder(order) })
+      if (order.qr_url || order.va_number || order.checkout_url) return json({ order: publicOrder(order) })
       const key = serverKey(environment)
       if (!created.is_new) {
-        const current = await gatewayRequest(environment, key, `/v2/${encodeURIComponent(order.order_id)}/status`)
+        const current = await gatewayStatus(order)
         if (current) return json({ order: publicOrder(await reconcile(order, current)) })
         // A concurrent checkout owns a newly-created order. Avoid duplicate charge requests.
         if (Date.now() - Date.parse(order.created_at) < 30000) return json({ order: publicOrder(order) })
@@ -145,12 +152,29 @@ Deno.serve(async (req: Request) => {
       const { data: customer, error: customerError } = await db.from('profiles').select('nama, nomor_hp')
         .eq('id', user.id).single()
       if (customerError) throw customerError
+      const customerDetails = { first_name: customer?.nama?.slice(0, 100) || 'Peserta OSNGEO',
+        email: user.email, ...(customer?.nomor_hp ? { phone: customer.nomor_hp } : {}) }
+      if (usesSnap(method)) {
+        const finishUrl = 'https://www.osngeo.id/pembayaran?pesanan=' + encodeURIComponent(order.order_id)
+        const checkoutUrl = await createSnapCheckout(environment, key, {
+          transaction_details: { order_id: order.order_id, gross_amount: order.nominal },
+          item_details: [{ id: String(order.paket_id), price: order.nominal, quantity: 1, name: order.nama_paket }],
+          customer_details: customerDetails, enabled_payments: [method],
+          expiry: { start_time: midtransOrderTime(order.created_at), duration: 15, unit: 'minutes' },
+          page_expiry: { duration: 15, unit: 'minutes' },
+          callbacks: { finish: finishUrl },
+          ...(method === 'dana' ? { dana: { callback_url: finishUrl } } : {}),
+        })
+        const { data: saved, error: saveError } = await db.from('pembayaran_midtrans')
+          .update({ checkout_url: checkoutUrl }).eq('id', order.id).select('*').single()
+        if (saveError) throw saveError
+        return json({ order: publicOrder(saved) })
+      }
       const status = await gatewayRequest(environment, key, '/v2/charge', {
         ...chargeMethod(method),
         transaction_details: { order_id: order.order_id, gross_amount: order.nominal },
         item_details: [{ id: String(order.paket_id), price: order.nominal, quantity: 1, name: order.nama_paket }],
-        customer_details: { first_name: customer?.nama?.slice(0, 100) || 'Peserta OSNGEO',
-          email: user.email, ...(customer?.nomor_hp ? { phone: customer.nomor_hp } : {}) },
+        customer_details: customerDetails,
         custom_expiry: { order_time: midtransOrderTime(order.created_at),
           expiry_duration: 15, unit: 'minute' },
       })
@@ -164,7 +188,7 @@ Deno.serve(async (req: Request) => {
       const key = serverKey(order.environment)
       if (!key) return json({ error: 'Konfigurasi pembayaran belum lengkap. Hubungi admin.' }, 503)
       // Also fetch status for already paid orders when requested: refunds remain visible.
-      const status = await gatewayRequest(order.environment, key, `/v2/${encodeURIComponent(order.order_id)}/status`)
+      const status = await gatewayStatus(order)
       if (!status && order.status === 'created' && Date.parse(order.expires_at) <= Date.now()) {
         const { data: expired, error } = await db.from('pembayaran_midtrans').update({ status: 'expired' })
           .eq('id', order.id).eq('status', 'created').select('*').maybeSingle()
