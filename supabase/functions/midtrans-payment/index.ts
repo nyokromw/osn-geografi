@@ -1,5 +1,5 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.106.2'
-import { configuredEnvironment, gatewayRequest, midtransOrderTime, MidtransApiError, qrUrl, sandboxCheckoutEnabled, validOrderId, validSignature, validateGatewayStatus,
+import { availablePaymentMethods, chargeMethod, configuredEnvironment, gatewayRequest, midtransOrderTime, MidtransApiError, paymentInstructions, qrUrl, sandboxCheckoutEnabled, validOrderId, validPaymentMethod, validSignature, validateGatewayStatus,
   type Environment, type GatewayStatus } from '../_shared/midtrans.ts'
 
 const corsHeaders = {
@@ -8,10 +8,6 @@ const corsHeaders = {
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
   'Cache-Control': 'no-store',
 }
-
-// Temporary WhatsApp-only ordering while the Midtrans merchant is verified.
-// Admin-only Sandbox checkout remains available for onboarding documentation.
-const checkoutPaused = true
 
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), {
   status, headers: { ...corsHeaders, 'Content-Type': 'application/json' },
@@ -24,7 +20,7 @@ function serverKey(environment: Environment) {
 function publicOrder(order: Record<string, unknown>) {
   // No customer information or provider payload is returned to the browser.
   const keys = ['order_id', 'environment', 'nama_paket', 'akses', 'durasi_hari', 'nominal', 'status',
-    'qr_url', 'expires_at', 'paid_at', 'fulfilled_at', 'membership_ends_at', 'review_reason', 'created_at']
+    'payment_method', 'va_number', 'biller_code', 'qr_url', 'expires_at', 'paid_at', 'fulfilled_at', 'membership_ends_at', 'review_reason', 'created_at']
   return Object.fromEntries(keys.map(key => [key, order[key]]))
 }
 
@@ -57,6 +53,12 @@ Deno.serve(async (req: Request) => {
 
     async function reconcile(order: NonNullable<Awaited<ReturnType<typeof findOrder>>>, data: GatewayStatus) {
       const verified = validateGatewayStatus(data, order)
+      const instructions = paymentInstructions(verified, order.payment_method)
+      // Store only validated provider-issued references, before fulfillment.
+      if (instructions && !order.va_number) {
+        const { error } = await db.from('pembayaran_midtrans').update(instructions).eq('id', order.id).is('va_number', null)
+        if (error) throw error
+      }
       const { data: payment, error } = await db.rpc('midtrans_reconcile_order', {
         p_order_id: order.order_id, p_environment: order.environment,
         p_nominal: Number(verified.gross_amount), p_transaction_id: verified.transaction_id,
@@ -65,7 +67,7 @@ Deno.serve(async (req: Request) => {
         p_currency: verified.currency,
       })
       if (error) throw error
-      if (payment.status === 'pending' && !payment.qr_url) {
+      if (payment.payment_method === 'qris' && payment.status === 'pending' && !payment.qr_url) {
         const image = qrUrl(verified, order.environment)
         if (image) {
           const { error: imageError } = await db.from('pembayaran_midtrans').update({ qr_url: image })
@@ -100,8 +102,9 @@ Deno.serve(async (req: Request) => {
     }
 
     const environment = configuredEnvironment(Deno.env.get('MIDTRANS_ENVIRONMENT'))
-    const live = !checkoutPaused && environment === 'production' && Deno.env.get('MIDTRANS_PAYMENTS_ENABLED') === 'true'
-      && !!serverKey('production')
+    const methods = availablePaymentMethods(environment, Deno.env.get('MIDTRANS_VA_BANKS'), Deno.env.get('MIDTRANS_QRIS_ENABLED') === 'true')
+    const live = environment === 'production' && Deno.env.get('MIDTRANS_PAYMENTS_ENABLED') === 'true'
+      && !!serverKey('production') && methods.length > 0
     const authorization = req.headers.get('Authorization') ?? ''
     const token = authorization.startsWith('Bearer ') ? authorization.slice(7) : ''
     const { data: { user } } = token ? await db.auth.getUser(token) : { data: { user: null } }
@@ -114,21 +117,24 @@ Deno.serve(async (req: Request) => {
     const sandboxTest = sandboxCheckoutEnabled(environment, isAdmin, !!serverKey('sandbox'))
     if (body.action === 'config') return json({ available: live,
       test_available: sandboxTest,
-      environment, booking_mode: checkoutPaused ? 'whatsapp' : 'qris' })
+      environment, methods: live || sandboxTest ? methods : [], booking_mode: 'midtrans' })
     if (!user) return json({ error: 'Silakan masuk ke akun OSNGEO.id.' }, 401)
 
     if (body.action === 'create') {
-      if (checkoutPaused && !sandboxTest) return json({ error: 'Pemesanan paket sementara melalui WhatsApp. Silakan hubungi admin OSNGEO.id.' }, 503)
       if (!Number.isSafeInteger(body.paket_id) || Number(body.paket_id) <= 0) return json({ error: 'Paket tidak valid.' }, 400)
       if (!live && !sandboxTest) {
-        return json({ error: 'Pembayaran QRIS sedang disiapkan. Hubungi admin untuk membeli paket.' }, 503)
+        return json({ error: 'Pembayaran online sedang disiapkan. Silakan coba kembali nanti.' }, 503)
       }
-      const { data: created, error } = await db.rpc('midtrans_create_order', {
+      // Keep old QRIS clients working only if QRIS is actually enabled.
+      const method = body.payment_method ?? 'qris'
+      if (!validPaymentMethod(method) || !methods.includes(method)) return json({ error: 'Metode pembayaran belum tersedia. Pilih metode lain.' }, 400)
+      const { data: created, error } = await db.rpc('midtrans_create_order_for_method', {
         p_user_id: user.id, p_paket_id: body.paket_id, p_environment: environment,
+        p_payment_method: method,
       })
       if (error) return json({ error: error.message }, 400)
       const order = created.order
-      if (order.qr_url) return json({ order: publicOrder(order) })
+      if (order.qr_url || order.va_number) return json({ order: publicOrder(order) })
       const key = serverKey(environment)
       if (!created.is_new) {
         const current = await gatewayRequest(environment, key, `/v2/${encodeURIComponent(order.order_id)}/status`)
@@ -140,7 +146,7 @@ Deno.serve(async (req: Request) => {
         .eq('id', user.id).single()
       if (customerError) throw customerError
       const status = await gatewayRequest(environment, key, '/v2/charge', {
-        payment_type: 'qris', qris: { acquirer: 'gopay' },
+        ...chargeMethod(method),
         transaction_details: { order_id: order.order_id, gross_amount: order.nominal },
         item_details: [{ id: String(order.paket_id), price: order.nominal, quantity: 1, name: order.nama_paket }],
         customer_details: { first_name: customer?.nama?.slice(0, 100) || 'Peserta OSNGEO',
@@ -178,3 +184,4 @@ Deno.serve(async (req: Request) => {
     return json({ error: 'Pembayaran belum dapat diproses. Coba cek status kembali atau hubungi admin.' }, 503)
   }
 })
+

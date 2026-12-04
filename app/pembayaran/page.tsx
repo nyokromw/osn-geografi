@@ -2,10 +2,10 @@
 
 import Link from 'next/link'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { CheckCircle2, QrCode, RefreshCw } from 'lucide-react'
+import { CheckCircle2, CreditCard, RefreshCw } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { accessLabels, activeAccess, adminWhatsApp, membershipExpiry, rupiah, type MembershipPlan, accessRank } from '../lib/membership'
-import { paymentConfig, paymentDate, paymentRequest, paymentStatusLabels, type PaymentConfig, type PaymentOrder } from '../lib/payments'
+import { paymentConfig, paymentDate, paymentMethodLabels, paymentRequest, paymentStatusLabels, type PaymentConfig, type PaymentMethod, type PaymentOrder } from '../lib/payments'
 import { supabase } from '../lib/supabase'
 
 export default function PaymentPage() {
@@ -13,6 +13,8 @@ export default function PaymentPage() {
   const [plan, setPlan] = useState<MembershipPlan | null>(null)
   const [config, setConfig] = useState<PaymentConfig | null>(null)
   const [order, setOrder] = useState<PaymentOrder | null>(null)
+  const [method, setMethod] = useState<PaymentMethod>('qris')
+  const [copied, setCopied] = useState('')
   const [profile, setProfile] = useState<{ status: string | null; status_expired: string | null } | null>(null)
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState('')
@@ -34,6 +36,7 @@ export default function PaymentPage() {
         const settings = await paymentConfig()
         if (!active) return
         setConfig(settings)
+        setMethod(settings.methods?.[0] ?? 'qris')
         if (orderId) {
           const result = await paymentRequest<{ order: PaymentOrder }>({ action: 'status', order_id: orderId })
           if (active) setOrder(result.order)
@@ -96,12 +99,17 @@ export default function PaymentPage() {
     if (!plan || busy || plan.jenis === 'kelas') return
     setBusy(true); setNotice('')
     try {
-      const result = await paymentRequest<{ order: PaymentOrder }>({ action: 'create', paket_id: plan.id })
+      const result = await paymentRequest<{ order: PaymentOrder }>({ action: 'create', paket_id: plan.id, payment_method: method })
       setOrder(result.order)
       window.history.replaceState({}, '', '/pembayaran?pesanan=' + encodeURIComponent(result.order.order_id))
     } catch (error) {
       setNotice(error instanceof Error ? error.message : 'Pembayaran belum dapat dibuat.')
     } finally { setBusy(false) }
+  }
+
+  async function copyPayment(value: string, label: string) {
+    try { await navigator.clipboard.writeText(value); setCopied(label + ' disalin.') }
+    catch { setCopied('Salin nomor yang ditampilkan secara manual.') }
   }
 
   if (loading) return <PageLoading>Memuat pembayaran…</PageLoading>
@@ -134,12 +142,13 @@ export default function PaymentPage() {
             {paid ? 'Pembayaran berhasil' : order ? paymentStatusLabels[order.status] : 'Pembayaran paket'}
           </h1>
           {!order && plan && !classPlan && <p className="mt-2 text-sm leading-relaxed text-gray-600">
-            Konfirmasi paket pilihanmu, lalu lanjutkan pembayaran melalui QRIS Midtrans.
+            Konfirmasi paket pilihanmu, pilih metode pembayaran, lalu selesaikan pembayaran melalui Midtrans.
           </p>}
           {sandbox && <div className="mt-4"><Notice>Mode uji admin. Gunakan simulator Midtrans; pembayaran simulasi tidak mengubah akses akun.</Notice></div>}
           {(order || plan) && <div className="my-6 space-y-2 border-y border-gray-200 py-5 text-sm">
             <div className="flex justify-between gap-4"><span>Paket</span><strong>{order?.nama_paket ?? plan?.nama}</strong></div>
             <div className="flex justify-between gap-4"><span>Masa aktif</span><strong>{order?.durasi_hari ?? plan?.durasi_hari} hari</strong></div>
+            {order && <div className="flex justify-between gap-4"><span>Metode</span><strong>{paymentMethodLabels[order.payment_method ?? 'qris']}</strong></div>}
             <div className="flex justify-between gap-4 text-lg"><span>Total pembayaran</span><strong>{rupiah(order?.nominal ?? plan?.harga ?? 0)}</strong></div>
           </div>}
           {notice && <div className="my-4"><Notice error>{notice}</Notice></div>}
@@ -149,13 +158,17 @@ export default function PaymentPage() {
                 : 'Masa aktif dimulai setelah pembayaran berhasil diverifikasi.'}
               {upgraded && ` Upgrade memulai masa aktif ${accessLabels[plan.akses]} yang baru. Sisa masa aktif ${accessLabels[currentAccess]} tidak dikonversi.`}
             </p>}
-            {classPlan ? <Notice>Pembelian paket kelas melalui website segera tersedia.</Notice> : canPay ? <button type="button" disabled={busy} onClick={createPayment}
+            {classPlan ? <Notice>Pembelian paket kelas melalui website segera tersedia.</Notice> : canPay ? <>
+              <label className="mb-5 block text-sm font-semibold text-forest-900" htmlFor="payment-method">Metode pembayaran
+                <select id="payment-method" className="atlas-field mt-2 w-full" value={method} disabled={busy} onChange={event => setMethod(event.target.value as PaymentMethod)}>
+                  {(config?.methods ?? ['qris'] as PaymentMethod[]).map(value => <option key={value} value={value}>{paymentMethodLabels[value]}</option>)}
+                </select>
+              </label>
+              <button type="button" disabled={busy} onClick={createPayment}
               className="atlas-button atlas-button--primary w-full">
-              <QrCode size={18} aria-hidden="true" />{busy ? 'Menyiapkan pembayaran…' : sandbox ? 'Buat QRIS uji' : 'Bayar dengan QRIS'}
-            </button> : <>
-              <Notice>{config?.booking_mode === 'whatsapp'
-                ? 'Pembayaran QRIS Midtrans sedang menunggu aktivasi. Pembayaran paket dilakukan di website setelah layanan pembayaran online aktif.'
-                : 'Pembayaran online belum tersedia. Coba kembali nanti atau hubungi bantuan pembayaran.'}</Notice>
+              <CreditCard size={18} aria-hidden="true" />{busy ? 'Menyiapkan pembayaran…' : sandbox ? 'Buat pembayaran uji' : 'Lanjutkan pembayaran'}
+            </button></> : <>
+              <Notice>Pembayaran online sedang disiapkan. Coba kembali nanti atau hubungi bantuan pembayaran.</Notice>
               <button type="button" disabled className="atlas-button atlas-button--primary mt-4 w-full">Pembayaran online belum aktif</button>
               <a className="atlas-link mt-4 inline-block text-sm" href={adminWhatsApp} target="_blank" rel="noreferrer">Bantuan pembayaran</a>
             </>}
@@ -163,7 +176,25 @@ export default function PaymentPage() {
           {order && <>
             <p className="break-all text-xs text-gray-500">Nomor pesanan: {order.order_id}</p>
             {pending && <>
-              {imageAllowed && (remaining === null || remaining > 0) ? <div className="my-5 text-center">
+              {order.va_number && (remaining === null || remaining > 0) ? <div className="my-5 space-y-4 rounded-xl bg-gray-50 p-4">
+                <p className="font-semibold text-forest-900">{paymentMethodLabels[order.payment_method]}</p>
+                {order.biller_code && <div>
+                  <p className="text-xs text-gray-600">Kode perusahaan</p>
+                  <p className="mt-1 break-all text-xl font-bold tabular-nums">{order.biller_code}</p>
+                  <button type="button" className="atlas-link mt-1 text-sm" onClick={() => void copyPayment(order.biller_code!, 'Kode perusahaan')}>Salin kode perusahaan</button>
+                </div>}
+                <div><p className="text-xs text-gray-600">{order.payment_method === 'mandiri_va' ? 'Nomor pembayaran' : 'Nomor Virtual Account'}</p>
+                  <p className="mt-1 break-all text-2xl font-bold tabular-nums text-forest-900">{order.va_number}</p>
+                  <button type="button" className="atlas-link mt-2 text-sm" onClick={() => void copyPayment(order.va_number!, 'Nomor pembayaran')}>Salin nomor pembayaran</button>
+                </div>
+                <p role="status" className="text-sm text-forest-700">{copied}</p>
+                <p className="text-sm leading-relaxed text-gray-600">{sandbox
+                  ? 'Gunakan simulator Virtual Account Sandbox Midtrans. Jangan transfer uang sungguhan.'
+                  : order.payment_method === 'mandiri_va'
+                    ? 'Gunakan menu Bayar / Multipayment di Mandiri. Masukkan kode perusahaan dan nomor pembayaran di atas, lalu periksa nominal dan penerima sebelum membayar.'
+                    : 'Buka menu pembayaran Virtual Account di aplikasi bank atau ATM, pilih bank sesuai metode di atas, lalu masukkan nomor VA. Periksa nominal dan penerima sebelum membayar.'}</p>
+                <p className="text-sm text-gray-600">Bayar tepat {rupiah(order.nominal)} sebelum {paymentDate(order.expires_at)}. Akses paket aktif otomatis setelah pembayaran terverifikasi.</p>
+              </div> : imageAllowed && (remaining === null || remaining > 0) ? <div className="my-5 text-center">
                 {/* eslint-disable-next-line @next/next/no-img-element -- QRIS image is rendered by the payment provider. */}
                 <img src={order.qr_url!} width={340} height={400} className="mx-auto h-auto max-w-full" alt="Kode QRIS pembayaran pesanan OSNGEO.id" />
                 <p className="mt-3 text-sm text-gray-600">{sandbox
@@ -192,3 +223,4 @@ export default function PaymentPage() {
     </>
   )
 }
+

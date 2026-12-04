@@ -1,5 +1,5 @@
 import { strict as assert } from 'node:assert'
-import { configuredEnvironment, gatewayRequest, midtransOrderTime, MidtransApiError, qrUrl, sandboxCheckoutEnabled, validOrderId, validQrUrl, validSignature, validateGatewayStatus } from './midtrans.ts'
+import { availablePaymentMethods, chargeMethod, configuredEnvironment, gatewayRequest, midtransOrderTime, MidtransApiError, paymentInstructions, paymentMethods, qrUrl, sandboxCheckoutEnabled, validOrderId, validQrUrl, validSignature, validateGatewayStatus } from './midtrans.ts'
 
 Deno.test('onboarding checkout is restricted to admins with a Sandbox key in Sandbox', () => {
   for (const environment of ['sandbox', 'production'] as const) {
@@ -72,11 +72,46 @@ Deno.test('provider errors expose only a safe code and explanation, never provid
       assert.ok(error instanceof MidtransApiError)
       assert.equal(error.gatewayCode, '402')
       assert.equal(error.httpStatus, 402)
-      assert.ok(error.message.includes('QRIS belum tersedia'))
+      assert.ok(error.message.includes('Metode pembayaran belum tersedia'))
       assert.ok(!error.message.includes('sensitive-provider-payload'))
       return true
     })
   } finally { globalThis.fetch = originalFetch }
+})
+
+Deno.test('production exposes only approved banks and separately enabled QRIS', () => {
+  assert.deepEqual(availablePaymentMethods('production', undefined, false), [])
+  assert.deepEqual(availablePaymentMethods('production', ' BNI, bri, bni, bsi, attacker ', false), ['bni_va', 'bri_va'])
+  assert.deepEqual(availablePaymentMethods('production', 'bni', true), ['qris', 'bni_va'])
+  assert.deepEqual(availablePaymentMethods('sandbox', undefined, false), paymentMethods)
+})
+
+Deno.test('VA charges select the correct payment product and validate bank references', () => {
+  for (const bank of ['bca', 'bni', 'bri', 'permata', 'cimb']) {
+    const method = (bank + '_va') as 'bni_va'
+    assert.deepEqual(chargeMethod(method), { payment_type: 'bank_transfer', bank_transfer: { bank } })
+    const data = { ...status, payment_type: 'bank_transfer', va_numbers: [{ bank, va_number: '123456789012345' }] }
+    assert.equal(validateGatewayStatus(data, { ...order, payment_method: method }).payment_type, 'bank_transfer')
+    assert.deepEqual(paymentInstructions(data, method), { va_number: '123456789012345', biller_code: null })
+    assert.throws(() => validateGatewayStatus({ ...data, va_numbers: [{ bank: 'other', va_number: '123456789012345' }] }, { ...order, payment_method: method }))
+    assert.throws(() => validateGatewayStatus(data, { ...order, payment_method: method, va_number: '987654321012345' }))
+    assert.throws(() => validateGatewayStatus({ ...data, gross_amount: '1.00' }, { ...order, payment_method: method }))
+    assert.throws(() => validateGatewayStatus({ ...data, payment_type: 'qris' }, { ...order, payment_method: method }))
+  }
+  const permata = { ...status, payment_type: 'bank_transfer', permata_va_number: '8562000087926752' }
+  assert.deepEqual(paymentInstructions(permata, 'permata_va'), { va_number: '8562000087926752', biller_code: null })
+  assert.throws(() => paymentInstructions({ ...permata, permata_va_number: '<script>' }, 'permata_va'))
+  assert.equal(paymentInstructions({ ...status, payment_type: 'bank_transfer' }, 'bni_va'), null)
+})
+
+Deno.test('Mandiri requires the company code and payment number, not a bank_transfer payload', () => {
+  assert.equal(chargeMethod('mandiri_va').payment_type, 'echannel')
+  const data = { ...status, payment_type: 'echannel', bill_key: '778347787706', biller_code: '70012' }
+  assert.deepEqual(paymentInstructions(data, 'mandiri_va'), { va_number: '778347787706', biller_code: '70012' })
+  assert.equal(validateGatewayStatus(data, { ...order, payment_method: 'mandiri_va' }).payment_type, 'echannel')
+  assert.throws(() => paymentInstructions({ ...data, biller_code: undefined }, 'mandiri_va'))
+  assert.throws(() => validateGatewayStatus(data, { ...order, payment_method: 'mandiri_va', biller_code: '12345' }))
+  assert.throws(() => validateGatewayStatus(data, { ...order, payment_method: 'bni_va' }))
 })
 
 Deno.test('QR images are restricted to the matching Midtrans API environment', () => {
@@ -107,3 +142,4 @@ Deno.test('gateway requests retrieve authoritative status and never send keys to
     assert.equal(calls, 1)
   } finally { globalThis.fetch = originalFetch }
 })
+

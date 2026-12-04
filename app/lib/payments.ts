@@ -1,6 +1,11 @@
 import { supabase } from './supabase'
 
-export type PaymentConfig = { available: boolean; test_available: boolean; environment: 'sandbox' | 'production'; booking_mode?: 'whatsapp' | 'qris' }
+export const paymentMethodLabels = {
+  qris: 'QRIS', bca_va: 'BCA Virtual Account', bni_va: 'BNI Virtual Account', bri_va: 'BRI Virtual Account',
+  permata_va: 'Permata Virtual Account', mandiri_va: 'Mandiri Bill Payment', cimb_va: 'CIMB Virtual Account',
+}
+export type PaymentMethod = keyof typeof paymentMethodLabels
+export type PaymentConfig = { available: boolean; test_available: boolean; environment: 'sandbox' | 'production'; methods?: PaymentMethod[]; booking_mode?: 'whatsapp' | 'qris' | 'midtrans' }
 export type PaymentOrder = {
   order_id: string
   environment: 'sandbox' | 'production'
@@ -9,6 +14,9 @@ export type PaymentOrder = {
   durasi_hari: number
   nominal: number
   status: 'created' | 'pending' | 'paid' | 'expired' | 'failed' | 'review' | 'refunded'
+  payment_method: PaymentMethod
+  va_number: string | null
+  biller_code: string | null
   qr_url: string | null
   expires_at: string
   paid_at: string | null
@@ -49,3 +57,4 @@ export function safePaymentReturn(value: string | null) {
   if (!value || !value.startsWith('/pembayaran?') || value.includes('\\')) return '/dashboard'
   return value
 }
+

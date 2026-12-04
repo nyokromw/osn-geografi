@@ -1,5 +1,25 @@
 export type Environment = 'sandbox' | 'production'
 
+export const paymentMethods = ['qris', 'bca_va', 'bni_va', 'bri_va', 'permata_va', 'mandiri_va', 'cimb_va'] as const
+export type PaymentMethod = typeof paymentMethods[number]
+
+export function validPaymentMethod(value: unknown): value is PaymentMethod {
+  return typeof value === 'string' && paymentMethods.includes(value as PaymentMethod)
+}
+
+// Production is opt-in per method. Bank approval must not enable QRIS implicitly.
+export function availablePaymentMethods(environment: Environment, banks: string | undefined, qrisEnabled: boolean): PaymentMethod[] {
+  if (environment === 'sandbox') return [...paymentMethods]
+  const activeBanks = new Set((banks ?? '').split(',').map(bank => bank.trim().toLowerCase()))
+  return paymentMethods.filter(method => method === 'qris' ? qrisEnabled : activeBanks.has(method.replace('_va', '')))
+}
+
+export function chargeMethod(method: PaymentMethod) {
+  if (method === 'qris') return { payment_type: 'qris', qris: { acquirer: 'gopay' } }
+  if (method === 'mandiri_va') return { payment_type: 'echannel', echannel: { bill_info1: 'Pembayaran:', bill_info2: 'Paket OSNGEO.id' } }
+  return { payment_type: 'bank_transfer', bank_transfer: { bank: method.replace('_va', '') } }
+}
+
 export function sandboxCheckoutEnabled(environment: Environment, isAdmin: boolean, hasKey: boolean) {
   return environment === 'sandbox' && isAdmin && hasKey
 }
@@ -14,6 +34,33 @@ export type GatewayStatus = {
   currency: string
   fraud_status?: string
   actions?: { name: string; url: string }[]
+  va_numbers?: { bank: string; va_number: string }[]
+  permata_va_number?: string
+  bill_key?: string
+  biller_code?: string
+}
+
+export function paymentInstructions(data: GatewayStatus, method: PaymentMethod) {
+  if (method === 'qris') return null
+  const bank = method.replace('_va', '')
+  let number: unknown
+  let billerCode: unknown = null
+  if (bank === 'mandiri') {
+    number = data.bill_key
+    billerCode = data.biller_code
+    if (number === undefined && billerCode === undefined) return null
+  } else if (bank === 'permata' && data.permata_va_number !== undefined) {
+    number = data.permata_va_number
+  } else {
+    if (data.va_numbers === undefined) return null // GET Status may omit payment instructions.
+    if (!Array.isArray(data.va_numbers)) throw new Error('Invalid bank reference')
+    number = data.va_numbers.find(va => va?.bank === bank)?.va_number
+  }
+  if (typeof number !== 'string' || !/^\d{5,30}$/.test(number)
+    || (bank === 'mandiri' && (typeof billerCode !== 'string' || !/^\d{3,10}$/.test(billerCode)))) {
+    throw new Error('Invalid bank reference')
+  }
+  return { va_number: number, biller_code: billerCode as string | null }
 }
 
 export function apiBase(environment: Environment) {
@@ -44,7 +91,7 @@ export class MidtransApiError extends Error {
     const explanations: Record<string, string> = {
       '400': 'Midtrans menolak format data pembayaran. Hubungi admin untuk memeriksa integrasi.',
       '401': 'Midtrans menolak Server Key. Pastikan kunci sesuai dengan mode Sandbox atau Production.',
-      '402': 'QRIS belum tersedia untuk akun Midtrans ini. Periksa aktivasi metode pembayaran QRIS.',
+      '402': 'Metode pembayaran belum tersedia untuk akun Midtrans ini. Periksa aktivasi metode pembayaran.',
       '403': 'Permintaan ditolak Midtrans. Periksa izin Core API Write pada Server Key dan pengaturan integrasi.',
       '406': 'Nomor pesanan sudah terdaftar. Cek status pembayaran sebelum membuat pesanan baru.',
       '408': 'Midtrans menolak tipe data pembayaran. Hubungi admin untuk memeriksa integrasi.',
@@ -92,14 +139,20 @@ export async function validSignature(body: Record<string, unknown>, signatureSec
   return mismatch === 0
 }
 
-export function validateGatewayStatus(value: unknown, order: { order_id: string; nominal: number }): GatewayStatus {
+export function validateGatewayStatus(value: unknown, order: { order_id: string; nominal: number; payment_method?: string; va_number?: string | null; biller_code?: string | null }): GatewayStatus {
   if (!value || typeof value !== 'object') throw new Error('Invalid gateway response')
   const data = value as GatewayStatus
+  const method = order.payment_method ?? 'qris'
+  if (!validPaymentMethod(method)) throw new Error('Invalid payment method')
+  const expectedType = method === 'qris' ? 'qris' : method === 'mandiri_va' ? 'echannel' : 'bank_transfer'
   if (data.order_id !== order.order_id || typeof data.transaction_id !== 'string' || !data.transaction_id
     || !/^\d+(?:\.0{1,2})?$/.test(String(data.gross_amount))
-    || Number(data.gross_amount) !== order.nominal || data.payment_type !== 'qris'
+    || Number(data.gross_amount) !== order.nominal || data.payment_type !== expectedType
     || data.currency !== 'IDR' || typeof data.transaction_status !== 'string'
     || typeof data.status_code !== 'string') throw new Error('Payment does not match order')
+  const instructions = paymentInstructions(data, method)
+  if (instructions && ((order.va_number && instructions.va_number !== order.va_number)
+    || (order.biller_code && instructions.biller_code !== order.biller_code))) throw new Error('Bank reference changed')
   return data
 }
 
@@ -122,3 +175,4 @@ export async function gatewayRequest(environment: Environment, serverKey: string
   }
   return data
 }
+

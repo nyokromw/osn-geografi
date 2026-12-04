@@ -7,6 +7,8 @@ declare
   other_student uuid := gen_random_uuid();
   premium integer;
   platinum integer;
+  premium_days integer;
+  platinum_days integer;
   order_data jsonb;
   order_id_value text;
   late_order_id text;
@@ -21,9 +23,9 @@ begin
     (administrator, 'qris-test-' || administrator::text || '@example.invalid', '{}'::jsonb),
     (other_student, 'qris-test-' || other_student::text || '@example.invalid', '{}'::jsonb);
   update public.profiles set role = 'admin' where id = administrator;
-  select id into premium from public.paket_membership where akses = 'premium' and durasi_hari = 30 and aktif is true limit 1;
-  select id into platinum from public.paket_membership where akses = 'platinum' and durasi_hari = 30 and aktif is true limit 1;
-  if premium is null or platinum is null then raise exception 'Test requires active monthly plans'; end if;
+  select id, durasi_hari into premium, premium_days from public.paket_membership where akses = 'premium' and jenis = 'perorangan' and aktif is true and harga > 0 limit 1;
+  select id, durasi_hari into platinum, platinum_days from public.paket_membership where akses = 'platinum' and jenis = 'perorangan' and aktif is true and harga > 0 limit 1;
+  if premium is null or platinum is null then raise exception 'Test requires active individual plans'; end if;
 
   if has_function_privilege('authenticated', 'public.midtrans_create_order(uuid,integer,text)', 'EXECUTE')
      or has_function_privilege('anon', 'public.midtrans_reconcile_order(text,text,numeric,text,text,text,text,text,text)', 'EXECUTE')
@@ -64,7 +66,7 @@ begin
   payment := public.midtrans_reconcile_order(order_id_value, 'production', payment.nominal,
     payment.midtrans_transaction_id, 'qris', 'settlement', '200', 'accept', 'IDR');
   select status, status_expired into current_status, old_expiry from public.profiles where id = student;
-  if current_status <> 'premium' or old_expiry < timezone('UTC', now()) + interval '29 days 23 hours'
+  if current_status <> 'premium' or old_expiry < timezone('UTC', now()) + make_interval(days => premium_days) - interval '1 hour'
     or payment.fulfilled_at is null then raise exception 'Paid order did not activate Premium'; end if;
   perform public.midtrans_reconcile_order(order_id_value, 'production', payment.nominal,
     payment.midtrans_transaction_id, 'qris', 'settlement', '200', 'accept', 'IDR');
@@ -79,7 +81,7 @@ begin
   payment := public.midtrans_reconcile_order(order_data->'order'->>'order_id', 'production',
     (order_data->'order'->>'nominal')::numeric, gen_random_uuid()::text, 'qris', 'settlement', '200', null, 'IDR');
   select status_expired into new_expiry from public.profiles where id = student;
-  if new_expiry <> old_expiry + interval '30 days' then raise exception 'Renewal lost remaining days'; end if;
+  if new_expiry <> old_expiry + make_interval(days => premium_days) then raise exception 'Renewal lost remaining days'; end if;
 
   order_data := public.midtrans_create_order(student, premium, 'production');
   late_order_id := order_data->'order'->>'order_id';
@@ -87,7 +89,7 @@ begin
   payment := public.midtrans_reconcile_order(order_data->'order'->>'order_id', 'production',
     (order_data->'order'->>'nominal')::numeric, gen_random_uuid()::text, 'qris', 'settlement', '200', null, 'IDR');
   select status, status_expired into current_status, old_expiry from public.profiles where id = student;
-  if current_status <> 'platinum' or old_expiry <> timezone('UTC', now()) + interval '30 days' then
+  if current_status <> 'platinum' or old_expiry <> timezone('UTC', now()) + make_interval(days => platinum_days) then
     raise exception 'Upgrade did not start a new Platinum term';
   end if;
   select * into payment from public.pembayaran_midtrans where order_id = late_order_id;
@@ -101,7 +103,7 @@ begin
     perform public.midtrans_create_order(student, premium, 'production');
     raise exception 'Active Platinum account can buy Premium';
   exception when others then
-    if sqlerrm not like 'Platinum masih aktif%' then raise; end if;
+    if sqlerrm not like 'Akses yang lebih tinggi masih aktif%' then raise; end if;
   end;
 
   order_data := public.midtrans_create_order(administrator, premium, 'sandbox');
@@ -133,3 +135,4 @@ end;
 $$;
 rollback;
 select 'PASS: ownership, role grants, sandbox isolation, server-priced checkout, pending, amount mismatch, activation, duplicate/regressive events, renewal, upgrade, downgrade prevention, expiry, refund review; all fixtures rolled back.' as result;
+

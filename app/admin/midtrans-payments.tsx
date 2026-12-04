@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { Notice } from '../components/atlas'
 import { rupiah } from '../lib/membership'
-import { paymentConfig, paymentDate, paymentStatusLabels, type PaymentConfig, type PaymentOrder } from '../lib/payments'
+import { paymentConfig, paymentDate, paymentMethodLabels, paymentStatusLabels, type PaymentConfig, type PaymentOrder } from '../lib/payments'
 import { supabase } from '../lib/supabase'
 
 type AdminOrder = PaymentOrder & { profiles: { nama: string | null } | null }
@@ -27,7 +27,7 @@ export function MidtransPayments() {
       ])
       if (active) {
         setConfig(settings); setOrders(result.data ?? [])
-        setError(result.error ? 'Riwayat pembayaran QRIS gagal dimuat.' : ''); setLoading(false)
+        setError(result.error ? 'Riwayat pembayaran gagal dimuat.' : ''); setLoading(false)
       }
     }
     void load()
@@ -36,12 +36,12 @@ export function MidtransPayments() {
 
   return <section className="mb-8 rounded-xl border border-gray-200 bg-white p-5">
     <div className="flex flex-wrap items-center justify-between gap-3">
-      <h2 className="text-xl font-bold text-forest-900">Pembayaran QRIS Midtrans</h2>
+      <h2 className="text-xl font-bold text-forest-900">Pembayaran Midtrans</h2>
       <button type="button" className="atlas-button text-sm" disabled={loading} onClick={() => setRevision(value => value + 1)}>Muat ulang</button>
     </div>
     {config && !config.available && <div className="my-4 rounded-lg bg-gray-50 p-4 text-sm leading-relaxed">
-      <p className="font-semibold">{config.booking_mode === 'whatsapp' ? 'Pemesanan sementara melalui WhatsApp' : config.test_available ? 'Mode uji admin aktif' : 'Pembayaran otomatis belum diaktifkan'}</p>
-      <p className="mt-2">Pelanggan tetap dapat memesan melalui WhatsApp. Simulasi tidak mengubah keanggotaan akun.</p>
+      <p className="font-semibold">{config.test_available ? 'Mode uji admin aktif' : 'Pembayaran otomatis belum diaktifkan'}</p>
+      <p className="mt-2">Checkout pelanggan tersedia setelah metode pembayaran Production diaktifkan. Simulasi tidak mengubah keanggotaan akun.</p>
       {!config.test_available && config.booking_mode !== 'whatsapp' && <p className="mt-2">Untuk mulai menguji, tambahkan <code>MIDTRANS_SANDBOX_SERVER_KEY</code> di pengaturan rahasia Edge Functions dan gunakan <code>MIDTRANS_ENVIRONMENT=sandbox</code>.</p>}
       <div className="mt-3 flex flex-wrap gap-4">
         <a className="atlas-link" href="https://supabase.com/dashboard/project/lhzlcaxlemlmjhfmichz/functions/secrets" target="_blank" rel="noreferrer">Pengaturan kunci pembayaran</a>
@@ -60,7 +60,7 @@ export function MidtransPayments() {
       <thead><tr className="border-b border-gray-200"><th className="p-3">Siswa dan pesanan</th><th className="p-3">Paket</th><th className="p-3">Nominal</th><th className="p-3">Status</th><th className="p-3">Masa aktif</th></tr></thead>
       <tbody>{orders.map(order => <tr key={order.order_id} className="border-b border-gray-100 align-top">
         <td className="p-3"><strong>{order.profiles?.nama ?? 'Peserta'}</strong><p className="mt-1 max-w-64 break-all text-xs text-gray-500">{order.order_id}</p><p className="mt-1 text-xs text-gray-500">{paymentDate(order.created_at)}</p></td>
-        <td className="p-3">{order.nama_paket}</td><td className="whitespace-nowrap p-3">{rupiah(order.nominal)}</td>
+        <td className="p-3">{order.nama_paket}<p className="mt-1 text-xs text-gray-500">{paymentMethodLabels[order.payment_method ?? 'qris']}</p></td><td className="whitespace-nowrap p-3">{rupiah(order.nominal)}</td>
         <td className="p-3"><strong>{paymentStatusLabels[order.status]}</strong>{order.review_reason && <p className="mt-2 max-w-xs text-red-700">{order.review_reason}</p>}</td>
         <td className="p-3">{order.membership_ends_at ? paymentDate(order.membership_ends_at) : order.environment === 'sandbox' ? 'Simulasi' : '—'}</td>
       </tr>)}</tbody>
@@ -69,3 +69,4 @@ export function MidtransPayments() {
     <p className="mt-3 text-sm text-gray-500">Menampilkan 50 transaksi terbaru. Status QRIS diperbarui melalui notifikasi Midtrans. Pengembalian dana dan status peninjauan perlu ditangani admin.</p>
   </section>
 }
+
