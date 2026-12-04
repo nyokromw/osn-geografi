@@ -1,12 +1,27 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { CheckCircle2, CreditCard, RefreshCw } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { accessLabels, activeAccess, adminWhatsApp, membershipExpiry, rupiah, type MembershipPlan, accessRank } from '../lib/membership'
 import { paymentConfig, paymentDate, paymentMethodLabels, paymentRequest, paymentStatusLabels, safeCheckoutUrl, type PaymentConfig, type PaymentMethod, type PaymentOrder } from '../lib/payments'
 import { supabase } from '../lib/supabase'
+import styles from './payment-methods.module.css'
+
+const paymentBrands: Record<PaymentMethod, { name: string; logo?: string }> = {
+  qris: { name: 'QRIS', logo: 'qris.png' },
+  bca_va: { name: 'BCA', logo: 'bca.png' },
+  bni_va: { name: 'BNI', logo: 'bni.png' },
+  bri_va: { name: 'BRI', logo: 'bri.png' },
+  mandiri_va: { name: 'Mandiri', logo: 'mandiri.png' },
+  permata_va: { name: 'PermataBank', logo: 'permata_bank.png' },
+  cimb_va: { name: 'CIMB Niaga', logo: 'cimbniaga.png' },
+  shopeepay: { name: 'ShopeePay' },
+  dana: { name: 'DANA' },
+  seabank_va: { name: 'SeaBank' },
+}
 
 export default function PaymentPage() {
   const [loading, setLoading] = useState(true)
@@ -160,11 +175,23 @@ export default function PaymentPage() {
               {upgraded && ` Upgrade memulai masa aktif ${accessLabels[plan.akses]} yang baru. Sisa masa aktif ${accessLabels[currentAccess]} tidak dikonversi.`}
             </p>}
             {classPlan ? <Notice>Pembelian paket kelas melalui website segera tersedia.</Notice> : canPay ? <>
-              <label className="mb-5 block text-sm font-semibold text-forest-900" htmlFor="payment-method">Metode pembayaran
-                <select id="payment-method" className="atlas-field mt-2 w-full" value={method} disabled={busy} onChange={event => setMethod(event.target.value as PaymentMethod)}>
-                  {(config?.methods ?? ['qris'] as PaymentMethod[]).map(value => <option key={value} value={value}>{paymentMethodLabels[value]}</option>)}
-                </select>
-              </label>
+              <fieldset className={styles.methods} disabled={busy}>
+                <legend className={styles.legend}>Metode pembayaran</legend>
+                <div className={styles.list}>
+                  {(config?.methods ?? ['qris'] as PaymentMethod[]).map(value => {
+                    const brand = paymentBrands[value]
+                    return <label key={value} className={styles.option} data-selected={method === value}>
+                      <input type="radio" name="payment-method" value={value} checked={method === value}
+                        onChange={() => setMethod(value)} className={styles.radio} />
+                      <span className={styles.label}>{paymentMethodLabels[value]}</span>
+                      <span className={styles.brand} aria-hidden="true">
+                        {brand.logo ? <Image src={'/payments/' + brand.logo} width={96} height={32} alt="" className={styles.logo} />
+                          : brand.name}
+                      </span>
+                    </label>
+                  })}
+                </div>
+              </fieldset>
               <button type="button" disabled={busy} onClick={createPayment}
               className="atlas-button atlas-button--primary w-full">
               <CreditCard size={18} aria-hidden="true" />{busy ? 'Menyiapkan pembayaran…' : sandbox ? 'Buat pembayaran uji' : 'Lanjutkan pembayaran'}
