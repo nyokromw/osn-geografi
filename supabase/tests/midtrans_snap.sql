@@ -15,14 +15,15 @@ declare
   account_access text;
 begin
   select id into plan_id from public.paket_membership where akses='premium' and jenis='perorangan' and aktif and harga>0 limit 1;
-  foreach method in array array['shopeepay','dana','seabank_va'] loop
+  foreach method in array array['shopeepay','dana','seabank_va','bca_va','bni_va','bri_va','permata_va','mandiri_va','cimb_va'] loop
     buyer := gen_random_uuid();
     insert into auth.users(id,email,raw_user_meta_data) values(buyer,'snap-test-'||buyer||'@example.invalid','{}');
     created := public.midtrans_create_order_for_method(buyer,plan_id,'production',method);
     if created->'order'->>'payment_method' <> method then raise exception 'Snap method was not saved'; end if;
     update public.pembayaran_midtrans set checkout_url='https://app.midtrans.com/snap/v4/redirection/01234567-89ab-cdef-0123-456789abcdef'
       where order_id=created->'order'->>'order_id';
-    expected_type := case when method='seabank_va' then 'bank_transfer' else method end;
+    expected_type := case when method='mandiri_va' then 'echannel'
+      when method in ('dana','shopeepay') then method else 'bank_transfer' end;
     tx_id := gen_random_uuid()::text;
     payment := public.midtrans_reconcile_order(created->'order'->>'order_id','production',
       (created->'order'->>'nominal')::numeric,tx_id,expected_type,'pending','201',null,'IDR');
@@ -51,6 +52,19 @@ begin
     select status_expired into new_expiry from public.profiles where id=buyer;
     if expiry <> new_expiry then raise exception 'Duplicate Snap settlement extended membership'; end if;
   end loop;
+  -- Legacy direct Core API orders must retain their original transaction identity after failure.
+  buyer := gen_random_uuid();
+  insert into auth.users(id,email,raw_user_meta_data) values(buyer,'snap-test-'||buyer||'@example.invalid','{}');
+  created := public.midtrans_create_order_for_method(buyer,plan_id,'production','bni_va');
+  tx_id := gen_random_uuid()::text;
+  payment := public.midtrans_reconcile_order(created->'order'->>'order_id','production',
+    (created->'order'->>'nominal')::numeric,tx_id,'bank_transfer','deny','202',null,'IDR');
+  begin
+    perform public.midtrans_reconcile_order(payment.order_id,'production',payment.nominal,gen_random_uuid()::text,'bank_transfer','settlement','200',null,'IDR');
+    raise exception 'Legacy Core order identity replaced';
+  exception when others then
+    if sqlerrm not like 'Identitas transaksi tidak cocok%' then raise; end if;
+  end;
 end;
 $$;
 rollback;

@@ -1,5 +1,5 @@
 import { strict as assert } from 'node:assert'
-import { availablePaymentMethods, chargeMethod, configuredEnvironment, createSnapCheckout, gatewayRequest, midtransOrderTime, MidtransApiError, paymentInstructions, paymentMethods, qrUrl, sandboxCheckoutEnabled, statusReference, usesSnap, validOrderId, validQrUrl, validSignature, validSnapUrl, validateGatewayStatus } from './midtrans.ts'
+import { availablePaymentMethods, chargeMethod, configuredEnvironment, createSnapCheckout, gatewayRequest, hostedCheckoutMethod, isSnapOrder, midtransOrderTime, MidtransApiError, paymentInstructions, paymentMethods, qrUrl, sandboxCheckoutEnabled, statusReference, usesHostedCheckout, usesSnap, validOrderId, validQrUrl, validSignature, validSnapUrl, validateGatewayStatus } from './midtrans.ts'
 
 Deno.test('onboarding checkout is restricted to admins with a Sandbox key in Sandbox', () => {
   for (const environment of ['sandbox', 'production'] as const) {
@@ -72,7 +72,7 @@ Deno.test('provider errors expose only a safe code and explanation, never provid
       assert.ok(error instanceof MidtransApiError)
       assert.equal(error.gatewayCode, '402')
       assert.equal(error.httpStatus, 402)
-      assert.ok(error.message.includes('Metode pembayaran belum tersedia'))
+      assert.ok(error.message.includes('metode atau layanan pembayaran'))
       assert.ok(!error.message.includes('sensitive-provider-payload'))
       return true
     })
@@ -85,6 +85,28 @@ Deno.test('production exposes only approved banks and separately enabled QRIS', 
   assert.deepEqual(availablePaymentMethods('production', 'bni', true), ['qris', 'bni_va'])
   assert.deepEqual(availablePaymentMethods('sandbox', undefined, false), paymentMethods)
   assert.deepEqual(availablePaymentMethods('production', undefined, false, 'seabank_va,dana,shopeepay,credit_card'), ['shopeepay', 'dana', 'seabank_va'])
+})
+
+Deno.test('new bank checkouts use Snap and preserve the correct Mandiri method', () => {
+  for (const method of ['bca_va','bni_va','bri_va','permata_va','mandiri_va','cimb_va'] as const) {
+    assert.equal(usesHostedCheckout(method), true)
+    assert.equal(hostedCheckoutMethod(method), method === 'mandiri_va' ? 'echannel' : method)
+    const legacy = { ...order, payment_method: method, midtrans_transaction_id: 'legacy-tx' }
+    assert.equal(isSnapOrder(legacy), false)
+    assert.equal(statusReference(legacy, 'notification-candidate'), order.order_id)
+    const hosted = { ...legacy, checkout_url: 'https://app.midtrans.com/snap/v4/redirection/01234567-89ab-cdef-0123-456789abcdef' }
+    assert.equal(isSnapOrder(hosted), true)
+    assert.equal(statusReference(hosted), 'legacy-tx')
+    assert.equal(statusReference({ ...hosted, midtrans_transaction_id: null }), order.order_id)
+    assert.equal(statusReference(hosted, 'notification-candidate'), 'notification-candidate')
+    assert.equal(statusReference(hosted, '../../foreign'), null)
+    const data = { ...status, payment_type: method === 'mandiri_va' ? 'echannel' : 'bank_transfer', va_numbers: [] }
+    assert.equal(validateGatewayStatus(data, hosted).payment_type, data.payment_type)
+    assert.throws(() => validateGatewayStatus({ ...data, gross_amount: '1.00' }, hosted))
+    assert.throws(() => validateGatewayStatus({ ...data, order_id: 'other' }, hosted))
+    assert.throws(() => validateGatewayStatus({ ...data, payment_type: 'gopay' }, hosted))
+  }
+  assert.equal(usesHostedCheckout('qris'), false)
 })
 
 Deno.test('Snap methods cannot use direct charge and require matching verified payment types', () => {

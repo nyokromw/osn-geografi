@@ -1,5 +1,5 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.106.2'
-import { availablePaymentMethods, chargeMethod, configuredEnvironment, createSnapCheckout, gatewayRequest, midtransOrderTime, MidtransApiError, paymentInstructions, qrUrl, sandboxCheckoutEnabled, statusReference, usesSnap, validOrderId, validPaymentMethod, validSignature, validateGatewayStatus,
+import { availablePaymentMethods, chargeMethod, configuredEnvironment, createSnapCheckout, gatewayRequest, hostedCheckoutMethod, isSnapOrder, midtransOrderTime, MidtransApiError, paymentInstructions, qrUrl, sandboxCheckoutEnabled, statusReference, usesHostedCheckout, usesSnap, validOrderId, validPaymentMethod, validSignature, validateGatewayStatus,
   type Environment, type GatewayStatus } from '../_shared/midtrans.ts'
 
 const corsHeaders = {
@@ -60,7 +60,7 @@ Deno.serve(async (req: Request) => {
 
     async function reconcile(order: NonNullable<Awaited<ReturnType<typeof findOrder>>>, data: GatewayStatus) {
       const verified = validateGatewayStatus(data, order)
-      const instructions = paymentInstructions(verified, order.payment_method)
+      const instructions = isSnapOrder(order) ? null : paymentInstructions(verified, order.payment_method)
       // Store only validated provider-issued references, before fulfillment.
       if (instructions && !order.va_number) {
         const { error } = await db.from('pembayaran_midtrans').update(instructions).eq('id', order.id).is('va_number', null)
@@ -144,7 +144,8 @@ Deno.serve(async (req: Request) => {
       if (order.qr_url || order.va_number || order.checkout_url) return json({ order: publicOrder(order) })
       const key = serverKey(environment)
       if (!created.is_new) {
-        const current = await gatewayStatus(order)
+        // A rejected/uncreated direct charge has no transaction to recover. Allow it to move to Snap.
+        const current = order.midtrans_transaction_id || !usesHostedCheckout(method) ? await gatewayStatus(order) : null
         if (current) return json({ order: publicOrder(await reconcile(order, current)) })
         // A concurrent checkout owns a newly-created order. Avoid duplicate charge requests.
         if (Date.now() - Date.parse(order.created_at) < 30000) return json({ order: publicOrder(order) })
@@ -154,12 +155,12 @@ Deno.serve(async (req: Request) => {
       if (customerError) throw customerError
       const customerDetails = { first_name: customer?.nama?.slice(0, 100) || 'Peserta OSNGEO',
         email: user.email, ...(customer?.nomor_hp ? { phone: customer.nomor_hp } : {}) }
-      if (usesSnap(method)) {
+      if (usesHostedCheckout(method)) {
         const finishUrl = 'https://www.osngeo.id/pembayaran?pesanan=' + encodeURIComponent(order.order_id)
         const checkoutUrl = await createSnapCheckout(environment, key, {
           transaction_details: { order_id: order.order_id, gross_amount: order.nominal },
           item_details: [{ id: String(order.paket_id), price: order.nominal, quantity: 1, name: order.nama_paket }],
-          customer_details: customerDetails, enabled_payments: [method],
+          customer_details: customerDetails, enabled_payments: [hostedCheckoutMethod(method)],
           expiry: { start_time: midtransOrderTime(order.created_at), duration: 15, unit: 'minutes' },
           page_expiry: { duration: 15, unit: 'minutes' },
           callbacks: { finish: finishUrl },

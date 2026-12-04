@@ -7,6 +7,20 @@ export function usesSnap(method: string) {
   return ['shopeepay', 'dana', 'seabank_va'].includes(method)
 }
 
+export function usesHostedCheckout(method: PaymentMethod) {
+  // Bank methods use Snap to avoid requiring separate Core API Production activation.
+  return method !== 'qris'
+}
+
+export function hostedCheckoutMethod(method: PaymentMethod) {
+  return method === 'mandiri_va' ? 'echannel' : method
+}
+
+export function isSnapOrder(order: { payment_method: string; checkout_url?: string | null }) {
+  // Preserve status recovery for historical bank orders created directly through Core API.
+  return !!order.checkout_url || usesSnap(order.payment_method)
+}
+
 export function validPaymentMethod(value: unknown): value is PaymentMethod {
   return typeof value === 'string' && paymentMethods.includes(value as PaymentMethod)
 }
@@ -98,7 +112,7 @@ export class MidtransApiError extends Error {
     const explanations: Record<string, string> = {
       '400': 'Midtrans menolak format data pembayaran. Hubungi admin untuk memeriksa integrasi.',
       '401': 'Midtrans menolak Server Key. Pastikan kunci sesuai dengan mode Sandbox atau Production.',
-      '402': 'Metode pembayaran belum tersedia untuk akun Midtrans ini. Periksa aktivasi metode pembayaran.',
+      '402': 'Midtrans belum mengaktifkan metode atau layanan pembayaran ini. Hubungi admin untuk memeriksa aktivasi integrasi.',
       '403': 'Permintaan ditolak Midtrans. Periksa izin Snap Checkout atau Core API pada Server Key dan aktivasi integrasi.',
       '406': 'Nomor pesanan sudah terdaftar. Cek status pembayaran sebelum membuat pesanan baru.',
       '408': 'Midtrans menolak tipe data pembayaran. Hubungi admin untuk memeriksa integrasi.',
@@ -146,7 +160,7 @@ export async function validSignature(body: Record<string, unknown>, signatureSec
   return mismatch === 0
 }
 
-export function validateGatewayStatus(value: unknown, order: { order_id: string; nominal: number; payment_method?: string; va_number?: string | null; biller_code?: string | null }): GatewayStatus {
+export function validateGatewayStatus(value: unknown, order: { order_id: string; nominal: number; payment_method?: string; checkout_url?: string | null; va_number?: string | null; biller_code?: string | null }): GatewayStatus {
   if (!value || typeof value !== 'object') throw new Error('Invalid gateway response')
   const data = value as GatewayStatus
   const method = order.payment_method ?? 'qris'
@@ -158,7 +172,7 @@ export function validateGatewayStatus(value: unknown, order: { order_id: string;
     || Number(data.gross_amount) !== order.nominal || data.payment_type !== expectedType
     || data.currency !== 'IDR' || typeof data.transaction_status !== 'string'
     || typeof data.status_code !== 'string') throw new Error('Payment does not match order')
-  const instructions = paymentInstructions(data, method)
+  const instructions = isSnapOrder({ ...order, payment_method: method }) ? null : paymentInstructions(data, method)
   if (instructions && ((order.va_number && instructions.va_number !== order.va_number)
     || (order.biller_code && instructions.biller_code !== order.biller_code))) throw new Error('Bank reference changed')
   return data
@@ -198,10 +212,10 @@ export function validSnapUrl(value: unknown, environment: Environment): value is
   } catch { return false }
 }
 
-export function statusReference(order: { order_id: string; payment_method: string; midtrans_transaction_id?: string | null }, candidate?: unknown) {
-  if (!usesSnap(order.payment_method)) return order.order_id
+export function statusReference(order: { order_id: string; payment_method: string; checkout_url?: string | null; midtrans_transaction_id?: string | null }, candidate?: unknown) {
+  if (!isSnapOrder(order)) return order.order_id
   // A notification ID is only a lookup candidate. Authenticated GET + reconciliation still verify every field.
-  const value = candidate ?? order.midtrans_transaction_id
+  const value = candidate ?? order.midtrans_transaction_id ?? (usesSnap(order.payment_method) ? null : order.order_id)
   return typeof value === 'string' && /^[a-zA-Z0-9-]{1,100}$/.test(value) ? value : null
 }
 
