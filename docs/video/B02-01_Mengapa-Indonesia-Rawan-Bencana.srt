@@ -1,0 +1,276 @@
+1
+00:00:03,000 --> 00:00:06,640
+Setiap tahun, Indonesia mencatat ribuan kejadian bencana.
+
+2
+00:00:06,850 --> 00:00:10,740
+Sebagian besar adalah banjir, cuaca ekstrem, dan tanah longsor.
+
+3
+00:00:11,090 --> 00:00:15,450
+Sesekali datang gempa bumi, tsunami, atau letusan gunung api yang korbannya
+
+4
+00:00:15,500 --> 00:00:16,400
+sangat besar.
+
+5
+00:00:16,940 --> 00:00:19,380
+Mengapa negeri kita begitu sering dilanda bencana?
+
+6
+00:00:20,040 --> 00:00:22,680
+Sebelum menjawab, kita samakan dulu bahasanya.
+
+7
+00:00:23,170 --> 00:00:26,660
+Bayangkan sebuah gunung api meletus di pulau kosong di tengah laut.
+
+8
+00:00:26,910 --> 00:00:27,890
+Tidak ada rumah, tidak ada penduduk.
+
+9
+00:00:27,960 --> 00:00:30,470
+Apakah itu bencana?
+
+10
+00:00:30,880 --> 00:00:31,490
+Bukan.
+
+11
+00:00:31,510 --> 00:00:35,850
+Itu hanya bahaya, atau hazard, yaitu peristiwa yang berpotensi menimbulkan
+
+12
+00:00:35,900 --> 00:00:36,670
+kerugian.
+
+13
+00:00:37,350 --> 00:00:41,710
+Sekarang bayangkan letusan yang sama terjadi di dekat kota yang padat, rumahnya
+
+14
+00:00:41,760 --> 00:00:44,750
+rapuh, dan warganya tidak tahu harus lari ke mana.
+
+15
+00:00:45,030 --> 00:00:47,090
+Barulah terjadi korban dan kerusakan.
+
+16
+00:00:47,280 --> 00:00:49,360
+Inilah bencana, atau disaster.
+
+17
+00:00:49,750 --> 00:00:53,990
+Jadi bencana terjadi saat bahaya bertemu manusia yang rentan.
+
+18
+00:00:54,830 --> 00:00:58,400
+Undang-Undang Nomor dua puluh empat tahun dua ribu tujuh tentang Penanggulangan
+
+19
+00:00:58,450 --> 00:01:00,980
+Bencana membagi bencana menjadi tiga kelompok.
+
+20
+00:01:01,110 --> 00:01:06,710
+Pertama, bencana alam, misalnya gempa bumi, tsunami, letusan gunung api,
+
+21
+00:01:06,760 --> 00:01:09,630
+banjir, kekeringan, angin topan, dan tanah longsor.
+
+22
+00:01:10,300 --> 00:01:15,740
+Kedua, bencana nonalam, misalnya gagal teknologi, gagal modernisasi, epidemi,
+
+23
+00:01:15,790 --> 00:01:17,010
+dan wabah penyakit.
+
+24
+00:01:17,570 --> 00:01:22,090
+Ketiga, bencana sosial, misalnya konflik sosial antarkelompok dan teror.
+
+25
+00:01:22,750 --> 00:01:24,410
+Sekarang jawab pertanyaan awal.
+
+26
+00:01:24,680 --> 00:01:27,340
+Ada tiga alasan Indonesia rawan bencana.
+
+27
+00:01:27,950 --> 00:01:29,730
+Alasan pertama, geologi.
+
+28
+00:01:30,230 --> 00:01:32,860
+Indonesia berada di pertemuan tiga lempeng besar:
+
+29
+00:01:32,940 --> 00:01:37,530
+Lempeng Indo Australia, Lempeng Eurasia, dan Lempeng Pasifik, ditambah Lempeng
+
+30
+00:01:37,580 --> 00:01:38,760
+Laut Filipina.
+
+31
+00:01:39,280 --> 00:01:41,920
+Lempeng-lempeng ini terus bergerak dan saling menekan.
+
+32
+00:01:42,190 --> 00:01:46,630
+Hasilnya adalah gempa bumi, tsunami, dan deretan gunung api yang disebut
+
+33
+00:01:46,680 --> 00:01:49,570
+cincin api Pasifik, atau Pacific Ring of Fire.
+
+34
+00:01:49,990 --> 00:01:53,740
+Indonesia memiliki sekitar seratus dua puluh tujuh gunung api aktif.
+
+35
+00:01:54,400 --> 00:01:55,930
+Alasan kedua, iklim.
+
+36
+00:01:56,340 --> 00:01:59,510
+Indonesia beriklim tropis dengan hujan monsun yang lebat.
+
+37
+00:01:59,790 --> 00:02:03,880
+Hujan deras memicu banjir dan longsor, sedangkan kemarau panjang saat El
+
+38
+00:02:03,930 --> 00:02:06,370
+Nino memicu kekeringan dan kebakaran hutan.
+
+39
+00:02:06,980 --> 00:02:08,680
+Alasan ketiga, sosial.
+
+40
+00:02:08,880 --> 00:02:12,860
+Banyak penduduk tinggal di daerah rawan, misalnya di lereng gunung api,
+
+41
+00:02:12,910 --> 00:02:16,480
+di dataran banjir, dan di pesisir yang tanahnya terus ambles.
+
+42
+00:02:16,700 --> 00:02:20,110
+Hutan yang ditebang juga memperbesar banjir dan longsor.
+
+43
+00:02:20,740 --> 00:02:24,210
+Untuk OSN, bencana alam sering dikelompokkan menjadi dua.
+
+44
+00:02:24,450 --> 00:02:29,770
+Bencana geologi berasal dari dalam bumi, yaitu gempa, tsunami, letusan gunung
+
+45
+00:02:29,820 --> 00:02:31,460
+api, dan gerakan tanah.
+
+46
+00:02:31,750 --> 00:02:37,690
+Bencana hidrometeorologi berasal dari air dan cuaca, yaitu banjir, kekeringan,
+
+47
+00:02:37,740 --> 00:02:42,850
+cuaca ekstrem, gelombang ekstrem, abrasi, serta kebakaran hutan dan lahan.
+
+48
+00:02:43,710 --> 00:02:45,250
+Tanah longsor sedikit unik.
+
+49
+00:02:45,520 --> 00:02:50,250
+Prosesnya adalah gerakan massa, tetapi di Indonesia sebagian besar dipicu
+
+50
+00:02:50,300 --> 00:02:55,590
+hujan, sehingga dalam data BNPB longsor dimasukkan ke kelompok hidrometeorologi.
+
+51
+00:02:56,480 --> 00:03:00,160
+Kelompok inilah yang paling sering terjadi, lebih dari sembilan puluh persen
+
+52
+00:03:00,210 --> 00:03:02,110
+kejadian bencana setiap tahun.
+
+53
+00:03:02,930 --> 00:03:04,920
+Sekarang, coba kerjakan soal ini.
+
+54
+00:03:09,650 --> 00:03:13,980
+Gempa bumi, banjir rob, dan kebakaran hutan termasuk bencana alam.
+
+55
+00:03:14,250 --> 00:03:16,770
+Konflik sosial termasuk bencana sosial.
+
+56
+00:03:17,100 --> 00:03:20,290
+Epidemi atau wabah penyakit termasuk bencana nonalam.
+
+57
+00:03:20,590 --> 00:03:21,890
+Jawabannya C.
+
+58
+00:03:22,730 --> 00:03:23,760
+Ada dua jebakan.
+
+59
+00:03:23,970 --> 00:03:26,710
+Pertama, bahaya tidak selalu menjadi bencana.
+
+60
+00:03:26,890 --> 00:03:30,850
+Bencana terjadi hanya jika bahaya mengenai manusia yang rentan.
+
+61
+00:03:31,400 --> 00:03:35,080
+Kedua, jangan tertukar antara nonalam dan sosial.
+
+62
+00:03:35,650 --> 00:03:40,220
+Epidemi dan gagal teknologi adalah bencana nonalam, sedangkan konflik dan
+
+63
+00:03:40,270 --> 00:03:42,300
+teror adalah bencana sosial.
+
+64
+00:03:43,330 --> 00:03:44,250
+Ringkasnya:
+
+65
+00:03:44,330 --> 00:03:48,760
+bencana terjadi saat bahaya bertemu kerentanan, undang-undang membaginya
+
+66
+00:03:48,810 --> 00:03:54,470
+menjadi bencana alam, nonalam, dan sosial, dan Indonesia rawan karena faktor
+
+67
+00:03:54,520 --> 00:03:56,810
+geologi, iklim, dan sosial.
+
+68
+00:03:57,510 --> 00:03:59,630
+Berikutnya, rumus risiko bencana.
+
+69
+00:03:59,920 --> 00:04:03,810
+Latihan soalnya ada di OSNGEO.id.
+

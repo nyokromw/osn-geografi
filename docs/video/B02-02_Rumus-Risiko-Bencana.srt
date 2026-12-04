@@ -1,0 +1,300 @@
+1
+00:00:03,000 --> 00:00:07,280
+Dua desa di tepi sungai yang sama dilanda banjir dengan ketinggian yang
+
+2
+00:00:07,330 --> 00:00:07,930
+sama.
+
+3
+00:00:08,420 --> 00:00:11,700
+Di desa pertama, rumah-rumah rusak berat dan warga panik.
+
+4
+00:00:12,100 --> 00:00:15,970
+Di desa kedua, warga sudah mengungsi sebelum air datang dan kerugiannya
+
+5
+00:00:16,020 --> 00:00:16,560
+kecil.
+
+6
+00:00:17,070 --> 00:00:20,170
+Bahayanya sama, tetapi akibatnya sangat berbeda.
+
+7
+00:00:20,410 --> 00:00:21,030
+Mengapa?
+
+8
+00:00:22,050 --> 00:00:25,670
+Karena besar kecilnya bencana tidak hanya ditentukan oleh bahayanya.
+
+9
+00:00:26,080 --> 00:00:30,580
+Para ahli merumuskannya dalam satu rumus risiko bencana, atau disaster risk.
+
+10
+00:00:30,900 --> 00:00:36,700
+Risiko sama dengan bahaya dikali kerentanan, dibagi kapasitas.
+
+11
+00:00:36,720 --> 00:00:40,580
+Ditulis R sama dengan H dikali V dibagi C.
+
+12
+00:00:41,330 --> 00:00:43,730
+H adalah bahaya, atau hazard.
+
+13
+00:00:43,820 --> 00:00:47,990
+Seberapa sering dan seberapa kuat peristiwa itu terjadi, misalnya banjir
+
+14
+00:00:48,040 --> 00:00:50,560
+setinggi dua meter setiap lima tahun.
+
+15
+00:00:51,200 --> 00:00:56,440
+V adalah kerentanan, atau vulnerability, yaitu kondisi yang membuat masyarakat
+
+16
+00:00:56,490 --> 00:00:57,640
+mudah dirugikan.
+
+17
+00:00:57,890 --> 00:00:59,480
+Ada empat jenis kerentanan.
+
+18
+00:00:59,820 --> 00:01:02,990
+Kerentanan fisik, misalnya rumah tidak tahan gempa.
+
+19
+00:01:03,330 --> 00:01:08,740
+Kerentanan sosial, misalnya banyak lansia, anak-anak, dan penyandang disabilitas.
+
+20
+00:01:09,040 --> 00:01:13,000
+Kerentanan ekonomi, misalnya warga miskin yang tidak punya tabungan.
+
+21
+00:01:13,230 --> 00:01:17,590
+Dan kerentanan lingkungan, misalnya hutan di hulu sungai sudah gundul.
+
+22
+00:01:18,140 --> 00:01:21,420
+Sebelum rentan, warga harus berada di jalur bahaya.
+
+23
+00:01:21,580 --> 00:01:26,310
+Orang, rumah, dan sawah yang berada di zona bahaya disebut keterpaparan,
+
+24
+00:01:26,360 --> 00:01:27,570
+atau exposure.
+
+25
+00:01:28,040 --> 00:01:31,800
+Dalam rumus sederhana, keterpaparan sering dihitung sebagai bagian dari
+
+26
+00:01:31,850 --> 00:01:32,620
+kerentanan.
+
+27
+00:01:33,330 --> 00:01:38,020
+C adalah kapasitas, atau capacity, yaitu kemampuan masyarakat menghadapi
+
+28
+00:01:38,070 --> 00:01:38,700
+bencana.
+
+29
+00:01:38,960 --> 00:01:44,120
+Contohnya sistem peringatan dini, jalur evakuasi, latihan rutin, dan relawan
+
+30
+00:01:44,170 --> 00:01:44,730
+desa.
+
+31
+00:01:45,280 --> 00:01:47,020
+Kapasitas ada di penyebut.
+
+32
+00:01:47,230 --> 00:01:50,140
+Makin besar kapasitas, makin kecil risikonya.
+
+33
+00:01:50,780 --> 00:01:51,690
+Mari kita hitung.
+
+34
+00:01:52,000 --> 00:01:57,350
+Desa X punya bahaya nol koma delapan, kerentanan nol koma enam, dan kapasitas
+
+35
+00:01:57,400 --> 00:01:58,480
+nol koma empat.
+
+36
+00:01:58,760 --> 00:02:03,460
+Risikonya nol koma delapan dikali nol koma enam, yaitu nol koma empat delapan,
+
+37
+00:02:03,510 --> 00:02:06,670
+dibagi nol koma empat, sama dengan satu koma dua.
+
+38
+00:02:07,230 --> 00:02:12,540
+Desa Y punya bahaya lebih kecil, nol koma enam, kerentanan nol koma delapan,
+
+39
+00:02:12,590 --> 00:02:15,400
+tetapi kapasitasnya tinggi, nol koma delapan.
+
+40
+00:02:15,660 --> 00:02:20,110
+Risikonya nol koma enam dikali nol koma delapan dibagi nol koma delapan,
+
+41
+00:02:20,160 --> 00:02:21,580
+yaitu nol koma enam.
+
+42
+00:02:22,090 --> 00:02:26,610
+Jadi Desa Y risikonya hanya setengah risiko Desa X, karena kapasitasnya
+
+43
+00:02:26,660 --> 00:02:27,890
+dua kali lipat.
+
+44
+00:02:28,440 --> 00:02:31,500
+Dari rumus ini terlihat tiga cara menurunkan risiko.
+
+45
+00:02:31,800 --> 00:02:35,380
+Kurangi bahaya, walaupun ini sering tidak mungkin, karena kita tidak bisa
+
+46
+00:02:35,430 --> 00:02:36,490
+menghentikan gempa.
+
+47
+00:02:36,920 --> 00:02:40,800
+Kurangi kerentanan, misalnya dengan bangunan tahan gempa dan tata ruang
+
+48
+00:02:40,850 --> 00:02:43,490
+yang menjauhkan permukiman dari zona bahaya.
+
+49
+00:02:43,750 --> 00:02:47,940
+Dan tingkatkan kapasitas, misalnya dengan latihan evakuasi dan peringatan
+
+50
+00:02:47,990 --> 00:02:48,570
+dini.
+
+51
+00:02:48,910 --> 00:02:50,880
+Inilah inti mitigasi bencana.
+
+52
+00:02:51,550 --> 00:02:53,530
+Sekarang, coba kerjakan soal ini.
+
+53
+00:02:58,650 --> 00:02:59,890
+Desa X:
+
+54
+00:02:59,950 --> 00:03:04,250
+nol koma delapan dikali nol koma enam dibagi nol koma empat, sama dengan
+
+55
+00:03:04,300 --> 00:03:05,370
+satu koma dua.
+
+56
+00:03:05,900 --> 00:03:06,720
+Desa Y:
+
+57
+00:03:06,760 --> 00:03:10,990
+nol koma enam dikali nol koma delapan dibagi nol koma delapan, sama dengan
+
+58
+00:03:11,040 --> 00:03:12,010
+nol koma enam.
+
+59
+00:03:12,490 --> 00:03:13,360
+Desa Z:
+
+60
+00:03:13,380 --> 00:03:17,650
+nol koma sembilan dikali nol koma lima dibagi nol koma lima, sama dengan
+
+61
+00:03:17,700 --> 00:03:18,800
+nol koma sembilan.
+
+62
+00:03:19,430 --> 00:03:23,680
+Risiko tertinggi ada di Desa X, walaupun bahayanya bukan yang paling besar.
+
+63
+00:03:23,820 --> 00:03:24,650
+Jawabannya A.
+
+64
+00:03:25,440 --> 00:03:26,530
+Ada dua jebakan.
+
+65
+00:03:26,890 --> 00:03:31,060
+Pertama, risiko tertinggi tidak selalu ada di wilayah dengan bahaya tertinggi.
+
+66
+00:03:31,400 --> 00:03:35,800
+Desa Z punya bahaya paling besar, tetapi risikonya kalah dari Desa X.
+
+67
+00:03:36,400 --> 00:03:40,620
+Kedua, meningkatkan kapasitas menurunkan risiko, tetapi tidak menghilangkan
+
+68
+00:03:40,670 --> 00:03:41,450
+bahayanya.
+
+69
+00:03:41,880 --> 00:03:44,540
+Gempa tetap datang, hanya dampaknya yang berkurang.
+
+70
+00:03:45,300 --> 00:03:46,130
+Ringkasnya:
+
+71
+00:03:46,160 --> 00:03:50,790
+risiko sama dengan bahaya dikali kerentanan dibagi kapasitas, kerentanan
+
+72
+00:03:50,840 --> 00:03:55,660
+terdiri dari fisik, sosial, ekonomi, dan lingkungan, dan mitigasi bekerja
+
+73
+00:03:55,710 --> 00:03:58,970
+dengan menurunkan kerentanan serta menaikkan kapasitas.
+
+74
+00:03:59,430 --> 00:04:00,970
+Berikutnya, gempa bumi.
+
+75
+00:04:01,380 --> 00:04:04,500
+Latihan soalnya ada di OSNGEO.id.
+

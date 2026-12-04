@@ -1,0 +1,252 @@
+1
+00:00:03,000 --> 00:00:07,780
+Dua puluh enam Desember dua ribu empat, gempa besar mengguncang barat Aceh.
+
+2
+00:00:08,130 --> 00:00:11,780
+Di Pulau Simeulue, tidak jauh dari sumber gempa, warga langsung berlari
+
+3
+00:00:11,830 --> 00:00:14,380
+ke bukit begitu air laut tiba-tiba surut.
+
+4
+00:00:14,600 --> 00:00:18,910
+Mereka ingat syair turun-temurun tentang smong, yaitu gelombang besar setelah
+
+5
+00:00:18,960 --> 00:00:19,480
+gempa.
+
+6
+00:00:19,880 --> 00:00:23,580
+Karena itu, korban jiwa di Simeulue sangat sedikit, walaupun tsunami menghantam
+
+7
+00:00:23,630 --> 00:00:24,930
+pulau itu lebih dulu.
+
+8
+00:00:25,440 --> 00:00:29,510
+Tsunami terjadi saat dasar laut tiba-tiba terangkat atau turun, sehingga
+
+9
+00:00:29,560 --> 00:00:32,050
+seluruh kolom air di atasnya ikut terdorong.
+
+10
+00:00:32,330 --> 00:00:36,190
+Penyebab paling umum adalah gempa di zona subduksi dengan pergeseran naik
+
+11
+00:00:36,240 --> 00:00:36,790
+turun.
+
+12
+00:00:37,040 --> 00:00:40,890
+Tetapi tsunami juga bisa dipicu longsor bawah laut atau letusan gunung api.
+
+13
+00:00:41,190 --> 00:00:44,700
+Contohnya tsunami Selat Sunda tahun dua ribu delapan belas, saat sebagian
+
+14
+00:00:44,750 --> 00:00:46,720
+tubuh Anak Krakatau runtuh ke laut.
+
+15
+00:00:47,200 --> 00:00:49,360
+Tsunami berbeda dengan ombak biasa.
+
+16
+00:00:49,450 --> 00:00:51,680
+Ombak hanya menggerakkan permukaan laut.
+
+17
+00:00:51,950 --> 00:00:56,610
+Tsunami menggerakkan air dari permukaan sampai dasar laut, dengan panjang
+
+18
+00:00:56,660 --> 00:00:58,760
+gelombang ratusan kilometer.
+
+19
+00:00:59,140 --> 00:01:01,950
+Kecepatan tsunami bergantung pada kedalaman laut.
+
+20
+00:01:02,080 --> 00:01:02,960
+Rumusnya:
+
+21
+00:01:02,990 --> 00:01:08,270
+kecepatan sama dengan akar dari percepatan gravitasi dikali kedalaman laut,
+
+22
+00:01:08,320 --> 00:01:10,750
+ditulis v sama dengan akar g dikali d.
+
+23
+00:01:10,770 --> 00:01:16,400
+Di laut sedalam empat ribu meter, kecepatannya sekitar dua ratus meter per
+
+24
+00:01:16,450 --> 00:01:18,110
+detik, setara pesawat jet.
+
+25
+00:01:18,550 --> 00:01:23,040
+Di laut dalam, tinggi tsunami hanya puluhan sentimeter, sehingga kapal di
+
+26
+00:01:23,090 --> 00:01:25,160
+tengah laut hampir tidak merasakannya.
+
+27
+00:01:25,480 --> 00:01:28,140
+Saat mendekati pantai, laut makin dangkal.
+
+28
+00:01:28,330 --> 00:01:32,680
+Tsunami melambat, tetapi airnya menumpuk sehingga gelombangnya meninggi,
+
+29
+00:01:32,730 --> 00:01:35,210
+bisa sampai belasan bahkan puluhan meter.
+
+30
+00:01:35,530 --> 00:01:38,330
+Dari kecepatan, kita bisa menghitung waktu tiba.
+
+31
+00:01:38,620 --> 00:01:41,510
+Waktu sama dengan jarak dibagi kecepatan.
+
+32
+00:01:41,990 --> 00:01:46,560
+Waktu antara gempa dan datangnya tsunami adalah kesempatan emas untuk menyelamatkan
+
+33
+00:01:46,610 --> 00:01:48,130
+diri, atau golden time.
+
+34
+00:01:48,400 --> 00:01:52,240
+Di pantai yang dekat dengan sumber gempa, waktunya bisa hanya belasan menit.
+
+35
+00:01:52,520 --> 00:01:54,560
+Karena itu, kenali tanda alamnya.
+
+36
+00:01:54,980 --> 00:01:59,310
+Gempa yang kuat atau berlangsung lama, air laut yang tiba-tiba surut, dan
+
+37
+00:01:59,360 --> 00:02:01,050
+suara gemuruh dari laut.
+
+38
+00:02:01,430 --> 00:02:04,840
+Jika merasakan tanda itu, segera lari tanpa menunggu sirene.
+
+39
+00:02:05,080 --> 00:02:06,740
+Ada dua cara evakuasi.
+
+40
+00:02:07,030 --> 00:02:10,580
+Evakuasi horizontal, yaitu menjauhi pantai menuju tempat tinggi.
+
+41
+00:02:10,820 --> 00:02:15,240
+Dan evakuasi vertikal, yaitu naik ke gedung tinggi yang kokoh, dipakai jika
+
+42
+00:02:15,290 --> 00:02:17,710
+bukit terlalu jauh untuk dicapai dalam waktu singkat.
+
+43
+00:02:18,030 --> 00:02:19,960
+Sekarang, coba kerjakan soal ini.
+
+44
+00:02:24,520 --> 00:02:29,450
+Kecepatan tsunami sama dengan akar sepuluh dikali seribu, yaitu akar sepuluh
+
+45
+00:02:29,500 --> 00:02:31,720
+ribu, sama dengan seratus meter per detik.
+
+46
+00:02:32,220 --> 00:02:35,540
+Jaraknya enam puluh kilometer, atau enam puluh ribu meter.
+
+47
+00:02:35,920 --> 00:02:40,240
+Waktu tiba sama dengan enam puluh ribu dibagi seratus, yaitu enam ratus
+
+48
+00:02:40,290 --> 00:02:41,900
+detik, sama dengan sepuluh menit.
+
+49
+00:02:42,110 --> 00:02:42,970
+Jawabannya B.
+
+50
+00:02:42,990 --> 00:02:45,120
+Ada dua jebakan.
+
+51
+00:02:45,450 --> 00:02:47,910
+Pertama, tsunami bukan satu gelombang.
+
+52
+00:02:48,150 --> 00:02:52,150
+Tsunami datang berupa rangkaian gelombang, dan gelombang pertama belum tentu
+
+53
+00:02:52,200 --> 00:02:54,790
+yang terbesar, jadi jangan kembali ke pantai terlalu cepat.
+
+54
+00:02:55,280 --> 00:02:58,510
+Kedua, tidak semua gempa besar menimbulkan tsunami.
+
+55
+00:02:58,840 --> 00:03:03,070
+Gempa yang pergeserannya mendatar, terlalu dalam, atau berpusat di darat
+
+56
+00:03:03,120 --> 00:03:05,600
+biasanya tidak menimbulkan tsunami.
+
+57
+00:03:06,240 --> 00:03:06,940
+Ringkasnya:
+
+58
+00:03:06,960 --> 00:03:12,320
+tsunami terjadi saat dasar laut bergeser tiba-tiba, kecepatannya akar g
+
+59
+00:03:12,370 --> 00:03:16,880
+dikali d, makin dekat pantai makin lambat tetapi makin tinggi, dan keselamatan
+
+60
+00:03:16,930 --> 00:03:21,970
+bergantung pada tanda alam, golden time, serta evakuasi horizontal atau
+
+61
+00:03:22,020 --> 00:03:22,820
+vertikal.
+
+62
+00:03:23,170 --> 00:03:24,470
+Berikutnya, gunung api.
+
+63
+00:03:24,660 --> 00:03:28,080
+Latihan soalnya ada di OSNGEO.id.
+

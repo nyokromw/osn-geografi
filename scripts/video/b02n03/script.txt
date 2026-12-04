@@ -1,0 +1,23 @@
+Saat gempa terjadi, alat di stasiun BMKG mencatat dua getaran yang datang tidak bersamaan. Getaran pertama kecil dan cepat, lalu beberapa saat kemudian datang getaran kedua yang jauh lebih besar. Ternyata selisih waktu kedatangan dua getaran inilah yang bisa memberi tahu seberapa jauh pusat gempa.
+
+Gempa tektonik terjadi karena lempeng bumi saling bergerak. Batuan di batas lempeng tertekan sedikit demi sedikit, menyimpan energi seperti penggaris yang dibengkokkan. Saat batuan tidak kuat lagi, ia patah dan energinya dilepaskan sebagai getaran. Titik patahan di dalam bumi disebut hiposentrum, atau hypocenter. Titik di permukaan tepat di atasnya disebut episentrum, atau epicenter.
+
+Di Indonesia, banyak gempa terjadi di zona subduksi, tempat Lempeng Indo Australia menunjam ke bawah Lempeng Eurasia. Kalau semua pusat gempanya digambar, terlihat bidang miring yang makin dalam ke arah daratan. Dekat palung, gempanya dangkal. Makin ke utara di bawah Jawa, gempanya makin dalam, bisa sampai ratusan kilometer. Bidang miring ini disebut zona Benioff, atau Wadati Benioff zone.
+
+Getaran gempa merambat sebagai gelombang seismik. Gelombang primer, atau P wave, paling cepat. Ia merambat dengan cara menekan dan meregang, seperti pegas, dan bisa melewati benda padat maupun cair. Gelombang sekunder, atau S wave, lebih lambat. Ia bergerak naik turun seperti tali yang digoyang, dan hanya bisa melewati benda padat. Setelah keduanya, datang gelombang permukaan, atau surface wave, yaitu gelombang Love dan Rayleigh, yang paling merusak.
+
+Karena gelombang P lebih cepat, ia selalu tiba lebih dulu. Makin jauh pusat gempa, makin lebar jarak waktu antara P dan S. Untuk menghitung jarak episentrum, OSN sering memakai rumus Laska. Jarak episentrum sama dengan selisih waktu S dan P dalam menit, dikurangi satu menit, lalu dikali seribu kilometer.
+
+Contoh, gelombang P tiba pukul delapan lewat empat belas menit dua puluh detik, dan gelombang S tiba pukul delapan lewat tujuh belas menit tiga puluh lima detik. Selisihnya tiga menit lima belas detik, atau tiga koma dua lima menit. Dikurangi satu menit menjadi dua koma dua lima, dikali seribu kilometer, sama dengan dua ribu dua ratus lima puluh kilometer.
+
+Tetapi satu stasiun hanya tahu jaraknya, belum tahu arahnya. Karena itu dipakai tiga stasiun. Dari setiap stasiun ditarik lingkaran dengan jari-jari sebesar jarak episentrum. Titik tempat ketiga lingkaran berpotongan adalah episentrumnya. Cara ini disebut triangulasi.
+
+Terakhir, bedakan kekuatan dan dampak gempa. Magnitudo, atau magnitude, mengukur energi yang dilepaskan di sumber gempa, dan setiap gempa hanya punya satu nilai magnitudo. Naik satu skala magnitudo berarti energinya sekitar tiga puluh dua kali lipat. Intensitas, atau intensity, mengukur dampak yang dirasakan di suatu tempat, memakai skala Modified Mercalli Intensity, disingkat MMI, dari satu sampai dua belas. Satu gempa bisa punya banyak nilai intensitas, besar di dekat episentrum dan kecil di tempat yang jauh.
+
+Sekarang, coba kerjakan soal ini.
+
+Selisih waktu S dan P adalah tiga menit lima belas detik, sama dengan tiga koma dua lima menit. Dikurangi satu menit menjadi dua koma dua lima. Dikali seribu kilometer, jarak episentrumnya dua ribu dua ratus lima puluh kilometer. Jawabannya C.
+
+Ada dua jebakan. Pertama, magnitudo dan intensitas berbeda. Satu gempa punya satu magnitudo, tetapi intensitasnya berbeda-beda di setiap tempat. Kedua, gelombang S tidak bisa merambat melalui zat cair. Karena itulah gelombang S tidak menembus inti luar bumi yang cair.
+
+Ringkasnya: gempa tektonik terjadi di batas lempeng, zona Benioff makin dalam ke arah daratan, gelombang P tiba lebih dulu daripada S, jarak episentrum dihitung dengan rumus Laska, dan magnitudo berbeda dengan intensitas. Berikutnya, tsunami. Latihan soalnya ada di O S N Geo titik I D.

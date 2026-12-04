@@ -1,0 +1,23 @@
+Dua desa di tepi sungai yang sama dilanda banjir dengan ketinggian yang sama. Di desa pertama, rumah-rumah rusak berat dan warga panik. Di desa kedua, warga sudah mengungsi sebelum air datang dan kerugiannya kecil. Bahayanya sama, tetapi akibatnya sangat berbeda. Mengapa?
+
+Karena besar kecilnya bencana tidak hanya ditentukan oleh bahayanya. Para ahli merumuskannya dalam satu rumus risiko bencana, atau disaster risk. Risiko sama dengan bahaya dikali kerentanan, dibagi kapasitas. Ditulis R sama dengan H dikali V dibagi C.
+
+H adalah bahaya, atau hazard. Seberapa sering dan seberapa kuat peristiwa itu terjadi, misalnya banjir setinggi dua meter setiap lima tahun.
+
+V adalah kerentanan, atau vulnerability, yaitu kondisi yang membuat masyarakat mudah dirugikan. Ada empat jenis kerentanan. Kerentanan fisik, misalnya rumah tidak tahan gempa. Kerentanan sosial, misalnya banyak lansia, anak-anak, dan penyandang disabilitas. Kerentanan ekonomi, misalnya warga miskin yang tidak punya tabungan. Dan kerentanan lingkungan, misalnya hutan di hulu sungai sudah gundul.
+
+Sebelum rentan, warga harus berada di jalur bahaya. Orang, rumah, dan sawah yang berada di zona bahaya disebut keterpaparan, atau exposure. Dalam rumus sederhana, keterpaparan sering dihitung sebagai bagian dari kerentanan.
+
+C adalah kapasitas, atau capacity, yaitu kemampuan masyarakat menghadapi bencana. Contohnya sistem peringatan dini, jalur evakuasi, latihan rutin, dan relawan desa. Kapasitas ada di penyebut. Makin besar kapasitas, makin kecil risikonya.
+
+Mari kita hitung. Desa X punya bahaya nol koma delapan, kerentanan nol koma enam, dan kapasitas nol koma empat. Risikonya nol koma delapan dikali nol koma enam, yaitu nol koma empat delapan, dibagi nol koma empat, sama dengan satu koma dua. Desa Y punya bahaya lebih kecil, nol koma enam, kerentanan nol koma delapan, tetapi kapasitasnya tinggi, nol koma delapan. Risikonya nol koma enam dikali nol koma delapan dibagi nol koma delapan, yaitu nol koma enam. Jadi Desa Y risikonya hanya setengah risiko Desa X, karena kapasitasnya dua kali lipat.
+
+Dari rumus ini terlihat tiga cara menurunkan risiko. Kurangi bahaya, walaupun ini sering tidak mungkin, karena kita tidak bisa menghentikan gempa. Kurangi kerentanan, misalnya dengan bangunan tahan gempa dan tata ruang yang menjauhkan permukiman dari zona bahaya. Dan tingkatkan kapasitas, misalnya dengan latihan evakuasi dan peringatan dini. Inilah inti mitigasi bencana.
+
+Sekarang, coba kerjakan soal ini.
+
+Desa X: nol koma delapan dikali nol koma enam dibagi nol koma empat, sama dengan satu koma dua. Desa Y: nol koma enam dikali nol koma delapan dibagi nol koma delapan, sama dengan nol koma enam. Desa Z: nol koma sembilan dikali nol koma lima dibagi nol koma lima, sama dengan nol koma sembilan. Risiko tertinggi ada di Desa X, walaupun bahayanya bukan yang paling besar. Jawabannya A.
+
+Ada dua jebakan. Pertama, risiko tertinggi tidak selalu ada di wilayah dengan bahaya tertinggi. Desa Z punya bahaya paling besar, tetapi risikonya kalah dari Desa X. Kedua, meningkatkan kapasitas menurunkan risiko, tetapi tidak menghilangkan bahayanya. Gempa tetap datang, hanya dampaknya yang berkurang.
+
+Ringkasnya: risiko sama dengan bahaya dikali kerentanan dibagi kapasitas, kerentanan terdiri dari fisik, sosial, ekonomi, dan lingkungan, dan mitigasi bekerja dengan menurunkan kerentanan serta menaikkan kapasitas. Berikutnya, gempa bumi. Latihan soalnya ada di O S N Geo titik I D.

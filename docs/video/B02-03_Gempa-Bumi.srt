@@ -1,0 +1,296 @@
+1
+00:00:03,000 --> 00:00:07,720
+Saat gempa terjadi, alat di stasiun BMKG mencatat dua getaran yang datang
+
+2
+00:00:07,770 --> 00:00:08,970
+tidak bersamaan.
+
+3
+00:00:09,330 --> 00:00:13,390
+Getaran pertama kecil dan cepat, lalu beberapa saat kemudian datang getaran
+
+4
+00:00:13,440 --> 00:00:15,000
+kedua yang jauh lebih besar.
+
+5
+00:00:15,410 --> 00:00:19,290
+Ternyata selisih waktu kedatangan dua getaran inilah yang bisa memberi tahu
+
+6
+00:00:19,340 --> 00:00:20,990
+seberapa jauh pusat gempa.
+
+7
+00:00:21,720 --> 00:00:24,700
+Gempa tektonik terjadi karena lempeng bumi saling bergerak.
+
+8
+00:00:24,970 --> 00:00:28,730
+Batuan di batas lempeng tertekan sedikit demi sedikit, menyimpan energi
+
+9
+00:00:28,780 --> 00:00:30,520
+seperti penggaris yang dibengkokkan.
+
+10
+00:00:30,990 --> 00:00:35,720
+Saat batuan tidak kuat lagi, ia patah dan energinya dilepaskan sebagai getaran.
+
+11
+00:00:36,270 --> 00:00:40,130
+Titik patahan di dalam bumi disebut hiposentrum, atau hypocenter.
+
+12
+00:00:40,520 --> 00:00:44,740
+Titik di permukaan tepat di atasnya disebut episentrum, atau epicenter.
+
+13
+00:00:45,350 --> 00:00:49,360
+Di Indonesia, banyak gempa terjadi di zona subduksi, tempat Lempeng Indo
+
+14
+00:00:49,410 --> 00:00:52,250
+Australia menunjam ke bawah Lempeng Eurasia.
+
+15
+00:00:52,510 --> 00:00:56,400
+Kalau semua pusat gempanya digambar, terlihat bidang miring yang makin dalam
+
+16
+00:00:56,450 --> 00:00:57,640
+ke arah daratan.
+
+17
+00:00:57,970 --> 00:00:59,750
+Dekat palung, gempanya dangkal.
+
+18
+00:00:59,920 --> 00:01:04,050
+Makin ke utara di bawah Jawa, gempanya makin dalam, bisa sampai ratusan
+
+19
+00:01:04,100 --> 00:01:04,820
+kilometer.
+
+20
+00:01:05,440 --> 00:01:09,610
+Bidang miring ini disebut zona Benioff, atau Wadati Benioff zone.
+
+21
+00:01:10,340 --> 00:01:13,050
+Getaran gempa merambat sebagai gelombang seismik.
+
+22
+00:01:13,200 --> 00:01:15,910
+Gelombang primer, atau P wave, paling cepat.
+
+23
+00:01:16,160 --> 00:01:20,450
+Ia merambat dengan cara menekan dan meregang, seperti pegas, dan bisa melewati
+
+24
+00:01:20,500 --> 00:01:22,150
+benda padat maupun cair.
+
+25
+00:01:22,650 --> 00:01:25,490
+Gelombang sekunder, atau S wave, lebih lambat.
+
+26
+00:01:25,690 --> 00:01:29,740
+Ia bergerak naik turun seperti tali yang digoyang, dan hanya bisa melewati
+
+27
+00:01:29,790 --> 00:01:30,600
+benda padat.
+
+28
+00:01:30,910 --> 00:01:35,780
+Setelah keduanya, datang gelombang permukaan, atau surface wave, yaitu gelombang
+
+29
+00:01:35,830 --> 00:01:38,170
+Love dan Rayleigh, yang paling merusak.
+
+30
+00:01:38,600 --> 00:01:41,850
+Karena gelombang P lebih cepat, ia selalu tiba lebih dulu.
+
+31
+00:01:42,120 --> 00:01:46,340
+Makin jauh pusat gempa, makin lebar jarak waktu antara P dan S.
+
+32
+00:01:46,580 --> 00:01:50,850
+Untuk menghitung jarak episentrum, OSN sering memakai rumus Laska.
+
+33
+00:01:50,990 --> 00:01:55,900
+Jarak episentrum sama dengan selisih waktu S dan P dalam menit, dikurangi
+
+34
+00:01:55,950 --> 00:01:58,490
+satu menit, lalu dikali seribu kilometer.
+
+35
+00:01:58,740 --> 00:02:03,260
+Contoh, gelombang P tiba pukul delapan lewat empat belas menit dua puluh
+
+36
+00:02:03,310 --> 00:02:06,900
+detik, dan gelombang S tiba pukul delapan lewat tujuh belas menit tiga puluh
+
+37
+00:02:06,950 --> 00:02:07,750
+lima detik.
+
+38
+00:02:07,940 --> 00:02:11,970
+Selisihnya tiga menit lima belas detik, atau tiga koma dua lima menit.
+
+39
+00:02:12,150 --> 00:02:16,140
+Dikurangi satu menit menjadi dua koma dua lima, dikali seribu kilometer,
+
+40
+00:02:16,190 --> 00:02:19,220
+sama dengan dua ribu dua ratus lima puluh kilometer.
+
+41
+00:02:19,670 --> 00:02:23,180
+Tetapi satu stasiun hanya tahu jaraknya, belum tahu arahnya.
+
+42
+00:02:23,360 --> 00:02:25,140
+Karena itu dipakai tiga stasiun.
+
+43
+00:02:25,490 --> 00:02:29,840
+Dari setiap stasiun ditarik lingkaran dengan jari-jari sebesar jarak episentrum.
+
+44
+00:02:30,080 --> 00:02:33,430
+Titik tempat ketiga lingkaran berpotongan adalah episentrumnya.
+
+45
+00:02:33,570 --> 00:02:35,450
+Cara ini disebut triangulasi.
+
+46
+00:02:36,180 --> 00:02:39,000
+Terakhir, bedakan kekuatan dan dampak gempa.
+
+47
+00:02:39,260 --> 00:02:43,460
+Magnitudo, atau magnitude, mengukur energi yang dilepaskan di sumber gempa,
+
+48
+00:02:43,510 --> 00:02:46,120
+dan setiap gempa hanya punya satu nilai magnitudo.
+
+49
+00:02:46,480 --> 00:02:50,050
+Naik satu skala magnitudo berarti energinya sekitar tiga puluh dua kali
+
+50
+00:02:50,100 --> 00:02:50,610
+lipat.
+
+51
+00:02:50,650 --> 00:02:55,980
+Intensitas, atau intensity, mengukur dampak yang dirasakan di suatu tempat,
+
+52
+00:02:56,030 --> 00:03:00,980
+memakai skala Modified Mercalli Intensity, disingkat MMI, dari satu sampai
+
+53
+00:03:01,030 --> 00:03:01,800
+dua belas.
+
+54
+00:03:02,240 --> 00:03:06,700
+Satu gempa bisa punya banyak nilai intensitas, besar di dekat episentrum
+
+55
+00:03:06,750 --> 00:03:08,580
+dan kecil di tempat yang jauh.
+
+56
+00:03:09,000 --> 00:03:10,680
+Sekarang, coba kerjakan soal ini.
+
+57
+00:03:15,030 --> 00:03:19,820
+Selisih waktu S dan P adalah tiga menit lima belas detik, sama dengan tiga
+
+58
+00:03:19,870 --> 00:03:21,180
+koma dua lima menit.
+
+59
+00:03:21,420 --> 00:03:24,190
+Dikurangi satu menit menjadi dua koma dua lima.
+
+60
+00:03:24,420 --> 00:03:29,030
+Dikali seribu kilometer, jarak episentrumnya dua ribu dua ratus lima puluh
+
+61
+00:03:29,080 --> 00:03:29,930
+kilometer.
+
+62
+00:03:30,300 --> 00:03:31,420
+Jawabannya C.
+
+63
+00:03:31,940 --> 00:03:32,980
+Ada dua jebakan.
+
+64
+00:03:33,020 --> 00:03:36,040
+Pertama, magnitudo dan intensitas berbeda.
+
+65
+00:03:36,140 --> 00:03:40,890
+Satu gempa punya satu magnitudo, tetapi intensitasnya berbeda-beda di setiap
+
+66
+00:03:40,940 --> 00:03:41,460
+tempat.
+
+67
+00:03:41,650 --> 00:03:45,310
+Kedua, gelombang S tidak bisa merambat melalui zat cair.
+
+68
+00:03:45,550 --> 00:03:49,180
+Karena itulah gelombang S tidak menembus inti luar bumi yang cair.
+
+69
+00:03:49,840 --> 00:03:50,620
+Ringkasnya:
+
+70
+00:03:50,640 --> 00:03:55,230
+gempa tektonik terjadi di batas lempeng, zona Benioff makin dalam ke arah
+
+71
+00:03:55,280 --> 00:03:59,900
+daratan, gelombang P tiba lebih dulu daripada S, jarak episentrum dihitung
+
+72
+00:03:59,950 --> 00:04:03,500
+dengan rumus Laska, dan magnitudo berbeda dengan intensitas.
+
+73
+00:04:03,880 --> 00:04:05,260
+Berikutnya, tsunami.
+
+74
+00:04:05,410 --> 00:04:08,560
+Latihan soalnya ada di OSNGEO.id.
+

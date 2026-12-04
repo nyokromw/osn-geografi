@@ -148,6 +148,33 @@ P = {
    sum=["Köppen: A tropis (bulan terdingin ≥ 18 °C), B kering, C sedang, D dingin, E kutub (bulan terpanas < 10 °C).", "Af: bulan terkering ≥ 60 mm. Am: < 60 mm tetapi ≥ 100 − P/25. Aw: di bawah ambang itu.", "Schmidt-Ferguson: bulan basah > 100 mm, kering < 60 mm; Q = kering ÷ basah × 100%.", "Q makin kecil makin basah (A < 14,3%); makin besar makin kering (H > 700%).", "Oldeman: bulan basah > 200 mm berturut-turut, untuk padi dan palawija.", "Köppen untuk iklim dunia, Schmidt-Ferguson untuk kehutanan, Oldeman untuk tanaman pangan."],
    tags="klasifikasi iklim, koppen, köppen, schmidt ferguson, nilai q, oldeman, af am aw, iklim tropis, hutan hujan tropis, sabana, monsun tropis, agroklimat"),
 }
+B2 = dict(bab="Bab 2 Mitigasi Bencana", hash="#MitigasiBencana")
+P.update({
+ "b02n01": dict(B2, code="B02-01", slug="Mengapa-Indonesia-Rawan-Bencana", no=1, name="Mengapa Indonesia Rawan Bencana", prev="#27 · B01-27 · Membaca Data Iklim BMKG", next="B02-02 · Rumus Risiko Bencana",
+   ch=[("Bahaya vs bencana", 4), ("Tiga kelompok bencana UU 24/2007", 14), ("Alasan 1: geologi dan cincin api", 20), ("Alasan 2: iklim", 26), ("Alasan 3: sosial", 29), ("Bencana geologi vs hidrometeorologi", 32), ("Contoh soal OSN", 38), ("Dua jebakan", 43), ("Ringkasan dan glosarium", 48)],
+   titles=["Mengapa Indonesia Rawan Bencana? Bahaya vs Bencana", "Gunung Meletus Belum Tentu Bencana: Konsep Dasar Mitigasi", "Bencana Alam, Nonalam, Sosial, dan Cincin Api Indonesia"],
+   desc="Gunung api yang meletus di pulau kosong bukan bencana. Video pembuka Bab 2 ini membahas beda bahaya (hazard) dan bencana (disaster), tiga kelompok bencana menurut UU No. 24 Tahun 2007, tiga alasan Indonesia rawan bencana (geologi, iklim, sosial), serta pembagian bencana geologi dan hidrometeorologi yang sering muncul di soal OSN.",
+   sum=["Bencana terjadi saat bahaya (hazard) mengenai manusia yang rentan; bahaya di tempat kosong bukan bencana (disaster).", "UU No. 24 Tahun 2007: bencana alam, bencana nonalam (gagal teknologi, epidemi, wabah), dan bencana sosial (konflik, teror).", "Geologi: pertemuan Lempeng Indo-Australia, Eurasia, Pasifik, dan Laut Filipina; cincin api Pasifik (Pacific Ring of Fire); ±127 gunung api aktif.", "Iklim: hujan monsun memicu banjir dan longsor; kemarau panjang saat El Niño memicu kekeringan dan karhutla.", "Sosial: banyak penduduk tinggal di lereng gunung api, dataran banjir, dan pesisir yang ambles; deforestasi memperparah banjir dan longsor.", "Bencana geologi vs hidrometeorologi; longsor dimasukkan BNPB ke hidrometeorologi karena dipicu hujan; hidrometeorologi > 90% kejadian."],
+   tags="mitigasi bencana, bencana alam indonesia, bahaya dan bencana, hazard, disaster, uu 24 tahun 2007, bencana nonalam, bencana sosial, cincin api pasifik, ring of fire, bencana geologi, bencana hidrometeorologi"),
+ "b02n02": dict(B2, code="B02-02", slug="Rumus-Risiko-Bencana", no=2, name="Rumus Risiko Bencana", prev="B02-01 · Mengapa Indonesia Rawan Bencana", next="B02-03 · Gempa Bumi",
+   ch=[("Rumus R = H × V ÷ C dan bahaya", 5), ("Empat jenis kerentanan", 11), ("Keterpaparan", 17), ("Kapasitas di penyebut", 20), ("Contoh hitung Desa X dan Y", 24), ("Tiga cara menurunkan risiko", 30), ("Contoh soal OSN", 35), ("Dua jebakan", 44), ("Ringkasan dan glosarium", 49)],
+   titles=["Rumus Risiko Bencana R = H × V ÷ C, Lengkap dengan Contoh", "Banjir Sama, Kenapa Nasibnya Beda? Kerentanan dan Kapasitas", "Cara Menghitung Risiko Bencana untuk OSN Geografi"],
+   desc="Dua desa dilanda banjir yang sama, tetapi akibatnya sangat berbeda. Video ini membahas rumus risiko bencana R = H × V ÷ C: bahaya (hazard), empat jenis kerentanan (vulnerability), keterpaparan (exposure), dan kapasitas (capacity), lengkap dengan contoh hitung risiko dua desa dan tiga cara menurunkan risiko.",
+   sum=["Risiko bencana (disaster risk): R = H × V ÷ C.", "H = bahaya (hazard): seberapa sering dan seberapa kuat suatu peristiwa terjadi.", "V = kerentanan (vulnerability): fisik, sosial, ekonomi, lingkungan; keterpaparan (exposure) = orang dan aset di zona bahaya, sering dihitung bagian dari V.", "C = kapasitas (capacity) ada di penyebut: peringatan dini, jalur evakuasi, latihan, relawan.", "Contoh: Desa X 0,8 × 0,6 ÷ 0,4 = 1,2; Desa Y 0,6 × 0,8 ÷ 0,8 = 0,6.", "Mitigasi: menurunkan kerentanan dan menaikkan kapasitas; bahaya tetap ada."],
+   tags="rumus risiko bencana, risiko bencana, hazard vulnerability capacity, kerentanan, kapasitas, keterpaparan, exposure, mitigasi bencana, menghitung risiko, desa tangguh bencana"),
+ "b02n03": dict(B2, code="B02-03", slug="Gempa-Bumi", no=3, name="Gempa Bumi", prev="B02-02 · Rumus Risiko Bencana", next="B02-04 · Tsunami",
+   ch=[("Gempa tektonik, hiposentrum, episentrum", 3), ("Zona Benioff", 8), ("Gelombang P, S, dan permukaan", 13), ("Rumus Laska", 19), ("Triangulasi episentrum", 26), ("Magnitudo vs intensitas", 31), ("Contoh soal OSN", 36), ("Dua jebakan", 41), ("Ringkasan dan glosarium", 46)],
+   titles=["Gempa Bumi: Zona Benioff, Gelombang P dan S, Rumus Laska", "Berapa Jauh Pusat Gempa? Menghitung dengan Rumus Laska", "Magnitudo vs Intensitas dan Triangulasi Episentrum"],
+   desc="Seismogram mencatat dua getaran yang datang tidak bersamaan, dan selisihnya memberi tahu jarak pusat gempa. Video ini membahas gempa tektonik, hiposentrum dan episentrum, zona Benioff di bawah Jawa (model 3D), gelombang P, S, dan permukaan, rumus Laska, triangulasi, serta beda magnitudo dan intensitas (MMI).",
+   sum=["Gempa tektonik: batuan di batas lempeng menyimpan energi lalu patah; hiposentrum (hypocenter) di dalam bumi, episentrum (epicenter) di permukaan.", "Zona Benioff (Wadati–Benioff zone): pusat gempa dangkal dekat palung, makin dalam ke arah daratan (bawah Jawa ratusan km).", "Gelombang P (primer) paling cepat, lewat padat dan cair; gelombang S (sekunder) lebih lambat, hanya padat; gelombang permukaan (Love, Rayleigh) paling merusak.", "Rumus Laska: jarak episentrum = ((S − P) − 1 menit) × 1.000 km; contoh 3,25 menit → 2.250 km.", "Triangulasi: tiga lingkaran dari tiga stasiun berpotongan di episentrum.", "Magnitudo = energi di sumber (satu nilai, +1 ≈ 32× energi); intensitas MMI I–XII = dampak di tiap tempat."],
+   tags="gempa bumi, zona benioff, gelombang p dan s, rumus laska, episentrum, hiposentrum, triangulasi gempa, magnitudo, intensitas mmi, seismogram, subduksi, gempa tektonik"),
+ "b02n04": dict(B2, code="B02-04", slug="Tsunami", no=4, name="Tsunami", prev="B02-03 · Gempa Bumi", next="B02-05 · Gunung Api",
+   ch=[("Mekanisme tsunami", 4), ("Tsunami bukan ombak biasa", 8), ("Kecepatan v = akar(g·d)", 11), ("Waktu tiba dan golden time", 18), ("Tanda alam", 22), ("Evakuasi horizontal dan vertikal", 25), ("Contoh soal OSN", 28), ("Dua jebakan", 33), ("Ringkasan dan glosarium", 38)],
+   titles=["Tsunami: Mekanisme, Rumus Kecepatan, dan Evakuasi", "10 Menit untuk Selamat: Menghitung Waktu Tiba Tsunami", "Smong Simeulue dan Cara Tsunami Bergerak"],
+   desc="Saat tsunami 2004, warga Simeulue selamat karena ingat syair smong. Video ini membahas mekanisme tsunami (model 3D dasar laut yang terangkat), beda tsunami dan ombak biasa, rumus kecepatan v = √(g·d), cara menghitung waktu tiba dan golden time, tanda alam, serta evakuasi horizontal dan vertikal.",
+   sum=["Tsunami terjadi saat dasar laut bergeser tiba-tiba (gempa subduksi naik-turun), juga longsor bawah laut atau letusan gunung api (Selat Sunda 2018).", "Tsunami menggerakkan air dari permukaan sampai dasar laut; panjang gelombang ratusan km.", "Kecepatan v = √(g·d): laut 4.000 m → ±200 m/s; di laut dalam tingginya hanya puluhan cm.", "Mendekati pantai tsunami melambat tetapi meninggi; waktu tiba t = s ÷ v; golden time bisa hanya belasan menit.", "Tanda alam: gempa kuat atau lama, air laut surut, suara gemuruh; segera lari tanpa menunggu sirene.", "Evakuasi horizontal (ke tempat tinggi) dan evakuasi vertikal (gedung tinggi kokoh); tsunami datang berupa rangkaian gelombang."],
+   tags="tsunami, smong simeulue, tsunami aceh 2004, kecepatan tsunami, waktu tiba tsunami, golden time, tanda alam tsunami, evakuasi vertikal, evakuasi horizontal, mitigasi tsunami, anak krakatau 2018"),
+})
 def fmt(t):
     m = int(t % 3600 // 60); s = t % 60
     return f"{int(t//3600):02d}:{m:02d}:{int(s):02d},{int(round((s-int(s))*1000))%1000:03d}"
@@ -178,7 +205,7 @@ for film in sys.argv[1:]:
     T = [f"{x} | OSN Geografi 2027" for x in c["titles"]]
     md = f"""# {c['code']} · {c['name']} · Paket Unggah YouTube
 
-Video #{c['no']} jalur belajar Bab 1 Iklim. Pola judul seri: **Judul | OSN Geografi 2027**.
+Video #{c['no']} jalur belajar {c.get('bab', 'Bab 1 Iklim')}. Pola judul seri: **Judul | OSN Geografi 2027**.
 
 ## Opsi judul
 """ + "\n".join(f"{i+1}. **{x}** ({len(x)} karakter){' ← rekomendasi' if i == 0 else ''}" for i, x in enumerate(T)) + f"""
@@ -187,9 +214,9 @@ Video #{c['no']} jalur belajar Bab 1 Iklim. Pola judul seri: **Judul | OSN Geogr
 ```
 {c['desc']}
 
-Ini video #{c['no']} dari jalur belajar Bab 1 Iklim. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
+Ini video #{c['no']} dari jalur belajar {c.get('bab', 'Bab 1 Iklim')}. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
 
-📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → Bab 1 Iklim
+📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → {c.get('bab', 'Bab 1 Iklim')}
 https://osngeo.id
 
 ⏱️ Daftar isi
@@ -201,8 +228,8 @@ https://osngeo.id
 ▶️ Sebelumnya: {c['prev']}
 ▶️ Berikutnya: {c['next']}
 
-Sumber: Modul OSNGEO Bab 1 Iklim. Grafik dan peta disederhanakan.
-#OSNGeografi #OSNGeografi2027 #Iklim #OSNGEO
+Sumber: Modul OSNGEO {c.get('bab', 'Bab 1 Iklim')}. Grafik, peta, dan model 3D disederhanakan.
+#OSNGeografi #OSNGeografi2027 {c.get('hash', '#Iklim')} #OSNGEO
 ```
 
 ## Tag
@@ -210,7 +237,7 @@ Sumber: Modul OSNGEO Bab 1 Iklim. Grafik dan peta disederhanakan.
 {c['tags']}, osn geografi, osn geografi 2027, olimpiade geografi, materi osn geografi, osngeo
 ```
 
-## Thumbnail (3 opsi, tema seri seragam)
+## Thumbnail (3 opsi)
 1. `OSNGEO_{c['code']}_thumb_1_osn.jpg`: untuk siswa OSN (judul besar, jumlah istilah asing).
 2. `OSNGEO_{c['code']}_thumb_2_formal_web.jpg`: formal untuk halaman siswa di web.
 3. `OSNGEO_{c['code']}_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
@@ -229,5 +256,5 @@ Sumber: Modul OSNGEO Bab 1 Iklim. Grafik dan peta disederhanakan.
     shutil.copy(f"{O}/{srt}", f"{F}/"); shutil.copy(f"{O}/{srt}", f"{R}/docs/video/")
     D = f"{R}/scripts/video/{film}"; os.makedirs(f"{D}/lib", exist_ok=True)
     for x in ["film.js", "film.json", "index.html", "timing.json", "thumbs.html"]: shutil.copy(f"{V}/{film}/{x}", D)
-    shutil.copy(f"{V}/{film}/audio/script.txt", D); shutil.copy(f"{V}/{film}/lib/kit.js", f"{D}/lib/"); shutil.copy(f"{V}/{film}/lib/common.js", f"{D}/lib/")
+    shutil.copy(f"{V}/{film}/audio/script.txt", D); [shutil.copy(f"{V}/{film}/lib/{k}", f"{D}/lib/") for k in ['kit.js', 'kit2.js', 'gl.js'] if os.path.exists(f"{V}/{film}/lib/{k}")]; shutil.copy(f"{V}/{film}/lib/common.js", f"{D}/lib/")
     print(film, "ok", T[0], len(T[0]))
