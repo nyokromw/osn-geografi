@@ -96,7 +96,7 @@ export default function Home() {
                 </Link>
                 <a href="#topik" className="atlas-button">Jelajahi Materi</a>
               </div>
-              <p className="landing-free-note">Mulai dengan tryout dan latihan per topik lengkap dengan pembahasan.</p>
+              <p className="landing-free-note">Akun gratis: 1 paket tryout OSN-K dan 1 paket pendalaman materi, lengkap dengan pembahasan.</p>
             </div>
             {videos.length ? <LandingVideoCarousel videos={videos} />
               : loading ? <div className="landing-hero-placeholder" role="status" aria-label="Memuat contoh video" />
@@ -159,7 +159,7 @@ export default function Home() {
           <div className="atlas-container flex flex-wrap items-center justify-between gap-5">
             <div>
               <h2 className="atlas-subtitle">Coba latihan gratis</h2>
-              <p className="mt-2 max-w-prose text-sm text-gray-600">Coba tryout OSN-K dan OSN-P serta Soal Pendalaman Materi gratis per topik. Pantau hasilnya di dashboard.</p>
+              <p className="mt-2 max-w-prose text-sm text-gray-600">Coba 1 paket tryout latihan OSN-K dan 1 paket pendalaman materi gratis, lengkap dengan pembahasan. Butuh lebih banyak? Pilih paket Pemula, Premium, atau Platinum.</p>
             </div>
             <Link href="/register" className="atlas-button atlas-button--primary">
               Buat akun gratis <ArrowRight size={17} aria-hidden="true" />
