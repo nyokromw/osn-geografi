@@ -24,14 +24,14 @@ export default function Login() {
       if (showForgot && !forgotEmail.includes('@')) {
         setNotice({ message: 'Akun siswa dari Paket Kelas tidak memakai email. Minta guru untuk mereset kata sandi dari dashboard kelas.', error: true })
       } else if (showForgot) {
-        const { error } = await supabase.auth.resetPasswordForEmail(forgotEmail, {
+        const { error } = await supabase.auth.resetPasswordForEmail(forgotEmail.trim(), {
           redirectTo: window.location.origin + '/reset-password',
         })
         if (error) {
           setNotice({ message: 'Tautan reset gagal dikirim. Coba lagi.', error: true })
         } else {
           setShowForgot(false)
-          setNotice({ message: 'Tautan reset sudah dikirim. Periksa kotak masuk atau folder spam.', error: false })
+          setNotice({ message: 'Jika email terdaftar, tautan reset akan dikirim. Periksa kotak masuk atau folder spam dan gunakan email terbaru.', error: false })
         }
       } else {
         const { error } = await supabase.auth.signInWithPassword({ email: loginEmail(email), password })
@@ -82,3 +82,4 @@ export default function Login() {
     </AuthShell>
   )
 }
+
