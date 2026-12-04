@@ -193,7 +193,7 @@ export default function PaymentPage() {
                   : order.payment_method === 'mandiri_va'
                     ? 'Gunakan menu Bayar / Multipayment di Mandiri. Masukkan kode perusahaan dan nomor pembayaran di atas, lalu periksa nominal dan penerima sebelum membayar.'
                     : 'Buka menu pembayaran Virtual Account di aplikasi bank atau ATM, pilih bank sesuai metode di atas, lalu masukkan nomor VA. Periksa nominal dan penerima sebelum membayar.'}</p>
-                <p className="text-sm text-gray-600">Bayar tepat {rupiah(order.nominal)} sebelum {paymentDate(order.expires_at)}. Akses paket aktif otomatis setelah pembayaran terverifikasi.</p>
+                <p className="text-sm text-gray-600">Bayar tepat {rupiah(order.nominal)} sebelum {paymentDate(order.expires_at)}. {sandbox ? 'Simulasi tidak mengubah akses akun.' : 'Akses paket aktif otomatis setelah pembayaran terverifikasi.'}</p>
               </div> : imageAllowed && (remaining === null || remaining > 0) ? <div className="my-5 text-center">
                 {/* eslint-disable-next-line @next/next/no-img-element -- QRIS image is rendered by the payment provider. */}
                 <img src={order.qr_url!} width={340} height={400} className="mx-auto h-auto max-w-full" alt="Kode QRIS pembayaran pesanan OSNGEO.id" />

@@ -78,7 +78,7 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
         })}
       </div>
       <p className="mt-4 max-w-prose text-sm leading-relaxed text-gray-600">
-        Pilih paket individu dan lanjutkan ke checkout di website untuk pembayaran QRIS Midtrans.
+        Pilih paket individu dan lanjutkan ke checkout di website melalui metode Midtrans yang tersedia.
         Ketersediaan pembayaran online ditampilkan saat checkout. Paket kelas segera tersedia.
       </p>
       <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-link mt-3 inline-flex items-center gap-2 text-sm">
@@ -87,3 +87,4 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
     </>
   )
 }
+
