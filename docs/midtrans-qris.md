@@ -6,6 +6,8 @@
 
 ShopeePay, DANA, dan SeaBank VA memakai **Snap Checkout redirect**. Website membuat halaman Midtrans yang hanya mengizinkan metode yang dipilih, menyimpan URL-nya, lalu menyediakan tombol melanjutkan pembayaran. Pengguna kembali ke `/pembayaran?pesanan=<id>`; parameter hasil dari browser tidak dipakai untuk aktivasi. QRIS dinamis GoPay, BCA/BNI/BRI/Permata/CIMB VA, dan Mandiri Bill Payment tetap memakai Core API. Nomor VA serta kode perusahaan Mandiri berasal dari Midtrans, bukan rekening manual. BSI/Danamon belum diimplementasikan.
 
+**Konfigurasi peluncuran yang telah diverifikasi di dashboard Production (4 Desember 2026):** daftar Active payment methods memuat CIMB Niaga, BNI, BRI, GoPay, Bank Mandiri, dan PermataBank. SeaBank, DANA, dan ShopeePay masih memiliki tombol Select; GoPay Dynamic QRIS dan BSI masih Activation in progress. Gunakan `MIDTRANS_VA_BANKS=bni,bri,mandiri,permata,cimb`, biarkan `MIDTRANS_SNAP_METHODS` tidak diisi, dan `MIDTRANS_QRIS_ENABLED=false`. BCA belum tercantum aktif. Ketersediaan metode di kode tidak berarti metode tersebut sudah aktif pada merchant.
+
 ## Konfigurasi awal: Sandbox
 
 1. Buka Midtrans Dashboard, pilih **Sandbox**, lalu **Settings → Access Keys**.
@@ -31,7 +33,7 @@ Sesudah Midtrans menyetujui merchant dan metode Production yang akan dipakai akt
 1. Tambahkan **Server Key Production** sebagai `MIDTRANS_PRODUCTION_SERVER_KEY` di Supabase Secrets. Pertahankan kunci Sandbox agar pesanan uji lama masih dapat diperiksa.
 2. Isi **Payment Notification URL Production** dengan URL yang sama di atas.
 3. Pastikan **Snap Checkout Production** tersedia untuk ShopeePay/DANA/SeaBank. Jika memakai QRIS/VA langsung, pastikan pula **Core API Production** diaktifkan Midtrans. Persetujuan metode pembayaran dan izin pada Server Key adalah dua pemeriksaan yang terpisah; jika 403 masih muncul, periksa keduanya.
-4. Untuk tiga metode yang dikonfirmasi pemilik akun aktif, isi `MIDTRANS_SNAP_METHODS=shopeepay,dana,seabank_va`. Server Key Production membutuhkan **Snap Checkout Write** dan **Core API Read** untuk jalur ini. Biarkan `MIDTRANS_VA_BANKS` kosong/belum diisi kecuali bank Core API telah aktif; kode yang didukung adalah `bca,bni,bri,permata,mandiri,cimb`. Biarkan `MIDTRANS_QRIS_ENABLED=false` sampai GoPay Dynamic QRIS disetujui. Setelah QRIS aktif, ubah menjadi `true` dan pastikan kunci mempunyai **Core API Write**.
+4. Untuk peluncuran saat ini, gunakan **Core API Write**, produk/capability lain **None**, dan `MIDTRANS_VA_BANKS=bni,bri,mandiri,permata,cimb`. Biarkan `MIDTRANS_SNAP_METHODS` tidak diisi serta `MIDTRANS_QRIS_ENABLED=false`. Jika ShopeePay/DANA/SeaBank benar-benar disetujui di kemudian hari, barulah tambahkan metode tersebut pada `MIDTRANS_SNAP_METHODS` dan izin **Snap Checkout Write** pada kunci. Setelah GoPay Dynamic QRIS aktif, ubah sakelar QRIS menjadi `true`.
 5. Ubah `MIDTRANS_ENVIRONMENT=production` dan `MIDTRANS_PAYMENTS_ENABLED=true`. Muat ulang checkout: hanya metode aktif yang ditampilkan. Sebaiknya aktifkan terakhir setelah konfigurasi notifikasi dan bank benar.
 6. Pemilik akun melakukan satu transaksi nyata melalui akun siswa yang disiapkan untuk pengujian. Pastikan nominal, status **Lunas**, tingkat keanggotaan, masa berlaku, dan akses materi benar. Verifikasi juga saat tab pembayaran ditutup: webhook tetap harus mengaktifkan akun.
 
