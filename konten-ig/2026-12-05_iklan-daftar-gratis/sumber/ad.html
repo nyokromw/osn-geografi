@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:S;src:url(dm-sans.woff2) format('woff2');font-weight:100 1000}
+@font-face{font-family:I;font-style:italic;src:url(instrument-serif-italic.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#14251f;font-family:S;color:#fffefa;-webkit-font-smoothing:antialiased}
+.a{position:absolute}
+em{font-family:I;font-style:italic;font-weight:400;color:#e0794f}
+.big{font-weight:900;letter-spacing:-.05em;line-height:.95;text-transform:uppercase}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:12px 22px;border-radius:999px;font-weight:850;font-size:30px;letter-spacing:.06em;text-transform:uppercase}
+.phone{position:absolute;border-radius:64px;background:#0b1512;padding:16px;box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 3px rgba(255,254,250,.12)}
+.screen{position:relative;width:100%;height:100%;border-radius:50px;overflow:hidden;background:#fff}
+.screen img{position:absolute;left:0;top:0;width:100%;transform-origin:0 0}
+.cap{left:50px;right:50px;top:1600px;text-align:center;font-weight:900;font-size:66px;line-height:1.1;letter-spacing:-.02em;text-transform:uppercase}
+.cap span.w{display:inline-block;margin:0 14px;text-shadow:0 4px 0 rgba(0,0,0,.35),0 0 30px rgba(0,0,0,.6)}
+</style></head><body><div id="root" class="a" style="inset:0"></div>
+<script>
+const W=JSON.parse(document.getElementById('W')?.textContent||'[]');
+let D=null;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>1-Math.pow(1-cl(x),3), back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const BEAT=60/128;
+function bg(t){const ph=(t%BEAT)/BEAT;const p=Math.exp(-ph*6);
+ let s=11*9301+49297;const rnd=()=>((s=(s*9301+49297)%233280)/233280);let c='';
+ for(let r=60;r<2400;r+=70){const pts=[];for(let i=0;i<=60;i++){const a=i/60*Math.PI*2;const k=1+.12*Math.sin(a*2+r/260+t*.25)+.06*Math.sin(a*3+1.7)+.04*Math.sin(a*5+r/170);pts.push((540+Math.cos(a)*r*k*1.15).toFixed(0)+','+(900+Math.sin(a)*r*k).toFixed(0))};c+=`<polygon points="${pts.join(' ')}"/>`}
+ return `<svg class="a" width="1080" height="1920" style="inset:0"><defs><radialGradient id="g" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="${D.accent||'#2b5a4d'}"/><stop offset="1" stop-color="#0f1d18"/></radialGradient></defs>
+ <rect width="1080" height="1920" fill="url(#g)"/><g fill="none" stroke="#fffefa" stroke-opacity="${.05+.05*p}" stroke-width="2">${c}</g>
+ <rect width="1080" height="1920" fill="#e0794f" opacity="${.05*p}"/></svg>`}
+function phone(img,t0,t,{x=270,y=390,w=540,zoom=[1,1],fy=[0,0],fx=[.5,.5],dur=3}={}){
+ const h=w*844/390+32; const p=ease((t-t0)/0.45); const k=cl((t-t0)/dur);const z=zoom[0]+(zoom[1]-zoom[0])*k;const yy=fy[0]+(fy[1]-fy[0])*k;const xx=fx[0]+(fx[1]-fx[0])*k;
+ const ph=((t)%BEAT)/BEAT; const beat=1+0.012*Math.exp(-ph*7);
+ const sw=w-32, sh=sw*844/390;
+ // focus point (xx,yy) normalized of image, keep it centered
+ const iw=sw*z, ih=sh*z; let ox=-(iw*xx - sw/2), oy=-(ih*yy - sh/2); ox=Math.min(0,Math.max(sw-iw,ox)); oy=Math.min(0,Math.max(sh-ih,oy));
+ return `<div class="phone" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;transform:translateY(${(1-p)*260}px) scale(${(0.9+0.1*p)*beat}) rotate(${(1-p)*-6}deg);opacity:${p}">
+  <div class="screen"><img src="shots/${img}.png" style="width:${iw}px;transform:translate(${ox}px,${oy}px)"></div></div>`}
+function header(t,t0,kick,text,{y=170,size=96,color='#fffefa'}={}){const p=back((t-t0)/0.4);
+ return `<div class="a" style="left:60px;right:60px;top:${y}px;text-align:center;transform:scale(${0.6+0.4*p});opacity:${cl((t-t0)/0.15)}">
+ ${kick?`<div class="chip" style="background:#e0794f;color:#14251f;font-size:28px">${kick}</div>`:''}
+ <div class="big" style="font-size:${size}px;margin-top:16px;color:${color}">${text}</div></div>`}
+function stamp(t,t0,text,{y=0,size=150,rot=-6,bgc='#e0794f',fg='#14251f'}={}){const p=cl((t-t0)/0.22);const s=p<1?2.4-1.4*ease(p):1;
+ return `<div class="a" style="left:0;right:0;top:${y}px;display:flex;justify-content:center;opacity:${p>0?1:0}"><div class="big" style="font-size:${size}px;padding:18px 40px;border-radius:28px;background:${bgc};color:${fg};transform:scale(${s}) rotate(${rot}deg);box-shadow:0 20px 60px rgba(0,0,0,.4)">${text}</div></div>`}
+function caption(t){
+ const ws=D.words; let i=ws.findIndex(w=>t>=w[1]-0.05&&t<w[2]+0.25); if(i<0) return '';
+ // chunk of 3 words containing i
+ const st=Math.floor(i/3)*3; const ch=ws.slice(st,st+3);
+ return `<div class="a cap">${ch.map((w,k)=>{const on=st+k===i; return `<span class="w" style="color:${on?'#ffb48f':'#fffefa'};transform:scale(${on?1.12:1})">${w[0]}</span>`}).join('')}</div>`}
+function brand(){return `<div class="a" style="left:0;right:0;top:80px;display:flex;justify-content:center"><div style="display:flex;align-items:center;gap:14px;padding:10px 22px 10px 12px;border-radius:999px;background:rgba(0,0,0,.28);border:2px solid rgba(255,254,250,.15)"><img src="logo-mark.svg" style="width:48px;height:48px;border-radius:12px"><span style="font-weight:850;font-size:32px;letter-spacing:-.03em">OSNGEO<span style="color:#e0794f">.id</span></span></div></div>`}
+function flash(t){let o=0;for(const c of D.cuts){const d=t-c;if(d>=0&&d<0.18)o=Math.max(o,0.85*(1-d/0.18))}return o?`<div class="a" style="inset:0;background:#fffefa;opacity:${o}"></div>`:''}
+function shake(t){for(const c of D.shakes){const d=t-c;if(d>=0&&d<0.5){const a=(1-d/0.5)*18;return `translate(${Math.sin(d*90)*a}px,${Math.cos(d*77)*a}px)`}}return 'none'}
+const O=0.4; const T=x=>x+O;
+function scene(t){let o='';
+ if(t<T(4.0)){ // hook
+  const L=[['Mau',T(0.08)],['LOLOS',T(0.32)],['OSN',T(0.64)],['GEOGRAFI',T(1.04)],['2027?',T(1.52)]];
+  o+=`<div class="a" style="left:0;right:0;top:470px;text-align:center">`+L.map(([w,s],i)=>{const p=back((t-s)/0.35);return `<div class="big" style="font-size:${i==1?230:i==4?250:150}px;color:${i==1||i==4?'#e0794f':'#fffefa'};opacity:${cl((t-s)/0.1)};transform:scale(${0.4+0.6*p}) rotate(${i%2?2:-2}deg);margin:6px 0">${w}</div>`}).join('')+`</div>`;
+  if(t>T(2.88)) o+=stamp(t,T(2.88),'Dengerin ini!',{y:1420,size:84,rot:3,bgc:'#fffefa'});
+ } else if(t<T(7.56)){ o+=header(t,T(4.0),'Fitur baru','Makin <span style="color:#e0794f">GOKIL</span>',{size:120}); o+=phone('01_home',T(4.0),t,{zoom:[1,1.15],fy:[.25,.35],dur:3.5});
+ } else if(t<T(14.3)){ o+=phone('02_home2',T(7.56),t,{x:325,y:520,w:430,zoom:[1,1.1],fy:[.2,.3],dur:6}); const S=[['3.600','soal berpembahasan',T(7.56)],['39','paket tryout',T(9.64)],['PREDIKSI','OSN 2027',T(11.96)]];
+  o+=`<div class="a" style="left:60px;right:60px;top:170px;display:flex;justify-content:space-between;gap:18px">`+S.map(([n,l,s])=>{const p=back((t-s)/0.35);return `<div style="flex:1;text-align:center;padding:18px 8px;border-radius:30px;background:rgba(0,0,0,.3);border:2px solid ${t>=s?'#e0794f':'transparent'};opacity:${cl((t-s)/0.12)};transform:scale(${0.5+0.5*p})"><div class="big" style="font-size:${n.length>5?54:96}px;color:#e0794f">${n}</div><div style="font-weight:800;font-size:26px;margin-top:8px">${l}</div></div>`}).join('')+`</div>`;
+ } else if(t<T(18.45)){ o+=header(t,T(14.32),'Baru','Simpan &amp; lanjut nanti',{size:84});
+  if(t<T(15.5)) o+=phone('15b_answer_selected',T(14.32),t,{zoom:[1,1.2],fy:[.5,.62],dur:1.2});
+  else if(t<T(16.6)) o+=phone('17_save_area',T(15.5)-0.4,t,{zoom:[1.3,1.6],fy:[.82,.84],dur:1.1});
+  else o+=phone('14b_resume_offer',T(16.6)-0.4,t,{zoom:[1.2,1.45],fy:[.25,.28],dur:1.8});
+ } else if(t<T(21.15)){ o+=header(t,T(18.48),'Selesai tryout','Lihat <span style="color:#e0794f">peringkat</span>',{size:96}); o+=phone('19b_result',T(18.48),t,{zoom:[1,1.3],fx:[.45,.45],fy:[.5,.56],dur:2.4});
+ } else if(t<T(26.8)){ o+=header(t,T(21.2),'Anti lupa','Bank kesalahan <span style="color:#e0794f">→ drill</span>',{size:80});
+  if(t<T(23.9)) o+=phone('21_drill',T(21.2),t,{zoom:[1,1.15],fy:[.3,.35],dur:2.6}); else o+=phone('04_dash',T(23.9)-0.4,t,{zoom:[1.4,1.7],fy:[.85,.9],dur:2.8});
+ } else if(t<T(30.05)){ o+=phone('07_video',T(26.84),t,{x:340,y:600,w:400,zoom:[1,1.25],fy:[.6,.7],dur:3}); o+=stamp(t,T(27.12),'32 video',{y:170,size:130,rot:-4,bgc:'#fffefa'}); if(t>T(28.88)) o+=stamp(t,T(28.88),'GRATIS!',{y:380,size:150,rot:4});
+ } else if(t<T(32.7)){ const p=cl((t-T(30.08))/0.6); o+=`<div class="a" style="inset:0;background:#0b1512;opacity:${.85*p}"></div>`; o+=`<div class="a big" style="left:0;right:0;top:620px;text-align:center;font-size:120px;opacity:${p}">Daftarnya<br>juga…</div>`; if(t>T(31.68)) o+=stamp(t,T(31.68),'GRATIS!',{y:1000,size:230,rot:-5});
+ } else if(t<T(37.62)){ o+=header(t,T(32.92),'Akun gratis dapat','Langsung mulai',{size:90}); o+=phone('24_dash_after2',T(32.92),t,{x:640,y:520,w:390,zoom:[1,1.15],fy:[.1,.15],dur:4.5});
+  const L=[['Tryout pertama',T(33.36)],['Latihan pendalaman',T(34.36)],['Grup WhatsApp',T(35.96)],['32 video',T(36.56)]];
+  o+=`<div class="a" style="left:50px;top:520px;display:grid;gap:18px">`+L.map(([l,s])=>{const p=back((t-s)/0.3);return `<div style="display:flex;align-items:center;gap:14px;opacity:${cl((t-s)/0.1)};transform:translateX(${(1-p)*-200}px);background:rgba(0,0,0,.35);padding:14px 22px 14px 14px;border-radius:999px;border:2px solid rgba(255,254,250,.14);width:fit-content"><span style="width:52px;height:52px;border-radius:50%;background:#5fbf7f;display:grid;place-items:center;font-weight:900;font-size:32px;color:#14251f">✓</span><span style="font-weight:850;font-size:34px;white-space:nowrap">${l}</span></div>`}).join('')+`</div>`;
+ } else if(t<T(42.1)){ o+=phone('08_paket',T(37.63),t,{x:330,y:660,w:420,zoom:[1.1,1.35],fy:[.8,.88],dur:4}); o+=header(t,T(37.63),'Mau lebih lengkap?','',{size:10}); if(t>T(38.64)) o+=stamp(t,T(38.88),'Mulai Rp19.000',{y:300,size:110,rot:-3}); if(t>T(40.4)) o+=stamp(t,T(40.4),'Sekali bayar · 1 tahun',{y:500,size:54,rot:2,bgc:'#fffefa'});
+ } else { const s=T(42.2); const p=back((t-s)/0.5); const pulse=1+0.05*Math.exp(-((t%BEAT)/BEAT)*5);
+  o+=`<div class="a" style="left:0;right:0;top:330px;text-align:center;transform:scale(${0.5+0.5*p});opacity:${cl((t-s)/0.2)}"><img src="logo-mark.svg" style="width:220px;height:220px;border-radius:50px;box-shadow:0 20px 60px rgba(0,0,0,.5)"><div style="font-weight:900;font-size:120px;letter-spacing:-.05em;margin-top:30px">OSNGEO<span style="color:#e0794f">.id</span></div></div>`;
+  if(t>T(42.217)) o+=`<div class="a" style="left:0;right:0;top:860px;display:flex;justify-content:center"><div class="big" style="font-size:96px;background:#e0794f;color:#14251f;padding:28px 56px;border-radius:999px;transform:scale(${pulse*back((t-T(42.217))/0.35)});box-shadow:0 0 ${60*pulse}px rgba(224,121,79,.6)">Daftar gratis</div></div>`;
+  if(t>T(44.69)) o+=stamp(t,T(44.69),'Mumpung gratis!',{y:1110,size:80,rot:-3,bgc:'#fffefa'});
+  o+=`<div class="a" style="left:0;right:0;top:1300px;text-align:center;font-weight:800;font-size:40px;opacity:${cl((t-s-0.6)/0.3)}">Link di bio · 1 tryout + 32 video gratis</div>`;
+ }
+ return o}
+window.render=t=>{const r=document.getElementById('root');
+ r.style.transform=shake(t);
+ r.innerHTML=bg(t)+brand()+scene(t)+(t<T(42.2)&&!(t>=T(30.08)&&t<T(32.7))?caption(t):'')+flash(t);}
+window.setData=d=>{D=d};
+</script></body></html>
