@@ -15,6 +15,7 @@
   min-height: 12rem; height: 100%; border-radius: .75rem; background: #24496f url('/simulasi/lab-iklim.jpg') center / cover no-repeat;
   box-shadow: 0 0 0 1px rgba(255,255,255,.12);
 }
+.sim-feature-art--lempeng { background-image: url('/simulasi/lempeng.jpg'); background-color: #c9dce4; }
 .sim-badge { display: inline-block; padding: .2rem .55rem; border-radius: 99px; background: var(--color-clay-400); color: #1b1b1b; font-size: .75rem; font-weight: 700; }
 .sim-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1rem; }
 .sim-group { padding: 1.1rem 1.2rem; }
@@ -250,3 +251,62 @@ button[aria-current="step"] .sim-chapter-no { background: var(--color-forest-700
 .sim-dialog-related button:hover { background: var(--color-forest-50); }
 @keyframes sim-pop { from { opacity: 0; transform: translateY(8px) scale(.98); } }
 @media (prefers-reduced-motion: reduce) { .sim-dialog[open], .sim-strip-cell path { animation: none; } }
+
+/* ---------- Lab Lempeng Tektonik ---------- */
+.tec-bound { fill: none; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; transition: opacity .3s, stroke-width .3s; }
+.tec-bound[data-dim="true"] { opacity: .18; stroke-width: 1.2; }
+.tec-volc { fill: #d6336c; stroke: #fffefa; stroke-width: 1.2; }
+.sim-tag[data-tone="plate"] { border-color: #1b322b; background: rgba(255,254,250,.9); color: #1b322b; font-size: .72rem; }
+.sim-tag[data-tone="div"] { border-color: #e8590c; color: #a8410a; }
+.sim-tag[data-tone="kon"] { border-color: #c2255c; color: #9c1c49; }
+.sim-tag[data-tone="tra"] { border-color: #0b7a6f; color: #08594f; }
+.sim-tag[data-tone="quake"] { border-color: #d6336c; background: rgba(48,22,32,.9); color: #fffefa; }
+.sim-tag[data-tone="volc"] { border-color: #b3261e; color: #8f1d17; }
+.sim-tag[data-tone="info"] { border-color: #52655d; color: #2f433b; }
+.sim-tag[data-tone]:hover, .sim-tag[data-tone]:focus-visible { background: var(--color-forest-700); color: var(--color-white); }
+.tec-tag[data-edge="l"] { transform: translate(0, -50%); }
+.tec-tag[data-edge="r"] { transform: translate(-100%, -50%); }
+.tec-legend { display: grid; gap: .45rem; }
+.tec-legend-row { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .9rem; font-size: .8rem; font-weight: 600; color: var(--color-gray-700); }
+.tec-legend-row button { display: inline-flex; align-items: center; gap: .35rem; text-decoration: underline dotted; text-underline-offset: 3px; }
+.tec-legend-line { display: inline-block; width: 1.3rem; height: .28rem; border-radius: 99px; }
+.tec-legend-dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; }
+.tec-legend-volc { display: inline-block; width: 0; height: 0; border-left: .4rem solid transparent; border-right: .4rem solid transparent; border-bottom: .7rem solid #d6336c; }
+
+.tec-leader { fill: none; stroke: #243c33; stroke-width: 1; }
+.tec-leader-dot { fill: #243c33; stroke: #fffefa; stroke-width: 1; }
+.tec-layer-name { font-size: 13.5px; font-weight: 800; }
+.tec-layer-detail { font-size: 11px; font-weight: 500; fill: #52655d; }
+.tec-on-dark { fill: #fffefa; font-size: 12px; }
+.tec-on-dark.sim-term:hover { fill: #ffe8a3; }
+.tec-convection ellipse { fill: none; stroke: rgba(255,254,250,.75); stroke-width: 1.6; stroke-dasharray: 7 6; animation: sim-dash 2.4s linear infinite; }
+.tec-grid { stroke: #e3e8e0; stroke-width: 1; }
+
+.tec-section .sim-label { paint-order: stroke; }
+.tec-arrow { font: 800 18px system-ui, sans-serif; fill: #1b322b; letter-spacing: 4px; }
+.tec-arrow--push-r { animation: tec-push-r 2.4s ease-in-out infinite alternate; }
+.tec-arrow--push-l { animation: tec-push-l 2.4s ease-in-out infinite alternate; }
+.tec-stripes--left { animation: tec-slide-l 6s linear infinite; }
+.tec-stripes--right { animation: tec-slide-r 6s linear infinite; }
+.tec-magma { fill: #e8590c; opacity: .85; animation: tec-glow 2.4s ease-in-out infinite alternate; }
+.tec-flow { fill: none; stroke: #fffefa; stroke-width: 2; stroke-dasharray: 6 8; opacity: .85; animation: sim-dash 1.4s linear infinite; }
+.tec-magma-line { fill: none; stroke: #e8590c; stroke-width: 4; stroke-dasharray: 8 7; animation: sim-dash 1.2s linear infinite; }
+.tec-quake { fill: #d6336c; stroke: #fffefa; stroke-width: 1.2; transform-box: fill-box; transform-origin: center; animation: tec-quake 2s ease-out infinite; }
+.tec-fold { fill: none; stroke: rgba(60,45,30,.45); stroke-width: 2; }
+.tec-ticks line { stroke: rgba(40,60,30,.35); stroke-width: 2; }
+.tec-ticks--left { animation: tec-slide-l 6s linear infinite; }
+.tec-ticks--right { animation: tec-slide-r 6s linear infinite; }
+.tec-river { fill: none; stroke: #2b7bb9; stroke-width: 5; stroke-linecap: round; }
+.tec-river--offset { stroke-dasharray: 4 6; stroke-width: 3; opacity: .7; }
+.tec-fault { stroke: #0b7a6f; stroke-width: 3; stroke-dasharray: 12 6; }
+
+@keyframes tec-slide-l { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+@keyframes tec-slide-r { from { transform: translateX(0); } to { transform: translateX(40px); } }
+@keyframes tec-push-r { from { transform: translateX(0); } to { transform: translateX(14px); } }
+@keyframes tec-push-l { from { transform: translateX(0); } to { transform: translateX(-14px); } }
+@keyframes tec-glow { from { opacity: .65; } to { opacity: .95; } }
+@keyframes tec-quake { 0% { transform: scale(.6); opacity: 1; } 70% { transform: scale(1.8); opacity: 0; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .tec-stripes--left, .tec-stripes--right, .tec-ticks--left, .tec-ticks--right, .tec-arrow--push-r, .tec-arrow--push-l,
+  .tec-magma, .tec-flow, .tec-magma-line, .tec-quake, .tec-convection ellipse { animation: none; }
+}
