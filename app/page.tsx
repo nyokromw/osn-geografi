@@ -11,6 +11,7 @@ import { TryoutComparison } from './components/tryout-comparison'
 import type { LandingVideo } from './lib/landing-videos'
 import { accessLabels, adminWhatsApp, rupiah, type MembershipPlan } from './lib/membership'
 import { supabase } from './lib/supabase'
+import { packageEntryHref } from './lib/checkout'
 import { predictionYear, tryoutTargets, type TryoutCatalogEntry } from './lib/tryout-catalog'
 
 const sections = [
@@ -200,7 +201,7 @@ export default function Home() {
               {classPlan && <p className="mt-4 text-2xl font-bold text-forest-900">{rupiah(classPlan.harga)}
                 <span className="ml-2 text-sm font-medium text-gray-600">/ {classPlan.durasi_hari} hari · {classPlan.kuota_siswa ?? 10} siswa + 1 guru</span></p>}
               <div className="mt-5 flex flex-wrap gap-2.5">
-                {classPlan ? <Link href={`/pembayaran?paket=${classPlan.id}`} className="atlas-button atlas-button--primary">Beli Paket Kelas <ArrowRight size={17} aria-hidden="true" /></Link>
+                {classPlan ? <Link href={packageEntryHref(classPlan.id, true)} className="atlas-button atlas-button--primary">Beli Paket Kelas <ArrowRight size={17} aria-hidden="true" /></Link>
                   : <a href="#paket" className="atlas-button atlas-button--primary">Lihat paket</a>}
                 <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-button"><MessageCircle size={16} aria-hidden="true" /> Tanya dulu</a>
               </div>
@@ -236,7 +237,7 @@ export default function Home() {
         <section id="paket" className="atlas-container atlas-section">
           <h2 className="atlas-subtitle">Harga paket belajar</h2>
           <p className="mt-2 text-sm text-gray-500">Pilih akses belajar sesuai kebutuhanmu.</p>
-          <MembershipPlans plans={memberships} loading={loading} />
+          <MembershipPlans plans={memberships} loading={loading} requireRegistration />
         </section>
         <section id="gratis" className="atlas-section border-y border-forest-200 bg-forest-100">
           <div className="atlas-container flex flex-wrap items-center justify-between gap-5">

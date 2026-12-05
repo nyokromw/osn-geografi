@@ -57,10 +57,7 @@ export function paymentDate(value: string) {
     .format(new Date(value)) + ' WIB'
 }
 
-export function safePaymentReturn(value: string | null) {
-  if (!value || !value.startsWith('/pembayaran?') || value.includes('\\')) return '/dashboard'
-  return value
-}
+export { safePaymentReturn } from './checkout'
 
 export function safeCheckoutUrl(value: string | null, environment: 'sandbox' | 'production') {
   if (!value) return null

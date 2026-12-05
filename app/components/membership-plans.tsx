@@ -3,12 +3,14 @@
 import Link from 'next/link'
 import { ArrowRight, Check, MessageCircle } from 'lucide-react'
 import { accessLabels, adminWhatsApp, membershipFeatures, rupiah, type MembershipPlan } from '../lib/membership'
+import { packageEntryHref } from '../lib/checkout'
 
-export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
+export function MembershipPlans({ plans, loading, onFree, highlightPlanId, requireRegistration = false }: {
   plans: MembershipPlan[]
   loading?: boolean
   onFree?: () => void
   highlightPlanId?: number | null
+  requireRegistration?: boolean
 }) {
   if (!plans.length) {
     return <p className="mt-5 text-sm text-gray-600">{loading ? 'Memuat paket…' : 'Daftar paket belum tersedia.'}</p>
@@ -67,8 +69,8 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
                     Segera tersedia
                   </button>
                 ) : (
-                  <Link className="atlas-button atlas-button--primary w-full" href={`/pembayaran?paket=${plan.id}`}
-                    aria-label={`Pilih ${plan.nama} dan lanjut ke checkout`}>
+                  <Link className="atlas-button atlas-button--primary w-full" href={packageEntryHref(plan.id, requireRegistration)}
+                    aria-label={`Pilih ${plan.nama} dan ${requireRegistration ? 'daftar akun' : 'lanjut ke checkout'}`}>
                     Pilih paket
                   </Link>
                 )}
@@ -78,7 +80,8 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId }: {
         })}
       </div>
       <p className="mt-4 max-w-prose text-sm leading-relaxed text-gray-600">
-        Pilih paket individu dan lanjutkan ke checkout di website melalui metode Midtrans yang tersedia.
+        {requireRegistration ? 'Pilih paket, daftar atau masuk ke akun, lalu lanjutkan pembayaran melalui metode Midtrans yang tersedia.'
+          : 'Pilih paket individu dan lanjutkan ke checkout di website melalui metode Midtrans yang tersedia.'}
         Ketersediaan pembayaran online ditampilkan saat checkout. Paket Kelas: akun guru dan 10 akun siswa dibuat otomatis setelah pembayaran.
       </p>
       <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-link mt-3 inline-flex items-center gap-2 text-sm">

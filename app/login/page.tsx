@@ -1,13 +1,16 @@
 'use client'
 
 import Link from 'next/link'
-import { useState, type FormEvent } from 'react'
-import { AuthShell, Notice } from '../components/atlas'
+import { useSearchParams } from 'next/navigation'
+import { Suspense, useState, type FormEvent } from 'react'
+import { AuthShell, Notice, PageLoading } from '../components/atlas'
 import { supabase } from '../lib/supabase'
-import { safePaymentReturn } from '../lib/payments'
+import { authHref, safePaymentReturn } from '../lib/checkout'
 import { loginEmail } from '../lib/kelas'
 
-export default function Login() {
+function LoginForm() {
+  const searchParams = useSearchParams()
+  const next = safePaymentReturn(searchParams.get('next'))
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [forgotEmail, setForgotEmail] = useState('')
@@ -36,7 +39,7 @@ export default function Login() {
       } else {
         const { error } = await supabase.auth.signInWithPassword({ email: loginEmail(email), password })
         if (error) setNotice({ message: 'Email/username atau kata sandi salah.', error: true })
-        else window.location.href = safePaymentReturn(new URLSearchParams(window.location.search).get('next'))
+        else window.location.href = next
       }
     } catch {
       setNotice({ message: 'Terjadi gangguan koneksi. Coba lagi.', error: true })
@@ -53,7 +56,8 @@ export default function Login() {
 
   return (
     <AuthShell title={showForgot ? 'Lupa kata sandi' : 'Masuk'}
-      description={showForgot ? 'Masukkan email akun OSNGEO untuk menerima tautan reset.' : 'Lanjutkan persiapan OSN Geografi.'}>
+      description={showForgot ? 'Masukkan email akun OSNGEO untuk menerima tautan reset.'
+        : next.startsWith('/pembayaran?') ? 'Masuk untuk melanjutkan pembayaran paket pilihanmu.' : 'Lanjutkan persiapan OSN Geografi.'}>
       <form className="atlas-auth-form" onSubmit={submit}>
         <label>
           {showForgot ? 'Email' : 'Email atau username'}
@@ -77,9 +81,13 @@ export default function Login() {
         <button className="atlas-link" type="button" disabled={loading} onClick={toggleForgot}>
           {showForgot ? 'Kembali ke masuk' : 'Lupa kata sandi?'}
         </button>
-        {!showForgot && <Link href="/register" className="atlas-link">Daftar akun</Link>}
+        {!showForgot && <Link href={authHref('register', next)} className="atlas-link">Daftar akun</Link>}
       </div>
     </AuthShell>
   )
+}
+
+export default function Login() {
+  return <Suspense fallback={<PageLoading>Memuat halaman masuk…</PageLoading>}><LoginForm /></Suspense>
 }
 

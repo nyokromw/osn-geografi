@@ -8,6 +8,7 @@ import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { accessLabels, activeAccess, adminWhatsApp, membershipExpiry, rupiah, type MembershipPlan, accessRank } from '../lib/membership'
 import { paymentConfig, paymentDate, paymentMethodLabels, paymentRequest, paymentStatusLabels, safeCheckoutUrl, type PaymentConfig, type PaymentMethod, type PaymentOrder } from '../lib/payments'
 import { supabase } from '../lib/supabase'
+import { guestCheckoutHref } from '../lib/checkout'
 import styles from './payment-methods.module.css'
 
 const paymentBrands: Record<PaymentMethod, { name: string; logo?: string }> = {
@@ -42,7 +43,7 @@ export default function PaymentPage() {
       try {
         const { data: { user } } = await supabase.auth.getUser()
         if (!user) {
-          window.location.replace('/login?next=' + encodeURIComponent(window.location.pathname + window.location.search))
+          window.location.replace(guestCheckoutHref(window.location.search))
           return
         }
         const params = new URLSearchParams(window.location.search)
