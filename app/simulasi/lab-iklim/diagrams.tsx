@@ -1,4 +1,13 @@
-import { itczLat, thermocline, walker, type ClimateState } from './climate-model'
+import type { KeyboardEvent, ReactNode } from 'react'
+import { itczMean, thermocline, walker, type ClimateState } from './climate-model'
+import type { TermKey } from './glossary'
+
+type OnTerm = (t: TermKey) => void
+/** SVG text that opens a glossary pop-up. */
+function TermText({ term, onTerm, children, ...rest }: { term: TermKey; onTerm: OnTerm; children: ReactNode; x: number; y: number; className?: string; textAnchor?: 'start' | 'middle' | 'end' }) {
+  const key = (e: KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onTerm(term) } }
+  return <text {...rest} className={`${rest.className ?? 'sim-label'} sim-term`} role="button" tabIndex={0} onClick={() => onTerm(term)} onKeyDown={key}>{children}</text>
+}
 
 const W = 800
 
@@ -30,7 +39,7 @@ const Sun = ({ x, y }: { x: number; y: number }) => (
 )
 
 /** Equatorial cross-section, 40°E–280°E: Walker cells above, warm layer and thermocline below. */
-export function WalkerSection({ state }: { state: ClimateState }) {
+export function WalkerSection({ state, onTerm }: { state: ClimateState; onTerm: OnTerm }) {
   const x = (lon: number) => 30 + (lon - 40) / 240 * (W - 60)
   const surface = 158, top = 58
   const dy = (m: number) => surface + m / 230 * 92
@@ -58,7 +67,9 @@ export function WalkerSection({ state }: { state: ClimateState }) {
       <path d={`M${x(44)},${surface} L${thermo.join(' L')} L${x(276)},${surface} Z`} fill="url(#sim-warm)" />
       <path d={`M${thermo.join(' L')}`} className="sim-thermo" />
       <text className="sim-label sim-label--light" x={x(205)} y={252}>Air dingin (di bawah termoklin)</text>
-      <text className="sim-label" x={x(160)} y={dy(thermocline(160, state)) - 6}>termoklin</text>
+      <TermText term="termoklin" onTerm={onTerm} x={x(160)} y={dy(thermocline(160, state)) - 6}>termoklin ⓘ</TermText>
+      <TermText term="walker" onTerm={onTerm} x={x(222)} y={top + 30} textAnchor="middle">Sirkulasi Walker ⓘ</TermText>
+      <TermText term="upwelling" onTerm={onTerm} x={x(258)} y={surface + 36} textAnchor="middle">upwelling ⓘ</TermText>
 
       {/* land on the equator: East Africa, the Maritime Continent, South America */}
       <path className="sim-land" d={`M0,${surface} L0,${surface - 26} L${x(42)},${surface - 18} L${x(46)},${surface} Z`} />
@@ -78,35 +89,38 @@ export function WalkerSection({ state }: { state: ClimateState }) {
 }
 
 /** Global three-cell model from pole to pole; the ITCZ and the Hadley cells follow the month. */
-export function ThreeCells({ state }: { state: ClimateState }) {
+export function ThreeCells({ state, onTerm }: { state: ClimateState; onTerm: OnTerm }) {
   const x = (lat: number) => 55 + (lat + 90) / 180 * (W - 110)
-  const itcz = Math.round(itczLat(120, state.month))
+  const itcz = Math.round(itczMean(state.month))
   const top = 40, bottom = 128
   const cells = [
     { rise: itcz, sink: 30, name: 'Hadley' }, { rise: itcz, sink: -30, name: 'Hadley' },
     { rise: 60, sink: 30, name: 'Ferrel' }, { rise: -60, sink: -30, name: 'Ferrel' },
     { rise: 60, sink: 90, name: 'Polar' }, { rise: -60, sink: -90, name: 'Polar' },
   ]
-  const belts: [number, string, string][] = [
-    [-90, 'T', 'Tinggi kutub'], [-60, 'R', 'Rendah subpolar'], [-30, 'T', 'Tinggi subtropis'], [itcz, 'R', 'ITCZ'],
-    [30, 'T', 'Tinggi subtropis'], [60, 'R', 'Rendah subpolar'], [90, 'T', 'Tinggi kutub'],
+  const belts: [number, string, string, TermKey][] = [
+    [-90, 'T', 'Tinggi kutub', 'kutub'], [-60, 'R', 'Rendah subpolar', 'subpolar'], [-30, 'T', 'Tinggi subtropis', 'subtropis'], [itcz, 'R', 'ITCZ', 'itcz'],
+    [30, 'T', 'Tinggi subtropis', 'subtropis'], [60, 'R', 'Rendah subpolar', 'subpolar'], [90, 'T', 'Tinggi kutub', 'kutub'],
   ]
-  const winds: [number, string][] = [[-75, 'Timuran kutub'], [-45, 'Angin barat'], [(itcz - 30) / 2, 'Pasat tenggara'], [(itcz + 30) / 2, 'Pasat timur laut'], [45, 'Angin barat'], [75, 'Timuran kutub']]
+  const winds: [number, string, TermKey][] = [[-75, '← Timuran kutub', 'timuran'], [-45, 'Angin barat →', 'westerlies'], [(itcz - 30) / 2, '← Pasat tenggara', 'pasat'],
+    [(itcz + 30) / 2, '← Pasat timur laut', 'pasat'], [45, 'Angin barat →', 'westerlies'], [75, '← Timuran kutub', 'timuran']]
   return (
     <svg viewBox={`0 0 ${W} 210`} className="sim-diagram" role="img"
       aria-label={`Model tiga sel: ITCZ di sekitar ${Math.abs(itcz)}° ${itcz < 0 ? 'LS' : 'LU'}`}>
       <rect x={0} y={bottom + 4} width={W} height={4} className="sim-ground" />
       {cells.map((c, i) => <Loop key={i} rise={x(c.rise)} sink={x(c.sink)} top={top} bottom={bottom - 6} strength={c.name === 'Hadley' ? 1 : 0.7}
         tone={c.name === 'Hadley' ? 'hadley' : c.name === 'Ferrel' ? 'ferrel' : 'polar'} />)}
-      {cells.map((c, i) => i % 2 === 0 && <text key={'n' + i} className="sim-label sim-cell-name" x={x((c.rise + c.sink) / 2)} y={top - 10} textAnchor="middle">{c.name}</text>)}
-      {cells.map((c, i) => i % 2 === 1 && <text key={'s' + i} className="sim-label sim-cell-name" x={x((c.rise + c.sink) / 2)} y={top - 10} textAnchor="middle">{c.name}</text>)}
-      {belts.map(([lat, p, name]) => (
+      {cells.map((c, i) => (
+        <TermText key={'n' + i} term={c.name.toLowerCase() as TermKey} onTerm={onTerm} className="sim-label sim-cell-name"
+          x={x((c.rise + c.sink) / 2)} y={top - 10} textAnchor="middle">{c.name}</TermText>
+      ))}
+      {belts.map(([lat, p, name, term]) => (
         <g key={name + lat}>
           <text className="sim-pressure" data-p={p} x={x(lat)} y={bottom + 26} textAnchor="middle">{p}</text>
-          <text className="sim-label" x={x(lat)} y={bottom + 42} textAnchor="middle">{name}</text>
+          <TermText term={term} onTerm={onTerm} x={x(lat)} y={bottom + 42} textAnchor="middle">{name}</TermText>
         </g>
       ))}
-      {winds.map(([lat, name]) => <text key={name + lat} className="sim-label sim-wind-name" x={x(lat)} y={bottom - 22} textAnchor="middle">{name}</text>)}
+      {winds.map(([lat, name, term]) => <TermText key={name + lat} term={term} onTerm={onTerm} className="sim-label sim-wind-name" x={x(lat)} y={bottom - 22} textAnchor="middle">{name}</TermText>)}
       {[-60, -30, 0, 30, 60].map(l => <text key={l} className="sim-label sim-axis" x={x(l)} y={204} textAnchor="middle">{l === 0 ? '0°' : `${Math.abs(l)}° ${l < 0 ? 'LS' : 'LU'}`}</text>)}
     </svg>
   )

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 type Topic = { name: string; href?: string; detail?: string }
 const groups: { title: string; Icon: typeof CloudSun; topics: Topic[] }[] = [
   { title: 'Atmosfer & Iklim', Icon: CloudSun, topics: [
-    { name: 'Lab Iklim Bumi', href: '/simulasi/lab-iklim', detail: 'Sirkulasi atmosfer, monsun, ITCZ, El Niño–La Niña, dan IOD dalam satu peta.' },
+    { name: 'Lab Iklim Bumi', href: '/simulasi/lab-iklim', detail: 'Sirkulasi global, monsun, El Niño–La Niña, dan IOD.' },
     { name: 'Hujan orografis & bayangan hujan' }, { name: 'Gradien suhu & lapse rate' }, { name: 'Klasifikasi iklim Köppen' },
     { name: 'Siklon tropis & gaya Coriolis' }, { name: 'Angin darat–laut & gunung–lembah' }, { name: 'Efek rumah kaca & neraca radiasi' },
   ] },
@@ -59,7 +59,7 @@ export default function SimulasiPage() {
           <div>
             <span className="sim-badge">Tersedia</span>
             <h2>Lab Iklim Bumi</h2>
-            <p>Satu peta untuk sirkulasi atmosfer, monsun Asia–Australia, ITCZ, El Niño–La Niña, dan IOD. Lengkap dengan penampang Sirkulasi Walker, model tiga sel, dan kuis.</p>
+            <p>4 bab belajar mandiri: Sirkulasi Global (Hadley, Ferrel, Polar), Monsun, El Niño–La Niña, dan IOD. Peta bergerak di setiap langkah, setiap istilah bisa diklik untuk penjelasan, dan ada kuis di akhir bab.</p>
             <span className="atlas-button atlas-button--primary">Buka simulasi <ArrowRight size={16} aria-hidden="true" /></span>
           </div>
           <div className="sim-feature-art" aria-hidden="true" />
