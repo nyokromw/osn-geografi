@@ -102,8 +102,8 @@ export function ThreeCells({ state, onTerm }: { state: ClimateState; onTerm: OnT
     [-90, 'T', 'Tinggi kutub', 'kutub'], [-60, 'R', 'Rendah subpolar', 'subpolar'], [-30, 'T', 'Tinggi subtropis', 'subtropis'], [itcz, 'R', 'ITCZ', 'itcz'],
     [30, 'T', 'Tinggi subtropis', 'subtropis'], [60, 'R', 'Rendah subpolar', 'subpolar'], [90, 'T', 'Tinggi kutub', 'kutub'],
   ]
-  const winds: [number, string, TermKey][] = [[-75, '← Timuran kutub', 'timuran'], [-45, 'Angin barat →', 'westerlies'], [(itcz - 30) / 2, '← Pasat tenggara', 'pasat'],
-    [(itcz + 30) / 2, '← Pasat timur laut', 'pasat'], [45, 'Angin barat →', 'westerlies'], [75, '← Timuran kutub', 'timuran']]
+  const winds: [number, string, TermKey][] = [[-75, 'Timuran kutub', 'timuran'], [-45, 'Angin barat', 'westerlies'], [(itcz - 30) / 2, 'Pasat tenggara', 'pasat'],
+    [(itcz + 30) / 2, 'Pasat timur laut', 'pasat'], [45, 'Angin barat', 'westerlies'], [75, 'Timuran kutub', 'timuran']]
   return (
     <svg viewBox={`0 0 ${W} 210`} className="sim-diagram" role="img"
       aria-label={`Model tiga sel: ITCZ di sekitar ${Math.abs(itcz)}° ${itcz < 0 ? 'LS' : 'LU'}`}>

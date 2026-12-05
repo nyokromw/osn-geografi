@@ -14,7 +14,9 @@ export type Term = {
 export type TermKey =
   | 'sirkulasi' | 'itcz' | 'hadley' | 'ferrel' | 'polar' | 'pasat' | 'westerlies' | 'timuran' | 'subtropis' | 'subpolar' | 'kutub'
   | 'coriolis' | 'buysballot' | 'monsun' | 'monsunbarat' | 'monsuntimur' | 'pancaroba'
-  | 'walker' | 'elnino' | 'lanina' | 'termoklin' | 'upwelling' | 'iod' | 'iodpositif' | 'iodnegatif'
+  | 'tekananasia' | 'tekananaustralia' | 'monsunindia'
+  | 'walker' | 'pasatpasifik' | 'kolamhangat' | 'nino34' | 'ensonetral' | 'elnino' | 'lanina' | 'termoklin' | 'upwelling'
+  | 'iod' | 'iodbarat' | 'iodtimur' | 'iodpositif' | 'iodnegatif'
 
 export const glossary: Record<TermKey, Term> = {
   sirkulasi: {
@@ -31,7 +33,7 @@ export const glossary: Record<TermKey, Term> = {
     related: ['hadley', 'ferrel', 'polar', 'coriolis'],
   },
   itcz: {
-    title: 'ITCZ (Zona Konvergensi Antartropis)', group: 'Sirkulasi global',
+    title: 'ITCZ (Zona Konvergensi Intertropis / DKAT)', group: 'Sirkulasi global',
     short: 'Sabuk dekat khatulistiwa tempat angin pasat dari utara dan selatan bertemu, lalu udara naik.',
     analogy: 'Seperti air di panci yang dipanaskan: di bagian paling panas, air bergolak naik.',
     why: [
@@ -90,7 +92,7 @@ export const glossary: Record<TermKey, Term> = {
       'Pasat timur laut dan pasat tenggara bertemu di ITCZ.',
     ],
     map: 'Partikel angin di antara 0°–30° yang bergerak ke arah barat.',
-    osn: 'Disebut "trade winds" karena dimanfaatkan kapal dagang zaman layar. Pasat yang mendorong air hangat ke barat adalah kunci El Niño–La Niña.',
+    osn: 'Dalam bahasa Inggris disebut trade winds. Karena arahnya tetap, angin ini dimanfaatkan kapal layar untuk menyeberangi samudra. Pasat di Pasifik yang mendorong air hangat ke barat adalah kunci El Niño–La Niña.',
     related: ['coriolis', 'itcz', 'hadley', 'walker'],
   },
   westerlies: {
@@ -147,7 +149,7 @@ export const glossary: Record<TermKey, Term> = {
       'Karena itu pasat tidak bertiup lurus utara–selatan, tetapi dari timur laut/tenggara.',
     ],
     map: 'Perhatikan angin monsun di atas Jawa: arahnya berbelok setelah menyeberangi khatulistiwa.',
-    osn: 'Siklon tropis hampir tidak terbentuk di 0°–5° karena Coriolis terlalu lemah. Itu sebabnya Indonesia jarang dilewati badai tropis.',
+    osn: 'Siklon tropis hampir tidak terbentuk di 0°–5° karena Coriolis terlalu lemah, sehingga sebagian besar wilayah Indonesia jarang dilewati siklon. Wilayah selatan tetap bisa terdampak, misalnya Siklon Seroja (2021) di NTT.',
     related: ['buysballot', 'pasat', 'monsunbarat'],
   },
   buysballot: {
@@ -170,20 +172,20 @@ export const glossary: Record<TermKey, Term> = {
     related: ['monsunbarat', 'monsuntimur', 'pancaroba', 'buysballot'],
   },
   monsunbarat: {
-    title: 'Monsun Barat (Desember–Februari)', group: 'Monsun',
+    title: 'Monsun Barat (puncak Desember–Februari)', group: 'Monsun',
     short: 'Angin dari Asia yang tiba di Indonesia dari arah barat/barat laut dan membawa banyak uap air → musim hujan.',
     why: [
       'Desember: matahari di belahan bumi selatan. Asia dingin (T), Australia panas (R).',
       'Angin bertiup dari Asia ke Australia (dari timur laut).',
       'Setelah menyeberangi khatulistiwa, Coriolis membelokkannya ke kiri → menjadi angin barat.',
-      'Angin melewati Samudra Pasifik dan Laut Cina Selatan yang luas → membawa banyak uap air → hujan.',
+      'Sepanjang perjalanannya angin melintasi perairan luas (Laut Cina Selatan dan Samudra Hindia bagian timur) → membawa banyak uap air → hujan.',
     ],
     map: 'Pilih Januari, lalu lihat partikel di atas Jawa–Nusa Tenggara yang bergerak ke timur.',
-    osn: 'Monsun Barat = musim hujan (sekitar Oktober–April). Ingat dengan "Barat = Basah".',
+    osn: 'Monsun Barat = musim hujan (umumnya Oktober–Maret). Ingat dengan "Barat = Basah".',
     related: ['monsuntimur', 'coriolis', 'itcz'],
   },
   monsuntimur: {
-    title: 'Monsun Timur (Juni–Agustus)', group: 'Monsun',
+    title: 'Monsun Timur (puncak Juni–Agustus)', group: 'Monsun',
     short: 'Angin dari Australia yang tiba di Indonesia dari arah timur/tenggara dan bersifat kering → musim kemarau.',
     why: [
       'Juni: matahari di belahan bumi utara. Australia dingin (T), Asia panas (R).',
@@ -192,14 +194,115 @@ export const glossary: Record<TermKey, Term> = {
       'Setelah melewati khatulistiwa, angin dibelokkan ke kanan → angin barat daya → membawa hujan monsun ke India.',
     ],
     map: 'Pilih Juli dan lihat partikel di atas Jawa bergerak ke barat laut.',
-    osn: 'Monsun Timur = musim kemarau (sekitar April–Oktober). Wilayah Nusa Tenggara paling kering karena paling dekat dengan Australia.',
+    osn: 'Monsun Timur = musim kemarau (umumnya April–September). Nusa Tenggara paling kering karena paling dekat dengan Australia.',
     related: ['monsunbarat', 'upwelling'],
   },
   pancaroba: {
     title: 'Pancaroba (musim peralihan)', group: 'Monsun',
-    short: 'Masa transisi di antara dua monsun: Maret–Mei dan September–November.',
+    short: 'Masa transisi di antara dua monsun, sekitar Maret–April dan Oktober–November.',
     why: ['Angin lemah dan arahnya berubah-ubah karena ITCZ sedang melintas.', 'Sering terjadi hujan lebat sesaat, petir, dan angin puting beliung.'],
     related: ['monsun', 'itcz'],
+  },
+  tekananasia: {
+    title: 'Pusat tekanan di daratan Asia', group: 'Monsun',
+    short: 'Daratan Asia berganti-ganti menjadi pusat tekanan tinggi (Desember–Februari) dan tekanan rendah (Juni–Agustus).',
+    why: [
+      'Desember–Februari: Asia mengalami musim dingin. Daratan cepat dingin → udara dingin berat → tekanan tinggi (T), terkuat di Siberia–Mongolia.',
+      'Juni–Agustus: Asia mengalami musim panas. Daratan cepat panas → udara memuai dan naik → tekanan rendah (R).',
+      'Angin selalu bergerak dari T ke R, sehingga Asia "mengirim" angin pada Desember dan "menarik" angin pada Juli.',
+    ],
+    map: 'Label Asia berganti T ↔ R saat bulan digeser. Pusat tekanan sebenarnya berada lebih ke utara (Siberia), di luar bingkai peta.',
+    related: ['tekananaustralia', 'monsun', 'buysballot'],
+  },
+  tekananaustralia: {
+    title: 'Pusat tekanan di daratan Australia', group: 'Monsun',
+    short: 'Australia selalu berkebalikan dengan Asia: tekanan rendah pada Desember–Februari, tekanan tinggi pada Juni–Agustus.',
+    why: [
+      'Desember–Februari: Australia mengalami musim panas → tekanan rendah (R) → menarik angin dari Asia (Monsun Barat).',
+      'Juni–Agustus: Australia mengalami musim dingin → tekanan tinggi (T) → mengirim angin kering ke Indonesia (Monsun Timur).',
+    ],
+    map: 'Label Australia berganti R ↔ T saat bulan digeser.',
+    related: ['tekananasia', 'monsunbarat', 'monsuntimur'],
+  },
+  monsunindia: {
+    title: 'Monsun India (monsun barat daya)', group: 'Monsun',
+    short: 'Angin barat daya yang membawa hujan lebat ke India pada Juni–September.',
+    why: [
+      'Juni–Agustus: daratan Asia Selatan sangat panas → tekanan rendah.',
+      'Angin dari belahan bumi selatan (termasuk dari arah Australia) menyeberangi khatulistiwa.',
+      'Di belahan bumi utara angin dibelokkan ke kanan oleh Coriolis → menjadi angin barat daya.',
+      'Angin melewati Samudra Hindia yang luas → membawa banyak uap air → hujan lebat di India.',
+    ],
+    map: 'Pilih Juli, lalu lihat partikel di Laut Arab yang bergerak ke timur laut menuju India.',
+    osn: 'Pada bulan yang sama, Indonesia (Jawa–Nusa Tenggara) justru kemarau. Satu sistem angin bisa menghasilkan dua musim yang berbeda.',
+    related: ['monsuntimur', 'coriolis', 'tekananasia'],
+  },
+  pasatpasifik: {
+    title: 'Angin pasat di Pasifik ekuator', group: 'El Niño & La Niña',
+    short: 'Angin timur yang bertiup di sepanjang khatulistiwa Pasifik dan menjadi "kipas" yang menentukan El Niño atau La Niña.',
+    why: [
+      'Normal: pasat bertiup dari timur ke barat dan mendorong air laut hangat menumpuk di dekat Indonesia.',
+      'El Niño: pasat melemah (kadang berbalik) → air hangat mengalir kembali ke Pasifik tengah–timur.',
+      'La Niña: pasat menguat → air hangat makin menumpuk di barat dan Pasifik timur makin dingin.',
+    ],
+    map: 'Lihat partikel angin di Pasifik tengah: gerakannya melambat saat El Niño dan makin rapat saat La Niña.',
+    related: ['pasat', 'elnino', 'lanina', 'walker'],
+  },
+  kolamhangat: {
+    title: 'Kolam air hangat Pasifik barat (Warm Pool)', group: 'El Niño & La Niña',
+    short: 'Wilayah laut terluas dengan suhu permukaan paling hangat di bumi (umumnya di atas 28 °C), terletak di Pasifik barat dan perairan Indonesia.',
+    why: [
+      'Angin pasat terus mendorong air permukaan yang dipanaskan matahari ke arah barat, sehingga air hangat menumpuk di sini.',
+      'Laut yang hangat → penguapan besar → udara naik → awan dan hujan lebat (cabang naik Sirkulasi Walker).',
+      'Saat El Niño kolam ini bergeser ke Pasifik tengah; saat La Niña makin terkonsentrasi di dekat Indonesia.',
+    ],
+    map: 'Warna merah tua di sekitar Indonesia–Papua pada lapisan Suhu laut.',
+    osn: 'Kolam air hangat inilah yang membuat Indonesia menjadi salah satu pusat konveksi (pembentukan awan hujan) terbesar di dunia.',
+    related: ['walker', 'pasatpasifik', 'elnino'],
+  },
+  nino34: {
+    title: 'Wilayah Niño 3.4', group: 'El Niño & La Niña',
+    short: 'Kotak di Pasifik tengah (5° LU–5° LS, 170° BB–120° BB) yang suhu lautnya dipakai sebagai patokan utama El Niño dan La Niña.',
+    why: [
+      'Para ahli menghitung anomali suhu muka laut di kotak ini, yaitu selisihnya dari suhu rata-rata normal.',
+      'Anomali ≥ +0,5 °C yang bertahan beberapa bulan → El Niño.',
+      'Anomali ≤ −0,5 °C yang bertahan beberapa bulan → La Niña.',
+      'Di antara keduanya → kondisi netral (normal).',
+    ],
+    map: 'Kotak bergaris "Niño 3.4" muncul saat lapisan Anomali dinyalakan. Pilih El Niño (memerah) atau La Niña (membiru).',
+    osn: 'Indeks ini dipakai NOAA dan BMKG. Indikator lain yang sering ditanyakan adalah SOI (selisih tekanan Tahiti–Darwin): negatif saat El Niño, positif saat La Niña.',
+    related: ['elnino', 'lanina', 'ensonetral'],
+  },
+  ensonetral: {
+    title: 'Pasifik normal (ENSO netral)', group: 'El Niño & La Niña',
+    short: 'Kondisi ketika suhu laut di Pasifik tengah mendekati rata-rata, yaitu bukan El Niño dan bukan La Niña.',
+    why: [
+      'Anomali di wilayah Niño 3.4 berada di antara −0,5 °C dan +0,5 °C.',
+      'Pasat bertiup normal, air hangat berkumpul di dekat Indonesia, dan Sirkulasi Walker berjalan biasa.',
+      'Musim hujan dan kemarau di Indonesia terutama diatur oleh monsun.',
+    ],
+    related: ['nino34', 'walker', 'elnino', 'lanina'],
+  },
+  iodbarat: {
+    title: 'Kutub barat IOD', group: 'IOD',
+    short: 'Wilayah Samudra Hindia bagian barat (50°–70° BT, 10° LU–10° LS), dekat pantai Afrika Timur.',
+    why: [
+      'IOD positif: kutub barat lebih hangat dari normal → awan hujan berkumpul di sini → Afrika Timur lebih basah.',
+      'IOD negatif: kutub barat lebih dingin dari normal → Afrika Timur cenderung kering.',
+      'Nilai IOD (DMI) dihitung sebagai anomali suhu kutub barat dikurangi kutub timur.',
+    ],
+    map: 'Kotak bergaris di Samudra Hindia barat (lapisan Anomali).',
+    related: ['iodtimur', 'iodpositif', 'iodnegatif'],
+  },
+  iodtimur: {
+    title: 'Kutub timur IOD', group: 'IOD',
+    short: 'Wilayah Samudra Hindia bagian timur (90°–110° BT, 0°–10° LS), di barat Sumatra dan selatan Jawa.',
+    why: [
+      'IOD positif: kutub timur lebih dingin dari normal (angin tenggara menguat → upwelling) → Indonesia bagian barat lebih kering.',
+      'IOD negatif: kutub timur lebih hangat dari normal → penguapan meningkat → Indonesia bagian barat lebih basah.',
+    ],
+    map: 'Kotak bergaris di barat Sumatra–selatan Jawa (lapisan Anomali).',
+    related: ['iodbarat', 'iodpositif', 'iodnegatif', 'upwelling'],
   },
   walker: {
     title: 'Sirkulasi Walker', group: 'El Niño & La Niña',
@@ -223,9 +326,9 @@ export const glossary: Record<TermKey, Term> = {
       'Awan hujan ikut pindah → Indonesia dan Australia kering, Peru–Ekuador banjir.',
       'Upwelling di Peru melemah → ikan berkurang.',
     ],
-    map: 'Pilih El Niño dan nyalakan lapisan Anomali: Pasifik tengah memerah, perairan Indonesia membiru.',
+    map: 'Pilih El Niño dan nyalakan lapisan Anomali: kotak Niño 3.4 di Pasifik tengah memerah, perairan Indonesia membiru.',
     osn: 'Terjadi tiap 2–7 tahun dan memuncak sekitar Desember (nama "El Niño" = anak laki-laki, merujuk Natal). Indikatornya anomali Niño 3.4 > +0,5 °C dan SOI negatif. Tahun kuat: 1997, 2015, 2023.',
-    related: ['lanina', 'walker', 'termoklin', 'upwelling'],
+    related: ['nino34', 'lanina', 'walker', 'termoklin'],
   },
   lanina: {
     title: 'La Niña', group: 'El Niño & La Niña',
@@ -261,21 +364,21 @@ export const glossary: Record<TermKey, Term> = {
     short: 'Selisih suhu laut antara Samudra Hindia bagian barat (dekat Afrika) dan bagian timur (dekat Sumatra).',
     analogy: 'Bisa disebut "El Niño-nya Samudra Hindia": sisi mana yang lebih hangat, ke sanalah awan hujan berkumpul.',
     why: ['Fase positif: timur dingin, barat hangat.', 'Fase negatif: timur hangat, barat dingin.', 'Biasanya muncul Juni dan memuncak September–November.'],
-    map: 'Bab IOD: lihat dua kotak kutub IOD di Samudra Hindia.',
+    map: 'Bab IOD: lihat dua kotak bergaris di Samudra Hindia (kutub barat dan kutub timur).',
     related: ['iodpositif', 'iodnegatif', 'elnino'],
   },
   iodpositif: {
     title: 'IOD positif', group: 'IOD',
     short: 'Laut di barat Sumatra dan selatan Jawa lebih dingin dari biasanya → Indonesia bagian barat lebih kering.',
     why: ['Angin tenggara di sepanjang Sumatra–Jawa menguat → upwelling → laut mendingin.', 'Penguapan berkurang → awan hujan pindah ke Afrika Timur (banjir di sana).'],
-    osn: 'El Niño ditambah IOD positif (1997, 2015, 2019) = kemarau panjang dan kebakaran hutan besar di Sumatra–Kalimantan.',
+    osn: 'El Niño ditambah IOD positif (contoh: 1997, 2006, 2015, 2023) = kemarau panjang dan kebakaran hutan besar di Sumatra–Kalimantan.',
     related: ['iod', 'iodnegatif', 'elnino'],
   },
   iodnegatif: {
     title: 'IOD negatif', group: 'IOD',
     short: 'Laut di barat Sumatra lebih hangat dari biasanya → Indonesia bagian barat lebih basah.',
     why: ['Penguapan dan konveksi meningkat di dekat Sumatra.', 'Afrika Timur cenderung lebih kering.'],
-    osn: 'La Niña ditambah IOD negatif (2010, 2016) = kemarau basah di Indonesia.',
+    osn: 'La Niña ditambah IOD negatif (contoh: 2010, 2016, 2022) = kemarau basah di Indonesia.',
     related: ['iod', 'iodpositif', 'lanina'],
   },
 }
