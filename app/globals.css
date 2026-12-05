@@ -150,11 +150,13 @@ button:not(:disabled) { cursor: pointer; }
   display: flex; align-items: center; gap: .35rem; overflow-x: auto;
   padding: .5rem .1rem; scrollbar-width: thin; scrollbar-color: var(--color-gray-300) transparent;
 }
-.atlas-tabs button {
+.atlas-tabs :is(button, a) {
   display: inline-flex; align-items: center; gap: .42rem; flex: none; padding: .65rem .75rem;
   white-space: nowrap; border-radius: .5rem; color: var(--color-gray-600); font-size: .875rem; font-weight: 600;
 }
-.atlas-tabs button:hover, .atlas-tabs button[aria-current="page"] { background: var(--color-forest-100); color: var(--color-forest-800); }
+.atlas-tabs :is(button, a):hover, .atlas-tabs button[aria-current="page"] { background: var(--color-forest-100); color: var(--color-forest-800); }
+.atlas-tabs a { text-decoration: none; }
+.atlas-tab-new { padding: .05rem .4rem; border-radius: 99px; background: var(--color-clay-400); color: #1b1b1b; font-size: .65rem; font-weight: 800; }
 .atlas-work-content { padding-block: clamp(1.4rem, 4vw, 2.5rem); min-width: 0; }
 .atlas-work-content :is(h2.text-xl, h2.text-2xl) { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; line-height: 1.15; letter-spacing: -.03em; }
 .atlas-work-content :where(table th, table td) { overflow-wrap: break-word; }
