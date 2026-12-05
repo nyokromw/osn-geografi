@@ -41,7 +41,7 @@ export const lessons: Lesson[] = [
       { title: 'Dua sel lagi menuju kutub',
         text: 'Di lintang 30°–60° ada [[ferrel|Sel Ferrel]], dengan [[westerlies|angin barat]] di permukaan. Di lintang 60°–90° ada [[polar|Sel Polar]], dengan [[timuran|angin timuran kutub]]. Keduanya bertemu di [[subpolar|tekanan rendah subpolar]] (60°), tempat cuaca sering buruk.' },
       { title: 'Semua ikut bergeser mengikuti matahari', set: { month: 7 }, play: true,
-        text: 'Sepanjang tahun matahari berpindah ke utara dan ke selatan, sehingga [[itcz|ITCZ]] dan sel-selnya ikut bergeser. Bulan sedang diputar otomatis: perhatikan garis ITCZ, terutama di atas Asia–Australia. Pergeseran inilah yang nanti memunculkan [[monsun|monsun]].' },
+        text: 'Sepanjang tahun matahari berpindah ke utara dan ke selatan, sehingga [[itcz|ITCZ]] dan sel-selnya ikut bergeser. Bulan sedang diputar otomatis: perhatikan garis ITCZ, terutama di atas Asia–Australia. Pergeseran ini, ditambah perbedaan panas darat dan laut, memunculkan [[monsun|monsun]] (Bab 2).' },
     ],
     quiz: [
       { q: 'Di lintang sekitar 30°, udara turun. Akibatnya…', options: ['Banyak hujan', 'Kering dan banyak gurun', 'Banyak salju'], answer: 1,
@@ -72,18 +72,18 @@ export const lessons: Lesson[] = [
     key: 'monsun', title: 'Monsun', short: 'Monsun Barat, Monsun Timur & pancaroba', view: 'tropis',
     controls: {}, toggles: ['sst', 'wind', 'itcz'],
     layers: { ...base },
-    terms: ['monsun', 'monsunbarat', 'monsuntimur', 'pancaroba', 'buysballot', 'coriolis', 'itcz'],
+    terms: ['monsun', 'tekananasia', 'tekananaustralia', 'monsunbarat', 'monsuntimur', 'pancaroba', 'monsunindia', 'buysballot', 'coriolis', 'itcz'],
     steps: [
       { title: 'Darat dan laut tidak sama', set: { month: 4, enso: 0, iod: 0 },
         text: 'Daratan cepat panas dan cepat dingin, sedangkan laut lambat. Indonesia terletak di antara dua benua, Asia dan Australia. Saat satu benua panas dan yang lain dingin, angin bertiup di antara keduanya: inilah [[monsun|angin monsun]].' },
       { title: 'Desember–Februari: Monsun Barat', set: { month: 1 },
-        text: 'Asia sedang musim dingin (T) dan Australia musim panas (R). Angin bertiup dari Asia ke Australia ([[buysballot|dari T ke R]]). Setelah melewati khatulistiwa, angin dibelokkan menjadi angin dari barat, yaitu [[monsunbarat|Monsun Barat]]. Angin ini melewati laut luas sehingga membawa uap air → musim hujan.' },
+        text: 'Asia sedang musim dingin (T) dan Australia musim panas (R). Angin bertiup dari [[tekananasia|Asia]] ke [[tekananaustralia|Australia]] ([[buysballot|dari T ke R]]). Setelah melewati khatulistiwa, angin dibelokkan menjadi angin dari barat, yaitu [[monsunbarat|Monsun Barat]]. Angin ini melewati laut luas sehingga membawa uap air → musim hujan.' },
       { title: 'Juni–Agustus: Monsun Timur', set: { month: 7 },
         text: 'Sekarang kebalikannya: Australia dingin (T) dan Asia panas (R). Angin dari Australia melewati gurun dan laut yang sempit sehingga kering. Inilah [[monsuntimur|Monsun Timur]] → musim kemarau. Bandingkan arah partikel di atas Jawa dengan langkah sebelumnya.' },
       { title: 'Di antaranya: pancaroba', set: { month: 10 },
-        text: 'Pada Maret–Mei dan September–November, [[itcz|ITCZ]] sedang melintasi Indonesia. Angin lemah dan berubah-ubah; hujan lebat datang tiba-tiba disertai petir. Masa ini disebut [[pancaroba|pancaroba]].' },
+        text: 'Sekitar Maret–April dan Oktober–November, [[itcz|ITCZ]] sedang melintasi Indonesia. Angin lemah dan berubah-ubah; hujan lebat datang tiba-tiba disertai petir. Masa ini disebut [[pancaroba|pancaroba]].' },
       { title: 'Bonus: angin yang sama membawa hujan ke India', set: { month: 7 },
-        text: 'Monsun Timur yang terus bergerak ke utara menyeberangi khatulistiwa dan dibelokkan ke kanan ([[coriolis|Coriolis]]) menjadi angin barat daya. Angin ini membawa hujan lebat ke India. Jadi satu sistem angin bisa menyebabkan kemarau di Jawa dan musim hujan di India.' },
+        text: 'Monsun Timur yang terus bergerak ke utara menyeberangi khatulistiwa dan dibelokkan ke kanan ([[coriolis|Coriolis]]) menjadi angin barat daya. Angin ini adalah [[monsunindia|monsun India]] yang membawa hujan lebat. Jadi satu sistem angin bisa menyebabkan kemarau di Jawa dan musim hujan di India.' },
     ],
     quiz: [
       { q: 'Pada bulan Januari, angin yang bertiup di atas Jawa adalah…', options: ['Monsun Timur (kering)', 'Monsun Barat (basah)', 'Angin pasat timur laut'], answer: 1,
@@ -97,14 +97,14 @@ export const lessons: Lesson[] = [
       const jan = s.month >= 11 || s.month <= 3, jul = s.month >= 5 && s.month <= 9
       const tags: MapTag[] = [{ term: 'itcz', label: 'ITCZ', lon: 240, lat: itczLat(240, s.month) + 4, tone: 'low' }]
       if (jan) tags.push(
-        { term: 'monsun', label: 'Asia · T (dingin)', lon: 103, lat: 34, tone: 'high' },
-        { term: 'monsun', label: 'Australia · R (panas)', lon: 128, lat: -23, tone: 'low' },
+        { term: 'tekananasia', label: 'Asia · T (dingin)', lon: 103, lat: 34, tone: 'high' },
+        { term: 'tekananaustralia', label: 'Australia · R (panas)', lon: 128, lat: -23, tone: 'low' },
         { term: 'monsunbarat', label: 'Monsun Barat → basah', lon: 112, lat: -11, tone: 'wind' })
       else if (jul) tags.push(
-        { term: 'monsun', label: 'Asia · R (panas)', lon: 103, lat: 34, tone: 'low' },
-        { term: 'monsun', label: 'Australia · T (dingin)', lon: 128, lat: -23, tone: 'high' },
+        { term: 'tekananasia', label: 'Asia · R (panas)', lon: 103, lat: 34, tone: 'low' },
+        { term: 'tekananaustralia', label: 'Australia · T (dingin)', lon: 128, lat: -23, tone: 'high' },
         { term: 'monsuntimur', label: '← Monsun Timur kering', lon: 112, lat: -11, tone: 'wind' },
-        { term: 'monsuntimur', label: 'Monsun India (barat daya)', lon: 66, lat: 12, tone: 'wind' })
+        { term: 'monsunindia', label: 'Monsun India (barat daya)', lon: 66, lat: 12, tone: 'wind' })
       else tags.push({ term: 'pancaroba', label: 'Pancaroba: angin lemah', lon: 112, lat: -11, tone: 'info' })
       return tags
     },
@@ -113,15 +113,15 @@ export const lessons: Lesson[] = [
     key: 'enso', title: 'El Niño & La Niña', short: 'Pasat, Sirkulasi Walker, termoklin', view: 'tropis',
     controls: { enso: true }, toggles: ['sst', 'anomaly', 'wind', 'impacts'],
     layers: { ...base, itcz: false, impacts: true },
-    terms: ['pasat', 'walker', 'elnino', 'lanina', 'termoklin', 'upwelling'],
+    terms: ['pasatpasifik', 'kolamhangat', 'walker', 'nino34', 'ensonetral', 'elnino', 'lanina', 'termoklin', 'upwelling'],
     diagram: 'walker', impacts: true,
     steps: [
       { title: 'Kondisi normal', set: { month: 12, enso: 0, iod: 0 }, layers: { anomaly: false },
-        text: '[[pasat|Angin pasat]] meniup air laut hangat ke arah barat, sehingga air hangat menumpuk di dekat Indonesia (warna merah tua). Di atasnya udara naik dan banyak hujan. Di Peru air dingin naik dari bawah ([[upwelling|upwelling]]). Lingkaran udara di atas Pasifik ini disebut [[walker|Sirkulasi Walker]]; lihat penampang di bawah peta.' },
+        text: '[[pasatpasifik|Angin pasat]] meniup air laut hangat ke arah barat, sehingga air hangat menumpuk di dekat Indonesia (warna merah tua, [[kolamhangat|kolam air hangat]]). Di atasnya udara naik dan banyak hujan. Di Peru air dingin naik dari bawah ([[upwelling|upwelling]]). Lingkaran udara di atas Pasifik ini disebut [[walker|Sirkulasi Walker]]; lihat penampang di bawah peta.' },
       { title: 'Pasat melemah: El Niño', set: { enso: 1 }, layers: { anomaly: true },
-        text: 'Saat [[elnino|El Niño]], pasat melemah sehingga air hangat "mengalir balik" ke Pasifik tengah–timur (merah di peta anomali). Awan hujan ikut pindah. Akibatnya Indonesia dan Australia lebih kering, sedangkan Peru banjir. Lihat penanda dampak di peta.' },
+        text: 'Saat [[elnino|El Niño]], [[pasatpasifik|pasat]] melemah sehingga air hangat "mengalir balik" ke Pasifik tengah–timur (kotak [[nino34|Niño 3.4]] memerah di peta anomali). Awan hujan ikut pindah. Akibatnya Indonesia dan Australia lebih kering, sedangkan Peru banjir. Lihat penanda dampak di peta.' },
       { title: 'Lihat ke bawah laut', set: { enso: 1 },
-        text: 'Pada penampang, garis [[termoklin|termoklin]] menjadi lebih datar saat El Niño. Air hangat di Peru makin tebal, sehingga upwelling melemah dan ikan berkurang. Di atas Indonesia, udara justru turun (ikon matahari) → kemarau panjang.' },
+        text: 'Pada penampang, garis [[termoklin|termoklin]] menjadi lebih datar saat El Niño. Lapisan air hangat di dekat Peru makin tebal, sehingga air yang naik ke permukaan tidak lagi dingin dan kaya nutrien; ikan pun berkurang. Di atas Indonesia, udara justru turun (ikon matahari) → kemarau panjang.' },
       { title: 'Pasat menguat: La Niña', set: { enso: -1 }, layers: { anomaly: true },
         text: '[[lanina|La Niña]] adalah kebalikannya: pasat lebih kencang dan air hangat makin menumpuk di perairan Indonesia. Hasilnya hujan di atas normal, kemarau basah, dan risiko banjir naik. Pasifik timur menjadi lebih dingin (biru).' },
     ],
@@ -134,21 +134,23 @@ export const lessons: Lesson[] = [
         why: 'Termoklin di Peru menjadi lebih dalam sehingga air dingin kaya nutrien tidak naik ke permukaan.' },
     ],
     tags: s => [
-      { term: 'pasat', label: s.enso === 1 ? 'Pasat melemah' : s.enso === -1 ? '← Pasat menguat ←' : '← Pasat', lon: 215, lat: 12, tone: 'wind' },
-      { term: s.enso === -1 ? 'lanina' : 'elnino', label: s.enso === 1 ? 'El Niño: laut menghangat' : s.enso === -1 ? 'La Niña: laut mendingin' : 'Niño 3.4', lon: 205, lat: -9, tone: 'info' },
+      { term: 'pasatpasifik', label: s.enso === 1 ? 'Pasat melemah' : s.enso === -1 ? '← Pasat menguat ←' : '← Pasat', lon: 215, lat: 12, tone: 'wind' },
+      s.enso === 1 ? { term: 'elnino', label: 'El Niño: laut menghangat', lon: 205, lat: -9, tone: 'info' }
+        : s.enso === -1 ? { term: 'lanina', label: 'La Niña: laut mendingin', lon: 205, lat: -9, tone: 'info' }
+          : { term: 'nino34', label: 'Wilayah Niño 3.4', lon: 205, lat: -9, tone: 'info' },
       { term: 'upwelling', label: 'Upwelling Peru', lon: 262, lat: -20, tone: 'info' },
-      { term: 'walker', label: 'Kolam air hangat', lon: 150, lat: 9, tone: 'info' },
+      { term: 'kolamhangat', label: 'Kolam air hangat', lon: 150, lat: 9, tone: 'info' },
     ],
   },
   {
     key: 'iod', title: 'IOD & Gabungan', short: 'IOD positif/negatif, tahun 1997, 2015, 2010', view: 'tropis',
     controls: { enso: true, iod: true }, toggles: ['sst', 'anomaly', 'wind', 'impacts'],
     layers: { ...base, itcz: false, anomaly: true, impacts: true },
-    terms: ['iod', 'iodpositif', 'iodnegatif', 'elnino', 'lanina', 'upwelling'],
+    terms: ['iod', 'iodbarat', 'iodtimur', 'iodpositif', 'iodnegatif', 'elnino', 'lanina', 'ensonetral', 'upwelling'],
     diagram: 'walker', impacts: true,
     steps: [
       { title: 'Samudra Hindia punya "El Niño" sendiri', set: { month: 10, enso: 0, iod: 0 }, layers: { anomaly: true },
-        text: '[[iod|IOD (Indian Ocean Dipole)]] adalah selisih suhu laut antara Samudra Hindia barat (dekat Afrika) dan timur (dekat Sumatra). Lihat dua kotak di peta: kotak barat dan kotak timur. Sisi yang lebih hangat akan "menarik" awan hujan.' },
+        text: '[[iod|IOD (Indian Ocean Dipole)]] adalah selisih suhu laut antara Samudra Hindia barat (dekat Afrika) dan timur (dekat Sumatra). Lihat dua kotak di peta: [[iodbarat|kutub barat]] dan [[iodtimur|kutub timur]]. Sisi yang lebih hangat akan "menarik" awan hujan.' },
       { title: 'IOD positif: Sumatra–Jawa lebih kering', set: { iod: 1 },
         text: 'Saat [[iodpositif|IOD positif]], laut di barat Sumatra dan selatan Jawa menjadi lebih dingin (biru), sedangkan dekat Afrika lebih hangat. Awan hujan pindah ke Afrika Timur, sehingga Indonesia bagian barat lebih kering.' },
       { title: 'IOD negatif: Sumatra–Jawa lebih basah', set: { iod: -1 },
@@ -167,9 +169,9 @@ export const lessons: Lesson[] = [
         why: 'Laut dekat Afrika lebih hangat, sehingga awan hujan berkumpul di sana.' },
     ],
     tags: s => [
-      { term: s.iod === -1 ? 'iodnegatif' : 'iodpositif', label: s.iod === 1 ? 'Lebih hangat' : s.iod === -1 ? 'Lebih dingin' : 'Kutub barat', lon: 60, lat: -13, tone: 'info' },
-      { term: s.iod === -1 ? 'iodnegatif' : 'iodpositif', label: s.iod === 1 ? 'Lebih dingin' : s.iod === -1 ? 'Lebih hangat' : 'Kutub timur', lon: 98, lat: -16, tone: 'info' },
-      { term: 'elnino', label: s.enso === 1 ? 'El Niño' : s.enso === -1 ? 'La Niña' : 'Pasifik normal', lon: 215, lat: -9, tone: 'info' },
+      { term: 'iodbarat', label: `Kutub barat IOD${s.iod === 1 ? ': lebih hangat' : s.iod === -1 ? ': lebih dingin' : ''}`, lon: 60, lat: -13, tone: 'info' },
+      { term: 'iodtimur', label: `Kutub timur IOD${s.iod === 1 ? ': lebih dingin' : s.iod === -1 ? ': lebih hangat' : ''}`, lon: 100, lat: -16, tone: 'info' },
+      { term: s.enso === 1 ? 'elnino' : s.enso === -1 ? 'lanina' : 'ensonetral', label: s.enso === 1 ? 'Pasifik: El Niño' : s.enso === -1 ? 'Pasifik: La Niña' : 'Pasifik normal', lon: 215, lat: -9, tone: 'info' },
     ],
   },
 ]
