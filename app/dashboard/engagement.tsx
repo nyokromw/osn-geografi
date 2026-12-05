@@ -82,9 +82,10 @@ export function DrillCard({ access }: { access: AccessLevel }) {
     void Promise.all([
       supabase.from('drill_harian').select('tanggal').order('tanggal', { ascending: false }).limit(60),
       supabase.from('soal_salah').select('soal_id', { count: 'exact', head: true }).lte('jatuh_tempo', dayKey(new Date())),
-    ]).then(([drills, mistakes]) => {
+      supabase.from('soal_pendalaman_salah').select('soal_id', { count: 'exact', head: true }).lte('jatuh_tempo', dayKey(new Date())),
+    ]).then(([drills, mistakes, mistakesPd]) => {
       setDays((drills.data ?? []).map(row => row.tanggal as string))
-      setDue(mistakes.count ?? 0)
+      setDue((mistakes.count ?? 0) + (mistakesPd.count ?? 0))
     })
   }, [])
   if (days === null) return null
