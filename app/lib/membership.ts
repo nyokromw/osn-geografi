@@ -1,4 +1,4 @@
-export const adminWhatsApp = 'https://wa.me/6285809937263'
+export const adminWhatsApp = 'https://wa.me/6287781484187'
 
 export const accessLabels = { gratis: 'Gratis', pemula: 'Pemula', premium: 'Premium', platinum: 'Platinum' } as const
 export type AccessLevel = keyof typeof accessLabels
