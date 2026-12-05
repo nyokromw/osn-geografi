@@ -42,18 +42,36 @@ export default function DrillPage() {
         setLoading(false)
         return
       }
-      // Mistakes due for review first (spaced repetition), then random questions from packages this account can open.
-      const { data: due } = await supabase.from('soal_salah').select('soal_id')
-        .lte('jatuh_tempo', dayKey(new Date())).order('jatuh_tempo').limit(MAX_REVIEW)
-      const dueIds = (due ?? []).map(row => row.soal_id as number)
-      const { data: review } = dueIds.length ? await supabase.from('soal').select('*').in('id', dueIds) : { data: [] }
-      const reviewList = (review ?? []) as Question[]
-      const { data: random } = await supabase.rpc('drill_soal_acak', {
-        p_n: DRILL_SIZE - reviewList.length, p_kecuali: reviewList.map(q => q.id),
+      // Mistakes due for review first (spaced repetition), then a random mix of tryout and pendalaman questions
+      // from packages this account can open (RLS limits both to the account's class).
+      // Pendalaman questions get negative ids on the client so they never collide with tryout ids.
+      const today = dayKey(new Date())
+      const [dueTo, duePd] = await Promise.all([
+        supabase.from('soal_salah').select('soal_id, jatuh_tempo').lte('jatuh_tempo', today).order('jatuh_tempo').limit(MAX_REVIEW),
+        supabase.from('soal_pendalaman_salah').select('soal_id, jatuh_tempo').lte('jatuh_tempo', today).order('jatuh_tempo').limit(MAX_REVIEW),
+      ])
+      const due = [
+        ...(dueTo.data ?? []).map(row => ({ id: row.soal_id as number, at: row.jatuh_tempo as string })),
+        ...(duePd.data ?? []).map(row => ({ id: -(row.soal_id as number), at: row.jatuh_tempo as string })),
+      ].sort((a, b) => a.at.localeCompare(b.at)).slice(0, MAX_REVIEW)
+      const toIds = due.filter(d => d.id > 0).map(d => d.id)
+      const pdIds = due.filter(d => d.id < 0).map(d => -d.id)
+      const [reviewTo, reviewPd] = await Promise.all([
+        toIds.length ? supabase.from('soal').select('*').in('id', toIds) : Promise.resolve({ data: [] }),
+        pdIds.length ? supabase.from('soal_pendalaman').select('*').in('id', pdIds) : Promise.resolve({ data: [] }),
+      ])
+      const reviewList = [
+        ...((reviewTo.data ?? []) as Question[]),
+        ...((reviewPd.data ?? []) as Question[]).map(q => ({ ...q, id: -q.id })),
+      ]
+      const { data: random } = await supabase.rpc('drill_soal_campur', {
+        p_n: DRILL_SIZE - reviewList.length, p_kecuali_to: toIds, p_kecuali_pendalaman: pdIds,
       })
+      const fresh = ((random ?? []) as (Question & { sumber: 'to' | 'pendalaman' })[])
+        .map(({ sumber, ...q }) => (sumber === 'pendalaman' ? { ...q, id: -q.id } : q))
       if (!active) return
       setReviewIds(new Set(reviewList.map(q => q.id)))
-      setQuestions([...reviewList, ...((random ?? []) as Question[])])
+      setQuestions([...reviewList, ...fresh])
       setLoading(false)
     }
     void init()
@@ -69,8 +87,11 @@ export default function DrillPage() {
       else if (answer === q.jawaban_benar) { benar++; right.push(q.id) }
       else { salah++; wrong.push(q.id) }
     }
+    const to = (ids: number[]) => ids.filter(id => id > 0)
+    const pd = (ids: number[]) => ids.filter(id => id < 0).map(id => -id)
     await Promise.all([
-      supabase.rpc('catat_jawaban_soal', { p_benar: right, p_salah: wrong }),
+      supabase.rpc('catat_jawaban_soal', { p_benar: to(right), p_salah: to(wrong) }),
+      supabase.rpc('catat_jawaban_pendalaman', { p_benar: pd(right), p_salah: pd(wrong) }),
       supabase.from('drill_harian').upsert({ tanggal: dayKey(new Date()), benar, total: questions.length }),
     ])
     setScore({ benar, salah, kosong, totalPoin: benar * 4 - salah })
@@ -105,7 +126,7 @@ export default function DrillPage() {
   )
 
   return (
-    <ExamScreen mode="Latihan" title="Drill harian" topic={reviewIds.size ? `${reviewIds.size} soal pertama: soal yang dulu kamu jawab salah` : 'Soal acak dari paket yang bisa kamu akses'}
+    <ExamScreen mode="Latihan" title="Drill harian" topic={reviewIds.size ? `${reviewIds.size} soal pertama: soal yang dulu kamu jawab salah` : 'Soal acak dari paket tryout dan pendalaman sesuai kelas paketmu'}
       questions={questions} answers={answers} index={index} onNavigate={setIndex} onFinish={finish}
       onAnswer={(id, answer) => setAnswers(previous => ({ ...previous, [id]: answer }))} />
   )
