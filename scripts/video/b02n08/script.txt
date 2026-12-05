@@ -1,0 +1,23 @@
+Tahun dua ribu lima belas, saat El Nino kuat, sekitar dua koma enam juta hektare hutan dan lahan di Indonesia terbakar. Kabut asap menutup Sumatra dan Kalimantan berminggu-minggu, sampai ke negara tetangga. Mengapa kebakarannya begitu sulit dipadamkan?
+
+Kita mulai dari kekeringan, atau drought. Kekeringan bukan sekadar tidak hujan. Para ahli membaginya menjadi empat jenis yang berurutan. Kekeringan meteorologis, atau meteorological drought, saat curah hujan jauh di bawah normal. Kekeringan pertanian, atau agricultural drought, saat air di dalam tanah tidak cukup untuk tanaman. Kekeringan hidrologis, atau hydrological drought, saat debit sungai, waduk, dan air tanah menurun. Dan kekeringan sosial ekonomi, saat kekurangan air mulai mengganggu kehidupan dan ekonomi warga.
+
+Kekeringan di Indonesia biasanya memuncak saat musim kemarau panjang, apalagi saat El Nino atau IOD positif. Ingat hari tanpa hujan berturut-turut dari Bab Iklim. Makin panjang hari tanpa hujan, makin tinggi risiko kekeringan dan kebakaran.
+
+Sekarang kebakaran hutan dan lahan, disingkat karhutla. Api butuh tiga hal: bahan bakar, oksigen, dan panas. Ini disebut segitiga api, atau fire triangle. Di Indonesia, sebagian besar karhutla dipicu manusia, misalnya membuka lahan dengan cara membakar.
+
+Yang membuat karhutla Indonesia istimewa adalah lahan gambut, atau peatland. Gambut adalah tanah yang tersusun dari sisa tumbuhan yang tidak terurai selama ribuan tahun, karena selalu tergenang air. Gambut menyimpan karbon dalam jumlah sangat besar. Dalam keadaan basah, gambut sulit terbakar. Tetapi saat dikeringkan dengan kanal untuk perkebunan, gambut menjadi seperti tumpukan bahan bakar.
+
+Api di gambut menjalar di bawah permukaan dan membara perlahan tanpa nyala. Permukaannya terlihat sudah padam, padahal di bawahnya masih terbakar. Karena itu karhutla gambut sangat sulit dipadamkan dan menghasilkan asap tebal. Asap yang menyebar lintas negara ini disebut kabut asap, atau transboundary haze.
+
+Untuk memantau kebakaran, dipakai titik panas, atau hotspot, yang dideteksi satelit seperti MODIS dan VIIRS. Titik panas menunjukkan lokasi yang suhunya jauh lebih tinggi daripada sekitarnya. Titik panas belum tentu kebakaran, tetapi menjadi tanda awal yang harus segera diperiksa di lapangan.
+
+Mitigasi karhutla gambut yang utama adalah membasahi kembali gambut, atau rewetting, dengan membangun sekat kanal agar air tidak terbuang. Ditambah patroli, larangan membuka lahan dengan membakar, dan pemantauan titik panas setiap hari.
+
+Sekarang, coba kerjakan soal ini.
+
+Debit sungai menurun dan waduk menyusut jauh di bawah normal. Yang terganggu adalah persediaan air di sungai dan waduk, jadi ini kekeringan hidrologis. Jawabannya C.
+
+Ada dua jebakan. Pertama, titik panas tidak sama dengan titik api. Titik panas adalah anomali suhu yang harus diperiksa dulu di lapangan. Kedua, api gambut yang tampak padam di permukaan belum tentu padam, karena bisa terus membara di bawah tanah.
+
+Ringkasnya: kekeringan terdiri dari jenis meteorologis, pertanian, hidrologis, dan sosial ekonomi, karhutla dipicu manusia dan diperparah El Nino, api gambut membara di bawah permukaan, dan mitigasinya adalah membasahi kembali gambut serta memantau titik panas. Berikutnya, siklus manajemen bencana. Latihan soalnya ada di O S N Geo titik I D.

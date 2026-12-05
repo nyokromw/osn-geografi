@@ -1,0 +1,260 @@
+1
+00:00:03,000 --> 00:00:07,470
+Tahun dua ribu lima belas, saat El Nino kuat, sekitar dua koma enam juta
+
+2
+00:00:07,520 --> 00:00:10,520
+hektare hutan dan lahan di Indonesia terbakar.
+
+3
+00:00:10,830 --> 00:00:14,970
+Kabut asap menutup Sumatra dan Kalimantan berminggu-minggu, sampai ke negara
+
+4
+00:00:15,020 --> 00:00:15,740
+tetangga.
+
+5
+00:00:16,060 --> 00:00:18,380
+Mengapa kebakarannya begitu sulit dipadamkan?
+
+6
+00:00:18,840 --> 00:00:21,560
+Kita mulai dari kekeringan, atau drought.
+
+7
+00:00:21,630 --> 00:00:23,610
+Kekeringan bukan sekadar tidak hujan.
+
+8
+00:00:23,690 --> 00:00:26,780
+Para ahli membaginya menjadi empat jenis yang berurutan.
+
+9
+00:00:26,800 --> 00:00:31,280
+Kekeringan meteorologis, atau meteorological drought, saat curah hujan jauh
+
+10
+00:00:31,330 --> 00:00:32,370
+di bawah normal.
+
+11
+00:00:32,660 --> 00:00:36,580
+Kekeringan pertanian, atau agricultural drought, saat air di dalam tanah
+
+12
+00:00:36,630 --> 00:00:38,140
+tidak cukup untuk tanaman.
+
+13
+00:00:38,450 --> 00:00:42,700
+Kekeringan hidrologis, atau hydrological drought, saat debit sungai, waduk,
+
+14
+00:00:42,750 --> 00:00:44,320
+dan air tanah menurun.
+
+15
+00:00:44,490 --> 00:00:48,850
+Dan kekeringan sosial ekonomi, saat kekurangan air mulai mengganggu kehidupan
+
+16
+00:00:48,900 --> 00:00:50,130
+dan ekonomi warga.
+
+17
+00:00:50,410 --> 00:00:54,480
+Kekeringan di Indonesia biasanya memuncak saat musim kemarau panjang, apalagi
+
+18
+00:00:54,530 --> 00:00:56,680
+saat El Nino atau IOD positif.
+
+19
+00:00:56,810 --> 00:01:00,030
+Ingat hari tanpa hujan berturut-turut dari Bab Iklim.
+
+20
+00:01:00,280 --> 00:01:04,500
+Makin panjang hari tanpa hujan, makin tinggi risiko kekeringan dan kebakaran.
+
+21
+00:01:04,720 --> 00:01:08,030
+Sekarang kebakaran hutan dan lahan, disingkat karhutla.
+
+22
+00:01:08,320 --> 00:01:09,680
+Api butuh tiga hal:
+
+23
+00:01:09,750 --> 00:01:12,300
+bahan bakar, oksigen, dan panas.
+
+24
+00:01:12,420 --> 00:01:15,390
+Ini disebut segitiga api, atau fire triangle.
+
+25
+00:01:15,610 --> 00:01:19,810
+Di Indonesia, sebagian besar karhutla dipicu manusia, misalnya membuka lahan
+
+26
+00:01:19,860 --> 00:01:21,170
+dengan cara membakar.
+
+27
+00:01:21,530 --> 00:01:26,150
+Yang membuat karhutla Indonesia istimewa adalah lahan gambut, atau peatland.
+
+28
+00:01:26,370 --> 00:01:29,870
+Gambut adalah tanah yang tersusun dari sisa tumbuhan yang tidak terurai
+
+29
+00:01:29,920 --> 00:01:32,870
+selama ribuan tahun, karena selalu tergenang air.
+
+30
+00:01:33,090 --> 00:01:36,160
+Gambut menyimpan karbon dalam jumlah sangat besar.
+
+31
+00:01:36,330 --> 00:01:38,780
+Dalam keadaan basah, gambut sulit terbakar.
+
+32
+00:01:38,800 --> 00:01:42,850
+Tetapi saat dikeringkan dengan kanal untuk perkebunan, gambut menjadi seperti
+
+33
+00:01:42,900 --> 00:01:44,210
+tumpukan bahan bakar.
+
+34
+00:01:44,460 --> 00:01:49,000
+Api di gambut menjalar di bawah permukaan dan membara perlahan tanpa nyala.
+
+35
+00:01:49,190 --> 00:01:52,470
+Permukaannya terlihat sudah padam, padahal di bawahnya masih terbakar.
+
+36
+00:01:52,770 --> 00:01:56,410
+Karena itu karhutla gambut sangat sulit dipadamkan dan menghasilkan asap
+
+37
+00:01:56,460 --> 00:01:57,000
+tebal.
+
+38
+00:01:57,140 --> 00:02:01,110
+Asap yang menyebar lintas negara ini disebut kabut asap, atau transboundary
+
+39
+00:02:01,160 --> 00:02:01,710
+haze.
+
+40
+00:02:02,000 --> 00:02:06,740
+Untuk memantau kebakaran, dipakai titik panas, atau hotspot, yang dideteksi
+
+41
+00:02:06,790 --> 00:02:08,920
+satelit seperti MODIS dan VIIRS.
+
+42
+00:02:09,240 --> 00:02:14,100
+Titik panas menunjukkan lokasi yang suhunya jauh lebih tinggi daripada sekitarnya.
+
+43
+00:02:14,470 --> 00:02:18,060
+Titik panas belum tentu kebakaran, tetapi menjadi tanda awal yang harus
+
+44
+00:02:18,110 --> 00:02:19,810
+segera diperiksa di lapangan.
+
+45
+00:02:20,240 --> 00:02:24,650
+Mitigasi karhutla gambut yang utama adalah membasahi kembali gambut, atau
+
+46
+00:02:24,700 --> 00:02:28,520
+rewetting, dengan membangun sekat kanal agar air tidak terbuang.
+
+47
+00:02:28,870 --> 00:02:32,590
+Ditambah patroli, larangan membuka lahan dengan membakar, dan pemantauan
+
+48
+00:02:32,640 --> 00:02:34,250
+titik panas setiap hari.
+
+49
+00:02:34,610 --> 00:02:36,750
+Sekarang, coba kerjakan soal ini.
+
+50
+00:02:41,540 --> 00:02:45,300
+Debit sungai menurun dan waduk menyusut jauh di bawah normal.
+
+51
+00:02:45,700 --> 00:02:50,430
+Yang terganggu adalah persediaan air di sungai dan waduk, jadi ini kekeringan
+
+52
+00:02:50,480 --> 00:02:51,340
+hidrologis.
+
+53
+00:02:51,480 --> 00:02:52,750
+Jawabannya C.
+
+54
+00:02:53,330 --> 00:02:54,390
+Ada dua jebakan.
+
+55
+00:02:54,500 --> 00:02:57,430
+Pertama, titik panas tidak sama dengan titik api.
+
+56
+00:02:57,690 --> 00:03:01,550
+Titik panas adalah anomali suhu yang harus diperiksa dulu di lapangan.
+
+57
+00:03:02,010 --> 00:03:06,650
+Kedua, api gambut yang tampak padam di permukaan belum tentu padam, karena
+
+58
+00:03:06,700 --> 00:03:08,430
+bisa terus membara di bawah tanah.
+
+59
+00:03:08,920 --> 00:03:09,720
+Ringkasnya:
+
+60
+00:03:09,740 --> 00:03:14,790
+kekeringan terdiri dari jenis meteorologis, pertanian, hidrologis, dan sosial
+
+61
+00:03:14,840 --> 00:03:19,820
+ekonomi, karhutla dipicu manusia dan diperparah El Nino, api gambut membara
+
+62
+00:03:19,870 --> 00:03:23,730
+di bawah permukaan, dan mitigasinya adalah membasahi kembali gambut serta
+
+63
+00:03:23,780 --> 00:03:25,150
+memantau titik panas.
+
+64
+00:03:25,380 --> 00:03:27,650
+Berikutnya, siklus manajemen bencana.
+
+65
+00:03:27,860 --> 00:03:31,160
+Latihan soalnya ada di OSNGEO.id.
+
