@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:S;src:url(dm-sans.woff2) format('woff2');font-weight:100 1000}
+@font-face{font-family:I;font-style:italic;src:url(instrument-serif-italic.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#07110e;font-family:S;color:#fffefa;-webkit-font-smoothing:antialiased}
+canvas{position:absolute;inset:0;width:1080px;height:1920px}
+#ov{position:absolute;inset:0;pointer-events:none}
+.a{position:absolute}
+em{font-family:I;font-style:italic;font-weight:400;color:#f0a27e}
+.kick{font-weight:800;font-size:30px;letter-spacing:.22em;text-transform:uppercase;color:#f0a27e}
+.h{font-weight:850;letter-spacing:-.045em;line-height:1}
+.cap{left:90px;right:90px;top:1590px;text-align:center;font-weight:700;font-size:44px;line-height:1.25;letter-spacing:-.01em;color:rgba(255,254,250,.92)}
+.cap b{font-weight:700;color:#f0a27e}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body><div id="ov"></div>
+<script type="module" src="main.js"></script>
+</body></html>
