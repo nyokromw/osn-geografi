@@ -1,0 +1,23 @@
+Di pesisir utara Jawa, sebagian kampung kini tergenang air laut setiap hari, bahkan saat langit cerah. Tidak ada hujan, tidak ada sungai yang meluap. Air datang dari laut. Mengapa?
+
+Sebelum menjawab, kita pahami banjir yang paling umum dulu. Setiap sungai punya daerah tangkapan air yang disebut daerah aliran sungai, disingkat DAS, atau watershed. Hujan yang turun di DAS sebagian meresap ke tanah, disebut infiltrasi, dan sebagian mengalir di permukaan, disebut limpasan, atau runoff. Limpasan inilah yang mengisi sungai.
+
+Seberapa banyak hujan menjadi limpasan ditentukan oleh koefisien limpasan, ditulis C. Hutan menyerap banyak air, sehingga C-nya kecil, sekitar nol koma satu sampai nol koma dua. Permukiman dan jalan beraspal hampir tidak menyerap air, sehingga C-nya besar, bisa nol koma tujuh sampai nol koma sembilan lima. Jadi saat hutan di hulu berubah menjadi permukiman, sungai menerima lebih banyak air dengan lebih cepat.
+
+Untuk menghitung debit puncak banjir, OSN sering memakai metode rasional, atau rational method. Debit sama dengan nol koma dua tujuh delapan, dikali C, dikali intensitas hujan dalam milimeter per jam, dikali luas DAS dalam kilometer persegi. Hasilnya dalam meter kubik per detik. Angka nol koma dua tujuh delapan hanyalah pengubah satuan.
+
+Banjir punya beberapa jenis. Banjir kiriman datang dari hujan di hulu. Banjir bandang, atau flash flood, datang tiba-tiba dengan arus deras yang membawa batu dan kayu. Banjir genangan terjadi saat air hujan lokal tidak bisa mengalir. Dan banjir rob, atau tidal flood, yang menjawab pertanyaan awal.
+
+Banjir rob terjadi saat air laut pasang menggenangi daratan pesisir. Masalahnya makin parah karena dua hal. Muka laut naik akibat pemanasan global, sekitar beberapa milimeter per tahun. Dan daratannya sendiri turun, atau ambles. Amblesan tanah, atau land subsidence, terjadi terutama karena air tanah disedot berlebihan, sehingga lapisan tanah di bawahnya memadat. Di beberapa titik di Jakarta, Semarang, Pekalongan, dan Demak, tanah ambles beberapa sentimeter per tahun, jauh lebih cepat daripada kenaikan muka laut.
+
+Di pesisir juga terjadi abrasi, yaitu pengikisan pantai oleh gelombang laut. Abrasi makin cepat saat hutan mangrove yang melindungi pantai ditebang.
+
+Mitigasinya beragam: menjaga hutan di hulu, membuat sumur resapan dan biopori, menormalkan sungai, membangun tanggul laut, mengurangi pengambilan air tanah, dan menanam kembali mangrove.
+
+Sekarang, coba kerjakan soal ini.
+
+Debit sama dengan nol koma dua tujuh delapan dikali nol koma enam dikali lima puluh dikali sepuluh. Nol koma dua tujuh delapan dikali tiga ratus sama dengan delapan puluh tiga koma empat meter kubik per detik. Jawabannya B.
+
+Ada dua jebakan. Pertama, banjir rob tidak membutuhkan hujan. Rob datang dari pasang air laut di daratan yang rendah dan ambles. Kedua, dalam metode rasional jangan lupa faktor nol koma dua tujuh delapan, karena intensitas hujan dalam milimeter per jam dan luas dalam kilometer persegi.
+
+Ringkasnya: tutupan lahan di DAS menentukan koefisien limpasan, debit puncak dihitung dengan nol koma dua tujuh delapan dikali C dikali I dikali A, dan rob terjadi karena pasang, kenaikan muka laut, dan amblesan tanah. Berikutnya, kekeringan dan kebakaran hutan dan lahan. Latihan soalnya ada di O S N Geo titik I D.

@@ -1,0 +1,252 @@
+1
+00:00:03,000 --> 00:00:07,300
+Di pesisir utara Jawa, sebagian kampung kini tergenang air laut setiap hari,
+
+2
+00:00:07,350 --> 00:00:08,640
+bahkan saat langit cerah.
+
+3
+00:00:09,020 --> 00:00:11,480
+Tidak ada hujan, tidak ada sungai yang meluap.
+
+4
+00:00:11,620 --> 00:00:12,950
+Air datang dari laut.
+
+5
+00:00:13,150 --> 00:00:13,750
+Mengapa?
+
+6
+00:00:14,490 --> 00:00:17,350
+Sebelum menjawab, kita pahami banjir yang paling umum dulu.
+
+7
+00:00:17,700 --> 00:00:22,190
+Setiap sungai punya daerah tangkapan air yang disebut daerah aliran sungai,
+
+8
+00:00:22,240 --> 00:00:24,060
+disingkat DAS, atau watershed.
+
+9
+00:00:24,690 --> 00:00:28,730
+Hujan yang turun di DAS sebagian meresap ke tanah, disebut infiltrasi, dan
+
+10
+00:00:28,780 --> 00:00:32,610
+sebagian mengalir di permukaan, disebut limpasan, atau runoff.
+
+11
+00:00:32,920 --> 00:00:34,890
+Limpasan inilah yang mengisi sungai.
+
+12
+00:00:35,530 --> 00:00:39,750
+Seberapa banyak hujan menjadi limpasan ditentukan oleh koefisien limpasan,
+
+13
+00:00:39,800 --> 00:00:40,620
+ditulis C.
+
+14
+00:00:41,030 --> 00:00:45,170
+Hutan menyerap banyak air, sehingga C-nya kecil, sekitar nol koma satu sampai
+
+15
+00:00:45,220 --> 00:00:46,140
+nol koma dua.
+
+16
+00:00:46,630 --> 00:00:50,350
+Permukiman dan jalan beraspal hampir tidak menyerap air, sehingga C-nya
+
+17
+00:00:50,400 --> 00:00:53,240
+besar, bisa nol koma tujuh sampai nol koma sembilan lima.
+
+18
+00:00:53,680 --> 00:00:57,650
+Jadi saat hutan di hulu berubah menjadi permukiman, sungai menerima lebih
+
+19
+00:00:57,700 --> 00:00:59,250
+banyak air dengan lebih cepat.
+
+20
+00:00:59,730 --> 00:01:03,350
+Untuk menghitung debit puncak banjir, OSN sering memakai metode rasional,
+
+21
+00:01:03,400 --> 00:01:04,970
+atau rational method.
+
+22
+00:01:05,290 --> 00:01:09,830
+Debit sama dengan nol koma dua tujuh delapan, dikali C, dikali intensitas
+
+23
+00:01:09,880 --> 00:01:13,980
+hujan dalam milimeter per jam, dikali luas DAS dalam kilometer persegi.
+
+24
+00:01:14,180 --> 00:01:16,390
+Hasilnya dalam meter kubik per detik.
+
+25
+00:01:16,640 --> 00:01:19,610
+Angka nol koma dua tujuh delapan hanyalah pengubah satuan.
+
+26
+00:01:20,230 --> 00:01:21,970
+Banjir punya beberapa jenis.
+
+27
+00:01:22,190 --> 00:01:24,630
+Banjir kiriman datang dari hujan di hulu.
+
+28
+00:01:24,960 --> 00:01:29,090
+Banjir bandang, atau flash flood, datang tiba-tiba dengan arus deras yang
+
+29
+00:01:29,140 --> 00:01:30,650
+membawa batu dan kayu.
+
+30
+00:01:30,870 --> 00:01:34,640
+Banjir genangan terjadi saat air hujan lokal tidak bisa mengalir.
+
+31
+00:01:34,850 --> 00:01:38,680
+Dan banjir rob, atau tidal flood, yang menjawab pertanyaan awal.
+
+32
+00:01:39,070 --> 00:01:43,130
+Banjir rob terjadi saat air laut pasang menggenangi daratan pesisir.
+
+33
+00:01:43,300 --> 00:01:45,210
+Masalahnya makin parah karena dua hal.
+
+34
+00:01:45,660 --> 00:01:50,090
+Muka laut naik akibat pemanasan global, sekitar beberapa milimeter per tahun.
+
+35
+00:01:50,230 --> 00:01:52,820
+Dan daratannya sendiri turun, atau ambles.
+
+36
+00:01:53,330 --> 00:01:57,820
+Amblesan tanah, atau land subsidence, terjadi terutama karena air tanah
+
+37
+00:01:57,870 --> 00:02:01,320
+disedot berlebihan, sehingga lapisan tanah di bawahnya memadat.
+
+38
+00:02:01,630 --> 00:02:05,920
+Di beberapa titik di Jakarta, Semarang, Pekalongan, dan Demak, tanah ambles
+
+39
+00:02:05,970 --> 00:02:10,810
+beberapa sentimeter per tahun, jauh lebih cepat daripada kenaikan muka laut.
+
+40
+00:02:11,210 --> 00:02:15,640
+Di pesisir juga terjadi abrasi, yaitu pengikisan pantai oleh gelombang laut.
+
+41
+00:02:15,900 --> 00:02:19,750
+Abrasi makin cepat saat hutan mangrove yang melindungi pantai ditebang.
+
+42
+00:02:20,250 --> 00:02:21,720
+Mitigasinya beragam:
+
+43
+00:02:22,030 --> 00:02:27,320
+menjaga hutan di hulu, membuat sumur resapan dan biopori, menormalkan sungai,
+
+44
+00:02:27,370 --> 00:02:31,590
+membangun tanggul laut, mengurangi pengambilan air tanah, dan menanam kembali
+
+45
+00:02:31,640 --> 00:02:32,300
+mangrove.
+
+46
+00:02:32,750 --> 00:02:34,760
+Sekarang, coba kerjakan soal ini.
+
+47
+00:02:39,200 --> 00:02:44,150
+Debit sama dengan nol koma dua tujuh delapan dikali nol koma enam dikali
+
+48
+00:02:44,200 --> 00:02:46,300
+lima puluh dikali sepuluh.
+
+49
+00:02:46,800 --> 00:02:51,350
+Nol koma dua tujuh delapan dikali tiga ratus sama dengan delapan puluh tiga
+
+50
+00:02:51,400 --> 00:02:53,460
+koma empat meter kubik per detik.
+
+51
+00:02:53,720 --> 00:02:54,750
+Jawabannya B.
+
+52
+00:02:55,180 --> 00:02:56,270
+Ada dua jebakan.
+
+53
+00:02:56,570 --> 00:02:59,630
+Pertama, banjir rob tidak membutuhkan hujan.
+
+54
+00:02:59,960 --> 00:03:03,820
+Rob datang dari pasang air laut di daratan yang rendah dan ambles.
+
+55
+00:03:04,200 --> 00:03:09,230
+Kedua, dalam metode rasional jangan lupa faktor nol koma dua tujuh delapan,
+
+56
+00:03:09,280 --> 00:03:13,240
+karena intensitas hujan dalam milimeter per jam dan luas dalam kilometer
+
+57
+00:03:13,290 --> 00:03:14,000
+persegi.
+
+58
+00:03:14,420 --> 00:03:15,260
+Ringkasnya:
+
+59
+00:03:15,440 --> 00:03:19,900
+tutupan lahan di DAS menentukan koefisien limpasan, debit puncak dihitung
+
+60
+00:03:19,950 --> 00:03:25,320
+dengan nol koma dua tujuh delapan dikali C dikali I dikali A, dan rob terjadi
+
+61
+00:03:25,370 --> 00:03:28,430
+karena pasang, kenaikan muka laut, dan amblesan tanah.
+
+62
+00:03:28,860 --> 00:03:31,930
+Berikutnya, kekeringan dan kebakaran hutan dan lahan.
+
+63
+00:03:32,130 --> 00:03:34,940
+Latihan soalnya ada di OSNGEO.id.
+
