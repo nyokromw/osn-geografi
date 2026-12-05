@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { BellRing, ClipboardList, FileText, Images, LayoutDashboard, Layers3, LogOut, Megaphone, Menu, MessageCircle, Receipt, ShieldCheck, Ticket, UserRound, Users, Video, X } from 'lucide-react'
+import { BarChart3, BellRing, ClipboardList, FileText, Images, LayoutDashboard, Layers3, LogOut, Megaphone, Menu, MessageCircle, Receipt, ShieldCheck, Ticket, UserRound, Users, Video, X } from 'lucide-react'
 import { Brand, PageLoading } from '../components/atlas'
 import { accessLabels, membershipExpiry, membershipFeatures, requiredAccess, rupiah, type MembershipPlan } from '../lib/membership'
 import { supabase } from '../lib/supabase'
@@ -14,9 +14,10 @@ import { StudentRoster } from './students'
 import { MidtransPayments } from './midtrans-payments'
 import { ClassAdmin } from './classes'
 import { FollowUpList, WhatsAppGroupSettings } from './engagement'
+import { AdminStatistics } from './statistics'
 
 type View =
-  | 'dashboard' | 'siswa'
+  | 'dashboard' | 'siswa' | 'statistik'
   | 'paket_tryout' | 'soal_tryout'
   | 'pendalaman' | 'soal_pendalaman'
   | 'video' | 'modul'
@@ -291,6 +292,7 @@ const handleResetPassword = async (email: string) => {
   const menuGroups = [
     { group: 'Manajemen', items: [
       { label: 'Dashboard', key: 'dashboard', Icon: LayoutDashboard },
+      { label: 'Statistik kunjungan', key: 'statistik', Icon: BarChart3 },
       { label: 'Data siswa', key: 'siswa', Icon: Users },
     ] },
     { group: 'Ujian', items: [
@@ -552,6 +554,7 @@ const handleResetPassword = async (email: string) => {
             </div>
           )}
 
+          {view === 'statistik' && <AdminStatistics />}
           {view === 'video_beranda' && <LandingVideoSettings />}
           {view === 'grup_wa' && <WhatsAppGroupSettings />}
           {view === 'follow_up' && <FollowUpList />}
