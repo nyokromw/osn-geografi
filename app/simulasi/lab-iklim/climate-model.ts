@@ -7,7 +7,12 @@ export type Enso = -1 | 0 | 1   // −1 La Niña, 0 normal, +1 El Niño
 export type Iod = -1 | 0 | 1    // −1 negative, 0 neutral, +1 positive
 export type ClimateState = { month: number; enso: Enso; iod: Iod }   // month 1..12
 
-export const VIEW = { lonMin: 28, lonMax: 293, latMin: -40, latMax: 40 }
+export type View = { lonMin: number; lonMax: number; latMin: number; latMax: number }
+/** Whole world for the global circulation; the tropical Indo-Pacific for monsoon, ENSO and IOD. */
+export const VIEWS = {
+  global: { lonMin: 20, lonMax: 380, latMin: -75, latMax: 75 },
+  tropis: { lonMin: 28, lonMax: 293, latMin: -40, latMax: 40 },
+} satisfies Record<string, View>
 
 const g = (x: number, mu: number, sigma: number) => Math.exp(-(((x - mu) / sigma) ** 2))
 const smooth = (x: number, a: number, b: number) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t) }
@@ -44,7 +49,7 @@ export function sst(lon: number, lat: number, s: ClimateState) {
   t -= 4.0 * g(lat, -14, 12) * smooth(lon, 268, 280)
   // Western Pacific warm pool / Maritime Continent.
   t += 0.7 * g(lat, 2, 12) * g(lon, 140, 25)
-  return t + sstAnomaly(lon, lat, s)
+  return Math.max(-1.8, t + sstAnomaly(lon, lat, s))
 }
 
 /** Near-surface wind (u east, v north), arbitrary m/s-like units. */
@@ -52,9 +57,9 @@ export function wind(lon: number, lat: number, s: ClimateState): [number, number
   const phase = seasonPhase(s.month)                 // +1 Jan, −1 Jul
   const ns = Math.sign(lat) || 1
   const al = Math.abs(lat)
-  // Trade winds (NE in the north, SE in the south) and the mid-latitude westerlies.
-  let u = -6.5 * g(al, 14, 11) + 7 * g(al, 46, 10)
-  let v = -ns * 2.6 * g(al, 14, 10) + ns * 1.4 * g(al, 42, 9)
+  // Trade winds (NE in the north, SE in the south), mid-latitude westerlies, and polar easterlies.
+  let u = -6.5 * g(al, 14, 11) + 7 * g(al, 46, 10) - 4.5 * g(al, 75, 8)
+  let v = -ns * 2.6 * g(al, 14, 10) + ns * 1.4 * g(al, 42, 9) - ns * 1.8 * g(al, 74, 8)
 
   const w = monsoonSector(lon)
   if (w > 0) {
@@ -83,6 +88,13 @@ export function itczLat(lon: number, month: number) {
   const africa = 3 - 9 * phase
   const afr = 1 - smooth(lon, 45, 65)
   return afr * africa + (1 - afr) * (w * monsoon + (1 - w) * ocean)
+}
+
+/** Zonal-mean ITCZ latitude, for the pole-to-pole cell diagrams. */
+export function itczMean(month: number) {
+  let sum = 0, n = 0
+  for (let lon = 0; lon < 360; lon += 10) { sum += itczLat(lon, month); n++ }
+  return sum / n
 }
 
 /** Where the rising branches of the Walker circulation sit (degrees east) and their strength. */
