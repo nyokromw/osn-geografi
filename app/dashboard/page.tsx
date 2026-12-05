@@ -15,6 +15,7 @@ import { LearningProgress, type StudyResult } from './learning-progress'
 import { VideoLibrary, isComingSoon, type LearningVideo } from './learning-video'
 import { ClassroomPanel } from './classroom'
 import { accuracy, activityByDay, ActivityHeatmap, DashboardHero, KpiCard, MeterBar, QuickLink, studyStreak } from './overview'
+import { DrillCard, Reminders, WhatsAppGroups } from './engagement'
 import './dashboard.css'
 
 const menu = [
@@ -282,6 +283,14 @@ export default function DashboardPage() {
                 <Ticket size={16} aria-hidden="true" /> Paket saya
               </button>
             </DashboardHero>
+
+            {user && <Reminders userId={user.id} savedCount={savedTryouts.size} started={riwayat.length + practiceAll.length > 0}
+              onTryout={() => navTo('tryout')} />}
+
+            <div className="grid items-stretch gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+              <DrillCard access={learningAccess} />
+              <WhatsAppGroups />
+            </div>
 
             <dl className="dash-kpis">
               <KpiCard label="Sesi selesai" value={loadErrors.tryout ? null : totalSessions}

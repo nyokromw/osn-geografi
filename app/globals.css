@@ -433,3 +433,7 @@ button:not(:disabled) { cursor: pointer; }
   .landing-prediction-points { grid-template-columns: minmax(0, 1fr); }
   .landing-ladder-row { grid-template-columns: 5.6rem minmax(0, 1fr) 4rem; }
 }
+
+/* Tryout ranking card */
+.rank-card { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: 1.2rem 1.3rem; border-radius: 1rem; background: linear-gradient(135deg, var(--color-forest-800), #2c5a4b); color: #fff7e7; }
+.rank-card-badge { display: grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; background: var(--color-clay-600); color: #fff; flex: none; box-shadow: 0 0 0 6px #fffefa1f; }

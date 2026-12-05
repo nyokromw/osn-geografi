@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { ClipboardList, FileText, Images, LayoutDashboard, Layers3, LogOut, Megaphone, Menu, Receipt, ShieldCheck, Ticket, UserRound, Users, Video, X } from 'lucide-react'
+import { BellRing, ClipboardList, FileText, Images, LayoutDashboard, Layers3, LogOut, Megaphone, Menu, MessageCircle, Receipt, ShieldCheck, Ticket, UserRound, Users, Video, X } from 'lucide-react'
 import { Brand, PageLoading } from '../components/atlas'
 import { accessLabels, membershipExpiry, membershipFeatures, requiredAccess, rupiah, type MembershipPlan } from '../lib/membership'
 import { supabase } from '../lib/supabase'
@@ -13,6 +13,7 @@ import { loadStudentOverview, type StudentProfile } from './student-data'
 import { StudentRoster } from './students'
 import { MidtransPayments } from './midtrans-payments'
 import { ClassAdmin } from './classes'
+import { FollowUpList, WhatsAppGroupSettings } from './engagement'
 
 type View =
   | 'dashboard' | 'siswa'
@@ -20,7 +21,7 @@ type View =
   | 'pendalaman' | 'soal_pendalaman'
   | 'video' | 'modul'
   | 'membership' | 'transaksi' | 'kelas'
-  | 'pengumuman' | 'banner' | 'video_beranda'
+  | 'pengumuman' | 'banner' | 'video_beranda' | 'grup_wa' | 'follow_up'
 
 const accessOptions = Object.entries(accessLabels).map(([value, label]) => ({ value, label }))
 const mediaAccessOptions = accessOptions.filter(({ value }) => value === 'gratis' || value === 'platinum')
@@ -307,6 +308,8 @@ const handleResetPassword = async (email: string) => {
     ] },
     { group: 'Publikasi', items: [
       { label: 'Video beranda', key: 'video_beranda', Icon: Video },
+      { label: 'Grup WhatsApp', key: 'grup_wa', Icon: MessageCircle },
+      { label: 'Follow-up siswa', key: 'follow_up', Icon: BellRing },
       { label: 'Pengumuman', key: 'pengumuman', Icon: Megaphone },
       { label: 'Banner', key: 'banner', Icon: Images },
     ] },
@@ -550,6 +553,8 @@ const handleResetPassword = async (email: string) => {
           )}
 
           {view === 'video_beranda' && <LandingVideoSettings />}
+          {view === 'grup_wa' && <WhatsAppGroupSettings />}
+          {view === 'follow_up' && <FollowUpList />}
 
           {/* ── PAKET TRYOUT (list) ───────────────────────────────── */}
           {view === 'paket_tryout' && (
