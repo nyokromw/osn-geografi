@@ -71,7 +71,7 @@ export default function LabLempengPage() {
               ))}
             </div>
           </div>
-          <TectonicMap viewKey={lesson.view} layers={layers} focus={focus} minMag={minMag} tags={step.tags} onTerm={setTermKey}
+          <TectonicMap resetKey={`${lessonIndex}-${stepIndex}`} viewKey={lesson.view} layers={layers} focus={focus} minMag={minMag} tags={step.tags} onTerm={setTermKey}
             onStats={s => setShown(s.shown)} />
           <div className="sim-legend tec-legend">
             {layers.bounds && (

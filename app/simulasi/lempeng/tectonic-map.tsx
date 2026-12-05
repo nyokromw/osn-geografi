@@ -5,6 +5,7 @@ import { geoEquirectangular, geoPath, type GeoProjection } from 'd3-geo'
 import { feature } from 'topojson-client'
 import type { Topology, GeometryCollection } from 'topojson-specification'
 import type { Feature, FeatureCollection, LineString } from 'geojson'
+import { useMapZoom, ZoomFrame, type Zoom } from '../map-zoom'
 
 export type BoundaryKind = 'divergen' | 'konvergen' | 'transform'
 export type Layers = { plates: boolean; bounds: boolean; quakes: boolean; volcanoes: boolean }
@@ -61,18 +62,18 @@ function loadData() {
   return dataPromise
 }
 
-function makeProjection(view: View, width: number, height: number): GeoProjection {
+function makeProjection(view: View, width: number, height: number, z: Zoom): GeoProjection {
   const lonSpan = view.lonMax - view.lonMin
   const scale = width / (lonSpan * Math.PI / 180)
   return geoEquirectangular()
     .rotate([-(view.lonMin + view.lonMax) / 2, 0])
-    .scale(scale)
-    .translate([width / 2, scale * view.latMax * Math.PI / 180])
+    .scale(scale * z.k)
+    .translate([width / 2 * z.k + z.x, scale * view.latMax * Math.PI / 180 * z.k + z.y])
     .clipExtent([[0, 0], [width, height]])
 }
 
-export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onStats }: {
-  viewKey: ViewKey; layers: Layers; focus: BoundaryKind | 'all'; minMag: number; tags: MapTag[]; onTerm: (t: string) => void
+export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onStats, resetKey = '' }: {
+  viewKey: ViewKey; layers: Layers; focus: BoundaryKind | 'all'; minMag: number; tags: MapTag[]; onTerm: (t: string) => void; resetKey?: string
   onStats?: (s: { shown: number }) => void
 }) {
   const view = VIEWS[viewKey]
@@ -84,7 +85,9 @@ export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onSt
   const [probe, setProbe] = useState<{ x: number; y: number; q: Data['quakes'][number] | null; plate: string | null } | null>(null)
   const width = outer ? Math.max(720, outer) : 0
   const height = Math.round(width * (view.latMax - view.latMin) / (view.lonMax - view.lonMin))
-  const projection = useMemo(() => (width ? makeProjection(view, width, height) : null), [view, width, height])
+  const mapEl = useRef<HTMLDivElement>(null)
+  const { zoom, zoomed, dragging, hint, controls, layerStyle } = useMapZoom(mapEl, width, height, `${viewKey}|${resetKey}`)
+  const projection = useMemo(() => (width ? makeProjection(view, width, height, zoom) : null), [view, width, height, zoom])
 
   useEffect(() => {
     let active = true
@@ -132,7 +135,7 @@ export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onSt
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
     ctx.clearRect(0, 0, width, height)
     if (!layers.quakes) return
-    const k = viewKey === 'indonesia' ? 1.7 : 1
+    const k = (viewKey === 'indonesia' ? 1.7 : 1) * Math.min(2.5, Math.sqrt(zoom.k))
     for (const q of visibleQuakes) {
       const p = projection([q[0], q[1]])
       if (!p || p[0] < 0 || p[0] > width || p[1] < 0 || p[1] > height) continue
@@ -142,7 +145,7 @@ export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onSt
       if (q[3] >= 7.5) { ctx.globalAlpha = 0.9; ctx.lineWidth = 1; ctx.strokeStyle = '#fff'; ctx.stroke() }
     }
     ctx.globalAlpha = 1
-  }, [projection, visibleQuakes, layers.quakes, width, height, viewKey])
+  }, [projection, visibleQuakes, layers.quakes, width, height, viewKey, zoom.k])
 
   const boundPaths = useMemo(() => {
     if (!projection || !data) return null
@@ -156,6 +159,7 @@ export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onSt
 
   const onMove = (e: React.PointerEvent<HTMLDivElement>) => {
     if (!projection || !data) return
+    if (dragging) { setProbe(null); return }
     const r = e.currentTarget.getBoundingClientRect()
     const x = e.clientX - r.left, y = e.clientY - r.top
     let best: Data['quakes'][number] | null = null, bd = 49
@@ -168,9 +172,11 @@ export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onSt
   }
 
   return (
+    <ZoomFrame controls={controls} hint={hint} zoomed={zoomed}>
     <div ref={scroller} className="sim-map-scroll">
       {width > 0 && (
-        <div className="sim-map" style={{ width, height }} onPointerMove={onMove} onPointerDown={onMove} onPointerLeave={() => setProbe(null)}>
+        <div ref={mapEl} className="sim-map" data-zoomed={zoomed} data-dragging={dragging} style={{ width, height }} onPointerMove={onMove} onPointerDown={onMove} onPointerLeave={() => setProbe(null)}>
+          <div className="sim-map-layer" style={layerStyle}>
           <canvas ref={base} style={{ width, height }} role="img"
             aria-label={viewKey === 'dunia' ? 'Peta dunia Natural Earth dengan lempeng dan batas lempeng PB2002' : 'Peta Indonesia dengan batas lempeng, gempa, dan gunung api'} />
           <svg className="sim-map-overlay" width={width} height={height} viewBox={`0 0 ${width} ${height}`} aria-hidden="true">
@@ -183,12 +189,14 @@ export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onSt
           <svg className="sim-map-overlay" width={width} height={height} viewBox={`0 0 ${width} ${height}`} aria-hidden="true">
             {layers.volcanoes && VOLCANOES.map(v => {
               const [x, y] = point(v.lon, v.lat)
-              const s = viewKey === 'indonesia' ? 6 : 3
+              const s = (viewKey === 'indonesia' ? 6 : 3) * Math.min(2, Math.sqrt(zoom.k))
+              if (x < -10 || x > width + 10 || y < -10 || y > height + 10) return null
               return <path key={v.name} className="tec-volc" d={`M${x},${y - s} L${x + s},${y + s * 0.8} L${x - s},${y + s * 0.8} Z`} />
             })}
           </svg>
           {tags.map(t => {
             const [x, y] = point(t.lon, t.lat)
+            if (x < -30 || x > width + 30 || y < -12 || y > height + 12) return null
             return (
               <button key={`${t.term}-${t.lon}-${t.lat}`} type="button" className="sim-tag tec-tag" data-tone={t.tone ?? 'info'}
                 data-edge={x < 110 ? 'l' : x > width - 110 ? 'r' : undefined}
@@ -197,6 +205,7 @@ export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onSt
               </button>
             )
           })}
+          </div>
           {probe?.q && (
             <div className="sim-probe" style={{ left: Math.min(probe.x + 14, width - 190), top: Math.max(probe.y - 80, 6) }}>
               <strong>Gempa M{probe.q[3].toFixed(1)} · {probe.q[4]}</strong>
@@ -207,6 +216,7 @@ export function TectonicMap({ viewKey, layers, focus, minMag, tags, onTerm, onSt
         </div>
       )}
     </div>
+    </ZoomFrame>
   )
 }
 

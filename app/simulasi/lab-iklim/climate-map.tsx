@@ -7,6 +7,7 @@ import type { Topology, GeometryCollection } from 'topojson-specification'
 import type { FeatureCollection, MultiLineString } from 'geojson'
 import { VIEWS, impacts, itczLat, itczMean, sst, sstAnomaly, wind, type ClimateState, type View } from './climate-model'
 import type { TermKey } from './glossary'
+import { useMapZoom, ZoomFrame } from '../map-zoom'
 
 export type Layers = { cells: boolean; pressure: boolean; sst: boolean; anomaly: boolean; wind: boolean; itcz: boolean; impacts: boolean }
 export type ViewKey = keyof typeof VIEWS
@@ -53,8 +54,8 @@ const fmtLon = (lon: number) => { const l = ((lon + 540) % 360) - 180; return `$
 const fmtLat = (lat: number) => `${Math.abs(lat).toFixed(0)}°${lat < 0 ? 'LS' : 'LU'}`
 const press = (e: KeyboardEvent, run: () => void) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); run() } }
 
-export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, showIod = false }: {
-  showIod?: boolean; viewKey: ViewKey; state: ClimateState; layers: Layers; animate: boolean; tags: MapTag[]; onTerm: (t: TermKey) => void
+export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, showIod = false, resetKey = '' }: {
+  showIod?: boolean; resetKey?: string; viewKey: ViewKey; state: ClimateState; layers: Layers; animate: boolean; tags: MapTag[]; onTerm: (t: TermKey) => void
 }) {
   const view: View = VIEWS[viewKey]
   const lonSpan = view.lonMax - view.lonMin, latSpan = view.latMax - view.latMin
@@ -67,10 +68,12 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
   const [probe, setProbe] = useState<{ x: number; y: number; lon: number; lat: number } | null>(null)
   const width = outer ? Math.max(MIN_WIDTH, outer - strip) : 0
   const height = Math.round(width * latSpan / lonSpan)
-  const xOf = (lon: number) => (lon - view.lonMin) / lonSpan * width
-  const yOf = (lat: number) => (view.latMax - lat) / latSpan * height
-  const live = useRef({ state, layers, animate })
-  useEffect(() => { live.current = { state, layers, animate } })
+  const mapEl = useRef<HTMLDivElement>(null)
+  const { zoom, zoomed, dragging, hint, controls, layerStyle } = useMapZoom(mapEl, width, height, `${viewKey}|${resetKey}`)
+  const xOf = (lon: number) => (lon - view.lonMin) / lonSpan * width * zoom.k + zoom.x
+  const yOf = (lat: number) => (view.latMax - lat) / latSpan * height * zoom.k + zoom.y
+  const live = useRef({ state, layers, animate, zoom })
+  useEffect(() => { live.current = { state, layers, animate, zoom } })
 
   useEffect(() => {
     let active = true
@@ -86,17 +89,9 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
     return () => ro.disconnect()
   }, [])
 
-  // Base layer: ocean colouring (cell bands, SST or anomaly), then Natural Earth land and borders.
-  useEffect(() => {
-    const canvas = base.current
-    if (!canvas || !width) return
-    const dpr = Math.min(2, window.devicePixelRatio || 1)
-    canvas.width = width * dpr; canvas.height = height * dpr
-    const ctx = canvas.getContext('2d')!
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-    const xs = (lon: number) => (lon - view.lonMin) / lonSpan * width
-    const ys = (lat: number) => (view.latMax - lat) / latSpan * height
-
+  // Ocean colouring (cell bands, SST or anomaly) as a small raster, rebuilt only when the model changes.
+  const raster = useMemo(() => {
+    if (!width || typeof document === 'undefined') return null
     const res = viewKey === 'global' ? 1 : 2
     const cols = lonSpan * res, rows = latSpan * res
     const raster = document.createElement('canvas')
@@ -115,12 +110,26 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
       }
     }
     rctx.putImageData(img, 0, 0)
+    return raster
+  }, [width, state, layers.cells, layers.sst, layers.anomaly, viewKey, view, lonSpan, latSpan])
+
+  // Base layer: the ocean raster, then Natural Earth land and borders, drawn at the current zoom.
+  useEffect(() => {
+    const canvas = base.current
+    if (!canvas || !width || !raster) return
+    const dpr = Math.min(2, window.devicePixelRatio || 1)
+    canvas.width = width * dpr; canvas.height = height * dpr
+    const ctx = canvas.getContext('2d')!
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
+    const { k, x: zx, y: zy } = zoom
+    const xs = (lon: number) => (lon - view.lonMin) / lonSpan * width * k + zx
+    const ys = (lat: number) => (view.latMax - lat) / latSpan * height * k + zy
     ctx.imageSmoothingEnabled = true
-    ctx.drawImage(raster, 0, 0, width, height)
+    ctx.drawImage(raster, zx, zy, width * k, height * k)
 
     if (world) {
       const projection = geoEquirectangular().rotate([-(view.lonMin + view.lonMax) / 2, 0])
-        .scale(width / (lonSpan * Math.PI / 180)).translate([width / 2, height / 2])
+        .scale(width / (lonSpan * Math.PI / 180) * k).translate([width / 2 * k + zx, height / 2 * k + zy])
       const path = geoPath(projection, ctx)
       ctx.beginPath(); path(world.land)
       ctx.fillStyle = layers.cells ? 'rgba(244,239,228,.82)' : '#ece4d3'; ctx.fill()
@@ -136,10 +145,10 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
       const y = ys(lat)
       ctx.strokeStyle = lat === 0 ? 'rgba(27,50,43,.55)' : 'rgba(27,50,43,.28)'
       ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(width, y); ctx.stroke()
-      ctx.fillStyle = 'rgba(27,50,43,.8)'; ctx.fillText(label, xs(view.lonMin + 14), y - 4)
+      ctx.fillStyle = 'rgba(27,50,43,.8)'; ctx.fillText(label, Math.max(6, xs(view.lonMin + 14)), y - 4)
     }
     ctx.setLineDash([])
-  }, [width, height, world, state, layers.cells, layers.sst, layers.anomaly, viewKey, view, lonSpan, latSpan])
+  }, [width, height, world, raster, zoom, layers.cells, viewKey, view, lonSpan, latSpan])
 
   // Wind layer: particles advected by the model wind, leaving short fading trails.
   useEffect(() => {
@@ -149,11 +158,21 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
     canvas.width = width * dpr; canvas.height = height * dpr
     const ctx = canvas.getContext('2d')!
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-    const xs = (lon: number) => (lon - view.lonMin) / lonSpan * width
-    const ys = (lat: number) => (view.latMax - lat) / latSpan * height
+    const xs = (lon: number) => { const z = live.current.zoom; return (lon - view.lonMin) / lonSpan * width * z.k + z.x }
+    const ys = (lat: number) => { const z = live.current.zoom; return (view.latMax - lat) / latSpan * height * z.k + z.y }
+    // Longitude/latitude box currently on screen, so particles stay dense when zoomed in.
+    const visible = () => {
+      const z = live.current.zoom
+      const lon0 = view.lonMin + (-z.x / z.k) / width * lonSpan, lon1 = view.lonMin + ((width - z.x) / z.k) / width * lonSpan
+      const lat1 = view.latMax - (-z.y / z.k) / height * latSpan, lat0 = view.latMax - ((height - z.y) / z.k) / height * latSpan
+      return { lon0, lon1, lat0, lat1 }
+    }
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     const count = Math.round((width < 900 ? 800 : 1500) * (viewKey === 'global' ? 1.3 : 1))
-    const spawn = () => ({ lon: view.lonMin + Math.random() * lonSpan, lat: view.latMin + Math.random() * latSpan, age: Math.floor(Math.random() * 120) })
+    const spawn = () => {
+      const v = visible()
+      return { lon: v.lon0 + Math.random() * (v.lon1 - v.lon0), lat: v.lat0 + Math.random() * (v.lat1 - v.lat0), age: Math.floor(Math.random() * 120) }
+    }
     const particles = Array.from({ length: count }, spawn)
     const step = viewKey === 'global' ? 7 : 6
 
@@ -161,8 +180,11 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
       ctx.clearRect(0, 0, width, height)
       if (!live.current.layers.wind) return
       ctx.strokeStyle = 'rgba(16,37,30,.8)'; ctx.fillStyle = 'rgba(16,37,30,.8)'; ctx.lineWidth = 1.3
-      for (let lat = view.latMax - 4; lat > view.latMin; lat -= step) {
-        for (let lon = view.lonMin + 4; lon < view.lonMax; lon += step + 1) {
+      const zk = live.current.zoom.k, gs = step / zk, box = visible()
+      for (let lat = view.latMax - 4 / zk; lat > view.latMin; lat -= gs) {
+        if (lat > box.lat1 + gs || lat < box.lat0 - gs) continue
+        for (let lon = view.lonMin + 4 / zk; lon < view.lonMax; lon += gs + 1 / zk) {
+          if (lon < box.lon0 - gs || lon > box.lon1 + gs) continue
           const [u, v] = wind(lon, lat, live.current.state)
           const sp = Math.hypot(u, v)
           if (sp < 0.6) continue
@@ -184,7 +206,7 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
       raf = requestAnimationFrame(frame)
       const { state: s, layers: l, animate: run } = live.current
       if (reduced || !run) {
-        const key = JSON.stringify([s, l.wind])
+        const key = JSON.stringify([s, l.wind, live.current.zoom])
         if (key !== lastStatic) { lastStatic = key; drawArrows() }
         return
       }
@@ -197,14 +219,15 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
       ctx.lineWidth = 1.15
       ctx.strokeStyle = 'rgba(14,32,26,.78)'
       ctx.beginPath()
-      const k = viewKey === 'global' ? 0.03 : 0.022
+      const k = (viewKey === 'global' ? 0.03 : 0.022) / live.current.zoom.k
+      const vis = visible()
       for (const p of particles) {
         const [u, v] = wind(p.lon, p.lat, s)
         const x0 = xs(p.lon), y0 = ys(p.lat)
         p.lon += u * k / Math.max(0.35, Math.cos(p.lat * Math.PI / 180))
         p.lat += v * k
         p.age++
-        if (p.age > 150 || p.lon < view.lonMin || p.lon > view.lonMax || p.lat < view.latMin || p.lat > view.latMax || Math.hypot(u, v) < 0.3) {
+        if (p.age > 150 || p.lon < Math.max(view.lonMin, vis.lon0) || p.lon > Math.min(view.lonMax, vis.lon1) || p.lat < Math.max(view.latMin, vis.lat0) || p.lat > Math.min(view.latMax, vis.lat1) || Math.hypot(u, v) < 0.3) {
           Object.assign(p, spawn(), { age: 0 })
           continue
         }
@@ -219,11 +242,11 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
   const itczPath = useMemo(() => {
     if (!width) return ''
     const pts: string[] = []
-    for (let lon = view.lonMin; lon <= view.lonMax; lon += 2) {
-      pts.push(`${((lon - view.lonMin) / lonSpan * width).toFixed(1)},${((view.latMax - itczLat(lon, state.month)) / latSpan * height).toFixed(1)}`)
+    for (let lon = view.lonMin; lon <= view.lonMax; lon += Math.max(0.5, 2 / zoom.k)) {
+      pts.push(`${((lon - view.lonMin) / lonSpan * width * zoom.k + zoom.x).toFixed(1)},${((view.latMax - itczLat(lon, state.month)) / latSpan * height * zoom.k + zoom.y).toFixed(1)}`)
     }
     return 'M' + pts.join(' L')
-  }, [width, height, state.month, view, lonSpan, latSpan])
+  }, [width, height, state.month, view, lonSpan, latSpan, zoom])
 
   const box = (lon0: number, lon1: number, lat0: number, lat1: number) => ({ x: xOf(lon0), y: yOf(lat1), width: xOf(lon1) - xOf(lon0), height: yOf(lat0) - yOf(lat1) })
   const probeInfo = probe && (() => {
@@ -236,16 +259,19 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
   }
 
   return (
+    <ZoomFrame controls={controls} hint={hint} zoomed={zoomed}>
     <div ref={scroller} className="sim-map-scroll">
       {width > 0 && <div className="sim-map-row" style={{ width: width + strip }}>
         {strip > 0 && <CellStrip height={height} yOf={yOf} itcz={itczMean(state.month)} onTerm={onTerm} />}
-        <div className="sim-map" style={{ width, height }}
+        <div ref={mapEl} className="sim-map" data-zoomed={zoomed} data-dragging={dragging} style={{ width, height }}
           onPointerMove={e => {
+            if (dragging) { setProbe(null); return }
             const r = e.currentTarget.getBoundingClientRect()
             const x = e.clientX - r.left, y = e.clientY - r.top
-            setProbe({ x, y, lon: view.lonMin + x / width * lonSpan, lat: view.latMax - y / height * latSpan })
+            setProbe({ x, y, lon: view.lonMin + (x - zoom.x) / zoom.k / width * lonSpan, lat: view.latMax - (y - zoom.y) / zoom.k / height * latSpan })
           }}
           onPointerLeave={() => setProbe(null)}>
+          <div className="sim-map-layer" style={layerStyle}>
           <canvas ref={base} style={{ width, height }} role="img"
             aria-label={viewKey === 'global' ? 'Peta dunia Natural Earth dengan sabuk sel Hadley, Ferrel, dan Polar' : 'Peta Samudra Hindia dan Pasifik tropis dari Natural Earth, diwarnai suhu muka laut model'} />
           <canvas ref={flow} style={{ width, height }} aria-hidden="true" />
@@ -274,13 +300,14 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
               )
             })}
           </svg>
-          {tags.map(t => (
+          {tags.filter(t => { const x = xOf(t.lon), y = yOf(t.lat); return x > -30 && x < width + 30 && y > -12 && y < height + 12 }).map(t => (
             <button key={`${t.term}-${t.lon}-${t.lat}`} type="button" className="sim-tag" data-tone={t.tone ?? 'info'}
               style={{ left: xOf(t.lon), top: yOf(t.lat) }} onClick={() => onTerm(t.term)}
               onPointerMove={e => e.stopPropagation()}>
               {t.label}
             </button>
           ))}
+          </div>
           {probe && probeInfo && (
             <div className="sim-probe" style={{ left: Math.min(probe.x + 14, width - 190), top: Math.max(probe.y - 80, 6) }}>
               <strong>{fmtLat(probe.lat)}, {fmtLon(probe.lon)}</strong>
@@ -291,6 +318,7 @@ export function ClimateMap({ viewKey, state, layers, animate, tags, onTerm, show
         </div>
       </div>}
     </div>
+    </ZoomFrame>
   )
 }
 
