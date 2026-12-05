@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useState, type ReactNode } from 'react'
 import type { User } from '@supabase/supabase-js'
-import { ArrowRight, BookOpen, CheckCircle2, CircleDashed, ClipboardList, Clock, FileText, LayoutDashboard, Layers3, Lock, LogOut, Megaphone, MessageCircle, ShieldCheck, Ticket, UserRound, Users, Video } from 'lucide-react'
+import { ArrowRight, BookOpen, CheckCircle2, CircleDashed, ClipboardList, Clock, FileText, LayoutDashboard, Layers3, Lock, LogOut, Megaphone, MessageCircle, Orbit, ShieldCheck, Ticket, UserRound, Users, Video } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { MembershipPlans } from '../components/membership-plans'
 import { PaymentHistory } from '../components/payment-history'
@@ -252,6 +252,7 @@ export default function DashboardPage() {
               <Icon size={16} aria-hidden="true" /> {label}
             </button>
           ))}
+          <Link href="/simulasi"><Orbit size={16} aria-hidden="true" /> Simulasi <span className="atlas-tab-new">Baru</span></Link>
         </nav>
       </div>
 

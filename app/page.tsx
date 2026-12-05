@@ -16,6 +16,7 @@ import { predictionYear, tryoutTargets, type TryoutCatalogEntry } from './lib/tr
 
 const sections = [
   ['Prediksi 2027', '#prediksi'],
+  ['Simulasi', '/simulasi'],
   ['Keunggulan', '#keunggulan'],
   ['Paket Kelas', '#kelas'],
   ['Harga', '#paket'],
