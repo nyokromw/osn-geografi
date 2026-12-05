@@ -56,5 +56,5 @@ albedo, neraca energi, energy budget, panas sensibel, panas laten, sensible heat
 3. `OSNGEO_B01-04_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-04_Albedo-dan-Neraca-Energi_FINAL.mp4` (1920×1080, 30 fps, ±3:59, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B01-04_Albedo-dan-Neraca-Energi_FINAL.mp4` (1920×1080, 30 fps, ±3:59, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B01-04_Albedo-dan-Neraca-Energi.srt`

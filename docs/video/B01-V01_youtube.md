@@ -67,6 +67,6 @@ el nino, la nina, el nino dan la nina, iod, indian ocean dipole, enso, mjo, madd
 Saran: pakai opsi 1 atau 3 di YouTube (bisa diuji dengan fitur "Test & Compare" thumbnail YouTube), dan opsi 2 untuk materi lain di luar YouTube.
 
 ## Berkas
-- Video: `OSNGEO_B01-V01_El-Nino-La-Nina-IOD_FINAL.mp4` (1920×1080, 30 fps, ±10:27, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B01-V01_El-Nino-La-Nina-IOD_FINAL.mp4` (1920×1080, 30 fps, ±10:27, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B01-V01_El-Nino-La-Nina-IOD.srt`
 - Kategori: Pendidikan. Bahasa: Indonesia.

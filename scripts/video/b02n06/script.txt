@@ -1,0 +1,21 @@
+Dua puluh delapan September dua ribu delapan belas, gempa bermagnitudo tujuh koma empat mengguncang Palu. Di Kelurahan Petobo dan Balaroa, tanah yang semula padat tiba-tiba berubah seperti bubur. Rumah, jalan, dan pohon hanyut terbawa tanah yang mengalir, padahal lerengnya landai. Bagaimana tanah bisa mengalir?
+
+Kita mulai dari lereng. Setiap lereng menahan dua gaya. Gaya pendorong, yaitu berat tanah yang menarik ke bawah lereng. Dan gaya penahan, yaitu gesekan dan ikatan antarbutir tanah. Perbandingan keduanya disebut faktor keamanan, atau factor of safety. Faktor keamanan sama dengan gaya penahan dibagi gaya pendorong. Kalau nilainya lebih dari satu, lereng stabil. Kalau kurang dari satu, lereng bergerak.
+
+Apa yang menurunkan faktor keamanan? Lereng yang makin curam. Batuan yang lapuk. Air hujan yang meresap, menambah berat tanah sekaligus melemahkan ikatan antarbutir. Hutan yang ditebang, sehingga akar tidak lagi mengikat tanah. Dan lereng yang dipotong atau dibebani bangunan.
+
+Perpindahan tanah dan batuan menuruni lereng karena gravitasi disebut gerakan massa, atau mass movement. Ada empat jenis utama. Jatuhan, atau fall, saat batu terlepas dari tebing dan jatuh bebas. Longsoran, atau slide, saat tanah bergerak di atas bidang gelincir, bisa lurus atau berputar. Aliran, atau flow, saat tanah bercampur banyak air dan mengalir seperti lumpur. Dan rayapan, atau creep, gerakan yang sangat lambat, hanya beberapa milimeter sampai sentimeter per tahun. Tandanya pohon, tiang listrik, dan pagar yang miring searah lereng.
+
+Di Indonesia, sebagian besar longsor dipicu hujan. Hujan yang lama dan terus-menerus membuat tanah jenuh air. Karena itu longsor paling sering terjadi pada puncak musim hujan.
+
+Sekarang likuifaksi, atau liquefaction. Bayangkan pasir basah di pantai. Saat diinjak pelan, pasir terasa padat. Tetapi kalau digoyang-goyang dengan cepat, kaki kita tenggelam. Itulah likuifaksi. Guncangan gempa membuat tekanan air di antara butir pasir naik, sehingga butir-butir kehilangan kontak satu sama lain. Tanah kehilangan kekuatannya dan berperilaku seperti cairan.
+
+Likuifaksi butuh tiga syarat. Tanahnya pasir lepas atau lanau, jenuh air karena muka air tanah dangkal, dan diguncang gempa yang kuat. Di Petobo, tanahnya jenuh air, sebagian karena air irigasi yang meresap terus-menerus. Saat gempa, tanah itu mengalir ratusan meter.
+
+Sekarang, coba kerjakan soal ini.
+
+Faktor keamanan sama dengan gaya penahan dibagi gaya pendorong, yaitu sembilan ratus dibagi seribu, sama dengan nol koma sembilan. Nilainya kurang dari satu, jadi lereng tidak stabil dan berpotensi longsor. Jawabannya D.
+
+Ada dua jebakan. Pertama, likuifaksi tidak butuh lereng curam. Petobo landai, tetapi tanahnya tetap mengalir karena jenuh air dan diguncang gempa. Kedua, rayapan sangat lambat dan tidak langsung terasa, tetapi tetap merusak bangunan dan jalan dalam jangka panjang.
+
+Ringkasnya: lereng stabil jika faktor keamanan lebih dari satu, air hujan adalah pemicu utama longsor di Indonesia, gerakan massa terdiri dari jatuhan, longsoran, aliran, dan rayapan, dan likuifaksi terjadi pada pasir jenuh air yang diguncang gempa. Berikutnya, banjir dan rob. Latihan soalnya ada di O S N Geo titik I D.

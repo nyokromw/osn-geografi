@@ -56,5 +56,5 @@ radiasi matahari, insolasi, hukum wien, stefan boltzmann, konstanta matahari, ge
 3. `OSNGEO_B01-03_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-03_Radiasi-Matahari-dan-Insolasi_FINAL.mp4` (1920×1080, 30 fps, ±4:10, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B01-03_Radiasi-Matahari-dan-Insolasi_FINAL.mp4` (1920×1080, 30 fps, ±4:10, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B01-03_Radiasi-Matahari-dan-Insolasi.srt`

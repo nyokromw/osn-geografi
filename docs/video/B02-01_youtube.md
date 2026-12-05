@@ -55,5 +55,5 @@ mitigasi bencana, bencana alam indonesia, bahaya dan bencana, hazard, disaster, 
 3. `OSNGEO_B02-01_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B02-01_Mengapa-Indonesia-Rawan-Bencana_FINAL.mp4` (1920×1080, 30 fps, ±4:10, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B02-01_Mengapa-Indonesia-Rawan-Bencana_FINAL.mp4` (1920×1080, 30 fps, ±4:10, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B02-01_Mengapa-Indonesia-Rawan-Bencana.srt`

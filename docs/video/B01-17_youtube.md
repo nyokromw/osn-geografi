@@ -55,5 +55,5 @@ klasifikasi iklim, koppen, köppen, schmidt ferguson, nilai q, oldeman, af am aw
 3. `OSNGEO_B01-17_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-17_Klasifikasi-Iklim_FINAL.mp4` (1920×1080, 30 fps, ±4:04, −14 LUFS, tanpa subtitle tertempel; unggah file SRT sebagai CC di YouTube)
+- Video: `OSNGEO_B01-17_Klasifikasi-Iklim_FINAL.mp4` (1920×1080, 30 fps, ±4:04, −14 LUFS, tanpa tanpa subtitle tertempel, pakai SRT sebagai CC; unggah file SRT sebagai CC di YouTube)
 - Subtitle: `B01-17_Klasifikasi-Iklim.srt`

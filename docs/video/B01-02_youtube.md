@@ -57,5 +57,5 @@ atmosfer bumi, lapisan atmosfer, troposfer, stratosfer, mesosfer, termosfer, ion
 3. `OSNGEO_B01-02_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-02_Atmosfer-Bumi_FINAL.mp4` (1920×1080, 30 fps, ±4:28, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B01-02_Atmosfer-Bumi_FINAL.mp4` (1920×1080, 30 fps, ±4:28, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B01-02_Atmosfer-Bumi.srt`

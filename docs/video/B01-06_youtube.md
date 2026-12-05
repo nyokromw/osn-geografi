@@ -54,5 +54,5 @@ tekanan udara, angin, isobar, gradien barometrik, pressure gradient, barometer, 
 3. `OSNGEO_B01-06_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-06_Tekanan-Udara-dan-Angin_FINAL.mp4` (1920×1080, 30 fps, ±4:02, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B01-06_Tekanan-Udara-dan-Angin_FINAL.mp4` (1920×1080, 30 fps, ±4:02, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B01-06_Tekanan-Udara-dan-Angin.srt`

@@ -57,5 +57,5 @@ jenis awan, awan kumulonimbus, cumulonimbus, awan sirus, stratus, kumulus, nimbo
 3. `OSNGEO_B01-15_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-15_Awan-dan-Mekanisme-Hujan_FINAL.mp4` (1920×1080, 30 fps, ±3:52, −14 LUFS, tanpa subtitle tertempel; unggah file SRT sebagai CC di YouTube)
+- Video: `OSNGEO_B01-15_Awan-dan-Mekanisme-Hujan_FINAL.mp4` (1920×1080, 30 fps, ±3:52, −14 LUFS, tanpa tanpa subtitle tertempel, pakai SRT sebagai CC; unggah file SRT sebagai CC di YouTube)
 - Subtitle: `B01-15_Awan-dan-Mekanisme-Hujan.srt`

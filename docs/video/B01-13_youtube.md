@@ -55,5 +55,5 @@ proses adiabatik, laju adiabatik kering, laju adiabatik basah, dalr, salr, lcl, 
 3. `OSNGEO_B01-13_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-13_Adiabatik-dan-Stabilitas_FINAL.mp4` (1920×1080, 30 fps, ±4:11, −14 LUFS, tanpa subtitle tertempel; unggah file SRT sebagai CC di YouTube)
+- Video: `OSNGEO_B01-13_Adiabatik-dan-Stabilitas_FINAL.mp4` (1920×1080, 30 fps, ±4:11, −14 LUFS, tanpa tanpa subtitle tertempel, pakai SRT sebagai CC; unggah file SRT sebagai CC di YouTube)
 - Subtitle: `B01-13_Adiabatik-dan-Stabilitas.srt`

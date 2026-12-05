@@ -56,5 +56,5 @@ evapotranspirasi, evapotranspiration, neraca air, water balance, thornthwaite, b
 3. `OSNGEO_B01-25_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-25_Evapotranspirasi-dan-Neraca-Air_FINAL.mp4` (1920×1080, 30 fps, ±4:11, −14 LUFS, tanpa subtitle tertempel; unggah file SRT sebagai CC di YouTube)
+- Video: `OSNGEO_B01-25_Evapotranspirasi-dan-Neraca-Air_FINAL.mp4` (1920×1080, 30 fps, ±4:11, −14 LUFS, tanpa tanpa subtitle tertempel, pakai SRT sebagai CC; unggah file SRT sebagai CC di YouTube)
 - Subtitle: `B01-25_Evapotranspirasi-dan-Neraca-Air.srt`

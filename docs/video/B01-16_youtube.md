@@ -55,5 +55,5 @@ pola hujan indonesia, pola hujan monsunal, pola hujan ekuatorial, pola hujan lok
 3. `OSNGEO_B01-16_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-16_Pola-Hujan-Indonesia_FINAL.mp4` (1920×1080, 30 fps, ±3:43, −14 LUFS, tanpa subtitle tertempel; unggah file SRT sebagai CC di YouTube)
+- Video: `OSNGEO_B01-16_Pola-Hujan-Indonesia_FINAL.mp4` (1920×1080, 30 fps, ±3:43, −14 LUFS, tanpa tanpa subtitle tertempel, pakai SRT sebagai CC; unggah file SRT sebagai CC di YouTube)
 - Subtitle: `B01-16_Pola-Hujan-Indonesia.srt`

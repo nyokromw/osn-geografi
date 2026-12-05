@@ -55,5 +55,5 @@ angin lokal, angin laut, angin darat, sea breeze, land breeze, angin lembah, ang
 3. `OSNGEO_B01-08_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-08_Angin-Lokal_FINAL.mp4` (1920×1080, 30 fps, ±3:37, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B01-08_Angin-Lokal_FINAL.mp4` (1920×1080, 30 fps, ±3:37, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B01-08_Angin-Lokal.srt`

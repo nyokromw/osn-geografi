@@ -269,7 +269,7 @@ Sumber: Modul OSNGEO {c.get('bab', 'Bab 1 Iklim')}. Grafik, peta, dan model 3D d
 3. `OSNGEO_{c['code']}_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_{c['code']}_{c['slug']}_FINAL.mp4` (1920×1080, 30 fps, ±{int(dur//60)}:{int(dur%60):02d}, −14 LUFS, {'tanpa subtitle tertempel; unggah file SRT sebagai CC di YouTube' if c['no'] >= 12 else 'subtitle tertempel'})
+- Video: `OSNGEO_{c['code']}_{c['slug']}_FINAL.mp4` (1920×1080, 30 fps, ±{int(dur//60)}:{int(dur%60):02d}, −14 LUFS, {'tanpa tanpa subtitle tertempel, pakai SRT sebagai CC; unggah file SRT sebagai CC di YouTube' if c['no'] >= 12 else 'subtitle tertempel'})
 - Subtitle: `{srt}`
 """
     open(f"{R}/docs/video/{c['code']}_youtube.md", "w").write(md)

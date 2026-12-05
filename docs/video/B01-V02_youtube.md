@@ -71,5 +71,5 @@ efek rumah kaca, pemanasan global, perubahan iklim, gas rumah kaca, albedo, nera
 3. `OSNGEO_B01-V02_thumb_3_umum.jpg`: penonton umum ("KENAPA DESA INI TENGGELAM?").
 
 ## Berkas
-- Video: `OSNGEO_B01-V02_Efek-Rumah-Kaca_FINAL.mp4` (1920×1080, 30 fps, ±10:32, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B01-V02_Efek-Rumah-Kaca_FINAL.mp4` (1920×1080, 30 fps, ±10:32, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B01-V02_Efek-Rumah-Kaca.srt`

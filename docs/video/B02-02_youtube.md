@@ -55,5 +55,5 @@ rumus risiko bencana, risiko bencana, hazard vulnerability capacity, kerentanan,
 3. `OSNGEO_B02-02_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B02-02_Rumus-Risiko-Bencana_FINAL.mp4` (1920×1080, 30 fps, ±4:10, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B02-02_Rumus-Risiko-Bencana_FINAL.mp4` (1920×1080, 30 fps, ±4:10, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B02-02_Rumus-Risiko-Bencana.srt`

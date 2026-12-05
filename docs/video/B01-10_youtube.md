@@ -55,5 +55,5 @@ itcz, monsun, monsun barat, monsun timur, west monsoon, east monsoon, pancaroba,
 3. `OSNGEO_B01-10_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-10_ITCZ-dan-Monsun_FINAL.mp4` (1920×1080, 30 fps, ±4:16, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B01-10_ITCZ-dan-Monsun_FINAL.mp4` (1920×1080, 30 fps, ±4:16, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B01-10_ITCZ-dan-Monsun.srt`

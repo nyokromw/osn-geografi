@@ -54,5 +54,5 @@ paleoklimat, paleoklimatologi, siklus milankovitch, eksentrisitas, obliquity, pr
 3. `OSNGEO_B01-24_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B01-24_Paleoklimat-dan-Siklus-Milankovitch_FINAL.mp4` (1920×1080, 30 fps, ±4:12, −14 LUFS, tanpa subtitle tertempel; unggah file SRT sebagai CC di YouTube)
+- Video: `OSNGEO_B01-24_Paleoklimat-dan-Siklus-Milankovitch_FINAL.mp4` (1920×1080, 30 fps, ±4:12, −14 LUFS, tanpa tanpa subtitle tertempel, pakai SRT sebagai CC; unggah file SRT sebagai CC di YouTube)
 - Subtitle: `B01-24_Paleoklimat-dan-Siklus-Milankovitch.srt`

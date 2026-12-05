@@ -55,5 +55,5 @@ tsunami, smong simeulue, tsunami aceh 2004, kecepatan tsunami, waktu tiba tsunam
 3. `OSNGEO_B02-04_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B02-04_Tsunami_FINAL.mp4` (1920×1080, 30 fps, ±3:34, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B02-04_Tsunami_FINAL.mp4` (1920×1080, 30 fps, ±3:34, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B02-04_Tsunami.srt`

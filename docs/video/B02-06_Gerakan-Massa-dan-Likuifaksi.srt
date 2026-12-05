@@ -1,0 +1,272 @@
+1
+00:00:03,000 --> 00:00:07,100
+Dua puluh delapan September dua ribu delapan belas, gempa bermagnitudo tujuh
+
+2
+00:00:07,150 --> 00:00:08,690
+koma empat mengguncang Palu.
+
+3
+00:00:09,040 --> 00:00:12,980
+Di Kelurahan Petobo dan Balaroa, tanah yang semula padat tiba-tiba berubah
+
+4
+00:00:13,030 --> 00:00:13,650
+seperti bubur.
+
+5
+00:00:13,960 --> 00:00:18,730
+Rumah, jalan, dan pohon hanyut terbawa tanah yang mengalir, padahal lerengnya
+
+6
+00:00:18,780 --> 00:00:19,430
+landai.
+
+7
+00:00:19,930 --> 00:00:21,440
+Bagaimana tanah bisa mengalir?
+
+8
+00:00:22,000 --> 00:00:23,220
+Kita mulai dari lereng.
+
+9
+00:00:23,420 --> 00:00:25,270
+Setiap lereng menahan dua gaya.
+
+10
+00:00:25,510 --> 00:00:28,590
+Gaya pendorong, yaitu berat tanah yang menarik ke bawah lereng.
+
+11
+00:00:28,840 --> 00:00:32,400
+Dan gaya penahan, yaitu gesekan dan ikatan antarbutir tanah.
+
+12
+00:00:32,790 --> 00:00:36,540
+Perbandingan keduanya disebut faktor keamanan, atau factor of safety.
+
+13
+00:00:36,990 --> 00:00:42,530
+Faktor keamanan sama dengan gaya penahan dibagi gaya pendorong.
+
+14
+00:00:42,550 --> 00:00:46,140
+Kalau nilainya lebih dari satu, lereng stabil.
+
+15
+00:00:46,770 --> 00:00:49,010
+Kalau kurang dari satu, lereng bergerak.
+
+16
+00:00:49,340 --> 00:00:50,800
+Apa yang menurunkan faktor keamanan?
+
+17
+00:00:50,820 --> 00:00:52,140
+Lereng yang makin curam.
+
+18
+00:00:52,320 --> 00:00:53,630
+Batuan yang lapuk.
+
+19
+00:00:53,650 --> 00:00:56,610
+Air hujan yang meresap, menambah berat tanah sekaligus melemahkan ikatan
+
+20
+00:00:56,660 --> 00:00:57,370
+antarbutir.
+
+21
+00:00:57,570 --> 00:01:00,790
+Hutan yang ditebang, sehingga akar tidak lagi mengikat tanah.
+
+22
+00:01:01,180 --> 00:01:04,040
+Dan lereng yang dipotong atau dibebani bangunan.
+
+23
+00:01:04,830 --> 00:01:09,370
+Perpindahan tanah dan batuan menuruni lereng karena gravitasi disebut gerakan
+
+24
+00:01:09,420 --> 00:01:11,100
+massa, atau mass movement.
+
+25
+00:01:11,500 --> 00:01:13,010
+Ada empat jenis utama.
+
+26
+00:01:13,230 --> 00:01:17,780
+Jatuhan, atau fall, saat batu terlepas dari tebing dan jatuh bebas.
+
+27
+00:01:18,130 --> 00:01:22,190
+Longsoran, atau slide, saat tanah bergerak di atas bidang gelincir, bisa
+
+28
+00:01:22,240 --> 00:01:23,810
+lurus atau berputar.
+
+29
+00:01:24,440 --> 00:01:28,770
+Aliran, atau flow, saat tanah bercampur banyak air dan mengalir seperti
+
+30
+00:01:28,820 --> 00:01:29,390
+lumpur.
+
+31
+00:01:29,920 --> 00:01:34,400
+Dan rayapan, atau creep, gerakan yang sangat lambat, hanya beberapa milimeter
+
+32
+00:01:34,450 --> 00:01:35,990
+sampai sentimeter per tahun.
+
+33
+00:01:36,240 --> 00:01:40,080
+Tandanya pohon, tiang listrik, dan pagar yang miring searah lereng.
+
+34
+00:01:40,700 --> 00:01:43,970
+Di Indonesia, sebagian besar longsor dipicu hujan.
+
+35
+00:01:44,150 --> 00:01:47,680
+Hujan yang lama dan terus-menerus membuat tanah jenuh air.
+
+36
+00:01:47,950 --> 00:01:51,310
+Karena itu longsor paling sering terjadi pada puncak musim hujan.
+
+37
+00:01:52,010 --> 00:01:55,070
+Sekarang likuifaksi, atau liquefaction.
+
+38
+00:01:55,470 --> 00:01:57,390
+Bayangkan pasir basah di pantai.
+
+39
+00:01:57,560 --> 00:02:00,060
+Saat diinjak pelan, pasir terasa padat.
+
+40
+00:02:00,100 --> 00:02:03,250
+Tetapi kalau digoyang-goyang dengan cepat, kaki kita tenggelam.
+
+41
+00:02:03,500 --> 00:02:04,910
+Itulah likuifaksi.
+
+42
+00:02:05,230 --> 00:02:09,300
+Guncangan gempa membuat tekanan air di antara butir pasir naik, sehingga
+
+43
+00:02:09,350 --> 00:02:11,800
+butir-butir kehilangan kontak satu sama lain.
+
+44
+00:02:12,100 --> 00:02:15,690
+Tanah kehilangan kekuatannya dan berperilaku seperti cairan.
+
+45
+00:02:16,350 --> 00:02:18,300
+Likuifaksi butuh tiga syarat.
+
+46
+00:02:18,540 --> 00:02:23,470
+Tanahnya pasir lepas atau lanau, jenuh air karena muka air tanah dangkal,
+
+47
+00:02:23,520 --> 00:02:25,200
+dan diguncang gempa yang kuat.
+
+48
+00:02:25,610 --> 00:02:29,620
+Di Petobo, tanahnya jenuh air, sebagian karena air irigasi yang meresap
+
+49
+00:02:29,670 --> 00:02:30,530
+terus-menerus.
+
+50
+00:02:30,840 --> 00:02:33,540
+Saat gempa, tanah itu mengalir ratusan meter.
+
+51
+00:02:34,270 --> 00:02:36,180
+Sekarang, coba kerjakan soal ini.
+
+52
+00:02:40,670 --> 00:02:45,690
+Faktor keamanan sama dengan gaya penahan dibagi gaya pendorong, yaitu sembilan
+
+53
+00:02:45,740 --> 00:02:48,630
+ratus dibagi seribu, sama dengan nol koma sembilan.
+
+54
+00:02:49,020 --> 00:02:53,570
+Nilainya kurang dari satu, jadi lereng tidak stabil dan berpotensi longsor.
+
+55
+00:02:53,870 --> 00:02:55,180
+Jawabannya D.
+
+56
+00:02:55,500 --> 00:02:56,630
+Ada dua jebakan.
+
+57
+00:02:56,680 --> 00:02:59,400
+Pertama, likuifaksi tidak butuh lereng curam.
+
+58
+00:02:59,650 --> 00:03:03,720
+Petobo landai, tetapi tanahnya tetap mengalir karena jenuh air dan diguncang
+
+59
+00:03:03,770 --> 00:03:04,310
+gempa.
+
+60
+00:03:04,630 --> 00:03:08,920
+Kedua, rayapan sangat lambat dan tidak langsung terasa, tetapi tetap merusak
+
+61
+00:03:08,970 --> 00:03:10,960
+bangunan dan jalan dalam jangka panjang.
+
+62
+00:03:11,480 --> 00:03:12,380
+Ringkasnya:
+
+63
+00:03:12,400 --> 00:03:17,910
+lereng stabil jika faktor keamanan lebih dari satu, air hujan adalah pemicu
+
+64
+00:03:17,960 --> 00:03:23,390
+utama longsor di Indonesia, gerakan massa terdiri dari jatuhan, longsoran,
+
+65
+00:03:23,440 --> 00:03:27,880
+aliran, dan rayapan, dan likuifaksi terjadi pada pasir jenuh air yang diguncang
+
+66
+00:03:27,930 --> 00:03:28,550
+gempa.
+
+67
+00:03:28,620 --> 00:03:29,990
+Berikutnya, banjir dan rob.
+
+68
+00:03:30,080 --> 00:03:33,380
+Latihan soalnya ada di OSNGEO.id.
+

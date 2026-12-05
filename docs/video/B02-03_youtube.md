@@ -55,5 +55,5 @@ gempa bumi, zona benioff, gelombang p dan s, rumus laska, episentrum, hiposentru
 3. `OSNGEO_B02-03_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B02-03_Gempa-Bumi_FINAL.mp4` (1920×1080, 30 fps, ±4:14, −14 LUFS, subtitle tertempel)
+- Video: `OSNGEO_B02-03_Gempa-Bumi_FINAL.mp4` (1920×1080, 30 fps, ±4:14, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
 - Subtitle: `B02-03_Gempa-Bumi.srt`
