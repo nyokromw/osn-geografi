@@ -310,3 +310,18 @@ button[aria-current="step"] .sim-chapter-no { background: var(--color-forest-700
   .tec-stripes--left, .tec-stripes--right, .tec-ticks--left, .tec-ticks--right, .tec-arrow--push-r, .tec-arrow--push-l,
   .tec-magma, .tec-flow, .tec-magma-line, .tec-quake, .tec-convection ellipse { animation: none; }
 }
+
+/* ---------- Zoom & geser peta ---------- */
+.sim-zoom-frame { position: relative; }
+.sim-zoom-frame .sim-map { overflow: hidden; cursor: grab; user-select: none; -webkit-user-select: none; }
+.sim-zoom-frame .sim-map[data-zoomed="true"] { touch-action: none; }
+.sim-zoom-frame .sim-map[data-dragging="true"] { cursor: grabbing; }
+.sim-zoom { position: absolute; top: .6rem; right: .6rem; z-index: 3; display: grid; border-radius: .6rem; overflow: hidden;
+  background: rgba(255,254,250,.96); box-shadow: 0 2px 8px rgba(0,0,0,.22); border: 1px solid rgba(27,50,43,.18); }
+.sim-zoom button { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; color: var(--color-forest-800); }
+.sim-zoom button + button { border-top: 1px solid rgba(27,50,43,.14); }
+.sim-zoom button:hover:not(:disabled) { background: var(--color-forest-50); }
+.sim-zoom button:disabled { color: rgba(27,50,43,.3); cursor: default; }
+.sim-zoom-help { margin: 0; padding: .35rem .9rem; font-size: .75rem; color: var(--color-gray-600); background: var(--color-gray-50, #f7f7f2); border-top: 1px solid var(--color-gray-200); }
+.sim-zoom-help[data-show="true"] { color: var(--color-forest-800); font-weight: 700; background: #fff4d6; }
+.sim-map-layer { position: absolute; inset: 0; will-change: transform; }

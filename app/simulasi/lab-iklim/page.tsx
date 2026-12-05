@@ -89,7 +89,7 @@ export default function LabIklimPage() {
               {animate ? <><Pause size={15} aria-hidden="true" /> Diamkan angin</> : <><Play size={15} aria-hidden="true" /> Gerakkan angin</>}
             </button>
           </div>
-          <ClimateMap viewKey={lesson.view} state={state} layers={layers} animate={animate} tags={lesson.tags(state)} onTerm={setTerm} showIod={Boolean(lesson.controls.iod)} />
+          <ClimateMap resetKey={`${lessonIndex}-${stepIndex}`} viewKey={lesson.view} state={state} layers={layers} animate={animate} tags={lesson.tags(state)} onTerm={setTerm} showIod={Boolean(lesson.controls.iod)} />
           <div className="sim-legend">
             {layers.cells && (
               <div className="sim-legend-cells">
