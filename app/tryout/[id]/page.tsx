@@ -8,7 +8,7 @@ import { bisaAkses, requiredAccess } from '../../lib/membership'
 import { PageLoading, WorkspaceHeader } from '../../components/atlas'
 import { ExamResults, ExamScreen, formatTime, type ExamScore, type Question, type SaveState } from '../../components/exam'
 import { UpgradeOffer } from '../../components/upgrade-offer'
-import { NextStep } from '../../components/next-step'
+import { NextStep, RankCard, type Rank } from '../../components/next-step'
 import type { AccessLevel } from '../../lib/membership'
 
 type Answers = Record<number, string>
@@ -48,6 +48,7 @@ export default function TryoutPage() {
   const [userId, setUserId] = useState<string | null>(null)
   const [access, setAccess] = useState<AccessLevel>('gratis')
   const [saveState, setSaveState] = useState<SaveState>({ status: 'idle' })
+  const [rank, setRank] = useState<Rank | null>(null)
 
   // The latest progress, for saves fired from timers and page-hide events.
   const latest = useRef({ jawaban, currentIndex, timeLeft, started, submitted })
@@ -143,7 +144,15 @@ export default function TryoutPage() {
       total_poin: totalPoin,
     })
     clearLocal(paketId)
-    await supabase.from('progres_tryout').delete().eq('user_id', userId).eq('paket_id', paketId)
+    // Wrong and blank answers go to the mistake bank for the daily drill; then fetch the ranking.
+    const right = soalList.filter(s => jawaban[s.id] === s.jawaban_benar).map(s => s.id)
+    const wrong = soalList.filter(s => jawaban[s.id] !== s.jawaban_benar).map(s => s.id)
+    const [, , ranking] = await Promise.all([
+      supabase.from('progres_tryout').delete().eq('user_id', userId).eq('paket_id', paketId),
+      supabase.rpc('catat_jawaban_soal', { p_benar: right, p_salah: wrong }),
+      supabase.rpc('peringkat_tryout', { p_paket: paketId }),
+    ])
+    if (ranking.data) setRank(ranking.data as Rank)
     setHasil({ benar, salah, kosong, totalPoin })
     setSubmitted(true)
   }, [userId, paket, soalList, jawaban, paketId])
@@ -167,7 +176,7 @@ export default function TryoutPage() {
   const title = paket?.nama || 'Tryout'
   if (submitted && hasil) return (
     <ExamResults mode="Tryout" title={title} score={hasil} questions={soalList} answers={jawaban}
-      offer={<><NextStep score={hasil} /><UpgradeOffer access={access} mode="Tryout" /></>} />
+      offer={<>{rank && <RankCard rank={rank} />}<NextStep score={hasil} /><UpgradeOffer access={access} mode="Tryout" /></>} />
   )
 
   if (resumeOffer && !started) {

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowRight, Layers3, PlayCircle } from 'lucide-react'
+import { ArrowRight, Layers3, PlayCircle, Repeat, Trophy } from 'lucide-react'
 import type { ExamScore } from './exam'
 
 /** After a tryout: point the student at per-chapter practice (and videos when the score is low). */
@@ -24,6 +24,27 @@ export function NextStep({ score }: { score: ExamScore }) {
         {low && <Link href="/dashboard?tab=video" className="atlas-button">
           <PlayCircle size={16} aria-hidden="true" /> Tonton video konsep
         </Link>}
+      </div>
+    </section>
+  )
+}
+
+export type Rank = { peringkat: number; peserta: number; skor: number; rata_rata: number; tertinggi: number }
+
+/** Where this score stands among everyone's best score on the same package (aggregate only). */
+export function RankCard({ rank }: { rank: Rank }) {
+  const top = Math.max(1, Math.round(rank.peringkat / rank.peserta * 100))
+  return (
+    <section className="rank-card mt-6" aria-labelledby="rank-title">
+      <div className="rank-card-badge"><Trophy size={22} aria-hidden="true" /></div>
+      <div className="grow">
+        <p className="text-xs font-bold uppercase tracking-[.08em] text-[#ffd9c7]">Peringkat di paket ini</p>
+        <h2 id="rank-title" className="text-2xl font-bold">#{rank.peringkat} <span className="text-base font-semibold text-[#dfe9e2]">dari {rank.peserta} peserta</span></h2>
+        <p className="mt-1 text-sm text-[#dfe9e2]">
+          {rank.peserta > 1 ? `Kamu masuk top ${top}%. ` : 'Kamu peserta pertama di paket ini. '}
+          Skor terbaikmu {rank.skor} · rata-rata peserta {rank.rata_rata} · tertinggi {rank.tertinggi}.
+        </p>
+        <p className="mt-2 flex items-center gap-1.5 text-xs text-[#ffd9c7]"><Repeat size={13} aria-hidden="true" /> Soal yang salah otomatis masuk Drill Harian untuk diulang.</p>
       </div>
     </section>
   )
