@@ -1,0 +1,400 @@
+1
+00:00:03,000 --> 00:00:07,530
+Dua puluh enam Desember dua ribu empat, tsunami Samudra Hindia menewaskan
+
+2
+00:00:07,580 --> 00:00:11,220
+lebih dari seratus enam puluh ribu orang di Aceh dan Nias.
+
+3
+00:00:11,790 --> 00:00:14,990
+Saat itu Indonesia belum punya undang-undang khusus bencana.
+
+4
+00:00:15,340 --> 00:00:19,010
+Bantuan datang, tetapi sebagian besar baru bergerak setelah bencana terjadi.
+
+5
+00:00:19,600 --> 00:00:23,080
+Tiga tahun kemudian, lahirlah Undang-Undang Nomor dua puluh empat tahun
+
+6
+00:00:23,130 --> 00:00:25,680
+dua ribu tujuh tentang Penanggulangan Bencana.
+
+7
+00:00:25,990 --> 00:00:27,280
+Cara berpikirnya berubah:
+
+8
+00:00:27,380 --> 00:00:32,300
+dari menunggu bencana lalu menolong, menjadi mengurangi risiko sebelum bencana
+
+9
+00:00:32,350 --> 00:00:32,950
+datang.
+
+10
+00:00:33,540 --> 00:00:38,360
+Perubahan cara berpikir ini disebut pergeseran dari tanggap darurat ke pengurangan
+
+11
+00:00:38,410 --> 00:00:41,150
+risiko bencana, atau disaster risk reduction.
+
+12
+00:00:41,650 --> 00:00:44,480
+Dasarnya adalah rumus risiko yang sudah kita pelajari.
+
+13
+00:00:44,760 --> 00:00:48,890
+Bahaya sering tidak bisa dicegah, tetapi kerentanan bisa diturunkan dan
+
+14
+00:00:48,940 --> 00:00:50,720
+kapasitas bisa dinaikkan.
+
+15
+00:00:51,180 --> 00:00:55,610
+Semua langkah itu disusun dalam satu siklus, yang disebut siklus manajemen
+
+16
+00:00:55,660 --> 00:00:58,130
+bencana, atau disaster management cycle.
+
+17
+00:00:58,750 --> 00:01:00,500
+Siklus ini punya tiga tahap besar.
+
+18
+00:01:00,760 --> 00:01:03,600
+Tahap pertama prabencana, atau pre-disaster.
+
+19
+00:01:03,780 --> 00:01:07,010
+Tahap kedua tanggap darurat, atau emergency response.
+
+20
+00:01:07,140 --> 00:01:10,270
+Tahap ketiga pascabencana, atau post-disaster.
+
+21
+00:01:10,530 --> 00:01:14,640
+Setelah pascabencana, siklus kembali ke prabencana, karena bencana berikutnya
+
+22
+00:01:14,690 --> 00:01:15,400
+pasti datang.
+
+23
+00:01:15,900 --> 00:01:18,000
+Tahap prabencana dibagi dua situasi.
+
+24
+00:01:18,290 --> 00:01:22,990
+Saat tidak ada potensi bencana, kegiatannya adalah perencanaan, pencegahan,
+
+25
+00:01:23,040 --> 00:01:26,240
+pengurangan risiko, pendidikan, dan penataan ruang.
+
+26
+00:01:26,550 --> 00:01:31,250
+Saat ada potensi bencana, misalnya gunung api naik status, kegiatannya adalah
+
+27
+00:01:31,300 --> 00:01:34,180
+kesiapsiagaan, peringatan dini, dan mitigasi.
+
+28
+00:01:34,540 --> 00:01:38,860
+Tiga istilah ini sering tertukar, jadi kita bedakan dengan jelas.
+
+29
+00:01:38,880 --> 00:01:43,090
+Mitigasi, atau mitigation, adalah upaya mengurangi risiko, baik lewat pembangunan
+
+30
+00:01:43,140 --> 00:01:44,600
+fisik maupun penyadaran.
+
+31
+00:01:45,000 --> 00:01:49,500
+Kesiapsiagaan, atau preparedness, adalah upaya agar masyarakat siap saat
+
+32
+00:01:49,550 --> 00:01:53,910
+bencana datang, misalnya simulasi evakuasi, menyiapkan tas siaga, dan menentukan
+
+33
+00:01:53,960 --> 00:01:54,810
+titik kumpul.
+
+34
+00:01:55,160 --> 00:01:59,290
+Peringatan dini, atau early warning, adalah pemberian tanda sesegera mungkin
+
+35
+00:01:59,340 --> 00:02:01,080
+bahwa bencana akan terjadi.
+
+36
+00:02:01,590 --> 00:02:03,310
+Mitigasi sendiri ada dua jenis.
+
+37
+00:02:03,560 --> 00:02:07,860
+Mitigasi struktural, atau structural mitigation, berupa bangunan fisik.
+
+38
+00:02:08,060 --> 00:02:13,360
+Contohnya tanggul sungai, dam penahan lahar atau sabo dam, bangunan tahan
+
+39
+00:02:13,410 --> 00:02:16,050
+gempa, tembok laut, dan shelter tsunami.
+
+40
+00:02:16,370 --> 00:02:20,300
+Mitigasi nonstruktural, atau non-structural mitigation, berupa aturan dan
+
+41
+00:02:20,350 --> 00:02:21,190
+penyadaran.
+
+42
+00:02:21,440 --> 00:02:25,720
+Contohnya peta rawan bencana, tata ruang yang melarang permukiman di zona
+
+43
+00:02:25,770 --> 00:02:29,770
+merah, aturan bangunan, pendidikan kebencanaan di sekolah, dan asuransi
+
+44
+00:02:29,820 --> 00:02:30,560
+bencana.
+
+45
+00:02:30,850 --> 00:02:32,150
+Cara mudah membedakannya:
+
+46
+00:02:32,370 --> 00:02:35,170
+kalau bisa dipegang dan dibangun, itu struktural.
+
+47
+00:02:35,190 --> 00:02:38,070
+Tahap kedua, tanggap darurat.
+
+48
+00:02:38,130 --> 00:02:42,730
+Kegiatannya dimulai dengan kajian cepat, atau rapid assessment, untuk menilai
+
+49
+00:02:42,780 --> 00:02:45,000
+lokasi, kerusakan, dan kebutuhan.
+
+50
+00:02:45,220 --> 00:02:49,920
+Lalu penyelamatan dan evakuasi korban, pemenuhan kebutuhan dasar seperti
+
+51
+00:02:49,970 --> 00:02:54,910
+air bersih, pangan, sandang, kesehatan, dan tempat tinggal sementara, perlindungan
+
+52
+00:02:54,960 --> 00:02:59,520
+kelompok rentan, serta pemulihan segera sarana vital, seperti listrik, jalan,
+
+53
+00:02:59,570 --> 00:03:00,910
+dan komunikasi.
+
+54
+00:03:01,120 --> 00:03:05,340
+Pemerintah menetapkan status keadaan darurat yang terdiri dari siaga darurat,
+
+55
+00:03:05,390 --> 00:03:08,470
+tanggap darurat, dan transisi darurat ke pemulihan.
+
+56
+00:03:08,900 --> 00:03:13,780
+Tahap ketiga, pascabencana, terdiri dari dua kegiatan yang juga sering tertukar.
+
+57
+00:03:14,120 --> 00:03:18,720
+Rehabilitasi, atau rehabilitation, adalah perbaikan dan pemulihan pelayanan
+
+58
+00:03:18,770 --> 00:03:22,840
+publik sampai tingkat yang memadai, agar kehidupan berjalan normal kembali.
+
+59
+00:03:22,980 --> 00:03:27,020
+Contohnya memperbaiki rumah yang rusak ringan, membuka kembali sekolah,
+
+60
+00:03:27,070 --> 00:03:28,400
+dan pemulihan trauma.
+
+61
+00:03:28,930 --> 00:03:33,320
+Rekonstruksi, atau reconstruction, adalah pembangunan kembali sarana dan
+
+62
+00:03:33,370 --> 00:03:37,230
+prasarana secara permanen, sebaiknya lebih baik dan lebih aman daripada
+
+63
+00:03:37,280 --> 00:03:38,020
+sebelumnya.
+
+64
+00:03:38,250 --> 00:03:42,260
+Prinsip ini disebut build back better, membangun kembali dengan lebih baik.
+
+65
+00:03:42,790 --> 00:03:44,260
+Siapa yang mengatur semua ini?
+
+66
+00:03:44,630 --> 00:03:49,120
+Di tingkat pusat ada Badan Nasional Penanggulangan Bencana, disingkat BNPB,
+
+67
+00:03:49,170 --> 00:03:50,840
+yang dibentuk tahun dua ribu delapan.
+
+68
+00:03:51,090 --> 00:03:55,620
+Di daerah ada Badan Penanggulangan Bencana Daerah, disingkat BPBD, di provinsi
+
+69
+00:03:55,670 --> 00:03:57,320
+dan kabupaten atau kota.
+
+70
+00:03:57,630 --> 00:04:01,380
+Penanggulangan bencana juga melibatkan masyarakat, dunia usaha, dan lembaga
+
+71
+00:04:01,430 --> 00:04:02,400
+internasional.
+
+72
+00:04:02,640 --> 00:04:06,540
+Di tingkat dunia, arah pengurangan risiko bencana diatur dalam Kerangka
+
+73
+00:04:06,590 --> 00:04:10,550
+Sendai, atau Sendai Framework for Disaster Risk Reduction, untuk tahun dua
+
+74
+00:04:10,600 --> 00:04:12,630
+ribu lima belas sampai dua ribu tiga puluh.
+
+75
+00:04:13,050 --> 00:04:14,870
+Kerangka ini punya empat prioritas.
+
+76
+00:04:15,100 --> 00:04:16,660
+Memahami risiko bencana.
+
+77
+00:04:16,820 --> 00:04:18,900
+Memperkuat tata kelola risiko bencana.
+
+78
+00:04:19,110 --> 00:04:22,070
+Berinvestasi dalam pengurangan risiko untuk ketangguhan.
+
+79
+00:04:22,190 --> 00:04:25,550
+Dan meningkatkan kesiapsiagaan untuk respons yang efektif serta membangun
+
+80
+00:04:25,600 --> 00:04:27,080
+kembali dengan lebih baik.
+
+81
+00:04:27,570 --> 00:04:29,500
+Sekarang, coba kerjakan soal ini.
+
+82
+00:04:34,020 --> 00:04:37,480
+Pembangunan kembali jembatan dan sekolah secara permanen dengan struktur
+
+83
+00:04:37,530 --> 00:04:41,290
+tahan gempa adalah pembangunan sarana dan prasarana yang permanen dan lebih
+
+84
+00:04:41,340 --> 00:04:41,880
+baik.
+
+85
+00:04:42,100 --> 00:04:43,410
+Itulah rekonstruksi.
+
+86
+00:04:43,490 --> 00:04:44,330
+Jawabannya D.
+
+87
+00:04:44,920 --> 00:04:45,950
+Ada dua jebakan.
+
+88
+00:04:46,230 --> 00:04:49,580
+Pertama, rehabilitasi tidak sama dengan rekonstruksi.
+
+89
+00:04:49,800 --> 00:04:53,530
+Rehabilitasi memulihkan fungsi agar kehidupan berjalan normal, sedangkan
+
+90
+00:04:53,580 --> 00:04:56,070
+rekonstruksi membangun kembali secara permanen.
+
+91
+00:04:56,480 --> 00:04:59,920
+Kedua, mitigasi tidak sama dengan kesiapsiagaan.
+
+92
+00:05:00,160 --> 00:05:03,920
+Membangun tanggul dan membuat peta rawan bencana adalah mitigasi, sedangkan
+
+93
+00:05:03,970 --> 00:05:07,770
+simulasi evakuasi dan menyiapkan tas siaga adalah kesiapsiagaan.
+
+94
+00:05:07,970 --> 00:05:09,080
+Ringkasnya:
+
+95
+00:05:09,150 --> 00:05:13,040
+manajemen bencana berjalan dalam siklus prabencana, tanggap darurat, dan
+
+96
+00:05:13,090 --> 00:05:18,190
+pascabencana, mitigasi terdiri dari struktural dan nonstruktural, pascabencana
+
+97
+00:05:18,240 --> 00:05:22,800
+terdiri dari rehabilitasi dan rekonstruksi, dan lembaga utamanya adalah
+
+98
+00:05:22,850 --> 00:05:25,140
+BNPB di pusat serta BPBD di daerah.
+
+99
+00:05:25,290 --> 00:05:27,500
+Berikutnya, sistem peringatan dini.
+
+100
+00:05:27,730 --> 00:05:30,760
+Latihan soalnya ada di OSNGEO.id.
+
