@@ -1,12 +1,14 @@
 # Bab 2 · Mitigasi Bencana · Jalur belajar video B02-09 sampai B02-12 (satu rekaman)
 Tahap 4 · Manajemen bencana. Durasi target 5–6 menit per video (±800 kata).
 
+**Rekam di Google AI Studio (TTS):** tag ekspresi `<sigh>`, `<chuckle>`, `<gasp>` sudah disisipkan secukupnya (7 tag untuk 4 video). Tag ini tidak diucapkan; saat penyelarasan subtitle, tag otomatis dibuang.
+
 **Cara rekam:** salin SELURUH isi kotak ke Posibl dan rekam sebagai **satu file**. Kalimat **"Ganti video."** adalah penanda potong (dibuang dari video). "Sekarang, coba kerjakan soal ini." tetap menjadi penanda jeda soal di tiap video.
 
 Gaya visual: near-realistic (lanjutan B02-05–08), thumbnail berteks jelas (judul topik + 4 poin isi).
 
 ```
-Dua puluh enam Desember dua ribu empat, tsunami Samudra Hindia menewaskan lebih dari seratus enam puluh ribu orang di Aceh dan Nias. Saat itu Indonesia belum punya undang-undang khusus bencana. Bantuan datang, tetapi sebagian besar baru bergerak setelah bencana terjadi. Tiga tahun kemudian, lahirlah Undang-Undang Nomor dua puluh empat tahun dua ribu tujuh tentang Penanggulangan Bencana. Cara berpikirnya berubah: dari menunggu bencana lalu menolong, menjadi mengurangi risiko sebelum bencana datang.
+Dua puluh enam Desember dua ribu empat, tsunami Samudra Hindia menewaskan lebih dari seratus enam puluh ribu orang di Aceh dan Nias. <sigh> Saat itu Indonesia belum punya undang-undang khusus bencana. Bantuan datang, tetapi sebagian besar baru bergerak setelah bencana terjadi. Tiga tahun kemudian, lahirlah Undang-Undang Nomor dua puluh empat tahun dua ribu tujuh tentang Penanggulangan Bencana. Cara berpikirnya berubah: dari menunggu bencana lalu menolong, menjadi mengurangi risiko sebelum bencana datang.
 
 Perubahan cara berpikir ini disebut pergeseran dari tanggap darurat ke pengurangan risiko bencana, atau disaster risk reduction. Dasarnya adalah rumus risiko yang sudah kita pelajari. Bahaya sering tidak bisa dicegah, tetapi kerentanan bisa diturunkan dan kapasitas bisa dinaikkan. Semua langkah itu disusun dalam satu siklus, yang disebut siklus manajemen bencana, atau disaster management cycle.
 
@@ -16,7 +18,7 @@ Tahap prabencana dibagi dua situasi. Saat tidak ada potensi bencana, kegiatannya
 
 Tiga istilah ini sering tertukar, jadi kita bedakan dengan jelas. Mitigasi, atau mitigation, adalah upaya mengurangi risiko, baik lewat pembangunan fisik maupun penyadaran. Kesiapsiagaan, atau preparedness, adalah upaya agar masyarakat siap saat bencana datang, misalnya simulasi evakuasi, menyiapkan tas siaga, dan menentukan titik kumpul. Peringatan dini, atau early warning, adalah pemberian tanda sesegera mungkin bahwa bencana akan terjadi.
 
-Mitigasi sendiri ada dua jenis. Mitigasi struktural, atau structural mitigation, berupa bangunan fisik. Contohnya tanggul sungai, dam penahan lahar atau sabo dam, bangunan tahan gempa, tembok laut, dan shelter tsunami. Mitigasi nonstruktural, atau non-structural mitigation, berupa aturan dan penyadaran. Contohnya peta rawan bencana, tata ruang yang melarang permukiman di zona merah, aturan bangunan, pendidikan kebencanaan di sekolah, dan asuransi bencana. Cara mudah membedakannya: kalau bisa dipegang dan dibangun, itu struktural.
+Mitigasi sendiri ada dua jenis. Mitigasi struktural, atau structural mitigation, berupa bangunan fisik. Contohnya tanggul sungai, dam penahan lahar atau sabo dam, bangunan tahan gempa, tembok laut, dan shelter tsunami. Mitigasi nonstruktural, atau non-structural mitigation, berupa aturan dan penyadaran. Contohnya peta rawan bencana, tata ruang yang melarang permukiman di zona merah, aturan bangunan, pendidikan kebencanaan di sekolah, dan asuransi bencana. Cara mudah membedakannya: kalau bisa dipegang dan dibangun, itu struktural. <chuckle>
 
 Tahap kedua, tanggap darurat. Kegiatannya dimulai dengan kajian cepat, atau rapid assessment, untuk menilai lokasi, kerusakan, dan kebutuhan. Lalu penyelamatan dan evakuasi korban, pemenuhan kebutuhan dasar seperti air bersih, pangan, sandang, kesehatan, dan tempat tinggal sementara, perlindungan kelompok rentan, serta pemulihan segera sarana vital, seperti listrik, jalan, dan komunikasi. Pemerintah menetapkan status keadaan darurat yang terdiri dari siaga darurat, tanggap darurat, dan transisi darurat ke pemulihan.
 
@@ -36,7 +38,7 @@ Ringkasnya: manajemen bencana berjalan dalam siklus prabencana, tanggap darurat,
 
 Ganti video.
 
-Saat gempa besar terjadi di bawah laut, kita mungkin hanya punya waktu belasan menit sebelum tsunami tiba di pantai. Dalam waktu sesingkat itu, informasi harus berjalan dari sensor di dasar laut, ke pusat data, ke sirene, sampai ke telinga nelayan di kampung paling ujung. Kalau satu mata rantai putus, peringatan itu tidak ada gunanya. Inilah sistem peringatan dini.
+Saat gempa besar terjadi di bawah laut, kita mungkin hanya punya waktu belasan menit sebelum tsunami tiba di pantai. Dalam waktu sesingkat itu, informasi harus berjalan dari sensor di dasar laut, ke pusat data, ke sirene, sampai ke telinga nelayan di kampung paling ujung. <sigh> Kalau satu mata rantai putus, peringatan itu tidak ada gunanya. Inilah sistem peringatan dini.
 
 Sistem peringatan dini, atau early warning system, bukan sekadar alat atau sirene. Menurut Perserikatan Bangsa-Bangsa, sistem peringatan dini yang lengkap punya empat unsur. Pertama, pengetahuan tentang risiko, atau risk knowledge, yaitu mengetahui bahaya apa yang mengancam dan siapa yang rentan. Kedua, pemantauan dan layanan peringatan, atau monitoring and warning service, yaitu alat dan lembaga yang memantau gejala alam selama dua puluh empat jam. Ketiga, penyebarluasan dan komunikasi, atau dissemination and communication, yaitu cara peringatan sampai ke masyarakat dengan jelas dan cepat. Keempat, kemampuan respons, atau response capability, yaitu masyarakat tahu apa yang harus dilakukan saat menerima peringatan. Keempat unsur ini seperti rantai. Kekuatannya ditentukan oleh mata rantai yang paling lemah.
 
@@ -50,7 +52,7 @@ Ada juga keterbatasan alat. Tsunami Selat Sunda bulan Desember dua ribu delapan 
 
 Unsur keempat, kemampuan respons, sangat bergantung pada peta jalur evakuasi. Di peta ini ada beberapa simbol penting. Zona bahaya biasanya diberi warna merah sampai kuning. Rambu jalur evakuasi berwarna hijau dan putih dengan panah arah lari. Titik kumpul, atau assembly point, adalah tempat warga berkumpul setelah menyelamatkan diri. Tempat evakuasi sementara, atau shelter, adalah bangunan tinggi dan kokoh untuk evakuasi vertikal.
 
-Cara membaca peta evakuasi tsunami cukup sederhana. Pilih jalur yang menjauhi pantai dan menuju tempat tinggi, sebaiknya tegak lurus garis pantai. Hindari jalur yang menyusuri pantai, menyeberangi jembatan, atau mengikuti tepi sungai, karena tsunami masuk jauh ke darat lewat sungai. Utamakan berjalan kaki, karena kendaraan menimbulkan kemacetan. Dan jika waktunya tidak cukup untuk lari ke tempat tinggi, naik ke shelter atau bangunan bertingkat yang kokoh.
+Cara membaca peta evakuasi tsunami cukup sederhana. <chuckle> Pilih jalur yang menjauhi pantai dan menuju tempat tinggi, sebaiknya tegak lurus garis pantai. Hindari jalur yang menyusuri pantai, menyeberangi jembatan, atau mengikuti tepi sungai, karena tsunami masuk jauh ke darat lewat sungai. Utamakan berjalan kaki, karena kendaraan menimbulkan kemacetan. Dan jika waktunya tidak cukup untuk lari ke tempat tinggi, naik ke shelter atau bangunan bertingkat yang kokoh.
 
 Sekarang, coba kerjakan soal ini.
 
@@ -72,7 +74,7 @@ Yang kedua overlay, atau tumpang susun. Overlay menumpuk dua peta atau lebih unt
 
 Yang ketiga skoring dan pembobotan, atau scoring and weighting. Setiap faktor diberi skor, misalnya satu untuk rendah sampai lima untuk sangat tinggi. Lalu setiap faktor diberi bobot sesuai seberapa besar pengaruhnya, dan jumlah semua bobot harus seratus persen atau satu. Nilai akhir dihitung dengan menjumlahkan bobot dikali skor dari setiap faktor.
 
-Mari kita coba. Untuk longsor, misalkan bobot curah hujan nol koma empat, kemiringan lereng nol koma tiga lima, dan jenis tanah nol koma dua lima. Sebuah desa punya skor curah hujan tiga, skor lereng empat, dan skor tanah dua. Nilainya adalah nol koma empat kali tiga, yaitu satu koma dua, ditambah nol koma tiga lima kali empat, yaitu satu koma empat, ditambah nol koma dua lima kali dua, yaitu nol koma lima. Totalnya tiga koma satu.
+<chuckle> Mari kita coba. Untuk longsor, misalkan bobot curah hujan nol koma empat, kemiringan lereng nol koma tiga lima, dan jenis tanah nol koma dua lima. Sebuah desa punya skor curah hujan tiga, skor lereng empat, dan skor tanah dua. Nilainya adalah nol koma empat kali tiga, yaitu satu koma dua, ditambah nol koma tiga lima kali empat, yaitu satu koma empat, ditambah nol koma dua lima kali dua, yaitu nol koma lima. Totalnya tiga koma satu.
 
 Nilai akhir lalu dikelompokkan menjadi kelas, misalnya rendah, sedang, dan tinggi. Lebar setiap kelas dihitung dengan rumus interval kelas, yaitu nilai tertinggi dikurangi nilai terendah, dibagi jumlah kelas. Jika nilai berkisar antara satu sampai lima dan dibagi tiga kelas, intervalnya empat dibagi tiga, sekitar satu koma tiga tiga. Jadi rendah satu sampai dua koma tiga tiga, sedang dua koma tiga tiga sampai tiga koma enam tujuh, dan tinggi tiga koma enam tujuh sampai lima. Desa kita dengan nilai tiga koma satu masuk kelas sedang.
 
@@ -88,7 +90,7 @@ Ringkasnya: SIG memakai data vektor dan raster, buffer membuat zona di sekitar o
 
 Ganti video.
 
-Saat tsunami dua ribu empat, di beberapa desa di Aceh, jumlah korban perempuan bisa mencapai tiga sampai empat kali jumlah korban laki-laki. Banyak perempuan sedang di rumah menjaga anak, tidak sempat lari, dan tidak pernah belajar berenang. Bencana yang sama ternyata tidak memukul semua orang dengan sama keras. Inilah alasan kita perlu memahami kelompok rentan dan kapasitas.
+Saat tsunami dua ribu empat, di beberapa desa di Aceh, jumlah korban perempuan bisa mencapai tiga sampai empat kali jumlah korban laki-laki. Banyak perempuan sedang di rumah menjaga anak, tidak sempat lari, dan tidak pernah belajar berenang. <sigh> Bencana yang sama ternyata tidak memukul semua orang dengan sama keras. Inilah alasan kita perlu memahami kelompok rentan dan kapasitas.
 
 Undang-Undang Nomor dua puluh empat tahun dua ribu tujuh menyebutkan kelompok rentan, atau vulnerable groups, yang harus mendapat perlindungan khusus. Mereka adalah bayi, balita, dan anak-anak, ibu yang sedang mengandung atau menyusui, penyandang disabilitas, dan orang lanjut usia. Saat tanggap darurat, mereka didahulukan dalam penyelamatan, evakuasi, pelayanan kesehatan, dan dukungan psikososial.
 
@@ -100,7 +102,7 @@ Sekarang sisi sebaliknya, yaitu kapasitas, atau capacity. Ingat rumus risiko: ka
 
 Program utama untuk menaikkan kapasitas di tingkat desa adalah Desa Tangguh Bencana, disingkat Destana, yang diatur dalam Peraturan Kepala BNPB Nomor satu tahun dua ribu dua belas. Desa tangguh bencana adalah desa yang mampu mengenali ancaman di wilayahnya, mengorganisasi sumber daya untuk mengurangi kerentanan, dan meningkatkan kapasitas. Ciri-cirinya antara lain punya kajian risiko desa, rencana penanggulangan bencana dan rencana kontinjensi, forum pengurangan risiko bencana, tim relawan, sistem peringatan dini, jalur evakuasi, dan latihan rutin. Tingkat ketangguhannya dibagi tiga, yaitu pratama, madya, dan utama. Di sekolah ada program serupa bernama Satuan Pendidikan Aman Bencana.
 
-Kapasitas juga bisa datang dari kearifan lokal, atau local wisdom, yaitu pengetahuan turun-temurun yang terbukti melindungi masyarakat. Contoh paling terkenal adalah smong di Pulau Simeulue. Sejak tsunami tahun seribu sembilan ratus tujuh, warga mewariskan syair bahwa jika gempa kuat diikuti air laut surut, segera lari ke bukit. Pada tahun dua ribu empat, meskipun Simeulue sangat dekat dengan pusat gempa, korban jiwanya hanya beberapa orang. Contoh lain adalah rumah adat kayu yang tahan gempa, seperti Omo Hada di Nias, yang berdiri di atas tiang-tiang kayu dan lentur saat diguncang, serta rumah panggung di daerah rawan banjir.
+Kapasitas juga bisa datang dari kearifan lokal, atau local wisdom, yaitu pengetahuan turun-temurun yang terbukti melindungi masyarakat. Contoh paling terkenal adalah smong di Pulau Simeulue. Sejak tsunami tahun seribu sembilan ratus tujuh, warga mewariskan syair bahwa jika gempa kuat diikuti air laut surut, segera lari ke bukit. Pada tahun dua ribu empat, meskipun Simeulue sangat dekat dengan pusat gempa, korban jiwanya hanya beberapa orang. <gasp> Contoh lain adalah rumah adat kayu yang tahan gempa, seperti Omo Hada di Nias, yang berdiri di atas tiang-tiang kayu dan lentur saat diguncang, serta rumah panggung di daerah rawan banjir.
 
 Sekarang, coba kerjakan soal ini.
 
