@@ -6,7 +6,7 @@ import './simulasi.css'
 
 export const metadata: Metadata = {
   title: 'Simulasi Geografi Interaktif · OSNGEO.id',
-  description: 'Simulasi dan animasi interaktif untuk persiapan OSN Geografi: sirkulasi atmosfer, monsun, El Niño, IOD, lempeng tektonik, gelombang gempa, dan lainnya di atas peta sungguhan.',
+  description: 'Simulasi dan animasi interaktif untuk persiapan OSN Geografi: sirkulasi atmosfer, monsun, El Niño, IOD, lempeng tektonik, gelombang gempa, gunung api, dan lainnya di atas peta sungguhan.',
 }
 
 type Topic = { name: string; href?: string; detail?: string }
@@ -20,7 +20,7 @@ const groups: { title: string; Icon: typeof CloudSun; topics: Topic[] }[] = [
     { name: 'Revolusi bumi & musim' }, { name: 'Zona waktu & garis tanggal internasional' }, { name: 'Gerhana & fase bulan' }, { name: 'Pasang surut' },
   ] },
   { title: 'Litosfer & Geomorfologi', Icon: Mountain, topics: [
-    { name: 'Lab Lempeng Tektonik', href: '/simulasi/lempeng', detail: 'Batas lempeng, gempa, zona Benioff, tektonik Indonesia.' }, { name: 'Lab Gempa & Gelombang Seismik', href: '/simulasi/gempa', detail: 'Gelombang P–S, zona bayangan, seismogram, triangulasi episentrum.' }, { name: 'Tipe gunung api & erupsi' },
+    { name: 'Lab Lempeng Tektonik', href: '/simulasi/lempeng', detail: 'Batas lempeng, gempa, zona Benioff, tektonik Indonesia.' }, { name: 'Lab Gempa & Gelombang Seismik', href: '/simulasi/gempa', detail: 'Gelombang P–S, zona bayangan, seismogram, triangulasi episentrum.' }, { name: 'Lab Gunung Api & Erupsi', href: '/simulasi/gunung-api', detail: 'Asal magma, 7 tipe letusan, bentuk gunung api, VEI, bahaya & mitigasi.' },
     { name: 'Siklus batuan' }, { name: 'Pelapukan, erosi & sedimentasi' }, { name: 'Bentang alam karst' }, { name: 'Bentang alam pantai' },
   ] },
   { title: 'Hidrosfer & Oseanografi', Icon: Waves, topics: [
@@ -65,9 +65,19 @@ export default function SimulasiPage() {
           <div className="sim-feature-art" aria-hidden="true" />
         </Link>
 
-        <Link href="/simulasi/gempa" className="sim-feature">
+        <Link href="/simulasi/gunung-api" className="sim-feature">
           <div>
             <span className="sim-badge">Baru</span>
+            <h2>Lab Gunung Api &amp; Erupsi</h2>
+            <p>4 bab belajar mandiri: asal magma di zona subduksi, laboratorium erupsi untuk mencoba 7 tipe letusan (Hawaii sampai Perret), bentuk gunung api dan gejala pascavulkanik, lalu bahaya nyata: radius Merapi 2010, abu Kelud 2014, dan Tambora 1815.</p>
+            <span className="atlas-button atlas-button--primary">Buka simulasi <ArrowRight size={16} aria-hidden="true" /></span>
+          </div>
+          <div className="sim-feature-art sim-feature-art--gunung-api" aria-hidden="true" />
+        </Link>
+
+        <Link href="/simulasi/gempa" className="sim-feature">
+          <div>
+            <span className="sim-badge">Tersedia</span>
             <h2>Lab Gempa &amp; Gelombang Seismik</h2>
             <p>4 bab belajar mandiri: gelombang P, S, Love, dan Rayleigh; zona bayangan; seismogram dengan rumus jarak dan rumus Laska; lalu latihan menentukan sendiri episentrum gempa Palu 2018 dengan triangulasi di peta nyata.</p>
             <span className="atlas-button atlas-button--primary">Buka simulasi <ArrowRight size={16} aria-hidden="true" /></span>
