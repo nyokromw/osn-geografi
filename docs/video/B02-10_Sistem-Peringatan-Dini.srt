@@ -1,0 +1,356 @@
+1
+00:00:03,000 --> 00:00:07,160
+Saat gempa besar terjadi di bawah laut, kita mungkin hanya punya waktu belasan
+
+2
+00:00:07,210 --> 00:00:09,120
+menit sebelum tsunami tiba di pantai.
+
+3
+00:00:09,550 --> 00:00:13,230
+Dalam waktu sesingkat itu, informasi harus berjalan dari sensor di dasar
+
+4
+00:00:13,280 --> 00:00:17,240
+laut, ke pusat data, ke sirene, sampai ke telinga nelayan di kampung paling
+
+5
+00:00:17,290 --> 00:00:17,840
+ujung.
+
+6
+00:00:18,400 --> 00:00:22,240
+Kalau satu mata rantai putus, peringatan itu tidak ada gunanya.
+
+7
+00:00:22,710 --> 00:00:24,510
+Inilah sistem peringatan dini.
+
+8
+00:00:25,190 --> 00:00:28,960
+Sistem peringatan dini, atau early warning system, bukan sekadar alat atau
+
+9
+00:00:29,010 --> 00:00:29,600
+sirene.
+
+10
+00:00:29,940 --> 00:00:33,170
+Menurut Perserikatan Bangsa-Bangsa, sistem peringatan dini yang lengkap
+
+11
+00:00:33,220 --> 00:00:34,330
+punya empat unsur.
+
+12
+00:00:34,730 --> 00:00:39,520
+Pertama, pengetahuan tentang risiko, atau risk knowledge, yaitu mengetahui
+
+13
+00:00:39,570 --> 00:00:42,340
+bahaya apa yang mengancam dan siapa yang rentan.
+
+14
+00:00:42,590 --> 00:00:47,220
+Kedua, pemantauan dan layanan peringatan, atau monitoring and warning service,
+
+15
+00:00:47,270 --> 00:00:51,470
+yaitu alat dan lembaga yang memantau gejala alam selama dua puluh empat
+
+16
+00:00:51,520 --> 00:00:51,920
+jam.
+
+17
+00:00:52,340 --> 00:00:57,100
+Ketiga, penyebarluasan dan komunikasi, atau dissemination and communication,
+
+18
+00:00:57,150 --> 00:01:00,960
+yaitu cara peringatan sampai ke masyarakat dengan jelas dan cepat.
+
+19
+00:01:01,180 --> 00:01:05,750
+Keempat, kemampuan respons, atau response capability, yaitu masyarakat tahu
+
+20
+00:01:05,800 --> 00:01:08,840
+apa yang harus dilakukan saat menerima peringatan.
+
+21
+00:01:09,220 --> 00:01:11,370
+Keempat unsur ini seperti rantai.
+
+22
+00:01:11,390 --> 00:01:14,550
+Kekuatannya ditentukan oleh mata rantai yang paling lemah.
+
+23
+00:01:14,820 --> 00:01:19,770
+Di Indonesia, peringatan dini tsunami dijalankan oleh BMKG lewat Indonesia
+
+24
+00:01:19,820 --> 00:01:24,020
+Tsunami Early Warning System, disingkat InaTEWS, yang diresmikan tahun dua
+
+25
+00:01:24,070 --> 00:01:26,040
+ribu delapan setelah tsunami Aceh.
+
+26
+00:01:26,410 --> 00:01:28,520
+Jaringan seismometer mendeteksi gempa.
+
+27
+00:01:28,590 --> 00:01:33,750
+Dalam waktu sekitar lima menit, BMKG menyebarkan informasi magnitudo, lokasi,
+
+28
+00:01:33,800 --> 00:01:35,880
+kedalaman, dan potensi tsunami.
+
+29
+00:01:36,170 --> 00:01:40,650
+Pesan dikirim lewat pesan singkat, aplikasi, televisi, radio, dan sistem
+
+30
+00:01:40,700 --> 00:01:42,760
+penerima peringatan ke BPBD.
+
+31
+00:01:42,960 --> 00:01:45,730
+Peringatan tsunami InaTEWS punya tiga tingkat.
+
+32
+00:01:45,930 --> 00:01:50,010
+Awas, jika perkiraan tinggi tsunami lebih dari tiga meter, dan masyarakat
+
+33
+00:01:50,060 --> 00:01:51,870
+harus evakuasi menyeluruh.
+
+34
+00:01:52,030 --> 00:01:56,110
+Siaga, jika perkiraan tinggi setengah sampai tiga meter, dan masyarakat
+
+35
+00:01:56,160 --> 00:01:57,310
+harus evakuasi.
+
+36
+00:01:57,600 --> 00:02:01,520
+Waspada, jika perkiraan tinggi kurang dari setengah meter, dan masyarakat
+
+37
+00:02:01,570 --> 00:02:03,920
+diminta menjauhi pantai dan tepi sungai.
+
+38
+00:02:04,270 --> 00:02:08,530
+Setelah ancaman lewat, BMKG mengumumkan bahwa peringatan tsunami berakhir.
+
+39
+00:02:09,000 --> 00:02:12,430
+Masalah terbesar sering bukan di sensor, tetapi di ujung rantai.
+
+40
+00:02:12,450 --> 00:02:15,310
+Istilahnya last mile, atau kilometer terakhir.
+
+41
+00:02:15,540 --> 00:02:20,070
+Peringatan bisa cepat sampai ke kantor BPBD, tetapi lambat atau tidak sampai
+
+42
+00:02:20,120 --> 00:02:23,880
+ke warga, misalnya karena listrik padam, sirene rusak, atau warga tidak
+
+43
+00:02:23,930 --> 00:02:25,010
+memahami artinya.
+
+44
+00:02:25,380 --> 00:02:29,450
+Karena itu peringatan dini yang baik selalu dilengkapi cara tradisional,
+
+45
+00:02:29,500 --> 00:02:33,990
+seperti kentongan, pengeras suara masjid, dan pengetahuan bahwa gempa kuat
+
+46
+00:02:34,040 --> 00:02:37,200
+atau lama adalah tanda alam untuk langsung lari.
+
+47
+00:02:37,470 --> 00:02:39,320
+Ada juga keterbatasan alat.
+
+48
+00:02:39,520 --> 00:02:43,650
+Tsunami Selat Sunda bulan Desember dua ribu delapan belas dipicu longsoran
+
+49
+00:02:43,700 --> 00:02:46,660
+tubuh Gunung Anak Krakatau, bukan gempa tektonik.
+
+50
+00:02:46,860 --> 00:02:50,690
+Karena tidak ada gempa besar, sistem yang berbasis seismik tidak memberi
+
+51
+00:02:50,740 --> 00:02:51,610
+peringatan.
+
+52
+00:02:51,860 --> 00:02:56,020
+Pelajarannya, sumber tsunami nontektonik butuh pemantauan tambahan, seperti
+
+53
+00:02:56,070 --> 00:03:00,720
+alat ukur muka laut, dan masyarakat tetap harus mengenali tanda alam.
+
+54
+00:03:01,150 --> 00:03:05,770
+Unsur keempat, kemampuan respons, sangat bergantung pada peta jalur evakuasi.
+
+55
+00:03:06,100 --> 00:03:08,000
+Di peta ini ada beberapa simbol penting.
+
+56
+00:03:08,390 --> 00:03:11,260
+Zona bahaya biasanya diberi warna merah sampai kuning.
+
+57
+00:03:11,530 --> 00:03:15,980
+Rambu jalur evakuasi berwarna hijau dan putih dengan panah arah lari.
+
+58
+00:03:16,460 --> 00:03:20,030
+Titik kumpul, atau assembly point, adalah tempat warga berkumpul setelah
+
+59
+00:03:20,080 --> 00:03:21,200
+menyelamatkan diri.
+
+60
+00:03:21,720 --> 00:03:25,510
+Tempat evakuasi sementara, atau shelter, adalah bangunan tinggi dan kokoh
+
+61
+00:03:25,560 --> 00:03:27,230
+untuk evakuasi vertikal.
+
+62
+00:03:27,620 --> 00:03:30,070
+Cara membaca peta evakuasi tsunami cukup sederhana.
+
+63
+00:03:30,090 --> 00:03:34,540
+Pilih jalur yang menjauhi pantai dan menuju tempat tinggi, sebaiknya tegak
+
+64
+00:03:34,590 --> 00:03:35,660
+lurus garis pantai.
+
+65
+00:03:35,990 --> 00:03:39,910
+Hindari jalur yang menyusuri pantai, menyeberangi jembatan, atau mengikuti
+
+66
+00:03:39,960 --> 00:03:43,460
+tepi sungai, karena tsunami masuk jauh ke darat lewat sungai.
+
+67
+00:03:43,710 --> 00:03:46,840
+Utamakan berjalan kaki, karena kendaraan menimbulkan kemacetan.
+
+68
+00:03:47,180 --> 00:03:50,530
+Dan jika waktunya tidak cukup untuk lari ke tempat tinggi, naik ke shelter
+
+69
+00:03:50,580 --> 00:03:52,520
+atau bangunan bertingkat yang kokoh.
+
+70
+00:03:52,930 --> 00:03:54,630
+Sekarang, coba kerjakan soal ini.
+
+71
+00:03:58,980 --> 00:04:02,880
+Perkiraan tinggi tsunami dua meter berada di antara setengah sampai tiga
+
+72
+00:04:02,930 --> 00:04:03,420
+meter.
+
+73
+00:04:03,440 --> 00:04:07,000
+Itu termasuk tingkat Siaga, dan masyarakat harus evakuasi.
+
+74
+00:04:07,020 --> 00:04:07,820
+Jawabannya B.
+
+75
+00:04:08,210 --> 00:04:09,140
+Ada dua jebakan.
+
+76
+00:04:09,400 --> 00:04:11,690
+Pertama, peringatan dini bukan hanya alat.
+
+77
+00:04:11,950 --> 00:04:15,380
+Sensor tercanggih tidak berguna jika peringatan tidak sampai ke warga atau
+
+78
+00:04:15,430 --> 00:04:17,360
+warga tidak tahu harus berbuat apa.
+
+79
+00:04:17,810 --> 00:04:20,780
+Kedua, tidak semua tsunami didahului peringatan resmi.
+
+80
+00:04:21,110 --> 00:04:24,120
+Tsunami akibat longsor atau letusan gunung api, seperti Selat Sunda dua
+
+81
+00:04:24,170 --> 00:04:26,940
+ribu delapan belas, bisa datang tanpa gempa besar, jadi tanda alam tetap
+
+82
+00:04:26,990 --> 00:04:27,470
+penting.
+
+83
+00:04:27,690 --> 00:04:29,310
+Ringkasnya:
+
+84
+00:04:29,400 --> 00:04:35,320
+sistem peringatan dini punya empat unsur, yaitu pengetahuan risiko, pemantauan,
+
+85
+00:04:35,370 --> 00:04:40,450
+penyebarluasan, dan kemampuan respons, peringatan tsunami InaTEWS terdiri
+
+86
+00:04:40,500 --> 00:04:45,530
+dari Awas, Siaga, dan Waspada, tantangan terbesarnya adalah last mile, dan
+
+87
+00:04:45,580 --> 00:04:51,060
+jalur evakuasi harus menjauhi pantai dan sungai menuju tempat tinggi.
+
+88
+00:04:51,080 --> 00:04:53,210
+Berikutnya, pemetaan risiko dengan SIG.
+
+89
+00:04:53,310 --> 00:04:56,570
+Latihan soalnya ada di OSNGEO.id.
+
