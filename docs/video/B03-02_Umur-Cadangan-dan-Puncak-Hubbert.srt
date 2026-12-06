@@ -1,0 +1,316 @@
+1
+00:00:03,000 --> 00:00:07,530
+Pada tahun tujuh puluhan, Indonesia adalah pengekspor minyak dan anggota
+
+2
+00:00:07,580 --> 00:00:10,150
+OPEC, organisasi negara-negara pengekspor minyak.
+
+3
+00:00:10,410 --> 00:00:14,520
+Pada puncaknya, produksi minyak kita sekitar satu koma enam juta barel per
+
+4
+00:00:14,570 --> 00:00:15,140
+hari.
+
+5
+00:00:15,330 --> 00:00:19,310
+Hari ini produksinya tinggal sekitar enam ratus ribu barel per hari.
+
+6
+00:00:19,520 --> 00:00:23,700
+Sejak sekitar tahun dua ribu empat, Indonesia justru menjadi pengimpor minyak,
+
+7
+00:00:23,750 --> 00:00:27,430
+dan pada tahun dua ribu sembilan Indonesia membekukan keanggotaannya di
+
+8
+00:00:27,480 --> 00:00:28,000
+OPEC.
+
+9
+00:00:28,250 --> 00:00:31,920
+Bagaimana negara pengekspor bisa berubah menjadi pengimpor?
+
+10
+00:00:32,310 --> 00:00:34,430
+Untuk menjawabnya, kita perlu dua alat.
+
+11
+00:00:34,660 --> 00:00:39,520
+Alat pertama adalah umur cadangan, atau reserves to production ratio, disingkat
+
+12
+00:00:39,570 --> 00:00:40,900
+rasio R per P.
+
+13
+00:00:41,180 --> 00:00:42,360
+Rumusnya sederhana:
+
+14
+00:00:42,550 --> 00:00:46,320
+umur cadangan sama dengan cadangan dibagi produksi per tahun.
+
+15
+00:00:46,340 --> 00:00:48,030
+Hasilnya dalam satuan tahun.
+
+16
+00:00:48,210 --> 00:00:50,020
+Contohnya minyak bumi Indonesia.
+
+17
+00:00:50,290 --> 00:00:53,490
+Cadangan terbuktinya sekitar dua koma empat miliar barel.
+
+18
+00:00:53,690 --> 00:00:56,560
+Produksinya sekitar enam ratus ribu barel per hari.
+
+19
+00:00:56,740 --> 00:01:00,300
+Hati-hati, produksi per hari harus diubah dulu menjadi per tahun dengan
+
+20
+00:01:00,350 --> 00:01:04,080
+dikali tiga ratus enam puluh lima, hasilnya sekitar dua ratus dua puluh
+
+21
+00:01:04,130 --> 00:01:05,320
+juta barel per tahun.
+
+22
+00:01:05,560 --> 00:01:09,930
+Dua koma empat miliar dibagi nol koma dua dua miliar, hasilnya sekitar sebelas
+
+23
+00:01:09,980 --> 00:01:10,520
+tahun.
+
+24
+00:01:11,050 --> 00:01:13,900
+Apakah berarti minyak kita pasti habis sebelas tahun lagi?
+
+25
+00:01:14,370 --> 00:01:15,170
+Belum tentu.
+
+26
+00:01:15,400 --> 00:01:17,810
+Rasio R per P memakai tiga asumsi:
+
+27
+00:01:17,930 --> 00:01:22,290
+produksi tetap setiap tahun, tidak ada penemuan baru, dan harga serta teknologi
+
+28
+00:01:22,340 --> 00:01:23,370
+tidak berubah.
+
+29
+00:01:23,450 --> 00:01:25,930
+Kenyataannya, semua asumsi itu berubah.
+
+30
+00:01:26,330 --> 00:01:30,460
+Itulah sebabnya umur cadangan minyak dunia sudah disebut tinggal sekitar
+
+31
+00:01:30,510 --> 00:01:33,170
+empat puluh tahun sejak puluhan tahun lalu.
+
+32
+00:01:33,250 --> 00:01:37,520
+Umur cadangan adalah indikator untuk membandingkan, bukan ramalan tanggal
+
+33
+00:01:37,570 --> 00:01:38,140
+habis.
+
+34
+00:01:38,720 --> 00:01:42,610
+Sebaliknya, jika produksi terus naik, umur cadangan menjadi lebih pendek
+
+35
+00:01:42,660 --> 00:01:44,330
+daripada hasil hitungan.
+
+36
+00:01:44,570 --> 00:01:48,320
+Pertumbuhan konsumsi yang eksponensial menghabiskan cadangan jauh lebih
+
+37
+00:01:48,370 --> 00:01:48,940
+cepat.
+
+38
+00:01:49,540 --> 00:01:52,780
+Alat kedua adalah kurva Hubbert, atau Hubbert curve.
+
+39
+00:01:53,080 --> 00:01:56,560
+Pada tahun seribu sembilan ratus lima puluh enam, ahli geologi Marion King
+
+40
+00:01:56,610 --> 00:02:00,720
+Hubbert meramalkan bahwa produksi minyak daratan Amerika Serikat akan mencapai
+
+41
+00:02:00,770 --> 00:02:04,300
+puncak sekitar tahun seribu sembilan ratus tujuh puluh, lalu turun.
+
+42
+00:02:04,720 --> 00:02:06,060
+Ramalannya terbukti.
+
+43
+00:02:06,460 --> 00:02:10,390
+Menurut Hubbert, produksi sumber daya tidak terbarukan di suatu wilayah
+
+44
+00:02:10,440 --> 00:02:12,220
+membentuk kurva seperti lonceng.
+
+45
+00:02:12,810 --> 00:02:16,760
+Produksi naik saat lapangan-lapangan baru ditemukan, mencapai puncak, atau
+
+46
+00:02:16,810 --> 00:02:21,200
+peak, kira-kira saat separuh sumber daya yang bisa diambil sudah tersedot,
+
+47
+00:02:21,250 --> 00:02:24,290
+lalu menurun karena lapangan menua dan tekanannya melemah.
+
+48
+00:02:24,920 --> 00:02:26,910
+Sekarang lihat grafik Indonesia.
+
+49
+00:02:27,400 --> 00:02:31,170
+Produksi minyak naik tajam dan mencapai puncak pada akhir tahun tujuh puluhan,
+
+50
+00:02:31,220 --> 00:02:35,030
+lalu sekali lagi pada awal sembilan puluhan, setelah itu terus menurun.
+
+51
+00:02:35,470 --> 00:02:39,450
+Sementara itu, konsumsi minyak dalam negeri terus naik karena penduduk dan
+
+52
+00:02:39,500 --> 00:02:40,780
+kendaraan bertambah.
+
+53
+00:02:41,330 --> 00:02:45,920
+Titik potong kedua garis inilah saat Indonesia berubah dari pengekspor neto
+
+54
+00:02:45,970 --> 00:02:47,500
+menjadi pengimpor neto.
+
+55
+00:02:47,870 --> 00:02:51,010
+Membaca titik potong seperti ini sering muncul di soal OSN.
+
+56
+00:02:51,690 --> 00:02:53,210
+Kurva Hubbert juga tidak mutlak.
+
+57
+00:02:53,450 --> 00:02:57,240
+Produksi minyak Amerika Serikat yang turun sejak tahun tujuh puluhan naik
+
+58
+00:02:57,290 --> 00:03:01,180
+lagi setelah tahun dua ribu sepuluh berkat fracking, bahkan melampaui puncak
+
+59
+00:03:01,230 --> 00:03:01,910
+lamanya.
+
+60
+00:03:02,390 --> 00:03:04,910
+Teknologi kembali menggeser batas cadangan.
+
+61
+00:03:05,340 --> 00:03:07,360
+Sekarang, coba kerjakan soal ini.
+
+62
+00:03:12,030 --> 00:03:15,380
+Umur cadangan sama dengan cadangan dibagi produksi per tahun.
+
+63
+00:03:15,870 --> 00:03:20,590
+Tiga puluh satu koma tujuh miliar ton dibagi nol koma tujuh tujuh lima miliar
+
+64
+00:03:20,640 --> 00:03:23,280
+ton per tahun, hasilnya sekitar empat puluh satu tahun.
+
+65
+00:03:23,600 --> 00:03:24,380
+Jawabannya B.
+
+66
+00:03:25,130 --> 00:03:26,220
+Ada dua jebakan.
+
+67
+00:03:26,300 --> 00:03:28,130
+Pertama, perhatikan satuan.
+
+68
+00:03:28,480 --> 00:03:32,440
+Jika produksi diberikan per hari, kalikan dulu dengan tiga ratus enam puluh
+
+69
+00:03:32,490 --> 00:03:36,850
+lima, dan samakan miliar dengan juta sebelum membagi.
+
+70
+00:03:37,040 --> 00:03:39,780
+Kedua, umur cadangan bukan tanggal pasti habis.
+
+71
+00:03:40,030 --> 00:03:44,480
+Jika produksi naik, cadangan lebih cepat habis, sedangkan penemuan baru,
+
+72
+00:03:44,530 --> 00:03:48,260
+kenaikan harga, atau teknologi baru dapat memperpanjangnya.
+
+73
+00:03:48,920 --> 00:03:49,820
+Ringkasnya:
+
+74
+00:03:49,990 --> 00:03:54,550
+umur cadangan sama dengan cadangan dibagi produksi per tahun, hasilnya hanya
+
+75
+00:03:54,600 --> 00:03:59,620
+berlaku jika produksi tetap dan tidak ada penemuan baru, kurva Hubbert menggambarkan
+
+76
+00:03:59,670 --> 00:04:04,610
+produksi yang naik, memuncak, lalu turun, dan Indonesia menjadi pengimpor
+
+77
+00:04:04,660 --> 00:04:07,410
+minyak saat konsumsi melampaui produksi.
+
+78
+00:04:08,040 --> 00:04:10,850
+Berikutnya, bahan tambang mineral Indonesia.
+
+79
+00:04:11,310 --> 00:04:14,310
+Latihan soalnya ada di OSNGEO.id.
+

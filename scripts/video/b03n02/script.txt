@@ -1,0 +1,23 @@
+Pada tahun tujuh puluhan, Indonesia adalah pengekspor minyak dan anggota OPEC, organisasi negara-negara pengekspor minyak. Pada puncaknya, produksi minyak kita sekitar satu koma enam juta barel per hari. Hari ini produksinya tinggal sekitar enam ratus ribu barel per hari. Sejak sekitar tahun dua ribu empat, Indonesia justru menjadi pengimpor minyak, dan pada tahun dua ribu sembilan Indonesia membekukan keanggotaannya di OPEC. Bagaimana negara pengekspor bisa berubah menjadi pengimpor?
+
+Untuk menjawabnya, kita perlu dua alat. Alat pertama adalah umur cadangan, atau reserves to production ratio, disingkat rasio R per P. Rumusnya sederhana: umur cadangan sama dengan cadangan dibagi produksi per tahun. Hasilnya dalam satuan tahun.
+
+Contohnya minyak bumi Indonesia. Cadangan terbuktinya sekitar dua koma empat miliar barel. Produksinya sekitar enam ratus ribu barel per hari. Hati-hati, produksi per hari harus diubah dulu menjadi per tahun dengan dikali tiga ratus enam puluh lima, hasilnya sekitar dua ratus dua puluh juta barel per tahun. Dua koma empat miliar dibagi nol koma dua dua miliar, hasilnya sekitar sebelas tahun.
+
+Apakah berarti minyak kita pasti habis sebelas tahun lagi? Belum tentu. Rasio R per P memakai tiga asumsi: produksi tetap setiap tahun, tidak ada penemuan baru, dan harga serta teknologi tidak berubah. Kenyataannya, semua asumsi itu berubah. Itulah sebabnya umur cadangan minyak dunia sudah disebut tinggal sekitar empat puluh tahun sejak puluhan tahun lalu. Umur cadangan adalah indikator untuk membandingkan, bukan ramalan tanggal habis.
+
+Sebaliknya, jika produksi terus naik, umur cadangan menjadi lebih pendek daripada hasil hitungan. Pertumbuhan konsumsi yang eksponensial menghabiskan cadangan jauh lebih cepat.
+
+Alat kedua adalah kurva Hubbert, atau Hubbert curve. Pada tahun seribu sembilan ratus lima puluh enam, ahli geologi Marion King Hubbert meramalkan bahwa produksi minyak daratan Amerika Serikat akan mencapai puncak sekitar tahun seribu sembilan ratus tujuh puluh, lalu turun. Ramalannya terbukti. Menurut Hubbert, produksi sumber daya tidak terbarukan di suatu wilayah membentuk kurva seperti lonceng. Produksi naik saat lapangan-lapangan baru ditemukan, mencapai puncak, atau peak, kira-kira saat separuh sumber daya yang bisa diambil sudah tersedot, lalu menurun karena lapangan menua dan tekanannya melemah.
+
+Sekarang lihat grafik Indonesia. Produksi minyak naik tajam dan mencapai puncak pada akhir tahun tujuh puluhan, lalu sekali lagi pada awal sembilan puluhan, setelah itu terus menurun. Sementara itu, konsumsi minyak dalam negeri terus naik karena penduduk dan kendaraan bertambah. Titik potong kedua garis inilah saat Indonesia berubah dari pengekspor neto menjadi pengimpor neto. Membaca titik potong seperti ini sering muncul di soal OSN.
+
+Kurva Hubbert juga tidak mutlak. Produksi minyak Amerika Serikat yang turun sejak tahun tujuh puluhan naik lagi setelah tahun dua ribu sepuluh berkat fracking, bahkan melampaui puncak lamanya. Teknologi kembali menggeser batas cadangan.
+
+Sekarang, coba kerjakan soal ini.
+
+Umur cadangan sama dengan cadangan dibagi produksi per tahun. Tiga puluh satu koma tujuh miliar ton dibagi nol koma tujuh tujuh lima miliar ton per tahun, hasilnya sekitar empat puluh satu tahun. Jawabannya B.
+
+Ada dua jebakan. Pertama, perhatikan satuan. Jika produksi diberikan per hari, kalikan dulu dengan tiga ratus enam puluh lima, dan samakan miliar dengan juta sebelum membagi. Kedua, umur cadangan bukan tanggal pasti habis. Jika produksi naik, cadangan lebih cepat habis, sedangkan penemuan baru, kenaikan harga, atau teknologi baru dapat memperpanjangnya.
+
+Ringkasnya: umur cadangan sama dengan cadangan dibagi produksi per tahun, hasilnya hanya berlaku jika produksi tetap dan tidak ada penemuan baru, kurva Hubbert menggambarkan produksi yang naik, memuncak, lalu turun, dan Indonesia menjadi pengimpor minyak saat konsumsi melampaui produksi. Berikutnya, bahan tambang mineral Indonesia. Latihan soalnya ada di O S N Geo titik I D.

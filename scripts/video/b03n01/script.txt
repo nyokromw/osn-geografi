@@ -1,0 +1,29 @@
+Batu bara di Kalimantan terbentuk dari tumbuhan rawa yang terkubur jutaan tahun lalu. Proses itu sebenarnya masih berlangsung. Di rawa gambut hari ini, sisa tumbuhan terus menumpuk dan perlahan terkubur. Lalu mengapa batu bara disebut sumber daya yang tidak terbarukan? Karena pembentukannya butuh jutaan tahun, sedangkan kita menambangnya ratusan juta ton setiap tahun. Dalam ukuran umur manusia, batu bara yang sudah ditambang tidak akan kembali.
+
+Sumber daya alam, atau natural resources, adalah segala sesuatu dari alam yang dapat dimanfaatkan manusia untuk memenuhi kebutuhannya. Berdasarkan kemungkinan habisnya, sumber daya alam dibagi tiga.
+
+Pertama, sumber daya terbarukan, atau renewable resources, yaitu sumber daya yang dapat pulih secara alami dalam waktu relatif singkat, misalnya hutan, ikan, tanah, dan air. Syaratnya, laju pemanfaatan tidak boleh melebihi laju pemulihan. Hutan yang ditebang lebih cepat daripada tumbuhnya tetap bisa habis.
+
+Kedua, sumber daya tidak terbarukan, atau non-renewable resources, yaitu sumber daya yang jumlahnya tetap atau terbentuk sangat lambat, misalnya minyak bumi, gas bumi, batu bara, dan mineral logam seperti nikel, timah, dan emas.
+
+Ketiga, sumber daya yang tidak habis, atau perpetual resources, misalnya cahaya matahari, angin, dan pasang surut. Berapa pun yang kita pakai hari ini, besok tetap tersedia.
+
+Ada juga pembagian berdasarkan asalnya. Sumber daya hayati, atau biotik, berasal dari makhluk hidup, seperti hutan dan ikan. Sumber daya nonhayati, atau abiotik, berasal dari benda mati, seperti air, tanah, dan bahan tambang.
+
+Sekarang dua istilah yang paling sering tertukar di soal OSN: sumber daya dan cadangan. Dalam pertambangan, sumber daya, atau resources, adalah seluruh endapan yang diketahui atau diduga ada di dalam bumi. Cadangan, atau reserves, hanya sebagian darinya, yaitu bagian yang sudah diketahui dengan pasti dan menguntungkan untuk ditambang dengan teknologi dan harga saat ini.
+
+Contohnya batu bara Indonesia. Sumber dayanya hampir seratus miliar ton, tetapi cadangannya hanya sekitar tiga puluh dua miliar ton, kira-kira sepertiganya.
+
+Hubungan keduanya digambarkan dalam kotak McKelvey, atau McKelvey box. Sumbu mendatar menunjukkan kepastian geologi. Di kiri ada sumber daya teridentifikasi, atau identified resources, yang lokasi dan jumlahnya sudah diketahui lewat pengeboran. Di kanan ada sumber daya yang belum ditemukan, atau undiscovered resources, yang baru diduga dari kondisi geologinya. Sumbu tegak menunjukkan kelayakan ekonomi. Di atas ada yang ekonomis, di bawah ada yang subekonomis, yaitu terlalu mahal untuk ditambang sekarang.
+
+Cadangan hanya menempati satu kotak di sudut kiri atas: teridentifikasi dan ekonomis. Di Indonesia, cadangan dibagi lagi menjadi cadangan terkira, atau probable reserves, dan cadangan terbukti, atau proven reserves, yang tingkat keyakinannya paling tinggi.
+
+Yang menarik, batas kotak cadangan bisa bergeser. Jika harga komoditas naik, endapan yang dulu terlalu mahal menjadi menguntungkan, sehingga cadangan bertambah. Jika muncul teknologi baru, misalnya pengeboran horizontal dan rekah hidraulik, atau fracking, di Amerika Serikat, minyak dan gas yang dulu terkunci di batuan serpih menjadi cadangan. Sebaliknya, jika harga jatuh, sebagian cadangan bisa turun kembali menjadi sumber daya.
+
+Sekarang, coba kerjakan soal ini.
+
+Endapan nikel ini sudah dibor dan diukur, jadi termasuk sumber daya teridentifikasi. Tetapi biaya penambangannya lebih mahal daripada harga jual saat ini, sehingga belum ekonomis. Karena itu endapan ini adalah sumber daya teridentifikasi yang subekonomis, belum menjadi cadangan. Jawabannya C.
+
+Ada dua jebakan. Pertama, sumber daya terbarukan bisa habis. Hutan, ikan, dan air tanah disebut terbarukan, tetapi jika diambil lebih cepat daripada laju pemulihannya, semuanya bisa habis. Kedua, cadangan bisa bertambah tanpa penemuan baru. Kenaikan harga atau teknologi baru dapat memindahkan sebagian sumber daya ke dalam kotak cadangan. Jadi kalau di soal cadangan naik padahal tidak ada penemuan, jangan bingung.
+
+Ringkasnya: sumber daya alam dibagi menjadi terbarukan, tidak terbarukan, dan tidak habis, sumber daya adalah seluruh endapan yang diketahui atau diduga, cadangan adalah bagian yang teridentifikasi dan ekonomis, dan batas cadangan berubah mengikuti harga dan teknologi. Berikutnya, kita hitung berapa lama cadangan itu bisa bertahan. Latihan soalnya ada di O S N Geo titik I D.
