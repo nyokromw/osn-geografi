@@ -1,7 +1,7 @@
 # Bab 2 · Mitigasi Bencana · Jalur belajar video B02-09 sampai B02-12 (satu rekaman)
 Tahap 4 · Manajemen bencana. Durasi target 5–6 menit per video (±800 kata).
 
-**Rekam di Google AI Studio (TTS):** tag ekspresi `<sigh>`, `<chuckle>`, `<gasp>` sudah disisipkan secukupnya (7 tag untuk 4 video). Tag ini tidak diucapkan; saat penyelarasan subtitle, tag otomatis dibuang.
+**Rekam di Google AI Studio (TTS):** tag ekspresi `<sigh>` dan `<chuckle>` sudah disisipkan secukupnya (6 tag untuk 4 video). Tag ini tidak diucapkan; saat penyelarasan subtitle, tag otomatis dibuang.
 
 **Cara rekam:** salin SELURUH isi kotak ke Posibl dan rekam sebagai **satu file**. Kalimat **"Ganti video."** adalah penanda potong (dibuang dari video). "Sekarang, coba kerjakan soal ini." tetap menjadi penanda jeda soal di tiap video.
 
@@ -102,7 +102,7 @@ Sekarang sisi sebaliknya, yaitu kapasitas, atau capacity. Ingat rumus risiko: ka
 
 Program utama untuk menaikkan kapasitas di tingkat desa adalah Desa Tangguh Bencana, disingkat Destana, yang diatur dalam Peraturan Kepala BNPB Nomor satu tahun dua ribu dua belas. Desa tangguh bencana adalah desa yang mampu mengenali ancaman di wilayahnya, mengorganisasi sumber daya untuk mengurangi kerentanan, dan meningkatkan kapasitas. Ciri-cirinya antara lain punya kajian risiko desa, rencana penanggulangan bencana dan rencana kontinjensi, forum pengurangan risiko bencana, tim relawan, sistem peringatan dini, jalur evakuasi, dan latihan rutin. Tingkat ketangguhannya dibagi tiga, yaitu pratama, madya, dan utama. Di sekolah ada program serupa bernama Satuan Pendidikan Aman Bencana.
 
-Kapasitas juga bisa datang dari kearifan lokal, atau local wisdom, yaitu pengetahuan turun-temurun yang terbukti melindungi masyarakat. Contoh paling terkenal adalah smong di Pulau Simeulue. Sejak tsunami tahun seribu sembilan ratus tujuh, warga mewariskan syair bahwa jika gempa kuat diikuti air laut surut, segera lari ke bukit. Pada tahun dua ribu empat, meskipun Simeulue sangat dekat dengan pusat gempa, korban jiwanya hanya beberapa orang. <gasp> Contoh lain adalah rumah adat kayu yang tahan gempa, seperti Omo Hada di Nias, yang berdiri di atas tiang-tiang kayu dan lentur saat diguncang, serta rumah panggung di daerah rawan banjir.
+Kapasitas juga bisa datang dari kearifan lokal, atau local wisdom, yaitu pengetahuan turun-temurun yang terbukti melindungi masyarakat. Contoh paling terkenal adalah smong di Pulau Simeulue. Sejak tsunami tahun seribu sembilan ratus tujuh, warga mewariskan syair bahwa jika gempa kuat diikuti air laut surut, segera lari ke bukit. Pada tahun dua ribu empat, meskipun Simeulue sangat dekat dengan pusat gempa, korban jiwanya hanya beberapa orang. Contoh lain adalah rumah adat kayu yang tahan gempa, seperti Omo Hada di Nias, yang berdiri di atas tiang-tiang kayu dan lentur saat diguncang, serta rumah panggung di daerah rawan banjir.
 
 Sekarang, coba kerjakan soal ini.
 
