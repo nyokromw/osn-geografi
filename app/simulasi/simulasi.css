@@ -474,3 +474,66 @@ button[aria-current="step"] .sim-chapter-no { background: var(--color-forest-700
 .ts-shock { fill: none; stroke: #e03131; stroke-width: 2.5; }
 .ts-runup { fill: rgba(79,143,192,.8); }
 .ts-probe { stroke: #1b322b; stroke-width: 1; stroke-dasharray: 3 3; }
+
+/* Lab Banjir */
+.sim-feature-art--banjir { background-image: url('/simulasi/banjir.jpg'); background-color: #d8e4c8; }
+.bj-map-scroll { display: flex; justify-content: center; background: var(--color-gray-100, #efefe9); }
+.bj-map-scroll .sim-map { min-width: 0; flex: none; }
+.bj-pt rect, .bj-pt circle, .bj-pt path { stroke: #fffefa; stroke-width: 1.4; }
+.bj-pt--city circle { fill: #1b322b; }
+.bj-pt--peak path { fill: #6b4f2a; }
+.bj-pt--dam rect { fill: #495057; }
+.bj-pt--gauge rect { fill: #1c7ed6; }
+.bj-pt--gauge[data-level="warn"] rect { fill: #f08c00; }
+.bj-pt--gauge[data-level="over"] rect { fill: #e03131; }
+.bj-legend-relief { background: linear-gradient(90deg, #a6c796, #e4ddaa, #bea680, #a08c74, #ebe9e4); }
+.bj-legend-gauge { display: inline-block; width: .6rem; height: .6rem; border-radius: 2px; background: #1c7ed6; }
+.bj-controls { align-items: start; }
+.bj-sliders { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .8rem; }
+.bj-sliders fieldset { display: grid; gap: .45rem; margin: 0; padding: .7rem .8rem; border: 1px solid var(--color-gray-200); border-radius: .7rem; min-width: 0; }
+.bj-sliders legend { padding: 0 .3rem; font-weight: 700; font-size: .85rem; }
+.bj-sliders label { display: grid; gap: .2rem; font-size: .82rem; }
+.bj-sliders input[type="range"] { width: 100%; accent-color: #1b322b; }
+.bj-sliders .sim-seg > div { flex-wrap: wrap; }
+.bj-preset { display: flex; flex-wrap: wrap; gap: .4rem; }
+.bj-preset .atlas-button { font-size: .78rem; padding: .3rem .6rem; }
+.bj-check { display: flex !important; align-items: center; gap: .45rem; }
+.bj-check input { accent-color: #1b322b; width: 1rem; height: 1rem; }
+.bj-info { border: 0; background: none; color: #1c7ed6; cursor: pointer; font-size: .95rem; padding: 0 .2rem; }
+.bj-stat { display: grid; align-content: center; gap: .2rem; padding: .7rem .9rem; border-radius: .7rem; background: #e7f1f8; }
+.bj-stat small { color: var(--color-gray-500); }
+.bj-stat strong { font-size: 1.4rem; color: #145ca0; }
+.bj-gauges span[data-level="ok"] { background: #e7f5ff; color: #1864ab; }
+.bj-gauges span[data-level="warn"] { background: #fff4e6; color: #d9480f; }
+.bj-gauges span[data-level="over"] { background: #e03131; color: #fffefa; }
+.bj-calc { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .8rem; margin: .4rem 0 .9rem; }
+.bj-calc label { display: grid; gap: .3rem; font-size: .88rem; }
+.bj-calc input { width: 100%; accent-color: #1b322b; }
+.bj-mit { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .7rem; padding: 0; margin: .4rem 0 0; list-style: none; }
+.bj-mit li { display: grid; gap: .3rem; padding: .9rem; border-radius: .8rem; background: #eef5ef; font-size: .9rem; }
+.bj-mit strong { color: #1b322b; }
+.bj-drop { stroke: #4dabf7; stroke-width: 1.6; stroke-linecap: round; }
+.bj-soil { fill: #8c6d4f; }
+.bj-soil--sealed { fill: #7a6a5c; }
+.bj-asphalt { fill: #495057; }
+.bj-tree { fill: #2f9e44; }
+.bj-trunk { fill: #6b4f2a; }
+.bj-root { fill: none; stroke: #5c4128; stroke-width: 1.4; opacity: .7; }
+.bj-house { fill: #dee2e6; stroke: #868e96; }
+.bj-roof { fill: #c4483e; }
+.bj-infil { stroke: #1c7ed6; stroke-linecap: round; }
+.bj-run { stroke: #e8590c; stroke-linecap: round; opacity: .85; }
+.bj-split { stroke: #fffefa; stroke-width: 4; }
+.bj-zone { opacity: .5; }
+.bj-zone--hulu { fill: #d3f9d8; }
+.bj-zone--tengah { fill: #fff3bf; }
+.bj-zone--hilir { fill: #d0ebff; }
+.bj-profile { fill: none; stroke: #1c7ed6; stroke-width: 2.5; }
+.bj-profile-fill { fill: #b89d74; opacity: .75; }
+.bj-mark { stroke: #1b322b; stroke-width: 1; }
+.bj-mark-box { fill: #1c7ed6; stroke: #fffefa; }
+.bj-grid { stroke: rgba(27,50,43,.1); }
+.bj-curve { fill: none; stroke-width: 2.4; }
+.bj-cap { stroke-width: 1; stroke-dasharray: 2 4; opacity: .8; }
+.bj-cursor { stroke: #1b322b; stroke-width: 1.2; stroke-dasharray: 3 3; }
+.bj-rainbar { fill: rgba(77,171,247,.45); }
