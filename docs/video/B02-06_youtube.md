@@ -56,5 +56,5 @@ gerakan massa, mass movement, longsor, tanah longsor, faktor keamanan lereng, fa
 3. `OSNGEO_B02-06_thumb_3_umum.jpg`: penonton umum (pertanyaan pemancing).
 
 ## Berkas
-- Video: `OSNGEO_B02-06_Gerakan-Massa-dan-Likuifaksi_FINAL.mp4` (1920×1080, 30 fps, ±3:39, −14 LUFS, tanpa subtitle tertempel, pakai SRT sebagai CC)
+- Video: `OSNGEO_B02-06_Gerakan-Massa-dan-Likuifaksi_FINAL.mp4` (1920×1080, 30 fps, ±3:39, −14 LUFS, subtitle tertempel)
 - Subtitle: `B02-06_Gerakan-Massa-dan-Likuifaksi.srt`

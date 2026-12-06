@@ -170,8 +170,12 @@ function sRewet(ctx, t) {
   });
 }
 
+// thumbnail hero (plates only): close on a peat fire front with dense smoke
+function sHero(ctx, ts) { const k = Math.round(ts - 1000); S.smoke = 1.1; S.smokeS = 1.3; S.ovl.value = TEX_BURN; S.ovA.value = 1;
+  const C = [[[114.125, -2.775, 0.4], [114.10, -2.742, 0.12]], [[114.15, -2.80, 0.7], [114.11, -2.75, 0.15]], [[114.075, -2.775, 0.45], [114.095, -2.75, 0.12]]][k];
+  geoCam(0, 0, 1, C[0], C[1], C[0], C[1]); G3.renderSet(ctx, S, 60, 0); fireGlow(ctx, 60, 1); }
 run({
-  DUR, plates: [['hook', 14], ['asap', 132], ['hook', 9]], code: 'B02-08', title: 'Kekeringan dan Karhutla', sub: 'jenis kekeringan · segitiga api · gambut · titik panas', accent: ACC,
+  DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B02-08', title: 'Kekeringan dan Karhutla', sub: 'jenis kekeringan · segitiga api · gambut · titik panas', accent: ACC,
   lt: 'Bab 2 Mitigasi Bencana · Tahap 3: Hidrometeorologi', next: 'B02-09 · Siklus Manajemen Bencana',
   gl: (t) => ['hook', 'gambut', 'asap'].some((n) => SC[n] && t >= SC[n][0] && t < SC[n][1]),
   SCN: [['hook', 0], ['kering', 3], ['hth', 10], ['api', 13], ['gambut', 18], ['profil', 21], ['asap', 26], ['rewet', 30], ['soal', 32], ['jebakan', 36], ['ringkas', 40], ['outro', 42]],
@@ -184,6 +188,6 @@ run({
   },
   jebakan: { title: 'Dua jebakan', items: () => [[u(37), 'Titik panas = titik api', 'Titik panas = anomali suhu, cek lapangan', u(38)], [u(39), 'Permukaan padam = api padam', 'Api gambut bisa membara di bawah tanah', tw('karena', u(39))]] },
   ringkas: { items: () => [[tw('kekeringan', u(41)), 'Meteorologis → pertanian → hidrologis → sosek'], [tw('karhutla', u(41)), 'Dipicu manusia, diperparah El Niño'], [tw('gambut', u(41)), 'Gambut membara → basahi kembali & pantau hotspot']] },
-  scenes: { hook: sHook, kering: sKering, hth: sHTH, api: sApi, gambut: sGambut, profil: sProfil, asap: sAsap, rewet: sRewet },
+  scenes: { hero: sHero, hook: sHook, kering: sKering, hth: sHTH, api: sApi, gambut: sGambut, profil: sProfil, asap: sAsap, rewet: sRewet },
   async init() { await G3.initGL({ exposure: 0.75 }); const Ed = await EA.loadEarth('gambut'); S = EA.earthSet(Ed, { exag: EX, sunEl: 30, sunAz: 110, fogNear: 7, fogFar: 30 }); build(); },
 });

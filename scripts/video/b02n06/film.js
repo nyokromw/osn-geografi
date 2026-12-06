@@ -140,8 +140,20 @@ function sSyarat(ctx, t) {
   });
 }
 
+// thumbnail hero (plates only): a real steep slope on the Gawalise ridge above Palu with a landslide scar + dust
+let SLIDE = null, SL_TEX = null;
+function buildHero() {
+  SLIDE = EA.descent(S, 119.793, -0.906, 200, 0.0003); const cut = SLIDE.findIndex(([a, b]) => S.h(a, b) < 160); if (cut > 10) SLIDE = SLIDE.slice(0, cut);
+  SL_TEX = EA.overlay(S, (x, w, h, px) => { const P = SLIDE.map(([a, b]) => px(a, b)); const n = P.length, L = [], R = [];
+    for (let i = 0; i < n; i++) { const j = Math.min(n - 1, i + 1), q = Math.max(0, i - 1); const dx = P[j][0] - P[q][0], dy = P[j][1] - P[q][1]; const l = Math.hypot(dx, dy) || 1; const f = i / n; const wd = 12 + 34 * Math.pow(f, 0.6) + (f > 0.78 ? (f - 0.78) / 0.22 * 50 : 0); L.push([P[i][0] - dy / l * wd, P[i][1] + dx / l * wd]); R.push([P[i][0] + dy / l * wd, P[i][1] - dx / l * wd]); }
+    x.fillStyle = 'rgba(120,84,54,0.98)'; x.beginPath(); L.forEach(([a, b], i) => i ? x.lineTo(a, b) : x.moveTo(a, b)); R.reverse().forEach(([a, b]) => x.lineTo(a, b)); x.closePath(); x.fill(); x.save(); x.clip(); for (let i = 0; i < 260; i++) { const q = P[Math.floor(hash01(i, 1) * n)]; const r = 0.8 + hash01(i, 2) * 2; x.fillStyle = hash01(i, 3) > 0.5 ? 'rgba(90,62,40,0.45)' : 'rgba(140,104,70,0.45)'; x.beginPath(); x.arc(q[0] + (hash01(i, 4) - 0.5) * 70, q[1] + (hash01(i, 5) - 0.5) * 70, r, 0, 7); x.fill(); } x.restore(); x.strokeStyle = 'rgba(70,48,30,0.95)'; x.lineWidth = 4; x.stroke(); }, 2048);
+  EA.puffs(S, 140, (i, t) => { if (!S.dust) return null; const f = hash01(i, 1); const k = Math.min(SLIDE.length - 1, Math.floor((0.15 + f * 0.85) * (SLIDE.length - 1))); const [a, b] = SLIDE[k]; const p = S.xyz(a, b, 0); p.x += (hash01(i, 2) - 0.5) * 0.3 * (0.4 + f); p.z += (hash01(i, 3) - 0.5) * 0.3 * (0.4 + f); p.y += 0.02 + hash01(i, 4) * 0.22 * (0.4 + f); if (f < 0.55) return null; return { p, s: 0.1 + hash01(i, 5) * 0.2 + f * 0.15, a: 0.35 * f, c: 0.82 }; });
+}
+function sHero(ctx, ts) { const k = Math.round(ts - 1000); S.dust = 1; S.ovl.value = SL_TEX; S.ovA.value = 1;
+  const m = SLIDE[Math.floor(SLIDE.length * 0.5)]; const C = [[[m[0] + 0.035, m[1] - 0.012, 1.2], [m[0], m[1], 0]], [[m[0] + 0.03, m[1] + 0.022, 1.3], [m[0], m[1], 0]], [[m[0] + 0.045, m[1], 0.9], [m[0] - 0.004, m[1], 0.15]]][k];
+  geoCam(0, 0, 1, C[0], C[1], C[0], C[1]); G3.renderSet(ctx, S, 60, 0); S.dust = 0; }
 run({
-  DUR, plates: [['hook', 12], ['petobo', 150], ['hook', 16]], code: 'B02-06', title: 'Gerakan Massa dan Likuifaksi', sub: 'faktor keamanan · jenis gerakan massa · Petobo', accent: ACC,
+  DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B02-06', title: 'Gerakan Massa dan Likuifaksi', sub: 'faktor keamanan · jenis gerakan massa · Petobo', accent: ACC,
   lt: 'Bab 2 Mitigasi Bencana · Tahap 2: Bencana Geologi', next: 'B02-07 · Banjir dan Rob',
   gl: (t) => ['hook', 'petobo'].some((n) => SC[n] && t >= SC[n][0] && t < SC[n][1]),
   SCN: [['hook', 0], ['gaya', 4], ['faktor', 12], ['jenis', 18], ['hujan', 25], ['likuif', 28], ['syarat', 35], ['petobo', 37], ['soal', 39], ['jebakan', 43], ['ringkas', 47], ['outro', 49]],
@@ -154,6 +166,6 @@ run({
   },
   jebakan: { title: 'Dua jebakan', items: () => [[u(44), 'Likuifaksi hanya di lereng curam', 'Petobo landai: jenuh air + guncangan cukup', u(45)], [u(46), 'Rayapan tidak berbahaya', 'Lambat, tetapi merusak bangunan & jalan', tw('merusak', u(46))]] },
   ringkas: { items: () => [[tw('stabil', u(48)), 'Stabil jika FS > 1'], [tw('hujan', u(48)), 'Hujan: pemicu utama longsor'], [tw('jatuhan', u(48)), 'Jatuhan · longsoran · aliran · rayapan'], [tw('likuifaksi', u(48)), 'Likuifaksi: pasir jenuh air + gempa']] },
-  scenes: { hook: sHook, gaya: sGaya, faktor: sFaktor, jenis: sJenis, hujan: sHujan, likuif: sLikuif, syarat: sSyarat, petobo: sPetobo },
-  async init() { await G3.initGL({ exposure: 0.75 }); const Ed = await EA.loadEarth('palu'); S = EA.earthSet(Ed, { exag: 1.5, sunEl: 30, sunAz: 95, sea: 2 }); },
+  scenes: { hero: sHero, hook: sHook, gaya: sGaya, faktor: sFaktor, jenis: sJenis, hujan: sHujan, likuif: sLikuif, syarat: sSyarat, petobo: sPetobo },
+  async init() { await G3.initGL({ exposure: 0.75 }); const Ed = await EA.loadEarth('palu'); S = EA.earthSet(Ed, { exag: 1.5, sunEl: 30, sunAz: 95, sea: 2 }); buildHero(); },
 });

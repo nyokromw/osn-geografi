@@ -159,8 +159,12 @@ function sPrekursor(ctx, t) {
   });
 }
 
+// thumbnail hero (plates only)
+function sHero(ctx, ts) { const k = Math.round(ts - 1000); const T = 60; FX.flow = T - 9; FX.ash = T - 25; FX.dome = 0; S.ovA.value = 0;
+  const C = [[[110.53, -7.66, 3.2], [110.455, -7.565, 1.6]], [[110.50, -7.60, 2.4], [110.452, -7.56, 1.2]], [[110.56, -7.69, 5.0], [110.46, -7.585, 0.9]]][k];
+  geoCam(0, 0, 1, C[0], C[1], C[0], C[1]); G3.renderSet(ctx, S, T, 0); }
 run({
-  DUR, plates: [['hook', 9], ['krb', 118], ['hook', 14]], code: 'B02-05', title: 'Gunung Api', sub: 'tipe letusan · awan panas & lahar · KRB · status', accent: ACC,
+  DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B02-05', title: 'Gunung Api', sub: 'tipe letusan · awan panas & lahar · KRB · status', accent: ACC,
   lt: 'Bab 2 Mitigasi Bencana · Tahap 2: Bencana Geologi', next: 'B02-06 · Gerakan Massa dan Likuifaksi',
   gl: (t) => ['hook', 'dome', 'bahaya', 'krb'].some((n) => SC[n] && t >= SC[n][0] && t < SC[n][1]),
   SCN: [['hook', 0], ['magma', 4], ['tipe', 7], ['dome', 13], ['bahaya', 17], ['krb', 22], ['status', 26], ['prekursor', 29], ['soal', 32], ['jebakan', 36], ['ringkas', 41], ['outro', 43]],
@@ -174,7 +178,7 @@ run({
   },
   jebakan: { title: 'Dua jebakan', items: () => [[u(37), 'Lahar sama dengan lava', 'Lava = batuan cair panas · lahar = aliran lumpur & batu', u(38)], [u(39), 'Siaga lebih tinggi dari Awas', 'Siaga = level III · Awas = level IV (tertinggi)', u(40)]] },
   ringkas: { items: () => [[tw('eksplosif', u(42)), 'Eksplosif: magma kental, kaya gas'], [tw('primer', u(42)), 'Primer saat letusan · lahar sesudahnya'], [tw('KRB', u(42)), 'Ruang diatur dengan KRB I–III'], [tw('Normal', u(42)), 'Status: Normal · Waspada · Siaga · Awas']] },
-  scenes: { hook: sHook, magma: sMagma, tipe: sTipe, dome: sDome, bahaya: sBahaya, krb: sKRB, status: sStatus, prekursor: sPrekursor },
+  scenes: { hero: sHero, hook: sHook, magma: sMagma, tipe: sTipe, dome: sDome, bahaya: sBahaya, krb: sKRB, status: sStatus, prekursor: sPrekursor },
   async init() {
     const W50 = await fetch('assets/world50.json').then((r) => r.json()); IND = G.subset(W50, [90, 130, -14, 8]);
     await G3.initGL({ exposure: 0.75 }); const Ed = await EA.loadEarth('merapi'); S = EA.earthSet(Ed, { exag: 1.4, sunEl: 26, sunAz: 105 }); build();

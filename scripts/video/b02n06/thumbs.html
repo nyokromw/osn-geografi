@@ -2,33 +2,30 @@
 @font-face{font-family:SG;src:url(fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
 @font-face{font-family:SG;src:url(fonts/space-grotesk-latin-500-normal.woff2);font-weight:500}
 @font-face{font-family:JB;src:url(fonts/jetbrains-mono-latin-700-normal.woff2);font-weight:700}
-@font-face{font-family:FR;src:url(fonts/fraunces-latin-500-italic.woff2);font-style:italic}
-*{margin:0;box-sizing:border-box}body{background:#fff}
-.t{width:1280px;height:720px;position:relative;overflow:hidden;font-family:SG;color:#1C2A30;background:#F3F1EC}
-.bg{position:absolute;inset:0}.bg img{width:100%;height:100%;object-fit:cover;filter:saturate(1.12) contrast(1.05)}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#fff}
+.t{width:1280px;height:720px;position:relative;overflow:hidden;font-family:SG;color:#fff;background:#33220F}
 .wm{position:absolute;display:flex;align-items:center;gap:10px;z-index:3;background:#fff;border-radius:40px;padding:8px 18px 8px 10px;box-shadow:0 6px 24px #0003}
 .wm svg{width:40px;height:40px}.wm span{font-family:JB;font-weight:700;font-size:20px;letter-spacing:1px;color:#1C2A30}
-.kick{font-family:JB;font-weight:700;font-size:20px;letter-spacing:3px;color:#C77A1E}
-#a .card{position:absolute;right:56px;top:56px;background:#FFFFFFF2;border-radius:18px;padding:30px 40px 34px;border-left:16px solid #C77A1E;box-shadow:0 18px 50px #0004;z-index:2;max-width:760px}
-#a h1{font-weight:700;font-size:128px;line-height:.9;letter-spacing:-4px;margin-top:14px;text-transform:uppercase}#a h1 .h{color:#C77A1E}
-#a .stat{display:inline-block;margin-top:22px;font-family:JB;font-weight:700;font-size:28px;padding:10px 18px;background:#C77A1E;color:#fff;border-radius:8px}
-#a .wm{left:40px;bottom:36px}
-#a .code{position:absolute;left:44px;top:44px;font-family:JB;font-weight:700;font-size:24px;color:#fff;background:#1C2A30d9;padding:8px 14px;border-radius:6px;z-index:3}
-#b .img{position:absolute;right:40px;top:40px;width:640px;height:640px;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px #0003}#b .img img{width:100%;height:100%;object-fit:cover}
-#b .r{position:absolute;left:64px;top:76px;width:520px}#b h1{font-weight:700;font-size:50px;line-height:1.06;margin:20px 0;letter-spacing:-1px}
-#b p{font-weight:500;font-size:23px;line-height:1.45;color:#5E6B70}
-#b .meta{position:absolute;left:64px;bottom:60px;font-family:JB;font-weight:700;font-size:20px;color:#C77A1E}#b .line{position:absolute;left:64px;bottom:100px;width:120px;height:6px;background:#C77A1E;border-radius:3px}
-#b .wm{left:64px;top:-80px}
-#c .q{position:absolute;left:56px;bottom:64px;z-index:2}
-#c h1{font-weight:700;font-size:84px;line-height:1.18;letter-spacing:-2px}
-#c h1 span{background:#fff;padding:2px 22px;box-decoration-break:clone;-webkit-box-decoration-break:clone;box-shadow:0 10px 30px #0003}
-#c h1 span.h{background:#C77A1E;color:#fff}
-#c .wm{right:40px;top:36px}#c .code{position:absolute;left:56px;top:44px;font-family:JB;font-weight:700;font-size:22px;letter-spacing:3px;color:#fff;background:#1C2A30d9;padding:8px 14px;border-radius:6px;z-index:3}
+.kick{font-family:JB;font-weight:700;font-size:20px;letter-spacing:3px}
+ul{list-style:none}li{display:flex;align-items:center;gap:14px;font-weight:700}li b{width:14px;height:14px;border-radius:3px;background:#C9822A;flex:none}
+/* A: solid panel left, image right */
+#a .img{position:absolute;left:520px;top:0;right:0;bottom:0}#a .img img{width:100%;height:100%;object-fit:cover;filter:saturate(1.1) contrast(1.06)}
+#a .img:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#33220F 0%,#33220F00 22%);z-index:1}
+#a .p{position:absolute;left:0;top:0;bottom:0;width:600px;padding:56px 0 0 56px;z-index:2}
+#a .kick{color:#C9822A}#a h1{font-weight:700;font-size:88px;line-height:.95;letter-spacing:-3px;margin:18px 0 30px}#a h1 span{color:#C9822A}
+#a li{font-size:30px;margin-bottom:16px}
+#a .wm{right:36px;top:32px}#a .code{position:absolute;left:56px;bottom:40px;font-family:JB;font-weight:700;font-size:22px;color:#ffffffb0}
+/* B: light page, image right, title + points */
+#b{background:#F3F1EC;color:#1C2A30}#b .img{position:absolute;right:40px;top:40px;width:600px;height:640px;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px #0003}#b .img img{width:100%;height:100%;object-fit:cover}
+#b .r{position:absolute;left:60px;top:64px;width:560px}#b .kick{color:#C9822A}#b h1{font-weight:700;font-size:63px;line-height:1;letter-spacing:-2px;margin:18px 0 30px}
+#b li{font-size:28px;margin-bottom:14px;color:#1C2A30}#b .meta{position:absolute;left:60px;bottom:52px;font-family:JB;font-weight:700;font-size:20px;color:#5E6B70}
+/* C: full image, title band bottom */
+#c .img{position:absolute;inset:0}#c .img img{width:100%;height:100%;object-fit:cover;filter:saturate(1.1) contrast(1.06)}
+#c .band{position:absolute;left:0;right:0;bottom:0;padding:30px 56px 38px;background:linear-gradient(0deg,#33220Ff2 0%,#33220Fe0 70%,#33220F00 100%);z-index:2}
+#c h1{font-weight:700;font-size:83px;line-height:1;letter-spacing:-3px}#c h1 span{color:#C9822A}#c p{font-weight:700;font-size:34px;margin-top:14px;color:#fff}
+#c .wm{right:36px;top:32px}#c .tag{position:absolute;left:56px;top:40px;font-family:JB;font-weight:700;font-size:20px;letter-spacing:3px;background:#C9822A;color:#fff;padding:9px 16px;border-radius:6px;z-index:3}
 </style></head><body>
-<div class="t" id="a"><div class="bg"><img src="thumb_a.png"></div>
-<div class="card"><div class="kick">OSN GEOGRAFI 2027 · BENCANA GEOLOGI</div><h1>TANAH<br><span class="h">MENGALIR</span></h1><div class="stat">FS = penahan ÷ pendorong</div></div>
-<div class="wm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="OSNGEO.id">   <rect width="64" height="64" rx="15" fill="#1d4138"/>   <g fill="none" stroke="#fffefa" stroke-linecap="round">     <path d="M14.6 32h34.8M32 14.6c-5.2 4.6-7.8 10.4-7.8 17.4s2.6 12.8 7.8 17.4" stroke-width="2.2" opacity=".45"/>     <path d="M44.3 19.7A17.4 17.4 0 1 0 49.4 32" stroke-width="3.6"/>   </g>   <path d="M51.5 12.5 35.4 35.4 28.6 28.6Z" fill="#e0794f"/>   <path d="M12.5 51.5 28.6 28.6 35.4 35.4Z" fill="#fffefa"/>   <circle cx="32" cy="32" r="2.4" fill="#1d4138"/> </svg> <span>OSNGEO.id</span></div><div class="code">B02-06</div></div>
-<div class="t" id="b"><div class="img"><img src="thumb_f.png"></div><div class="r"><div class="kick">BAB 2 · MITIGASI BENCANA</div><h1>Gerakan Massa dan Likuifaksi</h1><p>Faktor keamanan lereng, pemicu longsor, empat jenis gerakan massa, dan likuifaksi Petobo–Balaroa, Palu 2018, di atas citra satelit dan medan asli.</p></div><div class="line"></div><div class="meta">B02-06 · SERI KONSEP OSN GEOGRAFI</div></div>
-<div class="t" id="c"><div class="bg"><img src="thumb_u.png"></div><div class="code">B02-06</div>
-<div class="q"><h1><span>LERENG LANDAI</span><br><span class="h">KOK BISA LONGSOR?</span></h1></div><div class="wm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="OSNGEO.id">   <rect width="64" height="64" rx="15" fill="#1d4138"/>   <g fill="none" stroke="#fffefa" stroke-linecap="round">     <path d="M14.6 32h34.8M32 14.6c-5.2 4.6-7.8 10.4-7.8 17.4s2.6 12.8 7.8 17.4" stroke-width="2.2" opacity=".45"/>     <path d="M44.3 19.7A17.4 17.4 0 1 0 49.4 32" stroke-width="3.6"/>   </g>   <path d="M51.5 12.5 35.4 35.4 28.6 28.6Z" fill="#e0794f"/>   <path d="M12.5 51.5 28.6 28.6 35.4 35.4Z" fill="#fffefa"/>   <circle cx="32" cy="32" r="2.4" fill="#1d4138"/> </svg> <span>OSNGEO.id</span></div></div>
+<div class="t" id="a"><div class="img"><img src="thumb_a.png"></div><div class="p"><div class="kick">OSN GEOGRAFI 2027 · BAB 2</div><h1>LONGSOR &<br><span>LIKUIFAKSI</span></h1><ul><li><b></b>Faktor keamanan lereng</li><li><b></b>4 jenis gerakan massa</li><li><b></b>Likuifaksi Palu 2018</li><li><b></b>Syarat likuifaksi</li></ul></div><div class="code">B02-06 · MITIGASI BENCANA</div><div class="wm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="OSNGEO.id">   <rect width="64" height="64" rx="15" fill="#1d4138"/>   <g fill="none" stroke="#fffefa" stroke-linecap="round">     <path d="M14.6 32h34.8M32 14.6c-5.2 4.6-7.8 10.4-7.8 17.4s2.6 12.8 7.8 17.4" stroke-width="2.2" opacity=".45"/>     <path d="M44.3 19.7A17.4 17.4 0 1 0 49.4 32" stroke-width="3.6"/>   </g>   <path d="M51.5 12.5 35.4 35.4 28.6 28.6Z" fill="#e0794f"/>   <path d="M12.5 51.5 28.6 28.6 35.4 35.4Z" fill="#fffefa"/>   <circle cx="32" cy="32" r="2.4" fill="#1d4138"/> </svg> <span>OSNGEO.id</span></div></div>
+<div class="t" id="b"><div class="img"><img src="thumb_f.png"></div><div class="r"><div class="kick">BAB 2 · MITIGASI BENCANA</div><h1>LONGSOR & LIKUIFAKSI</h1><ul><li><b></b>Faktor keamanan lereng</li><li><b></b>4 jenis gerakan massa</li><li><b></b>Likuifaksi Palu 2018</li><li><b></b>Syarat likuifaksi</li></ul></div><div class="meta">B02-06 · OSN GEOGRAFI 2027 · OSNGEO.id</div></div>
+<div class="t" id="c"><div class="img"><img src="thumb_u.png"></div><div class="tag">OSN GEOGRAFI 2027</div><div class="band"><h1>LONGSOR & <span>LIKUIFAKSI</span></h1><p>Mengapa lereng longsor dan tanah bisa mengalir</p></div><div class="wm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="OSNGEO.id">   <rect width="64" height="64" rx="15" fill="#1d4138"/>   <g fill="none" stroke="#fffefa" stroke-linecap="round">     <path d="M14.6 32h34.8M32 14.6c-5.2 4.6-7.8 10.4-7.8 17.4s2.6 12.8 7.8 17.4" stroke-width="2.2" opacity=".45"/>     <path d="M44.3 19.7A17.4 17.4 0 1 0 49.4 32" stroke-width="3.6"/>   </g>   <path d="M51.5 12.5 35.4 35.4 28.6 28.6Z" fill="#e0794f"/>   <path d="M12.5 51.5 28.6 28.6 35.4 35.4Z" fill="#fffefa"/>   <circle cx="32" cy="32" r="2.4" fill="#1d4138"/> </svg> <span>OSNGEO.id</span></div></div>
 </body></html>

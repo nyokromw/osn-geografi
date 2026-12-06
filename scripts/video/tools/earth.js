@@ -63,7 +63,7 @@ export function earthSet(E, { exag = 1.6, sunEl = 24, sunAz = 115, fogNear = 9, 
 export function overlay(set, draw, size = 1024) {
   const c = document.createElement('canvas'); c.width = c.height = size; const x = c.getContext('2d');
   const [lo0, lo1, la0, la1] = set.meta.bbox; const px = (lon, lat) => [(lon - lo0) / (lo1 - lo0) * size, (la1 - lat) / (la1 - la0) * size];
-  draw(x, size, size, px); const t = new THREE.CanvasTexture(c); t.flipY = true; return t;
+  draw(x, size, size, px); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.flipY = true; return t;
 }
 // steepest-descent path over the DEM from a start point (a real valley)
 export function descent(set, lon, lat, steps = 400, stepDeg = 0.0006) {

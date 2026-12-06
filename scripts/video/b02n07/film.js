@@ -120,8 +120,12 @@ function sMitigasi(ctx, t) {
   });
 }
 
+// thumbnail hero (plates only): coastal kampung under tidal flood
+function sHero(ctx, ts) { const k = Math.round(ts - 1000); sea(8.5); S.ovA.value = 0;
+  const C = [[[110.45, -7.005, 0.7], [110.43, -6.962, 0]], [[110.47, -7.02, 1.1], [110.44, -6.965, 0]], [[110.43, -7.0, 0.6], [110.445, -6.965, 0]]][k];
+  geoCam(0, 0, 1, C[0], C[1], C[0], C[1]); G3.renderSet(ctx, S, 60, 0); }
 run({
-  DUR, plates: [['rob', 128], ['das', 30], ['hook', 12]], code: 'B02-07', title: 'Banjir dan Rob', sub: 'DAS · koefisien limpasan · metode rasional · amblesan', accent: ACC,
+  DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B02-07', title: 'Banjir dan Rob', sub: 'DAS · koefisien limpasan · metode rasional · amblesan', accent: ACC,
   lt: 'Bab 2 Mitigasi Bencana · Tahap 3: Hidrometeorologi', next: 'B02-08 · Kekeringan dan Karhutla',
   gl: (t) => ['hook', 'das', 'rob'].some((n) => SC[n] && t >= SC[n][0] && t < SC[n][1]),
   SCN: [['hook', 0], ['das', 4], ['koef', 8], ['rasional', 12], ['jenis', 16], ['rob', 21], ['abrasi', 27], ['mitigasi', 29], ['soal', 31], ['jebakan', 35], ['ringkas', 39], ['outro', 41]],
@@ -134,6 +138,6 @@ run({
   },
   jebakan: { title: 'Dua jebakan', items: () => [[u(36), 'Banjir rob butuh hujan', 'Rob = pasang laut di daratan rendah & ambles', u(37)], [u(38), 'Q = C × I × A saja', 'Jangan lupa 0,278 (mm/jam & km²)', tw('karena', u(38))]] },
   ringkas: { items: () => [[tw('tutupan', u(40)), 'Tutupan lahan menentukan C'], [tw('debit', u(40)), 'Q = 0,278 × C × I × A'], [tw('rob', u(40)), 'Rob: pasang + muka laut naik + amblesan']] },
-  scenes: { hook: sHook, das: sDAS, koef: sKoef, rasional: sRasional, jenis: sJenis, rob: sRob, abrasi: sAbrasi, mitigasi: sMitigasi },
+  scenes: { hero: sHero, hook: sHook, das: sDAS, koef: sKoef, rasional: sRasional, jenis: sJenis, rob: sRob, abrasi: sAbrasi, mitigasi: sMitigasi },
   async init() { await G3.initGL({ exposure: 0.75 }); const Ed = await EA.loadEarth('semarang'); for (let i = 0; i < Ed.dem.length; i++) if (Ed.dem[i] < 2) Ed.dem[i] = -3; S = EA.earthSet(Ed, { exag: EX, sunEl: 32, sunAz: 100, sea: 0 }); build(); },
 });
