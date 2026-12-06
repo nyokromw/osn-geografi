@@ -1,0 +1,308 @@
+1
+00:00:03,000 --> 00:00:07,520
+Kamu mungkin pernah mendengar bahwa minyak bumi berasal dari dinosaurus.
+
+2
+00:00:07,740 --> 00:00:09,300
+Itu keliru.
+
+3
+00:00:09,680 --> 00:00:13,860
+Sebagian besar minyak dan gas bumi berasal dari plankton dan alga laut yang
+
+4
+00:00:13,910 --> 00:00:14,840
+sangat kecil.
+
+5
+00:00:15,170 --> 00:00:17,090
+Batu bara berasal dari tumbuhan rawa.
+
+6
+00:00:17,370 --> 00:00:22,460
+Ketiganya disebut bahan bakar fosil, atau fossil fuels, karena terbentuk
+
+7
+00:00:22,510 --> 00:00:25,440
+dari sisa makhluk hidup yang terkubur jutaan tahun.
+
+8
+00:00:25,750 --> 00:00:28,020
+Kita mulai dari batu bara.
+
+9
+00:00:28,420 --> 00:00:32,470
+Di rawa yang tergenang, tumbuhan mati tidak membusuk sempurna karena kekurangan
+
+10
+00:00:32,520 --> 00:00:33,170
+oksigen.
+
+11
+00:00:33,530 --> 00:00:37,200
+Sisa tumbuhan menumpuk menjadi gambut, atau peat.
+
+12
+00:00:37,220 --> 00:00:41,210
+Gambut lalu tertimbun lapisan sedimen, makin dalam, makin panas, dan makin
+
+13
+00:00:41,260 --> 00:00:42,020
+tertekan.
+
+14
+00:00:42,530 --> 00:00:46,980
+Air dan zat mudah menguap keluar, sedangkan kadar karbonnya naik.
+
+15
+00:00:47,520 --> 00:00:51,270
+Proses ini disebut pembatubaraan, atau coalification.
+
+16
+00:00:52,110 --> 00:00:54,530
+Urutan peringkatnya, dari rendah ke tinggi:
+
+17
+00:00:54,720 --> 00:01:00,910
+gambut, lignit atau batu bara muda, subbituminus, bituminus, dan antrasit.
+
+18
+00:01:01,490 --> 00:01:05,520
+Makin tinggi peringkatnya, makin rendah kadar airnya dan makin tinggi nilai
+
+19
+00:01:05,570 --> 00:01:06,310
+kalornya.
+
+20
+00:01:06,720 --> 00:01:11,400
+Sebagian besar batu bara Indonesia berumur Tersier, relatif muda, sehingga
+
+21
+00:01:11,450 --> 00:01:13,990
+peringkatnya lignit sampai subbituminus.
+
+22
+00:01:14,210 --> 00:01:18,270
+Batu bara kita banyak terdapat di Kalimantan Timur, Kalimantan Selatan,
+
+23
+00:01:18,320 --> 00:01:22,600
+dan Sumatra Selatan, dan Indonesia termasuk pengekspor batu bara terbesar
+
+24
+00:01:22,650 --> 00:01:23,500
+di dunia.
+
+25
+00:01:23,980 --> 00:01:25,910
+Sekarang minyak dan gas bumi.
+
+26
+00:01:26,470 --> 00:01:30,600
+Para ahli memakai konsep sistem minyak bumi, atau petroleum system, yang
+
+27
+00:01:30,650 --> 00:01:31,930
+punya empat unsur.
+
+28
+00:01:32,300 --> 00:01:35,260
+Unsur pertama, batuan induk, atau source rock.
+
+29
+00:01:35,720 --> 00:01:39,610
+Plankton yang mati mengendap di dasar laut atau danau bersama lumpur halus,
+
+30
+00:01:39,660 --> 00:01:42,500
+lalu menjadi serpih yang kaya bahan organik.
+
+31
+00:01:42,880 --> 00:01:46,890
+Saat terkubur cukup dalam, suhunya mencapai sekitar enam puluh sampai seratus
+
+32
+00:01:46,940 --> 00:01:48,590
+dua puluh derajat Celsius.
+
+33
+00:01:48,730 --> 00:01:52,190
+Rentang ini disebut jendela minyak, atau oil window.
+
+34
+00:01:52,450 --> 00:01:55,420
+Di sinilah bahan organik dimasak menjadi minyak.
+
+35
+00:01:55,740 --> 00:01:58,620
+Jika lebih panas lagi, yang terbentuk adalah gas.
+
+36
+00:01:59,050 --> 00:02:01,180
+Unsur kedua, batuan reservoir.
+
+37
+00:02:01,560 --> 00:02:05,650
+Minyak dan gas lebih ringan daripada air, sehingga keduanya bermigrasi naik
+
+38
+00:02:05,700 --> 00:02:09,830
+melalui pori-pori batuan sampai tertahan di batuan yang berpori dan mudah
+
+39
+00:02:09,880 --> 00:02:13,210
+dilalui fluida, misalnya batu pasir dan batu gamping.
+
+40
+00:02:13,450 --> 00:02:16,630
+Inilah batuan reservoir, tempat minyak disedot.
+
+41
+00:02:17,210 --> 00:02:20,110
+Unsur ketiga, batuan penudung, atau cap rock.
+
+42
+00:02:20,440 --> 00:02:25,580
+Lapisan kedap di atas reservoir, misalnya serpih, lempung, atau garam, mencegah
+
+43
+00:02:25,630 --> 00:02:27,230
+minyak lolos ke permukaan.
+
+44
+00:02:27,740 --> 00:02:32,650
+Unsur keempat, perangkap, atau trap, yaitu bentuk lapisan yang mengumpulkan
+
+45
+00:02:32,700 --> 00:02:33,270
+minyak.
+
+46
+00:02:33,690 --> 00:02:37,580
+Perangkap paling umum adalah antiklin, yaitu lipatan batuan yang melengkung
+
+47
+00:02:37,630 --> 00:02:38,310
+ke atas.
+
+48
+00:02:38,500 --> 00:02:42,210
+Ada juga perangkap sesar, kubah garam, dan perangkap stratigrafi.
+
+49
+00:02:42,740 --> 00:02:46,060
+Di dalam antiklin, fluida tersusun menurut massa jenisnya:
+
+50
+00:02:46,240 --> 00:02:49,860
+gas di paling atas, minyak di tengah, dan air di bawah.
+
+51
+00:02:50,470 --> 00:02:53,610
+Di Indonesia, minyak dan gas terkumpul di cekungan sedimen.
+
+52
+00:02:53,710 --> 00:02:57,910
+Contohnya Cekungan Sumatra Tengah dengan lapangan Minas dan Duri di Riau,
+
+53
+00:02:57,960 --> 00:03:02,930
+Cekungan Kutai di delta Mahakam, Kalimantan Timur, Blok Cepu di perbatasan
+
+54
+00:03:02,980 --> 00:03:07,360
+Jawa Tengah dan Jawa Timur, Natuna yang kaya gas, dan Teluk Bintuni di Papua
+
+55
+00:03:07,410 --> 00:03:09,710
+Barat dengan kilang gas alam cair Tangguh.
+
+56
+00:03:10,220 --> 00:03:12,040
+Sekarang, coba kerjakan soal ini.
+
+57
+00:03:16,320 --> 00:03:21,660
+Lapisan serpih yang kedap dan berada di atas reservoir berfungsi menahan
+
+58
+00:03:21,710 --> 00:03:25,080
+minyak agar tidak bermigrasi ke permukaan.
+
+59
+00:03:25,100 --> 00:03:27,440
+Lapisan ini adalah batuan penudung.
+
+60
+00:03:27,740 --> 00:03:29,400
+Jawabannya A.
+
+61
+00:03:29,420 --> 00:03:30,200
+Ada dua jebakan.
+
+62
+00:03:30,240 --> 00:03:33,050
+Pertama, batuan induk tidak sama dengan batuan reservoir.
+
+63
+00:03:33,070 --> 00:03:37,030
+Minyak terbentuk di batuan induk, tetapi ditemukan dan disedot dari batuan
+
+64
+00:03:37,080 --> 00:03:38,880
+reservoir setelah bermigrasi.
+
+65
+00:03:39,220 --> 00:03:42,240
+Kedua, perhatikan urutan peringkat batu bara.
+
+66
+00:03:42,260 --> 00:03:45,280
+Gambut belum termasuk batu bara, lignit paling rendah, dan antrasit paling
+
+67
+00:03:45,330 --> 00:03:45,600
+tinggi.
+
+68
+00:03:45,620 --> 00:03:51,090
+Makin tinggi peringkatnya, nilai kalor makin tinggi dan kadar air makin
+
+69
+00:03:51,140 --> 00:03:51,850
+rendah.
+
+70
+00:03:52,090 --> 00:03:53,280
+Ringkasnya:
+
+71
+00:03:53,400 --> 00:03:57,680
+batu bara terbentuk dari tumbuhan rawa melalui pembatubaraan dari gambut
+
+72
+00:03:57,730 --> 00:04:02,200
+sampai antrasit, minyak dan gas terbentuk dari plankton di batuan induk,
+
+73
+00:04:02,250 --> 00:04:06,820
+lalu bermigrasi ke batuan reservoir yang ditutup batuan penudung dan terkumpul
+
+74
+00:04:06,870 --> 00:04:11,130
+dalam perangkap seperti antiklin, dan di dalam antiklin gas berada di atas,
+
+75
+00:04:11,180 --> 00:04:13,600
+minyak di tengah, dan air di bawah.
+
+76
+00:04:13,660 --> 00:04:18,380
+Berikutnya, kita lihat bagaimana bahan bakar ini diubah menjadi listrik.
+
+77
+00:04:18,400 --> 00:04:21,250
+Latihan soalnya ada di OSNGEO.id.
+
