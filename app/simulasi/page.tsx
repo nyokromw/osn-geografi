@@ -38,7 +38,7 @@ const groups: { title: string; Icon: typeof CloudSun; topics: Topic[] }[] = [
     { name: 'Teori von Thünen' }, { name: 'Teori lokasi Weber' }, { name: 'Tempat sentral Christaller' }, { name: 'Gravitasi & titik henti' },
   ] },
   { title: 'Mitigasi Bencana', Icon: AlertTriangle, topics: [
-    { name: 'Tsunami: dari gempa ke pantai', href: '/simulasi/tsunami', detail: 'Penjalaran tsunami di batimetri nyata, hukum Green, run-up, evakuasi 20-20-20.' }, { name: 'Banjir & tata guna lahan', href: '/simulasi/banjir', detail: 'DAS Ciliwung dari data ketinggian, koefisien limpasan, hidrograf, banjir kiriman, rob, mitigasi.' }, { name: 'Longsor & kemiringan lereng' },
+    { name: 'Tsunami: dari gempa ke pantai', href: '/simulasi/tsunami', detail: 'Penjalaran tsunami di batimetri nyata, hukum Green, run-up, evakuasi 20-20-20.' }, { name: 'Banjir & tata guna lahan', href: '/simulasi/banjir', detail: 'DAS Ciliwung dari data ketinggian, koefisien limpasan, hidrograf, banjir kiriman, rob, mitigasi.' }, { name: 'Longsor & kemiringan lereng', href: '/simulasi/longsor', detail: 'Kelas lereng dari data ketinggian Puncak–Cianjur, faktor keamanan, hujan, gempa, alih fungsi lahan, mitigasi.' },
   ] },
 ]
 
@@ -65,9 +65,19 @@ export default function SimulasiPage() {
           <div className="sim-feature-art" aria-hidden="true" />
         </Link>
 
-        <Link href="/simulasi/banjir" className="sim-feature">
+        <Link href="/simulasi/longsor" className="sim-feature">
           <div>
             <span className="sim-badge">Baru</span>
+            <h2>Lab Longsor dan Kemiringan Lereng</h2>
+            <p>4 bab belajar mandiri dengan medan asli Puncak–Cipanas–Cianjur: kelas kemiringan lereng, faktor keamanan dan enam jenis gerakan tanah, pemicu hujan, gempa Cianjur 2022, dan alih fungsi lahan, lalu tanda-tanda dan mitigasi longsor.</p>
+            <span className="atlas-button atlas-button--primary">Buka simulasi <ArrowRight size={16} aria-hidden="true" /></span>
+          </div>
+          <div className="sim-feature-art sim-feature-art--longsor" aria-hidden="true" />
+        </Link>
+
+        <Link href="/simulasi/banjir" className="sim-feature">
+          <div>
+            <span className="sim-badge">Tersedia</span>
             <h2>Lab Banjir dan Tata Guna Lahan</h2>
             <p>4 bab belajar mandiri dengan medan asli Jabodetabek: DAS Ciliwung dan pola aliran dari data ketinggian, alih fungsi lahan dan hidrograf, banjir kiriman dari Katulampa ke Manggarai, lalu rob, penurunan tanah, dan mitigasi se-DAS.</p>
             <span className="atlas-button atlas-button--primary">Buka simulasi <ArrowRight size={16} aria-hidden="true" /></span>
