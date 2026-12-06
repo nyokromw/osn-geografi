@@ -38,7 +38,7 @@ const groups: { title: string; Icon: typeof CloudSun; topics: Topic[] }[] = [
     { name: 'Teori von Thünen' }, { name: 'Teori lokasi Weber' }, { name: 'Tempat sentral Christaller' }, { name: 'Gravitasi & titik henti' },
   ] },
   { title: 'Mitigasi Bencana', Icon: AlertTriangle, topics: [
-    { name: 'Tsunami: dari gempa ke pantai' }, { name: 'Banjir & tata guna lahan' }, { name: 'Longsor & kemiringan lereng' },
+    { name: 'Tsunami: dari gempa ke pantai', href: '/simulasi/tsunami', detail: 'Penjalaran tsunami di batimetri nyata, hukum Green, run-up, evakuasi 20-20-20.' }, { name: 'Banjir & tata guna lahan' }, { name: 'Longsor & kemiringan lereng' },
   ] },
 ]
 
@@ -65,9 +65,19 @@ export default function SimulasiPage() {
           <div className="sim-feature-art" aria-hidden="true" />
         </Link>
 
-        <Link href="/simulasi/gunung-api" className="sim-feature">
+        <Link href="/simulasi/tsunami" className="sim-feature">
           <div>
             <span className="sim-badge">Baru</span>
+            <h2>Lab Tsunami: dari Gempa ke Pantai</h2>
+            <p>4 bab belajar mandiri: bagaimana gempa megathrust dan longsor membangkitkan tsunami, penjalaran di kedalaman laut sungguhan (Aceh 2004 dibandingkan dengan waktu tiba tercatat), pendangkalan dan run-up di pantai, lalu taruh gempamu sendiri dan pelajari evakuasi 20-20-20.</p>
+            <span className="atlas-button atlas-button--primary">Buka simulasi <ArrowRight size={16} aria-hidden="true" /></span>
+          </div>
+          <div className="sim-feature-art sim-feature-art--tsunami" aria-hidden="true" />
+        </Link>
+
+        <Link href="/simulasi/gunung-api" className="sim-feature">
+          <div>
+            <span className="sim-badge">Tersedia</span>
             <h2>Lab Gunung Api &amp; Erupsi</h2>
             <p>4 bab belajar mandiri: asal magma di zona subduksi, laboratorium erupsi untuk mencoba 7 tipe letusan (Hawaii sampai Perret), bentuk gunung api dan gejala pascavulkanik, lalu bahaya nyata: radius Merapi 2010, abu Kelud 2014, dan Tambora 1815.</p>
             <span className="atlas-button atlas-button--primary">Buka simulasi <ArrowRight size={16} aria-hidden="true" /></span>
