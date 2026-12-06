@@ -130,7 +130,7 @@ function termBadge(ctx, t) {
 function intro(ctx, t) {
   bgFill(ctx);
   const sw = pe(t, 0.1, 0.8); ctx.fillStyle = acc(); ctx.fillRect(160, 470, (W - 320) * sw, 2);
-  ctx.save(); ctx.globalAlpha *= pe(t, 0.3, 0.4); text(ctx, `${CFG.code}  ·  BAB 02  ·  MITIGASI BENCANA`, 160, 440, fM(24, 700), acc()); ctx.restore();
+  ctx.save(); ctx.globalAlpha *= pe(t, 0.3, 0.4); text(ctx, `${CFG.code}  ·  BAB ${CFG.code.slice(1,3)}  ·  ${CFG.code[2] === "3" ? "SUMBER DAYA & ENERGI" : "MITIGASI BENCANA"}`, 160, 440, fM(24, 700), acc()); ctx.restore();
   headline(ctx, CFG.title, 160, 590, 104, D.fg, t, 0.55);
   ctx.save(); ctx.globalAlpha *= pe(t, 1.1, 0.5); text(ctx, CFG.sub, 162, 660, fM(28, 500), D.muted); ctx.restore();
   ctx.save(); ctx.globalAlpha *= pe(t, 1.3, 0.5); logo(ctx, W - 160 - 72, 160, 72, 0, 1); text(ctx, 'OSN GEOGRAFI 2027', W - 160, 280, fM(20, 700), D.muted, 'right'); ctx.restore();
@@ -140,7 +140,7 @@ function outro(ctx, t) {
   const lt = t - SC.outro[0]; bgFill(ctx);
   ctx.fillStyle = acc(); ctx.fillRect(160, 380, (W - 320) * pe(lt, 0.1, 0.8), 2);
   headline(ctx, 'Latihan soalnya di OSNGEO.id', 160, 520, 92, D.fg, lt, 0.3);
-  ctx.save(); ctx.globalAlpha *= pe(lt, 0.9, 0.5); text(ctx, 'MENU SOAL PENDALAMAN MATERI  ·  BAB 02', 162, 590, fM(26, 700), acc()); ctx.restore();
+  ctx.save(); ctx.globalAlpha *= pe(lt, 0.9, 0.5); text(ctx, `MENU SOAL PENDALAMAN MATERI  ·  BAB ${CFG.code.slice(1,3)}`, 162, 590, fM(26, 700), acc()); ctx.restore();
   ctx.save(); ctx.globalAlpha *= pe(lt, 1.2, 0.5); panel(ctx, 160, 700, 900, 120, { acc: acc() }); text(ctx, 'BERIKUTNYA', 190, 742, fM(18, 700), D.muted); text(ctx, CFG.next, 190, 792, fS(36, 700), D.fg); ctx.restore();
   ctx.save(); ctx.globalAlpha *= pe(lt, 0.6, 0.6); logo(ctx, W - 160 - 220, 640, 220, 0, 1); ctx.restore();
 }
