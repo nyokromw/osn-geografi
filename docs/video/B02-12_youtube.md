@@ -39,7 +39,7 @@ https://osngeo.id
 • Kearifan lokal (local wisdom): smong di Simeulue sejak 1907; rumah Omo Hada di Nias dan rumah panggung.
 
 ▶️ Sebelumnya: B02-11 · Pemetaan Risiko dengan SIG
-▶️ Berikutnya: B03-V00 · Sumber Daya vs Cadangan
+▶️ Berikutnya: B03-01 · Sumber Daya vs Cadangan
 
 Sumber: Modul OSNGEO Bab 2 Mitigasi Bencana. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
 #OSNGeografi #OSNGeografi2027 #MitigasiBencana #OSNGEO
