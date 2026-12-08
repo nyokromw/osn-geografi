@@ -43,7 +43,7 @@ CFG = {
  "b03n05": dict(code="B03-05", acc="#C9821A", dark="#2E1D06", t=["CARA KERJA", "PEMBANGKIT"],
    pts=["Turbin & generator", "PLTU di pesisir", "Rumus daya PLTA", "PLTS tanpa turbin"],
    line="Dari turbin sampai rumus P = ρgQhη", img=(0, 1, 2)),
- "b03n06": dict(code="B03-06", acc="#B5482F", dark="#2E0F08", t=["PANAS BUMI", "CINCIN API"],
+ "b03n06": dict(code="B03-06", acc="#B5482F", dark="#2E0F08", t=["PANAS BUMI &", "CINCIN API"],
    pts=["Sistem panas bumi", "Manifestasi permukaan", "Potensi ± 23 GW", "Kendala pemanfaatan"],
    line="Kenapa baru sepersepuluh yang dipakai?", img=(0, 1, 2)),
  "b03n07": dict(code="B03-07", acc="#2F8A55", dark="#0C2616", t=["ENERGI", "TERBARUKAN"],
@@ -91,7 +91,7 @@ ul{{list-style:none}}li{{display:flex;align-items:center;gap:14px;font-weight:70
 #c .wm{{right:36px;top:32px}}#c .tag{{position:absolute;left:56px;top:40px;font-family:JB;font-weight:700;font-size:20px;letter-spacing:3px;background:{acc};color:#fff;padding:9px 16px;border-radius:6px;z-index:3}}
 </style></head><body>
 <div class="t" id="a"><div class="img"><img src="thumb_a.png"></div><div class="p"><div class="kick">OSN GEOGRAFI 2027 · BAB {bab}</div><h1>{t1}<br><span>{t2}</span></h1><ul>{pts}</ul></div><div class="code">{c['code']} · {babs}</div><div class="wm">{SVG}<span>OSNGEO.id</span></div></div>
-<div class="t" id="b"><div class="img"><img src="thumb_f.png"></div><div class="r"><div class="kick">BAB {bab} · {babn}</div><h1>{t1} {t2}</h1><ul>{pts}</ul></div><div class="meta">{c['code']} · OSN GEOGRAFI 2027 · OSNGEO.id</div></div>
+<div class="t" id="b"><div class="img"><img src="thumb_f.png"></div><div class="r"><div class="kick">BAB {bab} · {babn}</div><h1>{t1}<br>{t2}</h1><ul>{pts}</ul></div><div class="meta">{c['code']} · OSN GEOGRAFI 2027 · OSNGEO.id</div></div>
 <div class="t" id="c"><div class="img"><img src="thumb_u.png"></div><div class="tag">OSN GEOGRAFI 2027</div><div class="band"><h1>{t1} <span>{t2}</span></h1><p>{c['line']}</p></div><div class="wm">{SVG}<span>OSNGEO.id</span></div></div>
 </body></html>"""
     open(f"{B}/thumbs.html", "w").write(html)

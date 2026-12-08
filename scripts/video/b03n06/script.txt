@@ -1,0 +1,39 @@
+Di lereng Gunung Guntur, Garut, ada pipa-pipa besar berwarna perak yang meliuk di antara kebun dan hutan. Dari pipa itu keluar uap putih yang terus mengepul. Itu Kamojang, tempat pembangkit listrik tenaga panas bumi pertama di Indonesia beroperasi sejak tahun delapan puluhan. Kenapa Indonesia disebut salah satu negara dengan potensi panas bumi terbesar di dunia, tapi baru memakai sebagian kecilnya? Kita bahas: panas bumi dan cincin api.
+
+Mulai dari definisinya. Panas bumi (geothermal energy) adalah energi panas yang tersimpan di dalam bumi, dalam bentuk batuan panas dan fluida, yaitu air dan uap. Indonesia berada di cincin api Pasifik (Pacific Ring of Fire), tempat lempeng Indo-Australia menunjam ke bawah lempeng Eurasia. Penunjaman (subduction) itu melahirkan rangkaian gunung api dari Sumatra, Jawa, Bali, Nusa Tenggara, sampai Sulawesi Utara dan Maluku. Di bawah gunung-gunung api itulah tersimpan panasnya.
+
+Supaya panas itu bisa dipakai untuk listrik, harus ada sistem panas bumi (geothermal system) yang lengkap. Ada empat komponen yang wajib kamu hafal.
+
+Pertama, sumber panas (heat source), biasanya tubuh magma atau batuan beku yang masih panas di kedalaman beberapa kilometer.
+
+Kedua, batuan reservoir (reservoir rock), batuan yang berpori dan banyak rekahannya, tempat air panas dan uap terkumpul.
+
+Ketiga, batuan penudung (cap rock), lapisan kedap di atas reservoir yang menahan panas dan fluida supaya tidak bocor ke permukaan. Menariknya, batuan penudung ini sering terbentuk dari batuan yang sudah berubah menjadi lempung akibat diterobos fluida panas.
+
+Keempat, daerah resapan (recharge area), tempat air hujan meresap ke dalam tanah dan mengisi ulang reservoir. Komponen keempat ini sering dilupakan, padahal tanpa air hujan yang terus meresap, reservoir lama-lama kering. Karena itu hutan di sekitar lapangan panas bumi sebenarnya ikut menjaga pembangkitnya.
+
+Di permukaan, sistem panas bumi meninggalkan jejak yang disebut manifestasi (surface manifestation). Ada mata air panas, fumarol yang menyemburkan uap, solfatara yang mengandung belerang, kolam lumpur panas, dan geyser. Di Dieng, Jawa Tengah, kamu bisa melihat Kawah Sikidang yang bergolak, salah satu tanda ada panas besar di bawahnya.
+
+Lalu bagaimana panas itu jadi listrik? Sumur produksi dibor sampai ke reservoir, uap dialirkan lewat pipa untuk memutar turbin, lalu airnya dikembalikan ke bumi lewat sumur injeksi (reinjection well). Ada lapangan yang reservoirnya didominasi uap kering (vapor-dominated), seperti Kamojang dan Darajat, sangat efisien karena uapnya bisa langsung masuk turbin. Tapi sebagian besar lapangan didominasi air panas (water-dominated), jadi airnya harus dipisahkan dulu menjadi uap.
+
+Seberapa besar potensinya? Indonesia diperkirakan punya potensi panas bumi sekitar dua puluh tiga gigawatt. Kapasitas terpasangnya baru sekitar dua setengah gigawatt, atau kira-kira sepersepuluh potensinya. Meski begitu, angka itu sudah menempatkan Indonesia di urutan kedua dunia setelah Amerika Serikat. Lapangan-lapangan pentingnya antara lain Kamojang, Darajat, Wayang Windu, dan Salak di Jawa Barat, Dieng di Jawa Tengah, Ulubelu di Lampung, Sarulla di Sumatra Utara, dan Lahendong di Sulawesi Utara.
+
+Kenapa baru sepersepuluh? Ada beberapa kendala. Pertama, risiko eksplorasi tinggi dan mahal. Satu sumur bisa menghabiskan biaya sangat besar, dan belum tentu menemukan uap yang cukup. Kedua, lokasinya di pegunungan yang terpencil, jauh dari jaringan listrik. Ketiga, banyak potensi berada di dalam kawasan hutan, termasuk hutan konservasi. Dulu panas bumi digolongkan sebagai kegiatan pertambangan, sehingga tidak boleh di hutan konservasi. Undang-Undang Nomor 21 Tahun 2014 tentang Panas Bumi mengubahnya: panas bumi tidak lagi disebut pertambangan, sehingga bisa diusahakan di kawasan hutan konservasi dengan izin pemanfaatan jasa lingkungan. Keempat, penolakan warga sekitar, misalnya karena khawatir soal air dan bau gas.
+
+Sekarang contoh soal OSN.
+
+Mengapa Pulau Kalimantan hampir tidak memiliki potensi panas bumi untuk pembangkit listrik dibandingkan Pulau Jawa?
+
+Coba pikirkan dulu.
+
+Jawabannya: Kalimantan tidak berada di jalur penunjaman lempeng aktif, sehingga hampir tidak ada gunung api aktif dan tubuh magma dangkal sebagai sumber panas. Jawa berada tepat di atas zona subduksi, dengan deretan gunung api di sepanjang pulaunya. Jadi kuncinya adalah komponen sumber panas.
+
+Sekarang dua jebakan yang sering muncul.
+
+Jebakan pertama: menganggap panas bumi otomatis tidak terbarukan karena "diambil dari bumi". Panas bumi termasuk energi terbarukan (renewable), karena panasnya terus dipasok dari dalam bumi dan airnya diisi ulang oleh hujan serta sumur injeksi. Tapi kalau uap disedot lebih cepat daripada pengisian ulangnya, tekanan reservoir bisa turun. Jadi terbarukan, asal dikelola.
+
+Jebakan kedua: menyamakan semua kawasan gunung api dengan lapangan panas bumi yang siap dipakai. Tanpa reservoir yang permeabel dan batuan penudung, panasnya tidak bisa dimanfaatkan secara ekonomis. Ingat empat komponen tadi: sumber panas, reservoir, penudung, dan resapan.
+
+Ringkasannya. Indonesia kaya panas bumi karena berada di cincin api akibat penunjaman lempeng. Sistem panas bumi butuh sumber panas, batuan reservoir, batuan penudung, dan daerah resapan. Manifestasinya berupa mata air panas, fumarol, solfatara, lumpur panas, dan geyser. Potensinya sekitar dua puluh tiga gigawatt, baru sekitar sepersepuluh yang dimanfaatkan, dengan kendala biaya eksplorasi, lokasi terpencil, kawasan hutan, dan penerimaan sosial. Undang-Undang dua puluh satu tahun dua ribu empat belas membuat panas bumi bukan lagi pertambangan.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber Daya. Di video berikutnya, kita naik ke permukaan: matahari, angin, bioenergi, dan laut.
