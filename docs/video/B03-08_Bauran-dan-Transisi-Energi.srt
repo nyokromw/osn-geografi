@@ -1,0 +1,432 @@
+1
+00:00:03,000 --> 00:00:07,970
+Bayangkan semua energi yang dipakai Indonesia dalam setahun dikumpulkan
+
+2
+00:00:08,020 --> 00:00:09,710
+jadi satu kue besar.
+
+3
+00:00:10,050 --> 00:00:14,660
+Bensin di motor, solar di truk, gas di dapur, batu bara di PLTU, sampai
+
+4
+00:00:14,710 --> 00:00:16,860
+panel surya di atap rumah.
+
+5
+00:00:17,090 --> 00:00:20,870
+Kalau kue itu dipotong menurut sumbernya, potongan mana yang paling besar?
+
+6
+00:00:21,070 --> 00:00:23,330
+Dan seberapa kecil potongan energi terbarukan?
+
+7
+00:00:23,620 --> 00:00:24,430
+Kita bahas:
+
+8
+00:00:24,590 --> 00:00:26,440
+bauran dan transisi energi.
+
+9
+00:00:27,380 --> 00:00:29,070
+Pertama, istilahnya.
+
+10
+00:00:29,240 --> 00:00:33,510
+Bauran energi (energy mix) adalah komposisi atau persentase setiap sumber
+
+11
+00:00:33,560 --> 00:00:36,890
+energi dalam total penggunaan energi suatu wilayah.
+
+12
+00:00:37,010 --> 00:00:40,360
+Ada dua yang harus kamu bedakan.
+
+13
+00:00:40,450 --> 00:00:44,820
+Bauran energi primer (primary energy mix) mencakup semua energi, untuk transportasi,
+
+14
+00:00:44,870 --> 00:00:46,700
+industri, rumah tangga, dan listrik.
+
+15
+00:00:46,800 --> 00:00:52,030
+Bauran listrik (electricity mix) hanya menghitung sumber energi untuk membangkitkan
+
+16
+00:00:52,080 --> 00:00:52,740
+listrik.
+
+17
+00:00:53,280 --> 00:00:57,230
+Bauran energi primer Indonesia saat ini kira-kira seperti ini:
+
+18
+00:00:57,530 --> 00:01:02,080
+batu bara sekitar empat puluh persen, minyak bumi sekitar tiga puluh persen,
+
+19
+00:01:02,130 --> 00:01:06,930
+gas bumi sekitar enam belas sampai tujuh belas persen, dan energi baru terbarukan
+
+20
+00:01:06,980 --> 00:01:09,830
+sekitar tiga belas sampai empat belas persen.
+
+21
+00:01:10,220 --> 00:01:14,500
+Artinya, lebih dari delapan puluh lima persen energi kita masih dari bahan
+
+22
+00:01:14,550 --> 00:01:15,440
+bakar fosil.
+
+23
+00:01:15,860 --> 00:01:20,530
+Sementara di bauran listrik, porsi batu bara jauh lebih besar, sekitar dua
+
+24
+00:01:20,580 --> 00:01:21,360
+pertiga.
+
+25
+00:01:21,710 --> 00:01:25,730
+Minyak di bauran listrik justru kecil, karena minyak lebih banyak dipakai
+
+26
+00:01:25,780 --> 00:01:26,900
+untuk transportasi.
+
+27
+00:01:27,490 --> 00:01:32,010
+Jadi angka persentase yang sama bisa berbeda jauh tergantung bauran mana
+
+28
+00:01:32,060 --> 00:01:33,360
+yang sedang dibaca.
+
+29
+00:01:33,850 --> 00:01:34,910
+Lalu targetnya.
+
+30
+00:01:35,220 --> 00:01:39,950
+Kebijakan Energi Nasional dalam Peraturan Pemerintah Nomor 79 Tahun 2014
+
+31
+00:01:40,000 --> 00:01:44,550
+menargetkan porsi EBT dalam bauran energi primer sebesar dua puluh tiga
+
+32
+00:01:44,600 --> 00:01:49,010
+persen pada tahun dua ribu dua puluh lima, dan tiga puluh satu persen pada
+
+33
+00:01:49,060 --> 00:01:50,780
+tahun dua ribu lima puluh.
+
+34
+00:01:51,150 --> 00:01:55,170
+Kenyataannya, target dua puluh tiga persen itu tidak tercapai, sehingga
+
+35
+00:01:55,220 --> 00:01:57,190
+pemerintah merevisi targetnya.
+
+36
+00:01:57,570 --> 00:02:03,010
+Selanjutnya, rasio elektrifikasi (electrification ratio), yaitu persentase
+
+37
+00:02:03,060 --> 00:02:06,730
+rumah tangga yang sudah mendapat listrik dibanding seluruh rumah tangga.
+
+38
+00:02:07,210 --> 00:02:10,030
+Angkanya sudah sekitar sembilan puluh sembilan persen.
+
+39
+00:02:10,200 --> 00:02:14,670
+Tapi hati-hati, rasio elektrifikasi hanya menunjukkan rumah sudah tersambung
+
+40
+00:02:14,720 --> 00:02:16,420
+listrik, bukan kualitasnya.
+
+41
+00:02:16,840 --> 00:02:20,400
+Masih ada desa di pulau terpencil yang listriknya hanya menyala beberapa
+
+42
+00:02:20,450 --> 00:02:21,260
+jam sehari.
+
+43
+00:02:21,640 --> 00:02:26,810
+Sekarang transisi energi (energy transition), yaitu peralihan dari energi
+
+44
+00:02:26,860 --> 00:02:28,690
+fosil ke energi rendah karbon.
+
+45
+00:02:29,060 --> 00:02:33,030
+Indonesia menargetkan emisi nol bersih (net zero emission) pada tahun dua
+
+46
+00:02:33,080 --> 00:02:35,190
+ribu enam puluh atau lebih cepat.
+
+47
+00:02:35,470 --> 00:02:39,440
+Untuk mendanainya, ada kemitraan JETP, Just Energy Transition Partnership,
+
+48
+00:02:39,490 --> 00:02:43,950
+yang diumumkan tahun dua ribu dua puluh dua dengan komitmen awal sekitar
+
+49
+00:02:44,000 --> 00:02:46,430
+dua puluh miliar dolar Amerika.
+
+50
+00:02:46,770 --> 00:02:50,150
+Salah satu programnya pensiun dini PLTU batu bara.
+
+51
+00:02:50,480 --> 00:02:52,300
+Kenapa transisi energi sulit?
+
+52
+00:02:52,590 --> 00:02:57,990
+Ada tiga tujuan yang harus diseimbangkan, sering disebut trilema energi
+
+53
+00:02:58,040 --> 00:02:59,160
+(energy trilemma).
+
+54
+00:02:59,330 --> 00:03:01,710
+Ketahanan energi (energy security):
+
+55
+00:03:01,800 --> 00:03:03,700
+pasokan harus aman dan cukup.
+
+56
+00:03:04,000 --> 00:03:06,100
+Keterjangkauan (energy equity):
+
+57
+00:03:06,280 --> 00:03:08,270
+harga listrik harus terjangkau rakyat.
+
+58
+00:03:08,630 --> 00:03:11,550
+Keberlanjutan lingkungan (environmental sustainability):
+
+59
+00:03:11,570 --> 00:03:12,880
+emisi harus turun.
+
+60
+00:03:13,330 --> 00:03:18,030
+Batu bara murah dan melimpah, jadi baik untuk ketahanan dan keterjangkauan,
+
+61
+00:03:18,080 --> 00:03:19,390
+tapi buruk untuk lingkungan.
+
+62
+00:03:19,880 --> 00:03:24,570
+Ditambah lagi, Indonesia negara kepulauan, sehingga jaringan listrik antarpulau
+
+63
+00:03:24,620 --> 00:03:27,910
+sulit disambung, dan surya serta angin bersifat intermiten.
+
+64
+00:03:28,390 --> 00:03:31,020
+Sekarang contoh soal OSN.
+
+65
+00:03:31,490 --> 00:03:36,390
+Total konsumsi energi primer suatu negara seribu juta setara barel minyak,
+
+66
+00:03:36,440 --> 00:03:38,470
+dan porsi EBT tiga belas persen.
+
+67
+00:03:38,540 --> 00:03:42,750
+Jika total konsumsi tetap, berapa persen EBT harus ditambah agar porsinya
+
+68
+00:03:42,800 --> 00:03:44,770
+mencapai dua puluh tiga persen?
+
+69
+00:03:45,470 --> 00:03:47,070
+Coba hitung dulu.
+
+70
+00:03:51,700 --> 00:03:55,190
+Sekarang EBT seratus tiga puluh juta setara barel minyak.
+
+71
+00:03:55,690 --> 00:03:58,980
+Target dua puluh tiga persen dari seribu juta adalah dua ratus tiga puluh
+
+72
+00:03:59,030 --> 00:03:59,520
+juta.
+
+73
+00:03:59,670 --> 00:04:04,310
+Jadi EBT harus bertambah seratus juta, dari seratus tiga puluh menjadi dua
+
+74
+00:04:04,360 --> 00:04:05,370
+ratus tiga puluh.
+
+75
+00:04:05,500 --> 00:04:09,740
+Kenaikannya seratus dibagi seratus tiga puluh, sekitar tujuh puluh tujuh
+
+76
+00:04:09,790 --> 00:04:10,300
+persen.
+
+77
+00:04:10,660 --> 00:04:15,050
+Jadi porsi naik sepuluh poin persentase, tapi jumlah EBT-nya harus naik
+
+78
+00:04:15,100 --> 00:04:16,860
+hampir tujuh puluh tujuh persen.
+
+79
+00:04:17,460 --> 00:04:21,040
+Kalau total konsumsi energi juga terus tumbuh, tambahannya harus lebih besar
+
+80
+00:04:21,090 --> 00:04:21,590
+lagi.
+
+81
+00:04:22,150 --> 00:04:24,170
+Sekarang dua jebakan.
+
+82
+00:04:24,690 --> 00:04:25,730
+Jebakan pertama:
+
+83
+00:04:25,910 --> 00:04:28,150
+mencampur poin persentase dan persen.
+
+84
+00:04:28,480 --> 00:04:32,930
+Naik dari tiga belas persen ke dua puluh tiga persen adalah naik sepuluh
+
+85
+00:04:32,980 --> 00:04:36,820
+poin persentase (percentage points), bukan naik sepuluh persen.
+
+86
+00:04:37,240 --> 00:04:42,000
+Begitu juga, porsi EBT bisa tetap atau turun walaupun jumlah EBT naik, kalau
+
+87
+00:04:42,050 --> 00:04:43,750
+konsumsi fosil naik lebih cepat.
+
+88
+00:04:44,170 --> 00:04:47,250
+Selalu cek apakah soal bicara porsi atau jumlah.
+
+89
+00:04:47,570 --> 00:04:48,960
+Jebakan kedua:
+
+90
+00:04:48,980 --> 00:04:51,850
+mencampur bauran energi primer dan bauran listrik.
+
+91
+00:04:52,200 --> 00:04:56,190
+Kalau soal bilang batu bara sekitar dua pertiga, itu bauran listrik.
+
+92
+00:04:56,220 --> 00:04:59,870
+Kalau sekitar empat puluh persen, itu bauran energi primer.
+
+93
+00:05:00,170 --> 00:05:03,170
+Baca judul grafiknya dulu sebelum menjawab.
+
+94
+00:05:03,770 --> 00:05:04,610
+Ringkasannya.
+
+95
+00:05:04,630 --> 00:05:09,940
+Bauran energi adalah komposisi sumber energi; bedakan bauran energi primer
+
+96
+00:05:09,990 --> 00:05:11,200
+dan bauran listrik.
+
+97
+00:05:11,470 --> 00:05:15,140
+Energi primer Indonesia masih lebih dari delapan puluh lima persen fosil,
+
+98
+00:05:15,190 --> 00:05:16,830
+dengan batu bara terbesar.
+
+99
+00:05:17,120 --> 00:05:21,370
+Target EBT dua puluh tiga persen tahun dua ribu dua puluh lima tidak tercapai.
+
+100
+00:05:21,680 --> 00:05:25,540
+Rasio elektrifikasi sekitar sembilan puluh sembilan persen, tapi belum menjamin
+
+101
+00:05:25,590 --> 00:05:26,690
+kualitas listrik.
+
+102
+00:05:27,010 --> 00:05:31,650
+Transisi energi menuju net zero dua ribu enam puluh harus menyeimbangkan
+
+103
+00:05:31,700 --> 00:05:34,210
+ketahanan, keterjangkauan, dan keberlanjutan.
+
+104
+00:05:34,230 --> 00:05:36,760
+Dan bedakan poin persentase dengan persen.
+
+105
+00:05:37,280 --> 00:05:39,940
+Latihan soalnya ada di OSNGEO.
+
+106
+00:05:39,960 --> 00:05:43,640
+id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber
+
+107
+00:05:43,690 --> 00:05:44,290
+Daya.
+
+108
+00:05:44,580 --> 00:05:46,480
+Sampai jumpa di video berikutnya.
+

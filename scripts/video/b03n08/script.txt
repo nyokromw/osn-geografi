@@ -1,0 +1,33 @@
+Bayangkan semua energi yang dipakai Indonesia dalam setahun dikumpulkan jadi satu kue besar. Bensin di motor, solar di truk, gas di dapur, batu bara di PLTU, sampai panel surya di atap rumah. Kalau kue itu dipotong menurut sumbernya, potongan mana yang paling besar? Dan seberapa kecil potongan energi terbarukan? Kita bahas: bauran dan transisi energi.
+
+Pertama, istilahnya. Bauran energi (energy mix) adalah komposisi atau persentase setiap sumber energi dalam total penggunaan energi suatu wilayah. Ada dua yang harus kamu bedakan. Bauran energi primer (primary energy mix) mencakup semua energi, untuk transportasi, industri, rumah tangga, dan listrik. Bauran listrik (electricity mix) hanya menghitung sumber energi untuk membangkitkan listrik.
+
+Bauran energi primer Indonesia saat ini kira-kira seperti ini: batu bara sekitar empat puluh persen, minyak bumi sekitar tiga puluh persen, gas bumi sekitar enam belas sampai tujuh belas persen, dan energi baru terbarukan sekitar tiga belas sampai empat belas persen. Artinya, lebih dari delapan puluh lima persen energi kita masih dari bahan bakar fosil.
+
+Sementara di bauran listrik, porsi batu bara jauh lebih besar, sekitar dua pertiga. Minyak di bauran listrik justru kecil, karena minyak lebih banyak dipakai untuk transportasi. Jadi angka persentase yang sama bisa berbeda jauh tergantung bauran mana yang sedang dibaca.
+
+Lalu targetnya. Kebijakan Energi Nasional dalam Peraturan Pemerintah Nomor 79 Tahun 2014 menargetkan porsi EBT dalam bauran energi primer sebesar dua puluh tiga persen pada tahun dua ribu dua puluh lima, dan tiga puluh satu persen pada tahun dua ribu lima puluh. Kenyataannya, target dua puluh tiga persen itu tidak tercapai, sehingga pemerintah merevisi targetnya.
+
+Selanjutnya, rasio elektrifikasi (electrification ratio), yaitu persentase rumah tangga yang sudah mendapat listrik dibanding seluruh rumah tangga. Angkanya sudah sekitar sembilan puluh sembilan persen. Tapi hati-hati, rasio elektrifikasi hanya menunjukkan rumah sudah tersambung listrik, bukan kualitasnya. Masih ada desa di pulau terpencil yang listriknya hanya menyala beberapa jam sehari.
+
+Sekarang transisi energi (energy transition), yaitu peralihan dari energi fosil ke energi rendah karbon. Indonesia menargetkan emisi nol bersih (net zero emission) pada tahun dua ribu enam puluh atau lebih cepat. Untuk mendanainya, ada kemitraan JETP, Just Energy Transition Partnership, yang diumumkan tahun dua ribu dua puluh dua dengan komitmen awal sekitar dua puluh miliar dolar Amerika. Salah satu programnya pensiun dini PLTU batu bara.
+
+Kenapa transisi energi sulit? Ada tiga tujuan yang harus diseimbangkan, sering disebut trilema energi (energy trilemma). Ketahanan energi (energy security): pasokan harus aman dan cukup. Keterjangkauan (energy equity): harga listrik harus terjangkau rakyat. Keberlanjutan lingkungan (environmental sustainability): emisi harus turun. Batu bara murah dan melimpah, jadi baik untuk ketahanan dan keterjangkauan, tapi buruk untuk lingkungan. Ditambah lagi, Indonesia negara kepulauan, sehingga jaringan listrik antarpulau sulit disambung, dan surya serta angin bersifat intermiten.
+
+Sekarang contoh soal OSN.
+
+Total konsumsi energi primer suatu negara seribu juta setara barel minyak, dan porsi EBT tiga belas persen. Jika total konsumsi tetap, berapa persen EBT harus ditambah agar porsinya mencapai dua puluh tiga persen?
+
+Coba hitung dulu.
+
+Sekarang EBT seratus tiga puluh juta setara barel minyak. Target dua puluh tiga persen dari seribu juta adalah dua ratus tiga puluh juta. Jadi EBT harus bertambah seratus juta, dari seratus tiga puluh menjadi dua ratus tiga puluh. Kenaikannya seratus dibagi seratus tiga puluh, sekitar tujuh puluh tujuh persen. Jadi porsi naik sepuluh poin persentase, tapi jumlah EBT-nya harus naik hampir tujuh puluh tujuh persen. Kalau total konsumsi energi juga terus tumbuh, tambahannya harus lebih besar lagi.
+
+Sekarang dua jebakan.
+
+Jebakan pertama: mencampur poin persentase dan persen. Naik dari tiga belas persen ke dua puluh tiga persen adalah naik sepuluh poin persentase (percentage points), bukan naik sepuluh persen. Begitu juga, porsi EBT bisa tetap atau turun walaupun jumlah EBT naik, kalau konsumsi fosil naik lebih cepat. Selalu cek apakah soal bicara porsi atau jumlah.
+
+Jebakan kedua: mencampur bauran energi primer dan bauran listrik. Kalau soal bilang batu bara sekitar dua pertiga, itu bauran listrik. Kalau sekitar empat puluh persen, itu bauran energi primer. Baca judul grafiknya dulu sebelum menjawab.
+
+Ringkasannya. Bauran energi adalah komposisi sumber energi; bedakan bauran energi primer dan bauran listrik. Energi primer Indonesia masih lebih dari delapan puluh lima persen fosil, dengan batu bara terbesar. Target EBT dua puluh tiga persen tahun dua ribu dua puluh lima tidak tercapai. Rasio elektrifikasi sekitar sembilan puluh sembilan persen, tapi belum menjamin kualitas listrik. Transisi energi menuju net zero dua ribu enam puluh harus menyeimbangkan ketahanan, keterjangkauan, dan keberlanjutan. Dan bedakan poin persentase dengan persen.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber Daya. Sampai jumpa di video berikutnya.
