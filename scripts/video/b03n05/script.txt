@@ -1,0 +1,35 @@
+Coba lihat sakelar lampu di kamarmu. Sekali tekan, lampu menyala. Tapi listrik itu sebenarnya datang dari tempat yang jauh, dari cerobong PLTU di pesisir, dari bendungan di lembah sungai, atau dari uap panas di lereng gunung api. Hebatnya, hampir semua pembangkit itu memakai prinsip yang sama. Kita bongkar sekarang: cara kerja pembangkit listrik.
+
+Mulai dari jantungnya, yaitu turbin (turbine) dan generator. Generator bekerja dengan induksi elektromagnetik (electromagnetic induction): kumparan kawat yang berputar di dalam medan magnet menghasilkan arus listrik. Jadi tugas setiap pembangkit sebenarnya cuma satu, yaitu memutar turbin yang terhubung ke generator. Bedanya hanya pada apa yang memutar turbin itu. Bisa uap, bisa air, bisa angin, bisa gas panas.
+
+Pertama, PLTU, pembangkit listrik tenaga uap (steam power plant). Batu bara dibakar untuk mendidihkan air di boiler. Uap bertekanan tinggi menyembur dan memutar turbin. Setelah itu uap didinginkan lagi di kondensor, dan air pendinginnya biasanya diambil dari laut. Itulah sebabnya PLTU besar di Indonesia hampir selalu dibangun di pesisir, seperti Suralaya di Banten, Paiton di Jawa Timur, dan Batang di Jawa Tengah. Pesisir memberi dua hal sekaligus: air pendingin yang melimpah, dan pelabuhan untuk menerima kapal tongkang batu bara dari Kalimantan dan Sumatra.
+
+Masalahnya, PLTU melepas karbon dioksida, sulfur dioksida, dan debu halus. Padahal batu bara masih menyumbang sekitar dua pertiga listrik Indonesia. Ini yang membuat PLTU selalu muncul di diskusi soal polusi udara dan perubahan iklim.
+
+Kedua, PLTA, pembangkit listrik tenaga air (hydroelectric power plant). Di sini yang memutar turbin adalah air yang jatuh dari ketinggian. Daya PLTA bergantung pada dua hal: debit air (discharge) dan tinggi jatuh air (head). Rumusnya, daya sama dengan massa jenis air kali percepatan gravitasi kali debit kali tinggi jatuh kali efisiensi. Ditulis P sama dengan rho g Q h eta.
+
+Dari rumus itu kelihatan syarat lokasinya. PLTA butuh sungai dengan debit besar dan stabil sepanjang tahun, plus beda tinggi yang besar. Biasanya di lembah sempit pegunungan, dengan daerah aliran sungai (watershed) yang hutannya masih terjaga. Contohnya tiga waduk bertingkat di Sungai Citarum, yaitu Saguling, Cirata, dan Jatiluhur, lalu PLTA Sigura-gura di Sungai Asahan yang mengalirkan air dari Danau Toba.
+
+Tapi PLTA juga punya dampak. Waduk menenggelamkan desa dan lahan, warga harus dipindahkan, dan sedimen dari hulu yang gundul pelan-pelan mendangkalkan waduk. Jadi PLTA bersih dari asap, tapi tidak bebas dampak.
+
+Ketiga, PLTP, pembangkit listrik tenaga panas bumi (geothermal power plant). Prinsipnya mirip PLTU, sama-sama memutar turbin dengan uap. Bedanya, uapnya tidak dibuat dengan membakar batu bara, tapi diambil langsung dari perut bumi lewat sumur. Karena itu PLTP hanya bisa dibangun di dekat sumber panas, yaitu di jalur gunung api. Kita akan bahas panas bumi lebih dalam di video berikutnya.
+
+Keempat, PLTS, pembangkit listrik tenaga surya (solar power plant). Nah, ini pengecualian. PLTS fotovoltaik (photovoltaic) sama sekali tidak memakai turbin. Sel surya mengubah cahaya langsung menjadi listrik lewat efek fotovoltaik. Tidak ada yang berputar. Syarat lokasinya adalah penyinaran matahari yang tinggi dan langit yang jarang berawan, lahan yang luas, atau permukaan air. Contohnya PLTS terapung Cirata, yang panelnya mengapung di atas waduk PLTA. Satu waduk, dua jenis pembangkit.
+
+Sekarang contoh soal OSN.
+
+Sebuah PLTA memiliki debit seratus meter kubik per detik, tinggi jatuh lima puluh meter, dan efisiensi sembilan puluh persen. Berapa daya listriknya? Gunakan massa jenis air seribu kilogram per meter kubik dan gravitasi sembilan koma delapan meter per detik kuadrat.
+
+Coba hitung dulu.
+
+Kalikan semuanya: seribu kali sembilan koma delapan kali seratus kali lima puluh kali nol koma sembilan. Hasilnya empat puluh empat juta seratus ribu watt, atau sekitar empat puluh empat megawatt. Perhatikan, kalau tinggi jatuhnya dua kali lipat, dayanya juga dua kali lipat. Itu sebabnya lembah yang curam sangat berharga untuk PLTA.
+
+Sekarang dua jebakan yang sering muncul.
+
+Jebakan pertama: menganggap semua pembangkit memakai turbin. PLTS fotovoltaik tidak memakai turbin dan generator berputar. Kalau ada pilihan jawaban "semua pembangkit mengubah energi gerak menjadi listrik lewat generator", hati-hati, PLTS adalah pengecualiannya.
+
+Jebakan kedua: mencampur kapasitas dan energi. Kapasitas (capacity) diukur dalam megawatt, artinya seberapa besar daya maksimum pembangkit. Energi (energy) diukur dalam megawatt jam, artinya berapa banyak listrik yang benar-benar dihasilkan dalam waktu tertentu. PLTS seratus megawatt tidak menghasilkan listrik sebanyak PLTU seratus megawatt, karena matahari hanya bersinar sebagian hari. Perbandingan antara energi yang benar-benar dihasilkan dan energi maksimum yang mungkin disebut faktor kapasitas (capacity factor). Jadi jangan tertipu angka megawatt di brosur.
+
+Ringkasannya. Hampir semua pembangkit memutar turbin yang terhubung ke generator, dan generator bekerja dengan induksi elektromagnetik. PLTU memakai uap dari pembakaran batu bara dan dibangun di pesisir untuk air pendingin dan pelabuhan. PLTA bergantung pada debit dan tinggi jatuh, dengan rumus P sama dengan rho g Q h eta. PLTP memakai uap dari perut bumi, jadi harus dekat gunung api. PLTS fotovoltaik tidak memakai turbin sama sekali. Dan bedakan kapasitas dalam megawatt dengan energi dalam megawatt jam.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber Daya. Sampai jumpa di video berikutnya, kita turun ke perut bumi untuk melihat panas bumi.

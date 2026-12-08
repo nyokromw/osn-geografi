@@ -1,0 +1,444 @@
+1
+00:00:03,000 --> 00:00:05,240
+Coba lihat sakelar lampu di kamarmu.
+
+2
+00:00:05,450 --> 00:00:07,310
+Sekali tekan, lampu menyala.
+
+3
+00:00:07,790 --> 00:00:12,270
+Tapi listrik itu sebenarnya datang dari tempat yang jauh, dari cerobong
+
+4
+00:00:12,320 --> 00:00:16,810
+PLTU di pesisir, dari bendungan di lembah sungai, atau dari uap panas di
+
+5
+00:00:16,860 --> 00:00:17,910
+lereng gunung api.
+
+6
+00:00:18,380 --> 00:00:22,850
+Hebatnya, hampir semua pembangkit itu memakai prinsip yang sama.
+
+7
+00:00:23,320 --> 00:00:24,390
+Kita bongkar sekarang:
+
+8
+00:00:24,610 --> 00:00:26,600
+cara kerja pembangkit listrik.
+
+9
+00:00:27,110 --> 00:00:30,530
+Mulai dari jantungnya, yaitu turbin (turbine) dan generator.
+
+10
+00:00:30,800 --> 00:00:35,520
+Generator bekerja dengan induksi elektromagnetik (electromagnetic induction):
+
+11
+00:00:35,660 --> 00:00:40,310
+kumparan kawat yang berputar di dalam medan magnet menghasilkan arus listrik.
+
+12
+00:00:40,580 --> 00:00:44,550
+Jadi tugas setiap pembangkit sebenarnya cuma satu, yaitu memutar turbin
+
+13
+00:00:44,600 --> 00:00:46,320
+yang terhubung ke generator.
+
+14
+00:00:46,770 --> 00:00:49,510
+Bedanya hanya pada apa yang memutar turbin itu.
+
+15
+00:00:49,800 --> 00:00:53,510
+Bisa uap, bisa air, bisa angin, bisa gas panas.
+
+16
+00:00:54,110 --> 00:00:58,590
+Pertama, PLTU, pembangkit listrik tenaga uap (steam power plant).
+
+17
+00:00:58,990 --> 00:01:02,080
+Batu bara dibakar untuk mendidihkan air di boiler.
+
+18
+00:01:02,440 --> 00:01:05,410
+Uap bertekanan tinggi menyembur dan memutar turbin.
+
+19
+00:01:05,770 --> 00:01:10,080
+Setelah itu uap didinginkan lagi di kondensor, dan air pendinginnya biasanya
+
+20
+00:01:10,130 --> 00:01:11,410
+diambil dari laut.
+
+21
+00:01:11,780 --> 00:01:16,410
+Itulah sebabnya PLTU besar di Indonesia hampir selalu dibangun di pesisir,
+
+22
+00:01:16,460 --> 00:01:21,140
+seperti Suralaya di Banten, Paiton di Jawa Timur, dan Batang di Jawa Tengah.
+
+23
+00:01:21,520 --> 00:01:23,610
+Pesisir memberi dua hal sekaligus:
+
+24
+00:01:23,790 --> 00:01:27,540
+air pendingin yang melimpah, dan pelabuhan untuk menerima kapal tongkang
+
+25
+00:01:27,590 --> 00:01:29,800
+batu bara dari Kalimantan dan Sumatra.
+
+26
+00:01:30,080 --> 00:01:35,380
+Masalahnya, PLTU melepas karbon dioksida, sulfur dioksida, dan debu halus.
+
+27
+00:01:35,710 --> 00:01:39,950
+Padahal batu bara masih menyumbang sekitar dua pertiga listrik Indonesia.
+
+28
+00:01:40,220 --> 00:01:44,830
+Ini yang membuat PLTU selalu muncul di diskusi soal polusi udara dan perubahan
+
+29
+00:01:44,880 --> 00:01:45,450
+iklim.
+
+30
+00:01:45,820 --> 00:01:50,570
+Kedua, PLTA, pembangkit listrik tenaga air (hydroelectric power plant).
+
+31
+00:01:51,020 --> 00:01:54,610
+Di sini yang memutar turbin adalah air yang jatuh dari ketinggian.
+
+32
+00:01:55,020 --> 00:01:57,080
+Daya PLTA bergantung pada dua hal:
+
+33
+00:01:57,290 --> 00:02:00,780
+debit air (discharge) dan tinggi jatuh air (head).
+
+34
+00:02:00,800 --> 00:02:06,210
+Rumusnya, daya sama dengan massa jenis air kali percepatan gravitasi kali
+
+35
+00:02:06,260 --> 00:02:09,250
+debit kali tinggi jatuh kali efisiensi.
+
+36
+00:02:09,620 --> 00:02:12,150
+Ditulis P sama dengan rho g Q h eta.
+
+37
+00:02:12,170 --> 00:02:16,340
+Dari rumus itu kelihatan syarat lokasinya.
+
+38
+00:02:16,510 --> 00:02:20,730
+PLTA butuh sungai dengan debit besar dan stabil sepanjang tahun, plus beda
+
+39
+00:02:20,780 --> 00:02:21,850
+tinggi yang besar.
+
+40
+00:02:22,030 --> 00:02:26,620
+Biasanya di lembah sempit pegunungan, dengan daerah aliran sungai (watershed)
+
+41
+00:02:26,670 --> 00:02:28,570
+yang hutannya masih terjaga.
+
+42
+00:02:28,810 --> 00:02:33,160
+Contohnya tiga waduk bertingkat di Sungai Citarum, yaitu Saguling, Cirata,
+
+43
+00:02:33,210 --> 00:02:37,870
+dan Jatiluhur, lalu PLTA Sigura-gura di Sungai Asahan yang mengalirkan air
+
+44
+00:02:37,920 --> 00:02:39,220
+dari Danau Toba.
+
+45
+00:02:39,530 --> 00:02:41,690
+Tapi PLTA juga punya dampak.
+
+46
+00:02:41,890 --> 00:02:46,620
+Waduk menenggelamkan desa dan lahan, warga harus dipindahkan, dan sedimen
+
+47
+00:02:46,670 --> 00:02:49,510
+dari hulu yang gundul pelan-pelan mendangkalkan waduk.
+
+48
+00:02:49,600 --> 00:02:52,980
+Jadi PLTA bersih dari asap, tapi tidak bebas dampak.
+
+49
+00:02:53,310 --> 00:02:58,480
+Ketiga, PLTP, pembangkit listrik tenaga panas bumi (geothermal power plant).
+
+50
+00:02:58,740 --> 00:03:02,110
+Prinsipnya mirip PLTU, sama-sama memutar turbin dengan uap.
+
+51
+00:03:02,220 --> 00:03:06,310
+Bedanya, uapnya tidak dibuat dengan membakar batu bara, tapi diambil langsung
+
+52
+00:03:06,360 --> 00:03:08,110
+dari perut bumi lewat sumur.
+
+53
+00:03:08,190 --> 00:03:11,900
+Karena itu PLTP hanya bisa dibangun di dekat sumber panas, yaitu di jalur
+
+54
+00:03:11,950 --> 00:03:12,780
+gunung api.
+
+55
+00:03:12,900 --> 00:03:18,010
+Kita akan bahas panas bumi lebih dalam di video berikutnya.
+
+56
+00:03:18,040 --> 00:03:21,190
+Keempat, PLTS, pembangkit listrik tenaga surya (solar power plant).
+
+57
+00:03:21,350 --> 00:03:22,710
+Nah, ini pengecualian.
+
+58
+00:03:22,860 --> 00:03:27,410
+PLTS fotovoltaik (photovoltaic) sama sekali tidak memakai turbin.
+
+59
+00:03:27,550 --> 00:03:32,080
+Sel surya mengubah cahaya langsung menjadi listrik lewat efek fotovoltaik.
+
+60
+00:03:32,160 --> 00:03:33,430
+Tidak ada yang berputar.
+
+61
+00:03:33,680 --> 00:03:37,310
+Syarat lokasinya adalah penyinaran matahari yang tinggi dan langit yang
+
+62
+00:03:37,360 --> 00:03:40,660
+jarang berawan, lahan yang luas, atau permukaan air.
+
+63
+00:03:40,780 --> 00:03:45,290
+Contohnya PLTS terapung Cirata, yang panelnya mengapung di atas waduk PLTA.
+
+64
+00:03:45,380 --> 00:03:47,560
+Satu waduk, dua jenis pembangkit.
+
+65
+00:03:47,880 --> 00:03:49,700
+Sekarang contoh soal OSN.
+
+66
+00:03:49,740 --> 00:03:54,750
+Sebuah PLTA memiliki debit seratus meter kubik per detik, tinggi jatuh lima
+
+67
+00:03:54,800 --> 00:03:57,650
+puluh meter, dan efisiensi sembilan puluh persen.
+
+68
+00:03:57,780 --> 00:03:59,150
+Berapa daya listriknya?
+
+69
+00:03:59,340 --> 00:04:03,330
+Gunakan massa jenis air seribu kilogram per meter kubik dan gravitasi sembilan
+
+70
+00:04:03,380 --> 00:04:05,500
+koma delapan meter per detik kuadrat.
+
+71
+00:04:05,890 --> 00:04:06,840
+Coba hitung dulu.
+
+72
+00:04:11,180 --> 00:04:12,340
+Kalikan semuanya:
+
+73
+00:04:12,490 --> 00:04:16,740
+seribu kali sembilan koma delapan kali seratus kali lima puluh kali nol
+
+74
+00:04:16,790 --> 00:04:17,840
+koma sembilan.
+
+75
+00:04:17,890 --> 00:04:22,290
+Hasilnya empat puluh empat juta seratus ribu watt, atau sekitar empat puluh
+
+76
+00:04:22,340 --> 00:04:23,470
+empat megawatt.
+
+77
+00:04:23,580 --> 00:04:27,760
+Perhatikan, kalau tinggi jatuhnya dua kali lipat, dayanya juga dua kali
+
+78
+00:04:27,810 --> 00:04:28,450
+lipat.
+
+79
+00:04:28,470 --> 00:04:31,240
+Itu sebabnya lembah yang curam sangat berharga untuk PLTA.
+
+80
+00:04:31,890 --> 00:04:34,510
+Sekarang dua jebakan yang sering muncul.
+
+81
+00:04:34,920 --> 00:04:36,210
+Jebakan pertama:
+
+82
+00:04:36,300 --> 00:04:38,850
+menganggap semua pembangkit memakai turbin.
+
+83
+00:04:39,410 --> 00:04:43,080
+PLTS fotovoltaik tidak memakai turbin dan generator berputar.
+
+84
+00:04:43,360 --> 00:04:47,500
+Kalau ada pilihan jawaban "semua pembangkit mengubah energi gerak menjadi
+
+85
+00:04:47,550 --> 00:04:51,280
+listrik lewat generator", hati-hati, PLTS adalah pengecualiannya.
+
+86
+00:04:51,730 --> 00:04:53,260
+Jebakan kedua:
+
+87
+00:04:53,340 --> 00:04:55,790
+mencampur kapasitas dan energi.
+
+88
+00:04:55,980 --> 00:05:00,970
+Kapasitas (capacity) diukur dalam megawatt, artinya seberapa besar daya
+
+89
+00:05:01,020 --> 00:05:02,230
+maksimum pembangkit.
+
+90
+00:05:02,510 --> 00:05:07,240
+Energi (energy) diukur dalam megawatt jam, artinya berapa banyak listrik
+
+91
+00:05:07,290 --> 00:05:09,940
+yang benar-benar dihasilkan dalam waktu tertentu.
+
+92
+00:05:10,450 --> 00:05:15,100
+PLTS seratus megawatt tidak menghasilkan listrik sebanyak PLTU seratus megawatt,
+
+93
+00:05:15,150 --> 00:05:17,370
+karena matahari hanya bersinar sebagian hari.
+
+94
+00:05:18,070 --> 00:05:22,240
+Perbandingan antara energi yang benar-benar dihasilkan dan energi maksimum
+
+95
+00:05:22,290 --> 00:05:25,300
+yang mungkin disebut faktor kapasitas (capacity factor).
+
+96
+00:05:25,430 --> 00:05:28,650
+Jadi jangan tertipu angka megawatt di brosur.
+
+97
+00:05:29,880 --> 00:05:31,280
+Ringkasannya.
+
+98
+00:05:31,310 --> 00:05:35,030
+Hampir semua pembangkit memutar turbin yang terhubung ke generator, dan
+
+99
+00:05:35,080 --> 00:05:37,920
+generator bekerja dengan induksi elektromagnetik.
+
+100
+00:05:38,450 --> 00:05:42,210
+PLTU memakai uap dari pembakaran batu bara dan dibangun di pesisir untuk
+
+101
+00:05:42,260 --> 00:05:43,920
+air pendingin dan pelabuhan.
+
+102
+00:05:44,490 --> 00:05:49,210
+PLTA bergantung pada debit dan tinggi jatuh, dengan rumus P sama dengan
+
+103
+00:05:49,260 --> 00:05:50,980
+rho g Q h eta.
+
+104
+00:05:51,830 --> 00:05:55,400
+PLTP memakai uap dari perut bumi, jadi harus dekat gunung api.
+
+105
+00:05:56,060 --> 00:05:58,850
+PLTS fotovoltaik tidak memakai turbin sama sekali.
+
+106
+00:05:59,300 --> 00:06:04,520
+Dan bedakan kapasitas dalam megawatt dengan energi dalam megawatt jam.
+
+107
+00:06:05,220 --> 00:06:07,720
+Latihan soalnya ada di OSNGEO.
+
+108
+00:06:07,740 --> 00:06:11,530
+id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber
+
+109
+00:06:11,580 --> 00:06:12,140
+Daya.
+
+110
+00:06:12,630 --> 00:06:16,660
+Sampai jumpa di video berikutnya, kita turun ke perut bumi untuk melihat
+
+111
+00:06:16,710 --> 00:06:17,560
+panas bumi.
+
