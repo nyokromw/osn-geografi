@@ -160,8 +160,8 @@ function sGeser(ctx, t) {
 }
 function sHero(ctx, ts) { const k = Math.round(ts - 1000); const C = [[117.515, 0.585, 15, -120, 34], [117.53, 0.60, 12, -150, 30], [117.50, 0.57, 20, -100, 40]][k]; EA.orbit(S, C[0], C[1], 0, C[2], C[3], C[4]); G3.renderSet(ctx, S, 60, 0); }
 run({
-  DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B03-01', title: 'Sumber Daya vs Cadangan', sub: 'terbarukan · tidak terbarukan · kotak McKelvey', accent: ACC,
-  lt: 'Bab 3 Sumber Daya dan Energi · Tahap 1: Sumber Daya', next: 'B03-02 · Umur Cadangan dan Puncak Hubbert',
+  DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B03-01', title: 'Konsep Dasar: Sumber Daya vs Cadangan', sub: 'terbarukan · tidak terbarukan · kotak McKelvey', accent: ACC,
+  lt: 'Bab 3 Sumber Daya dan Manajemen Sumber Daya · Tahap 1 · Konsep sumber daya', next: 'B03-02 · Umur Cadangan dan Puncak Hubbert',
   gl: (t) => ['hook'].some((n) => SC[n] && t >= SC[n][0] - 0.1 && t < SC[n][1] + 0.8),
   SCN: [['hook', 0], ['sda', 6], ['tiga', 8], ['asal', 14], ['cad', 17], ['mck', 23], ['geser', 32], ['soal', 36], ['jebakan', 41], ['ringkas', 47], ['outro', 49]],
   TERMS: [['Sumber daya alam', 'natural resources', '', 6], ['Terbarukan', 'renewable', '', 8], ['Tidak habis', 'perpetual', '', 12], ['Cadangan', 'reserves', '', 20], ['Kotak McKelvey', 'McKelvey box', '', 23], ['Cadangan terbukti', 'proven reserves', '', 31]],

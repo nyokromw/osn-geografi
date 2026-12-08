@@ -1,9 +1,9 @@
-# B03-01 · Sumber Daya vs Cadangan · Paket Unggah YouTube
+# B03-01 · Konsep Dasar: Sumber Daya vs Cadangan · Paket Unggah YouTube
 
-Video #1 jalur belajar Bab 3 Sumber Daya dan Energi. Pola judul seri: **Judul | OSN Geografi 2027**.
+Video #1 jalur belajar Bab 3 Sumber Daya dan Manajemen Sumber Daya. Pola judul seri: **Judul | OSN Geografi 2027**.
 
 ## Opsi judul
-1. **Sumber Daya vs Cadangan: Kotak McKelvey | OSN Geografi 2027** (59 karakter) ← rekomendasi
+1. **Konsep Dasar: Sumber Daya vs Cadangan | OSN Geografi 2027** (57 karakter) ← rekomendasi
 2. **Beda Resources dan Reserves yang Sering Tertukar | OSN Geografi 2027** (68 karakter)
 3. **Kenapa Cadangan Bisa Naik Tanpa Penemuan Baru? | OSN Geografi 2027** (66 karakter)
 
@@ -11,9 +11,9 @@ Video #1 jalur belajar Bab 3 Sumber Daya dan Energi. Pola judul seri: **Judul | 
 ```
 Batu bara di Sangatta terbentuk selama jutaan tahun, tetapi Indonesia menambang ratusan juta ton setiap tahun. Video pembuka Bab 3 ini memakai medan 3D dan citra satelit tambang Sangatta, Kalimantan Timur, untuk membahas sumber daya alam terbarukan, tidak terbarukan, dan tidak habis, sumber daya hayati dan nonhayati, beda sumber daya (resources) dan cadangan (reserves), kotak McKelvey, serta mengapa batas cadangan bergeser mengikuti harga dan teknologi.
 
-Ini video #1 dari jalur belajar Bab 3 Sumber Daya dan Energi. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
+Ini video #1 dari jalur belajar Bab 3 Sumber Daya dan Manajemen Sumber Daya. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
 
-📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → Bab 3 Sumber Daya dan Energi
+📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → Bab 3 Sumber Daya dan Manajemen Sumber Daya
 https://osngeo.id
 
 ⏱️ Daftar isi
@@ -41,7 +41,7 @@ https://osngeo.id
 ▶️ Sebelumnya: B02-12 · Kapasitas dan Kelompok Rentan
 ▶️ Berikutnya: B03-02 · Umur Cadangan dan Puncak Hubbert
 
-Sumber: Modul OSNGEO Bab 3 Sumber Daya dan Energi. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
+Sumber: Modul OSNGEO Bab 3 Sumber Daya dan Manajemen Sumber Daya. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
 #OSNGeografi #OSNGeografi2027 #SumberDaya #OSNGEO
 ```
 
