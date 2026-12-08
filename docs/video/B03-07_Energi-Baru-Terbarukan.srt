@@ -1,0 +1,428 @@
+1
+00:00:03,000 --> 00:00:08,390
+Di Sidenreng Rappang, Sulawesi Selatan, berdiri puluhan kincir raksasa setinggi
+
+2
+00:00:08,440 --> 00:00:10,040
+gedung tiga puluh lantai.
+
+3
+00:00:10,350 --> 00:00:12,790
+Baling-balingnya berputar pelan di atas sawah.
+
+4
+00:00:13,320 --> 00:00:18,610
+Itu PLTB Sidrap, pembangkit listrik tenaga bayu skala besar pertama di Indonesia.
+
+5
+00:00:18,830 --> 00:00:21,720
+Kenapa dibangun di sana, bukan di Jakarta atau Bandung?
+
+6
+00:00:22,100 --> 00:00:24,120
+Jawabannya ada pada syarat lokasi.
+
+7
+00:00:24,160 --> 00:00:25,030
+Kita bahas:
+
+8
+00:00:25,070 --> 00:00:26,840
+energi baru terbarukan.
+
+9
+00:00:27,330 --> 00:00:30,640
+Pertama, luruskan istilahnya dulu, karena ini sering jadi soal.
+
+10
+00:00:30,980 --> 00:00:36,730
+Energi terbarukan (renewable energy) adalah energi dari sumber yang terus
+
+11
+00:00:36,780 --> 00:00:41,650
+dipulihkan alam, seperti matahari, angin, air, panas bumi, biomassa, dan
+
+12
+00:00:41,700 --> 00:00:42,360
+laut.
+
+13
+00:00:42,680 --> 00:00:47,220
+Energi baru (new energy) menurut Undang-Undang Nomor 30 Tahun 2007 tentang
+
+14
+00:00:47,270 --> 00:00:53,100
+Energi adalah bentuk energi yang dihasilkan teknologi baru, contohnya nuklir,
+
+15
+00:00:53,150 --> 00:00:58,040
+hidrogen, gas metana batu bara (coal bed methane), batu bara tercairkan,
+
+16
+00:00:58,090 --> 00:00:59,680
+dan batu bara tergaskan.
+
+17
+00:00:59,980 --> 00:01:03,930
+Jadi nuklir termasuk energi baru, tapi bukan energi terbarukan.
+
+18
+00:01:04,170 --> 00:01:07,920
+Istilah gabungannya EBT, energi baru dan terbarukan.
+
+19
+00:01:08,520 --> 00:01:11,690
+Sekarang satu per satu sumbernya, dengan syarat lokasinya.
+
+20
+00:01:12,240 --> 00:01:14,560
+Energi surya (solar energy).
+
+21
+00:01:15,000 --> 00:01:18,910
+Indonesia dilalui garis khatulistiwa, jadi penyinarannya tinggi sepanjang
+
+22
+00:01:18,960 --> 00:01:22,530
+tahun, rata-rata sekitar empat sampai lima kilowatt jam per meter persegi
+
+23
+00:01:22,580 --> 00:01:23,240
+per hari.
+
+24
+00:01:23,660 --> 00:01:27,070
+Tapi ingat, yang menentukan bukan hanya lintang, melainkan juga tutupan
+
+25
+00:01:27,120 --> 00:01:27,660
+awan.
+
+26
+00:01:27,910 --> 00:01:31,810
+Wilayah yang paling cerah justru Nusa Tenggara Timur, karena iklimnya lebih
+
+27
+00:01:31,860 --> 00:01:33,430
+kering dan musim hujannya pendek.
+
+28
+00:01:33,760 --> 00:01:37,860
+Contoh pemanfaatannya PLTS terapung Cirata di Jawa Barat, salah satu yang
+
+29
+00:01:37,910 --> 00:01:41,190
+terbesar di Asia Tenggara, dan PLTS atap di rumah-rumah.
+
+30
+00:01:41,910 --> 00:01:43,970
+Energi angin (wind energy).
+
+31
+00:01:44,430 --> 00:01:48,450
+Turbin angin baru layak secara ekonomis kalau kecepatan angin rata-rata
+
+32
+00:01:48,500 --> 00:01:51,830
+cukup tinggi dan stabil, umumnya di atas sekitar lima sampai enam meter
+
+33
+00:01:51,880 --> 00:01:52,530
+per detik.
+
+34
+00:01:53,000 --> 00:01:57,000
+Indonesia di khatulistiwa sebenarnya termasuk wilayah yang anginnya relatif
+
+35
+00:01:57,050 --> 00:02:00,200
+lemah, karena dekat zona pertemuan angin pasat yang tenang.
+
+36
+00:02:00,460 --> 00:02:03,410
+Jadi lokasinya harus dipilih teliti:
+
+37
+00:02:03,430 --> 00:02:06,530
+daerah terbuka, perbukitan, atau pesisir yang dilewati angin muson yang
+
+38
+00:02:06,580 --> 00:02:07,070
+kencang.
+
+39
+00:02:07,280 --> 00:02:11,020
+Itulah kenapa PLTB dibangun di Sidrap dan Jeneponto di Sulawesi Selatan,
+
+40
+00:02:11,070 --> 00:02:15,160
+dan potensi baik juga ada di Nusa Tenggara serta pesisir selatan Jawa.
+
+41
+00:02:15,660 --> 00:02:20,180
+Bioenergi (bioenergy), yaitu energi dari bahan organik.
+
+42
+00:02:20,430 --> 00:02:25,330
+Bentuknya bisa biomassa padat seperti cangkang sawit dan serbuk kayu, biogas
+
+43
+00:02:25,380 --> 00:02:29,880
+dari kotoran ternak dan limbah cair pabrik sawit, serta bahan bakar nabati
+
+44
+00:02:29,930 --> 00:02:31,350
+seperti biodiesel.
+
+45
+00:02:31,730 --> 00:02:35,640
+Indonesia sudah mewajibkan campuran biodiesel dari minyak sawit ke dalam
+
+46
+00:02:35,690 --> 00:02:41,080
+solar, program yang dikenal dengan kode B, misalnya B35 dan B40, artinya
+
+47
+00:02:41,130 --> 00:02:44,070
+tiga puluh lima atau empat puluh persen biodiesel.
+
+48
+00:02:44,600 --> 00:02:47,880
+Kelebihannya, bisa disimpan dan dipakai kapan saja.
+
+49
+00:02:48,280 --> 00:02:52,670
+Tapi ada kekhawatiran soal pembukaan lahan untuk kebun sawit, dan persaingan
+
+50
+00:02:52,720 --> 00:02:55,830
+antara bahan pangan dan bahan bakar (food versus fuel).
+
+51
+00:02:56,440 --> 00:02:58,420
+Energi laut (ocean energy).
+
+52
+00:02:58,610 --> 00:03:00,100
+Ada tiga bentuk utama.
+
+53
+00:03:00,350 --> 00:03:04,930
+Energi pasang surut (tidal energy) butuh selat sempit atau teluk dengan
+
+54
+00:03:04,980 --> 00:03:09,370
+beda pasang surut besar dan arus kuat, misalnya Selat Larantuka di Flores
+
+55
+00:03:09,420 --> 00:03:11,440
+dan selat-selat di Nusa Tenggara.
+
+56
+00:03:11,970 --> 00:03:16,100
+Energi gelombang (wave energy) cocok di pantai yang menghadap samudra lepas,
+
+57
+00:03:16,150 --> 00:03:19,250
+seperti pantai selatan Jawa dan barat Sumatra.
+
+58
+00:03:19,650 --> 00:03:25,010
+Lalu OTEC (ocean thermal energy conversion), yang memanfaatkan beda suhu
+
+59
+00:03:25,060 --> 00:03:29,160
+air permukaan yang hangat dengan air laut dalam yang dingin, minimal sekitar
+
+60
+00:03:29,210 --> 00:03:30,900
+dua puluh derajat Celsius.
+
+61
+00:03:31,110 --> 00:03:35,030
+Syarat itu terpenuhi di perairan tropis dalam, seperti di sekitar Bali utara
+
+62
+00:03:35,080 --> 00:03:36,010
+dan Sulawesi.
+
+63
+00:03:36,410 --> 00:03:39,600
+Sayangnya, semua energi laut masih tahap uji coba.
+
+64
+00:03:40,050 --> 00:03:42,130
+Satu masalah besar surya dan angin:
+
+65
+00:03:42,150 --> 00:03:43,810
+sifatnya intermiten (intermittent).
+
+66
+00:03:43,830 --> 00:03:48,460
+Matahari tidak bersinar malam hari, angin kadang berhenti.
+
+67
+00:03:48,790 --> 00:03:51,780
+Jadi butuh baterai penyimpan atau pembangkit cadangan.
+
+68
+00:03:52,130 --> 00:03:55,550
+Ini tantangan teknis terbesar dalam menambah porsi EBT.
+
+69
+00:03:56,010 --> 00:03:57,680
+Sekarang contoh soal OSN.
+
+70
+00:03:58,190 --> 00:04:01,130
+Pemerintah ingin membangun pembangkit listrik tenaga bayu.
+
+71
+00:04:01,470 --> 00:04:03,570
+Manakah lokasi yang paling sesuai:
+
+72
+00:04:03,960 --> 00:04:08,590
+Pontianak di Kalimantan Barat, pesisir selatan Pulau Sumba, atau Pekanbaru
+
+73
+00:04:08,640 --> 00:04:09,400
+di Riau?
+
+74
+00:04:09,830 --> 00:04:11,040
+Coba pikirkan dulu.
+
+75
+00:04:15,510 --> 00:04:17,500
+Jawabannya pesisir selatan Sumba.
+
+76
+00:04:17,910 --> 00:04:21,590
+Pontianak dan Pekanbaru berada dekat khatulistiwa dengan angin lemah dan
+
+77
+00:04:21,640 --> 00:04:22,750
+banyak hari tenang.
+
+78
+00:04:23,050 --> 00:04:27,240
+Sumba berada di Nusa Tenggara yang lebih jauh dari khatulistiwa, terbuka
+
+79
+00:04:27,290 --> 00:04:31,710
+ke Samudra Hindia, dan dilewati angin muson timur yang kering dan kencang.
+
+80
+00:04:32,040 --> 00:04:32,810
+Kuncinya:
+
+81
+00:04:32,840 --> 00:04:36,320
+kecepatan dan kestabilan angin, bukan sekadar dekat pantai.
+
+82
+00:04:36,700 --> 00:04:38,440
+Sekarang dua jebakan.
+
+83
+00:04:38,870 --> 00:04:40,090
+Jebakan pertama:
+
+84
+00:04:40,390 --> 00:04:42,890
+menganggap nuklir sebagai energi terbarukan.
+
+85
+00:04:43,500 --> 00:04:48,300
+Nuklir adalah energi baru, bahan bakarnya uranium yang jumlahnya terbatas.
+
+86
+00:04:48,410 --> 00:04:50,960
+Jadi "baru" tidak sama dengan "terbarukan".
+
+87
+00:04:51,690 --> 00:04:52,490
+Jebakan kedua:
+
+88
+00:04:52,990 --> 00:04:57,750
+mengira daerah di khatulistiwa pasti paling cocok untuk PLTS dan PLTB.
+
+89
+00:04:57,880 --> 00:05:02,250
+Untuk surya, awan bisa mengurangi penyinaran, sehingga NTT yang kering lebih
+
+90
+00:05:02,300 --> 00:05:04,640
+unggul daripada Kalimantan yang berawan.
+
+91
+00:05:04,760 --> 00:05:08,320
+Untuk angin, khatulistiwa justru cenderung tenang.
+
+92
+00:05:08,340 --> 00:05:10,620
+Lintang bukan satu-satunya jawaban.
+
+93
+00:05:11,630 --> 00:05:12,430
+Ringkasannya.
+
+94
+00:05:12,880 --> 00:05:17,430
+Energi terbarukan dipulihkan alam, energi baru dihasilkan teknologi baru,
+
+95
+00:05:17,480 --> 00:05:19,330
+dan nuklir termasuk energi baru.
+
+96
+00:05:19,370 --> 00:05:23,290
+Surya paling potensial di wilayah cerah dan kering seperti NTT.
+
+97
+00:05:23,680 --> 00:05:28,120
+Angin butuh kecepatan di atas sekitar lima sampai enam meter per detik,
+
+98
+00:05:28,170 --> 00:05:29,970
+contohnya Sidrap dan Jeneponto.
+
+99
+00:05:30,340 --> 00:05:34,130
+Bioenergi bisa disimpan, tapi berisiko memicu pembukaan lahan.
+
+100
+00:05:34,490 --> 00:05:38,250
+Energi laut meliputi pasang surut, gelombang, dan OTEC, masih tahap uji
+
+101
+00:05:38,300 --> 00:05:38,850
+coba.
+
+102
+00:05:38,990 --> 00:05:41,040
+Surya dan angin bersifat intermiten.
+
+103
+00:05:41,610 --> 00:05:43,990
+Latihan soalnya ada di OSNGEO.
+
+104
+00:05:44,010 --> 00:05:47,560
+id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber
+
+105
+00:05:47,610 --> 00:05:48,170
+Daya.
+
+106
+00:05:48,440 --> 00:05:51,210
+Di video berikutnya, kita lihat gambaran besarnya:
+
+107
+00:05:51,400 --> 00:05:54,420
+bauran dan transisi energi Indonesia.
+

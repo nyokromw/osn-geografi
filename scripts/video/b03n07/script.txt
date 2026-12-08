@@ -1,0 +1,33 @@
+Di Sidenreng Rappang, Sulawesi Selatan, berdiri puluhan kincir raksasa setinggi gedung tiga puluh lantai. Baling-balingnya berputar pelan di atas sawah. Itu PLTB Sidrap, pembangkit listrik tenaga bayu skala besar pertama di Indonesia. Kenapa dibangun di sana, bukan di Jakarta atau Bandung? Jawabannya ada pada syarat lokasi. Kita bahas: energi baru terbarukan.
+
+Pertama, luruskan istilahnya dulu, karena ini sering jadi soal. Energi terbarukan (renewable energy) adalah energi dari sumber yang terus dipulihkan alam, seperti matahari, angin, air, panas bumi, biomassa, dan laut. Energi baru (new energy) menurut Undang-Undang Nomor 30 Tahun 2007 tentang Energi adalah bentuk energi yang dihasilkan teknologi baru, contohnya nuklir, hidrogen, gas metana batu bara (coal bed methane), batu bara tercairkan, dan batu bara tergaskan. Jadi nuklir termasuk energi baru, tapi bukan energi terbarukan. Istilah gabungannya EBT, energi baru dan terbarukan.
+
+Sekarang satu per satu sumbernya, dengan syarat lokasinya.
+
+Energi surya (solar energy). Indonesia dilalui garis khatulistiwa, jadi penyinarannya tinggi sepanjang tahun, rata-rata sekitar empat sampai lima kilowatt jam per meter persegi per hari. Tapi ingat, yang menentukan bukan hanya lintang, melainkan juga tutupan awan. Wilayah yang paling cerah justru Nusa Tenggara Timur, karena iklimnya lebih kering dan musim hujannya pendek. Contoh pemanfaatannya PLTS terapung Cirata di Jawa Barat, salah satu yang terbesar di Asia Tenggara, dan PLTS atap di rumah-rumah.
+
+Energi angin (wind energy). Turbin angin baru layak secara ekonomis kalau kecepatan angin rata-rata cukup tinggi dan stabil, umumnya di atas sekitar lima sampai enam meter per detik. Indonesia di khatulistiwa sebenarnya termasuk wilayah yang anginnya relatif lemah, karena dekat zona pertemuan angin pasat yang tenang. Jadi lokasinya harus dipilih teliti: daerah terbuka, perbukitan, atau pesisir yang dilewati angin muson yang kencang. Itulah kenapa PLTB dibangun di Sidrap dan Jeneponto di Sulawesi Selatan, dan potensi baik juga ada di Nusa Tenggara serta pesisir selatan Jawa.
+
+Bioenergi (bioenergy), yaitu energi dari bahan organik. Bentuknya bisa biomassa padat seperti cangkang sawit dan serbuk kayu, biogas dari kotoran ternak dan limbah cair pabrik sawit, serta bahan bakar nabati seperti biodiesel. Indonesia sudah mewajibkan campuran biodiesel dari minyak sawit ke dalam solar, program yang dikenal dengan kode B, misalnya B35 dan B40, artinya tiga puluh lima atau empat puluh persen biodiesel. Kelebihannya, bisa disimpan dan dipakai kapan saja. Tapi ada kekhawatiran soal pembukaan lahan untuk kebun sawit, dan persaingan antara bahan pangan dan bahan bakar (food versus fuel).
+
+Energi laut (ocean energy). Ada tiga bentuk utama. Energi pasang surut (tidal energy) butuh selat sempit atau teluk dengan beda pasang surut besar dan arus kuat, misalnya Selat Larantuka di Flores dan selat-selat di Nusa Tenggara. Energi gelombang (wave energy) cocok di pantai yang menghadap samudra lepas, seperti pantai selatan Jawa dan barat Sumatra. Lalu OTEC (ocean thermal energy conversion), yang memanfaatkan beda suhu air permukaan yang hangat dengan air laut dalam yang dingin, minimal sekitar dua puluh derajat Celsius. Syarat itu terpenuhi di perairan tropis dalam, seperti di sekitar Bali utara dan Sulawesi. Sayangnya, semua energi laut masih tahap uji coba.
+
+Satu masalah besar surya dan angin: sifatnya intermiten (intermittent). Matahari tidak bersinar malam hari, angin kadang berhenti. Jadi butuh baterai penyimpan atau pembangkit cadangan. Ini tantangan teknis terbesar dalam menambah porsi EBT.
+
+Sekarang contoh soal OSN.
+
+Pemerintah ingin membangun pembangkit listrik tenaga bayu. Manakah lokasi yang paling sesuai: Pontianak di Kalimantan Barat, pesisir selatan Pulau Sumba, atau Pekanbaru di Riau?
+
+Coba pikirkan dulu.
+
+Jawabannya pesisir selatan Sumba. Pontianak dan Pekanbaru berada dekat khatulistiwa dengan angin lemah dan banyak hari tenang. Sumba berada di Nusa Tenggara yang lebih jauh dari khatulistiwa, terbuka ke Samudra Hindia, dan dilewati angin muson timur yang kering dan kencang. Kuncinya: kecepatan dan kestabilan angin, bukan sekadar dekat pantai.
+
+Sekarang dua jebakan.
+
+Jebakan pertama: menganggap nuklir sebagai energi terbarukan. Nuklir adalah energi baru, bahan bakarnya uranium yang jumlahnya terbatas. Jadi "baru" tidak sama dengan "terbarukan".
+
+Jebakan kedua: mengira daerah di khatulistiwa pasti paling cocok untuk PLTS dan PLTB. Untuk surya, awan bisa mengurangi penyinaran, sehingga NTT yang kering lebih unggul daripada Kalimantan yang berawan. Untuk angin, khatulistiwa justru cenderung tenang. Lintang bukan satu-satunya jawaban.
+
+Ringkasannya. Energi terbarukan dipulihkan alam, energi baru dihasilkan teknologi baru, dan nuklir termasuk energi baru. Surya paling potensial di wilayah cerah dan kering seperti NTT. Angin butuh kecepatan di atas sekitar lima sampai enam meter per detik, contohnya Sidrap dan Jeneponto. Bioenergi bisa disimpan, tapi berisiko memicu pembukaan lahan. Energi laut meliputi pasang surut, gelombang, dan OTEC, masih tahap uji coba. Surya dan angin bersifat intermiten.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber Daya. Di video berikutnya, kita lihat gambaran besarnya: bauran dan transisi energi Indonesia.

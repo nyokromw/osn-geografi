@@ -46,7 +46,7 @@ CFG = {
  "b03n06": dict(code="B03-06", acc="#B5482F", dark="#2E0F08", t=["PANAS BUMI &", "CINCIN API"],
    pts=["Sistem panas bumi", "Manifestasi permukaan", "Potensi ± 23 GW", "Kendala pemanfaatan"],
    line="Kenapa baru sepersepuluh yang dipakai?", img=(0, 1, 2)),
- "b03n07": dict(code="B03-07", acc="#2F8A55", dark="#0C2616", t=["ENERGI", "TERBARUKAN"],
+ "b03n07": dict(code="B03-07", acc="#2F8A55", dark="#0C2616", t=["ENERGI BARU", "TERBARUKAN"],
    pts=["Baru ≠ terbarukan", "Syarat lokasi surya & angin", "Bioenergi & energi laut", "Masalah intermiten"],
    line="Kenapa PLTB dibangun di Sidrap?", img=(0, 1, 2)),
  "b03n08": dict(code="B03-08", acc="#2E6F8E", dark="#0A2230", t=["BAURAN &", "TRANSISI"],
