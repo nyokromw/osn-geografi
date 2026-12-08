@@ -1,6 +1,6 @@
 # B03-02 · Umur Cadangan dan Puncak Hubbert · Paket Unggah YouTube
 
-Video #2 jalur belajar Bab 3 Sumber Daya dan Energi. Pola judul seri: **Judul | OSN Geografi 2027**.
+Video #2 jalur belajar Bab 3 Sumber Daya dan Manajemen Sumber Daya. Pola judul seri: **Judul | OSN Geografi 2027**.
 
 ## Opsi judul
 1. **Umur Cadangan (Rasio R/P) dan Kurva Hubbert | OSN Geografi 2027** (63 karakter) ← rekomendasi
@@ -11,9 +11,9 @@ Video #2 jalur belajar Bab 3 Sumber Daya dan Energi. Pola judul seri: **Judul | 
 ```
 Tahun 1970-an Indonesia adalah anggota OPEC dan pengekspor minyak; sejak sekitar 2004 justru menjadi pengimpor. Video ini memakai medan 3D dan citra satelit ladang minyak Duri, Riau, untuk membahas umur cadangan (reserves to production ratio), cara menghitungnya dengan satuan yang benar, asumsi di baliknya, kurva Hubbert dan puncak produksi, titik potong produksi dan konsumsi minyak Indonesia, serta bagaimana fracking menggeser puncak produksi Amerika Serikat.
 
-Ini video #2 dari jalur belajar Bab 3 Sumber Daya dan Energi. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
+Ini video #2 dari jalur belajar Bab 3 Sumber Daya dan Manajemen Sumber Daya. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
 
-📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → Bab 3 Sumber Daya dan Energi
+📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → Bab 3 Sumber Daya dan Manajemen Sumber Daya
 https://osngeo.id
 
 ⏱️ Daftar isi
@@ -37,10 +37,10 @@ https://osngeo.id
 • Indonesia menjadi pengimpor neto saat konsumsi melampaui produksi (± 2004) dan membekukan keanggotaan OPEC pada 2009.
 • Fracking membuat produksi minyak AS naik lagi setelah 2010 melampaui puncak lamanya.
 
-▶️ Sebelumnya: B03-01 · Sumber Daya vs Cadangan
+▶️ Sebelumnya: B03-01 · Konsep Dasar: Sumber Daya vs Cadangan
 ▶️ Berikutnya: B03-03 · Bahan Tambang Mineral Indonesia
 
-Sumber: Modul OSNGEO Bab 3 Sumber Daya dan Energi. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
+Sumber: Modul OSNGEO Bab 3 Sumber Daya dan Manajemen Sumber Daya. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
 #OSNGeografi #OSNGeografi2027 #SumberDaya #OSNGEO
 ```
 

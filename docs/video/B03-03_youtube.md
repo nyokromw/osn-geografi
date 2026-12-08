@@ -1,6 +1,6 @@
 # B03-03 · Bahan Tambang Mineral Indonesia · Paket Unggah YouTube
 
-Video #3 jalur belajar Bab 3 Sumber Daya dan Energi. Pola judul seri: **Judul | OSN Geografi 2027**.
+Video #3 jalur belajar Bab 3 Sumber Daya dan Manajemen Sumber Daya. Pola judul seri: **Judul | OSN Geografi 2027**.
 
 ## Opsi judul
 1. **Bahan Tambang Mineral Indonesia: Magmatik, Hidrotermal, Laterit, Plaser | OSN Geografi 2027** (91 karakter) ← rekomendasi
@@ -11,9 +11,9 @@ Video #3 jalur belajar Bab 3 Sumber Daya dan Energi. Pola judul seri: **Judul | 
 ```
 Mobil listrik butuh baterai, baterai butuh nikel, dan Indonesia punya cadangan nikel terbesar di dunia. Video ini memakai medan 3D dan citra satelit tambang nikel Soroako, Sulawesi Selatan, dan pesisir Bangka untuk membahas empat proses pembentukan bahan tambang: magmatik, hidrotermal, pelapukan laterit, dan plaser, sebaran tambang di Indonesia, pembagian komoditas menurut UU No. 3 Tahun 2020, tambang terbuka dan bawah tanah, serta hilirisasi dan reklamasi.
 
-Ini video #3 dari jalur belajar Bab 3 Sumber Daya dan Energi. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
+Ini video #3 dari jalur belajar Bab 3 Sumber Daya dan Manajemen Sumber Daya. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
 
-📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → Bab 3 Sumber Daya dan Energi
+📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → Bab 3 Sumber Daya dan Manajemen Sumber Daya
 https://osngeo.id
 
 ⏱️ Daftar isi
@@ -45,7 +45,7 @@ https://osngeo.id
 ▶️ Sebelumnya: B03-02 · Umur Cadangan dan Puncak Hubbert
 ▶️ Berikutnya: B03-04 · Batu Bara, Minyak, dan Gas Bumi
 
-Sumber: Modul OSNGEO Bab 3 Sumber Daya dan Energi. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
+Sumber: Modul OSNGEO Bab 3 Sumber Daya dan Manajemen Sumber Daya. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
 #OSNGeografi #OSNGeografi2027 #SumberDaya #OSNGEO
 ```
 

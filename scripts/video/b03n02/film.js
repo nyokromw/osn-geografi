@@ -129,7 +129,7 @@ function sShale(ctx, t) {
 function sHero(ctx, ts) { const k = Math.round(ts - 1000); const C = [[101.235, 1.31, 14, -110, 34], [101.24, 1.32, 11, -140, 30], [101.23, 1.30, 20, -95, 42]][k]; EA.orbit(S, C[0], C[1], 0, C[2], C[3], C[4]); G3.renderSet(ctx, S, 60, 0); }
 run({
   DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B03-02', title: 'Umur Cadangan dan Puncak Hubbert', sub: 'rasio R/P · kurva Hubbert · Indonesia jadi pengimpor', accent: ACC,
-  lt: 'Bab 3 Sumber Daya dan Energi · Tahap 1: Sumber Daya', next: 'B03-03 · Bahan Tambang Mineral Indonesia',
+  lt: 'Bab 3 Sumber Daya dan Manajemen Sumber Daya · Tahap 1 · Konsep sumber daya', next: 'B03-03 · Bahan Tambang Mineral Indonesia',
   gl: (t) => ['hook'].some((n) => SC[n] && t >= SC[n][0] - 0.1 && t < SC[n][1] + 0.8),
   SCN: [['hook', 0], ['rp', 5], ['asumsi', 15], ['hubbert', 24], ['indo', 29], ['shale', 34], ['soal', 37], ['jebakan', 41], ['ringkas', 46], ['outro', 48]],
   TERMS: [['Umur cadangan', 'reserves-to-production ratio', '', 6], ['Kurva Hubbert', 'Hubbert curve', '', 24], ['Puncak produksi', 'peak', '', 28], ['Pengimpor neto', 'net importer', '', 32]],

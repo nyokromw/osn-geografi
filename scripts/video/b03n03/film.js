@@ -235,7 +235,7 @@ const GRN_ = '#2E8A5C';
 function sHero(ctx, ts) { const k = Math.round(ts - 1000); const C = [[121.37, -2.55, 12, -130, 32], [121.38, -2.52, 16, -160, 38], [121.36, -2.56, 10, -100, 28]][k]; EA.orbit(S, C[0], C[1], 0, C[2], C[3], C[4]); G3.renderSet(ctx, S, 60, 0); }
 run({
   DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B03-03', title: 'Bahan Tambang Mineral Indonesia', sub: 'magmatik · hidrotermal · laterit · plaser', accent: ACC,
-  lt: 'Bab 3 Sumber Daya dan Energi · Tahap 1: Sumber Daya', next: 'B03-04 · Batu Bara, Minyak, dan Gas Bumi',
+  lt: 'Bab 3 Sumber Daya dan Manajemen Sumber Daya · Tahap 2 · Mineral dan energi fosil', next: 'B03-04 · Batu Bara, Minyak, dan Gas Bumi',
   gl: (t) => ['hook', 'bangka'].some((n) => SC[n] && t >= SC[n][0] - 0.1 && t < SC[n][1] + 0.8),
   SCN: [['hook', 0], ['def', 5], ['empat', 6], ['mag', 7], ['hidro', 10], ['lat', 15], ['plaser', 22], ['bangka', 24], ['uu', 27], ['tambang', 30], ['hilir', 35], ['soal', 39], ['jebakan', 44], ['ringkas', 50], ['outro', 52]],
   TERMS: [['Bahan tambang mineral', 'mineral deposit', '', 5], ['Hidrotermal', 'hydrothermal', '', 10], ['Urat', 'vein', '', 12], ['Laterit', 'lateritic weathering', '', 15], ['Plaser', 'placer', '', 22], ['Tambang terbuka', 'open pit', '', 31], ['Tambang bawah tanah', 'underground mining', '', 32], ['Hilirisasi', 'downstreaming', '', 35]],
