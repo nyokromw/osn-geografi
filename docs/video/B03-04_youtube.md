@@ -1,6 +1,6 @@
 # B03-04 · Batu Bara, Minyak, dan Gas Bumi · Paket Unggah YouTube
 
-Video #4 jalur belajar Bab 3 Sumber Daya dan Energi. Pola judul seri: **Judul | OSN Geografi 2027**.
+Video #4 jalur belajar Bab 3 Sumber Daya dan Manajemen Sumber Daya. Pola judul seri: **Judul | OSN Geografi 2027**.
 
 ## Opsi judul
 1. **Batu Bara, Minyak, dan Gas Bumi: Sistem Minyak Bumi | OSN Geografi 2027** (71 karakter) ← rekomendasi
@@ -11,9 +11,9 @@ Video #4 jalur belajar Bab 3 Sumber Daya dan Energi. Pola judul seri: **Judul | 
 ```
 Minyak bumi sering dikira berasal dari dinosaurus, padahal sebagian besar berasal dari plankton dan alga laut. Video ini memakai medan 3D dan citra satelit delta Mahakam (Cekungan Kutai) untuk membahas pembentukan batu bara dari gambut sampai antrasit, peringkat batu bara, sistem minyak bumi (batuan induk, jendela minyak, reservoir, migrasi, batuan penudung, perangkap), susunan gas–minyak–air dalam antiklin, dan cekungan minyak dan gas Indonesia.
 
-Ini video #4 dari jalur belajar Bab 3 Sumber Daya dan Energi. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
+Ini video #4 dari jalur belajar Bab 3 Sumber Daya dan Manajemen Sumber Daya. Setiap istilah disebut dalam bahasa Indonesia dan istilah asingnya, karena soal OSN sering memakai istilah Inggris.
 
-📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → Bab 3 Sumber Daya dan Energi
+📌 Latihan soalnya di OSNGEO.id → menu Soal Pendalaman Materi → Bab 3 Sumber Daya dan Manajemen Sumber Daya
 https://osngeo.id
 
 ⏱️ Daftar isi
@@ -44,7 +44,7 @@ https://osngeo.id
 ▶️ Sebelumnya: B03-03 · Bahan Tambang Mineral Indonesia
 ▶️ Berikutnya: B03-05 · Cara Kerja Pembangkit Listrik
 
-Sumber: Modul OSNGEO Bab 3 Sumber Daya dan Energi. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
+Sumber: Modul OSNGEO Bab 3 Sumber Daya dan Manajemen Sumber Daya. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
 #OSNGeografi #OSNGeografi2027 #SumberDaya #OSNGEO
 ```
 

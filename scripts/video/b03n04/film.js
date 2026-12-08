@@ -184,7 +184,7 @@ function sCekungan(ctx, t) {
 function sHero(ctx, ts) { const k = Math.round(ts - 1000); const C = [[117.45, -0.72, 45, -110, 38], [117.40, -0.68, 36, -140, 34], [117.50, -0.75, 55, -80, 44]][k]; EA.orbit(S, C[0], C[1], 0, C[2], C[3], C[4]); G3.renderSet(ctx, S, 60, 0); }
 run({
   DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B03-04', title: 'Batu Bara, Minyak, dan Gas Bumi', sub: 'pembatubaraan · sistem minyak bumi · perangkap', accent: ACC,
-  lt: 'Bab 3 Sumber Daya dan Energi · Tahap 1: Sumber Daya', next: 'B03-05 · Cara Kerja Pembangkit Listrik',
+  lt: 'Bab 3 Sumber Daya dan Manajemen Sumber Daya · Tahap 2 · Mineral dan energi fosil', next: 'B03-05 · Cara Kerja Pembangkit Listrik',
   gl: (t) => ['hook'].some((n) => SC[n] && t >= SC[n][0] - 0.1 && t < SC[n][1] + 0.8),
   SCN: [['hook', 0], ['coal', 5], ['rank', 11], ['petsys', 16], ['induk', 18], ['minyak', 24], ['cekungan', 34], ['soal', 36], ['jebakan', 40], ['ringkas', 46], ['outro', 48]],
   TERMS: [['Bahan bakar fosil', 'fossil fuels', '', 4], ['Gambut', 'peat', '', 7], ['Pembatubaraan', 'coalification', '', 10], ['Sistem minyak bumi', 'petroleum system', '', 17], ['Batuan induk', 'source rock', '', 18], ['Jendela minyak', 'oil window', '', 21], ['Batuan penudung', 'cap rock', '', 27], ['Perangkap', 'trap', '', 29]],

@@ -130,7 +130,7 @@ function termBadge(ctx, t) {
 function intro(ctx, t) {
   bgFill(ctx);
   const sw = pe(t, 0.1, 0.8); ctx.fillStyle = acc(); ctx.fillRect(160, 470, (W - 320) * sw, 2);
-  ctx.save(); ctx.globalAlpha *= pe(t, 0.3, 0.4); text(ctx, `${CFG.code}  ·  BAB ${CFG.code.slice(1,3)}  ·  ${CFG.code[2] === "3" ? "SUMBER DAYA & ENERGI" : "MITIGASI BENCANA"}`, 160, 440, fM(24, 700), acc()); ctx.restore();
+  ctx.save(); ctx.globalAlpha *= pe(t, 0.3, 0.4); text(ctx, `${CFG.code}  ·  BAB ${CFG.code.slice(1,3)}  ·  ${CFG.code[2] === "3" ? "SUMBER DAYA DAN MANAJEMEN SUMBER DAYA" : "KEBENCANAAN DAN MANAJEMEN BENCANA"}`, 160, 440, fM(24, 700), acc()); ctx.restore();
   ctx.font = fS(104, 700); const tsz = Math.min(104, Math.floor(104 * (W - 320) / ctx.measureText(CFG.title).width)); headline(ctx, CFG.title, 160, 590, tsz, D.fg, t, 0.55);
   ctx.save(); ctx.globalAlpha *= pe(t, 1.1, 0.5); text(ctx, CFG.sub, 162, 660, fM(28, 500), D.muted); ctx.restore();
   ctx.save(); ctx.globalAlpha *= pe(t, 1.3, 0.5); logo(ctx, W - 160 - 72, 160, 72, 0, 1); text(ctx, 'OSN GEOGRAFI 2027', W - 160, 280, fM(20, 700), D.muted, 'right'); ctx.restore();
