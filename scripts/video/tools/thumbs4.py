@@ -16,6 +16,42 @@ CFG = {
  "b02n08": dict(code="B02-08", acc="#E2622A", dark="#35180C", t=["KEKERINGAN", "& KARHUTLA"],
    pts=["4 jenis kekeringan", "Segitiga api", "Kebakaran lahan gambut", "Titik panas & mitigasi"],
    line="Mengapa kebakaran gambut sulit dipadamkan", img=(1, 0, 0)),
+ "b02n09": dict(code="B02-09", acc="#1F7FA8", dark="#0E2230", t=["SIKLUS", "MANAJEMEN"],
+   pts=["Prabencana · tanggap · pasca", "Risiko R = H × V / C", "Mitigasi struktural & non", "BNPB, BPBD & Sendai"],
+   line="Siklus manajemen bencana dari mitigasi sampai rekonstruksi", img=(0, 1, 2)),
+ "b02n10": dict(code="B02-10", acc="#D2442A", dark="#3A1A12", t=["PERINGATAN", "DINI"],
+   pts=["4 unsur peringatan dini", "InaTEWS & BMKG", "Awas · Siaga · Waspada", "Peta jalur evakuasi"],
+   line="Cara peringatan tsunami sampai ke warga", img=(0, 1, 2)),
+ "b02n11": dict(code="B02-11", acc="#6A55C9", dark="#1E1838", t=["PETA RISIKO", "SIG"],
+   pts=["Vektor vs raster", "Buffer & overlay", "Skoring & pembobotan", "Klasifikasi risiko"],
+   line="Membuat peta risiko bencana dengan SIG", img=(2, 2, 2)),
+ "b02n12": dict(code="B02-12", acc="#2E8A5C", dark="#10291C", t=["KELOMPOK", "RENTAN"],
+   pts=["Siapa kelompok rentan", "Gender & inklusif", "Desa Tangguh Bencana", "Smong Simeulue"],
+   line="Kapasitas, kelompok rentan, dan kearifan lokal", img=(0, 1, 2)),
+ "b03n01": dict(code="B03-01", acc="#C9821B", dark="#33220A", t=["SUMBER DAYA", "VS CADANGAN"],
+   pts=["Terbarukan vs tidak terbarukan", "Resources vs reserves", "Kotak McKelvey", "Harga & teknologi"],
+   line="Beda sumber daya dan cadangan untuk soal OSN", img=(0, 1, 2)),
+ "b03n02": dict(code="B03-02", acc="#9A4B2A", dark="#2E160C", t=["UMUR", "CADANGAN"],
+   pts=["Rasio R/P", "Hitung satuan per tahun", "Kurva Hubbert", "Indonesia jadi pengimpor"],
+   line="Menghitung umur cadangan dan membaca kurva Hubbert", img=(0, 1, 2)),
+ "b03n03": dict(code="B03-03", acc="#2F8F83", dark="#0E2A27", t=["BAHAN", "TAMBANG"],
+   pts=["Magmatik & hidrotermal", "Laterit: nikel & bauksit", "Plaser: timah Bangka", "Hilirisasi"],
+   line="Cara bahan tambang mineral Indonesia terbentuk", img=(0, 1, 2)),
+ "b03n04": dict(code="B03-04", acc="#8A5A2B", dark="#2A1A0C", t=["MINYAK &", "BATU BARA"],
+   pts=["Pembatubaraan", "Peringkat batu bara", "Sistem minyak bumi", "Perangkap antiklin"],
+   line="Asal batu bara, minyak, dan gas bumi", img=(0, 1, 2)),
+ "b03n05": dict(code="B03-05", acc="#C9821A", dark="#2E1D06", t=["CARA KERJA", "PEMBANGKIT"],
+   pts=["Turbin & generator", "PLTU di pesisir", "Rumus daya PLTA", "PLTS tanpa turbin"],
+   line="Dari turbin sampai rumus P = ρgQhη", img=(0, 1, 2)),
+ "b03n06": dict(code="B03-06", acc="#B5482F", dark="#2E0F08", t=["PANAS BUMI", "CINCIN API"],
+   pts=["Sistem panas bumi", "Manifestasi permukaan", "Potensi ± 23 GW", "Kendala pemanfaatan"],
+   line="Kenapa baru sepersepuluh yang dipakai?", img=(0, 1, 2)),
+ "b03n07": dict(code="B03-07", acc="#2F8A55", dark="#0C2616", t=["ENERGI", "TERBARUKAN"],
+   pts=["Baru ≠ terbarukan", "Syarat lokasi surya & angin", "Bioenergi & energi laut", "Masalah intermiten"],
+   line="Kenapa PLTB dibangun di Sidrap?", img=(0, 1, 2)),
+ "b03n08": dict(code="B03-08", acc="#2E6F8E", dark="#0A2230", t=["BAURAN &", "TRANSISI"],
+   pts=["Energi primer vs listrik", "Target EBT 23%", "Rasio elektrifikasi", "Trilema energi"],
+   line="Seberapa kecil potongan energi terbarukan?", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():
@@ -24,6 +60,7 @@ for film, c in CFG.items():
     for k, i in zip("afu", c["img"]):
         shutil.copy(f"{V}/out/{film}/stills/t{dur + 100 + i + 0.5:.3f}.png", f"{B}/thumb_{k}.png")
     acc, dark = c["acc"], c["dark"]; t1, t2 = c["t"]
+    bab = c["code"][2]; babn = {"2": "KEBENCANAAN DAN MANAJEMEN BENCANA", "3": "SUMBER DAYA DAN MANAJEMEN SUMBER DAYA"}[bab]; babs = {"2": "KEBENCANAAN", "3": "MANAJEMEN SUMBER DAYA"}[bab]
     big = 104 if max(len(t1), len(t2)) <= 8 else (88 if max(len(t1), len(t2)) <= 10 else 76)
     pts = "".join(f"<li><b></b>{p}</li>" for p in c["pts"])
     html = f"""<!doctype html><html><head><meta charset="utf-8"><style>
@@ -53,8 +90,8 @@ ul{{list-style:none}}li{{display:flex;align-items:center;gap:14px;font-weight:70
 #c h1{{font-weight:700;font-size:{int(big*0.95)}px;line-height:1;letter-spacing:-3px}}#c h1 span{{color:{acc}}}#c p{{font-weight:700;font-size:34px;margin-top:14px;color:#fff}}
 #c .wm{{right:36px;top:32px}}#c .tag{{position:absolute;left:56px;top:40px;font-family:JB;font-weight:700;font-size:20px;letter-spacing:3px;background:{acc};color:#fff;padding:9px 16px;border-radius:6px;z-index:3}}
 </style></head><body>
-<div class="t" id="a"><div class="img"><img src="thumb_a.png"></div><div class="p"><div class="kick">OSN GEOGRAFI 2027 · BAB 2</div><h1>{t1}<br><span>{t2}</span></h1><ul>{pts}</ul></div><div class="code">{c['code']} · MITIGASI BENCANA</div><div class="wm">{SVG}<span>OSNGEO.id</span></div></div>
-<div class="t" id="b"><div class="img"><img src="thumb_f.png"></div><div class="r"><div class="kick">BAB 2 · MITIGASI BENCANA</div><h1>{t1} {t2}</h1><ul>{pts}</ul></div><div class="meta">{c['code']} · OSN GEOGRAFI 2027 · OSNGEO.id</div></div>
+<div class="t" id="a"><div class="img"><img src="thumb_a.png"></div><div class="p"><div class="kick">OSN GEOGRAFI 2027 · BAB {bab}</div><h1>{t1}<br><span>{t2}</span></h1><ul>{pts}</ul></div><div class="code">{c['code']} · {babs}</div><div class="wm">{SVG}<span>OSNGEO.id</span></div></div>
+<div class="t" id="b"><div class="img"><img src="thumb_f.png"></div><div class="r"><div class="kick">BAB {bab} · {babn}</div><h1>{t1} {t2}</h1><ul>{pts}</ul></div><div class="meta">{c['code']} · OSN GEOGRAFI 2027 · OSNGEO.id</div></div>
 <div class="t" id="c"><div class="img"><img src="thumb_u.png"></div><div class="tag">OSN GEOGRAFI 2027</div><div class="band"><h1>{t1} <span>{t2}</span></h1><p>{c['line']}</p></div><div class="wm">{SVG}<span>OSNGEO.id</span></div></div>
 </body></html>"""
     open(f"{B}/thumbs.html", "w").write(html)

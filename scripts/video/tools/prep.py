@@ -30,7 +30,7 @@ for u in units:
     r = (u["t1"] - u["t0"]) / (syl2(u["text"]) * rate)
     if r > 1.6 or r < 0.6: print("CHECK", u["i"], round(r, 2), u["t0"], u["t1"], u["text"][:50])
 sil = [tuple(map(float, l.split())) for l in open(f"{A}/sil.txt")]
-pu = next(u for u in units if u["text"].startswith("Sekarang, coba kerjakan"))
+pu = next(u for u in units if re.match(r"(Sekarang, coba kerjakan|Coba (hitung|pikirkan) dulu)", u["text"]))
 nxt = next((s0, e0) for s0, e0 in sil if s0 >= pu["t1"] - 0.05)
 PAUSE_AT, PAUSE = round((nxt[0] + nxt[1]) / 2, 2), 4.0
 Vt = lambda t: t + 3.0 if t < PAUSE_AT else t + 3.0 + PAUSE
