@@ -1,5 +1,16 @@
 import { strict as assert } from 'node:assert'
-import { configuredEnvironment, gatewayRequest, midtransOrderTime, MidtransApiError, qrUrl, validOrderId, validQrUrl, validSignature, validateGatewayStatus } from './midtrans.ts'
+import { availablePaymentMethods, chargeMethod, configuredEnvironment, createSnapCheckout, gatewayRequest, hostedCheckoutMethod, isSnapOrder, midtransOrderTime, MidtransApiError, paymentInstructions, paymentMethods, qrUrl, sandboxCheckoutEnabled, statusReference, usesHostedCheckout, usesSnap, validOrderId, validQrUrl, validSignature, validSnapUrl, validateGatewayStatus } from './midtrans.ts'
+
+Deno.test('onboarding checkout is restricted to admins with a Sandbox key in Sandbox', () => {
+  for (const environment of ['sandbox', 'production'] as const) {
+    for (const isAdmin of [false, true]) {
+      for (const hasKey of [false, true]) {
+        assert.equal(sandboxCheckoutEnabled(environment, isAdmin, hasKey),
+          environment === 'sandbox' && isAdmin && hasKey)
+      }
+    }
+  }
+})
 
 const order = { order_id: 'OSNGEO-SB-' + 'a'.repeat(32), nominal: 50000 }
 const status = {
@@ -61,11 +72,113 @@ Deno.test('provider errors expose only a safe code and explanation, never provid
       assert.ok(error instanceof MidtransApiError)
       assert.equal(error.gatewayCode, '402')
       assert.equal(error.httpStatus, 402)
-      assert.ok(error.message.includes('QRIS belum tersedia'))
+      assert.ok(error.message.includes('metode atau layanan pembayaran'))
       assert.ok(!error.message.includes('sensitive-provider-payload'))
       return true
     })
   } finally { globalThis.fetch = originalFetch }
+})
+
+Deno.test('production exposes only approved banks and separately enabled QRIS', () => {
+  assert.deepEqual(availablePaymentMethods('production', undefined, false), [])
+  assert.deepEqual(availablePaymentMethods('production', ' BNI, bri, bni, bsi, attacker ', false), ['bni_va', 'bri_va'])
+  assert.deepEqual(availablePaymentMethods('production', 'bni', true), ['qris', 'bni_va'])
+  assert.deepEqual(availablePaymentMethods('sandbox', undefined, false), paymentMethods)
+  assert.deepEqual(availablePaymentMethods('production', undefined, false, 'seabank_va,dana,shopeepay,credit_card'), ['shopeepay', 'dana', 'seabank_va'])
+})
+
+Deno.test('new bank checkouts use Snap and preserve the correct Mandiri method', () => {
+  for (const method of ['bca_va','bni_va','bri_va','permata_va','mandiri_va','cimb_va'] as const) {
+    assert.equal(usesHostedCheckout(method), true)
+    assert.equal(hostedCheckoutMethod(method), method === 'mandiri_va' ? 'echannel' : method)
+    const legacy = { ...order, payment_method: method, midtrans_transaction_id: 'legacy-tx' }
+    assert.equal(isSnapOrder(legacy), false)
+    assert.equal(statusReference(legacy, 'notification-candidate'), order.order_id)
+    const hosted = { ...legacy, checkout_url: 'https://app.midtrans.com/snap/v4/redirection/01234567-89ab-cdef-0123-456789abcdef' }
+    assert.equal(isSnapOrder(hosted), true)
+    assert.equal(statusReference(hosted), 'legacy-tx')
+    assert.equal(statusReference({ ...hosted, midtrans_transaction_id: null }), order.order_id)
+    assert.equal(statusReference(hosted, 'notification-candidate'), 'notification-candidate')
+    assert.equal(statusReference(hosted, '../../foreign'), null)
+    const data = { ...status, payment_type: method === 'mandiri_va' ? 'echannel' : 'bank_transfer', va_numbers: [] }
+    assert.equal(validateGatewayStatus(data, hosted).payment_type, data.payment_type)
+    assert.throws(() => validateGatewayStatus({ ...data, gross_amount: '1.00' }, hosted))
+    assert.throws(() => validateGatewayStatus({ ...data, order_id: 'other' }, hosted))
+    assert.throws(() => validateGatewayStatus({ ...data, payment_type: 'gopay' }, hosted))
+  }
+  assert.equal(usesHostedCheckout('qris'), false)
+})
+
+Deno.test('Snap methods cannot use direct charge and require matching verified payment types', () => {
+  for (const method of ['shopeepay','dana','seabank_va'] as const) {
+    assert.equal(usesSnap(method), true)
+    assert.throws(() => chargeMethod(method))
+    const payment_type = method === 'seabank_va' ? 'bank_transfer' : method
+    assert.equal(validateGatewayStatus({ ...status, payment_type }, { ...order, payment_method: method }).payment_type, payment_type)
+    assert.throws(() => validateGatewayStatus(status, { ...order, payment_method: method }))
+    assert.throws(() => validateGatewayStatus({ ...status, payment_type, gross_amount: '1.00' }, { ...order, payment_method: method }))
+    assert.equal(statusReference({ ...order, payment_method: method }), null)
+    assert.equal(statusReference({ ...order, payment_method: method }, 'A120240830074017NP16XMU4JTID'), 'A120240830074017NP16XMU4JTID')
+    assert.equal(statusReference({ ...order, payment_method: method }, '../../foreign'), null)
+    assert.equal(statusReference({ ...order, payment_method: method, midtrans_transaction_id: 'known-tx' }), 'known-tx')
+  }
+  assert.equal(statusReference({ ...order, payment_method:'qris' }, 'untrusted-id'), order.order_id)
+})
+
+Deno.test('Snap redirect is restricted to the matching Midtrans host, path and token', async () => {
+  const token = '01234567-89ab-cdef-0123-456789abcdef'
+  const redirect = `https://app.sandbox.midtrans.com/snap/v4/redirection/${token}`
+  assert.equal(validSnapUrl(redirect, 'sandbox'), true)
+  assert.equal(validSnapUrl(redirect, 'production'), false)
+  for (const url of [redirect.replace('app.sandbox.midtrans.com','evil.example'), redirect+'?next=https://evil.example', redirect+'#fake', redirect.replace('/snap/v4/redirection/','/anything/'), redirect.replace('https://','https://user:pass@')]) {
+    assert.equal(validSnapUrl(url,'sandbox'), false)
+  }
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = ((url: string | URL | Request, init?: RequestInit) => {
+    assert.equal(String(url), 'https://app.sandbox.midtrans.com/snap/v1/transactions')
+    assert.equal((init?.headers as Record<string,string>).Authorization, 'Basic '+btoa('test-key:'))
+    return Promise.resolve(Response.json({ token, redirect_url:redirect }))
+  }) as typeof fetch
+  try { assert.equal(await createSnapCheckout('sandbox','test-key',{enabled_payments:['dana']}), redirect) }
+  finally { globalThis.fetch = originalFetch }
+})
+
+Deno.test('Snap status requests send the source header required by DANA and SeaBank', async () => {
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = ((_url: string | URL | Request, init?: RequestInit) => {
+    assert.equal((init?.headers as Record<string,string>)['transaction-source'], 'SNAP_API')
+    return Promise.resolve(Response.json({ ...status, payment_type:'dana' }))
+  }) as typeof fetch
+  try { assert.equal((await gatewayRequest('sandbox','test-key','/v2/A120240830/status',undefined,true)).payment_type,'dana') }
+  finally { globalThis.fetch = originalFetch }
+})
+
+Deno.test('VA charges select the correct payment product and validate bank references', () => {
+  for (const bank of ['bca', 'bni', 'bri', 'permata', 'cimb']) {
+    const method = (bank + '_va') as 'bni_va'
+    assert.deepEqual(chargeMethod(method), { payment_type: 'bank_transfer', bank_transfer: { bank } })
+    const data = { ...status, payment_type: 'bank_transfer', va_numbers: [{ bank, va_number: '123456789012345' }] }
+    assert.equal(validateGatewayStatus(data, { ...order, payment_method: method }).payment_type, 'bank_transfer')
+    assert.deepEqual(paymentInstructions(data, method), { va_number: '123456789012345', biller_code: null })
+    assert.throws(() => validateGatewayStatus({ ...data, va_numbers: [{ bank: 'other', va_number: '123456789012345' }] }, { ...order, payment_method: method }))
+    assert.throws(() => validateGatewayStatus(data, { ...order, payment_method: method, va_number: '987654321012345' }))
+    assert.throws(() => validateGatewayStatus({ ...data, gross_amount: '1.00' }, { ...order, payment_method: method }))
+    assert.throws(() => validateGatewayStatus({ ...data, payment_type: 'qris' }, { ...order, payment_method: method }))
+  }
+  const permata = { ...status, payment_type: 'bank_transfer', permata_va_number: '8562000087926752' }
+  assert.deepEqual(paymentInstructions(permata, 'permata_va'), { va_number: '8562000087926752', biller_code: null })
+  assert.throws(() => paymentInstructions({ ...permata, permata_va_number: '<script>' }, 'permata_va'))
+  assert.equal(paymentInstructions({ ...status, payment_type: 'bank_transfer' }, 'bni_va'), null)
+})
+
+Deno.test('Mandiri requires the company code and payment number, not a bank_transfer payload', () => {
+  assert.equal(chargeMethod('mandiri_va').payment_type, 'echannel')
+  const data = { ...status, payment_type: 'echannel', bill_key: '778347787706', biller_code: '70012' }
+  assert.deepEqual(paymentInstructions(data, 'mandiri_va'), { va_number: '778347787706', biller_code: '70012' })
+  assert.equal(validateGatewayStatus(data, { ...order, payment_method: 'mandiri_va' }).payment_type, 'echannel')
+  assert.throws(() => paymentInstructions({ ...data, biller_code: undefined }, 'mandiri_va'))
+  assert.throws(() => validateGatewayStatus(data, { ...order, payment_method: 'mandiri_va', biller_code: '12345' }))
+  assert.throws(() => validateGatewayStatus(data, { ...order, payment_method: 'bni_va' }))
 })
 
 Deno.test('QR images are restricted to the matching Midtrans API environment', () => {
@@ -96,3 +209,4 @@ Deno.test('gateway requests retrieve authoritative status and never send keys to
     assert.equal(calls, 1)
   } finally { globalThis.fetch = originalFetch }
 })
+

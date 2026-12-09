@@ -1,7 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { ClipboardList, FileText, Images, LayoutDashboard, Layers3, LogOut, Megaphone, Menu, Receipt, ShieldCheck, Ticket, UserRound, Users, Video, X } from 'lucide-react'
+import { BarChart3, BellRing, ClipboardList, FileText, Images, LayoutDashboard, Layers3, LogOut, Megaphone, Menu, MessageCircle, Receipt, ShieldCheck, Ticket, UserRound, Users, Video, X } from 'lucide-react'
 import { Brand, PageLoading } from '../components/atlas'
 import { accessLabels, membershipExpiry, membershipFeatures, requiredAccess, rupiah, type MembershipPlan } from '../lib/membership'
 import { supabase } from '../lib/supabase'
@@ -12,19 +12,23 @@ import { LandingVideoSettings } from './landing-videos'
 import { loadStudentOverview, type StudentProfile } from './student-data'
 import { StudentRoster } from './students'
 import { MidtransPayments } from './midtrans-payments'
+import { ClassAdmin } from './classes'
+import { FollowUpList, WhatsAppGroupSettings } from './engagement'
+import { AdminStatistics } from './statistics'
 
 type View =
-  | 'dashboard' | 'siswa'
+  | 'dashboard' | 'siswa' | 'statistik'
   | 'paket_tryout' | 'soal_tryout'
   | 'pendalaman' | 'soal_pendalaman'
   | 'video' | 'modul'
-  | 'membership' | 'transaksi'
-  | 'pengumuman' | 'banner' | 'video_beranda'
+  | 'membership' | 'transaksi' | 'kelas'
+  | 'pengumuman' | 'banner' | 'video_beranda' | 'grup_wa' | 'follow_up'
 
 const accessOptions = Object.entries(accessLabels).map(([value, label]) => ({ value, label }))
-const mediaAccessOptions = accessOptions.filter(({ value }) => value !== 'premium')
+const mediaAccessOptions = accessOptions.filter(({ value }) => value === 'gratis' || value === 'platinum')
 const accessBadge = {
   Gratis: 'access-badge access-badge--gratis',
+  Pemula: 'access-badge access-badge--pemula',
   Premium: 'access-badge access-badge--premium',
   Platinum: 'access-badge access-badge--platinum',
 }
@@ -41,7 +45,7 @@ export default function AdminPage() {
   // Stats
   const [stats, setStats] = useState<Awaited<ReturnType<typeof loadStudentOverview>> & {
     totalTO: number | null; rataRata: number | null; totalTransaksi: number | null
-  }>({ total: null, registered: null, premium: null, platinum: null, submissions: null,
+  }>({ total: null, registered: null, pemula: null, premium: null, platinum: null, submissions: null,
     totalTO: null, rataRata: null, totalTransaksi: null })
   const [studentRevision, setStudentRevision] = useState(0)
 
@@ -288,6 +292,7 @@ const handleResetPassword = async (email: string) => {
   const menuGroups = [
     { group: 'Manajemen', items: [
       { label: 'Dashboard', key: 'dashboard', Icon: LayoutDashboard },
+      { label: 'Statistik kunjungan', key: 'statistik', Icon: BarChart3 },
       { label: 'Data siswa', key: 'siswa', Icon: Users },
     ] },
     { group: 'Ujian', items: [
@@ -301,9 +306,12 @@ const handleResetPassword = async (email: string) => {
     { group: 'Transaksi', items: [
       { label: 'Paket membership', key: 'membership', Icon: Ticket },
       { label: 'Daftar transaksi', key: 'transaksi', Icon: Receipt },
+      { label: 'Paket Kelas', key: 'kelas', Icon: Users },
     ] },
     { group: 'Publikasi', items: [
       { label: 'Video beranda', key: 'video_beranda', Icon: Video },
+      { label: 'Grup WhatsApp', key: 'grup_wa', Icon: MessageCircle },
+      { label: 'Follow-up siswa', key: 'follow_up', Icon: BellRing },
       { label: 'Pengumuman', key: 'pengumuman', Icon: Megaphone },
       { label: 'Banner', key: 'banner', Icon: Images },
     ] },
@@ -426,7 +434,7 @@ const handleResetPassword = async (email: string) => {
                 [
                   { label: 'Total siswa', value: stats.total },
                   { label: 'Pendaftar 7 hari', value: stats.registered },
-                  { label: 'Premium aktif', value: stats.premium },
+                  { label: 'Pemula + Premium aktif', value: stats.pemula === null || stats.premium === null ? null : stats.pemula + stats.premium },
                   { label: 'Platinum aktif', value: stats.platinum },
                 ],
                 [
@@ -546,7 +554,10 @@ const handleResetPassword = async (email: string) => {
             </div>
           )}
 
+          {view === 'statistik' && <AdminStatistics />}
           {view === 'video_beranda' && <LandingVideoSettings />}
+          {view === 'grup_wa' && <WhatsAppGroupSettings />}
+          {view === 'follow_up' && <FollowUpList />}
 
           {/* ── PAKET TRYOUT (list) ───────────────────────────────── */}
           {view === 'paket_tryout' && (
@@ -618,7 +629,7 @@ const handleResetPassword = async (email: string) => {
                       status: formData.status || 'aktif',
                       aktif: formData.status !== 'nonaktif',
                       akses: formData.akses || 'gratis',
-                      is_premium: Boolean(formData.akses && formData.akses !== 'gratis'),
+                      is_premium: formData.akses === 'premium' || formData.akses === 'platinum',
                       deskripsi: formData.deskripsi || null,
                       ...(editData ? {} : { urutan: Math.max(0, ...paketTO.map(p => Number(p.urutan) || 0)) + 1 }),
                     })} />
@@ -776,7 +787,7 @@ const handleResetPassword = async (email: string) => {
                         jawaban_benar: formData.jawaban_benar,
                         pembahasan: formData.pembahasan,
                         akses,
-                        is_premium: akses !== 'gratis',
+                        is_premium: akses === 'premium' || akses === 'platinum',
                       })
                       await loadSoalTO(selectedPaket.id)
                     }} />
@@ -988,7 +999,7 @@ const handleResetPassword = async (email: string) => {
                       durasi_menit: formData.durasi_menit || 60,
                       status: formData.status || 'aktif',
                       akses: formData.akses || 'gratis',
-                      is_premium: Boolean(formData.akses && formData.akses !== 'gratis'),
+                      is_premium: formData.akses === 'premium' || formData.akses === 'platinum',
                       deskripsi: formData.deskripsi || null,
                     })} />
                   </div>
@@ -1489,6 +1500,9 @@ const handleResetPassword = async (email: string) => {
               </div>
             </div>
           )}
+
+          {/* ── PAKET KELAS ───────────────────────────────────────── */}
+          {view === 'kelas' && <ClassAdmin />}
 
           {/* ── TRANSAKSI ─────────────────────────────────────────── */}
           {view === 'transaksi' && (

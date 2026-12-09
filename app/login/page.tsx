@@ -1,12 +1,16 @@
 'use client'
 
 import Link from 'next/link'
-import { useState, type FormEvent } from 'react'
-import { AuthShell, Notice } from '../components/atlas'
+import { useSearchParams } from 'next/navigation'
+import { Suspense, useState, type FormEvent } from 'react'
+import { AuthShell, Notice, PageLoading } from '../components/atlas'
 import { supabase } from '../lib/supabase'
-import { safePaymentReturn } from '../lib/payments'
+import { authHref, safePaymentReturn } from '../lib/checkout'
+import { loginEmail } from '../lib/kelas'
 
-export default function Login() {
+function LoginForm() {
+  const searchParams = useSearchParams()
+  const next = safePaymentReturn(searchParams.get('next'))
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [forgotEmail, setForgotEmail] = useState('')
@@ -20,20 +24,22 @@ export default function Login() {
     setLoading(true)
     setNotice(null)
     try {
-      if (showForgot) {
-        const { error } = await supabase.auth.resetPasswordForEmail(forgotEmail, {
+      if (showForgot && !forgotEmail.includes('@')) {
+        setNotice({ message: 'Akun siswa dari Paket Kelas tidak memakai email. Minta guru untuk mereset kata sandi dari dashboard kelas.', error: true })
+      } else if (showForgot) {
+        const { error } = await supabase.auth.resetPasswordForEmail(forgotEmail.trim(), {
           redirectTo: window.location.origin + '/reset-password',
         })
         if (error) {
           setNotice({ message: 'Tautan reset gagal dikirim. Coba lagi.', error: true })
         } else {
           setShowForgot(false)
-          setNotice({ message: 'Tautan reset sudah dikirim. Periksa kotak masuk atau folder spam.', error: false })
+          setNotice({ message: 'Jika email terdaftar, tautan reset akan dikirim. Periksa kotak masuk atau folder spam dan gunakan email terbaru.', error: false })
         }
       } else {
-        const { error } = await supabase.auth.signInWithPassword({ email, password })
-        if (error) setNotice({ message: 'Email atau kata sandi salah.', error: true })
-        else window.location.href = safePaymentReturn(new URLSearchParams(window.location.search).get('next'))
+        const { error } = await supabase.auth.signInWithPassword({ email: loginEmail(email), password })
+        if (error) setNotice({ message: 'Email/username atau kata sandi salah.', error: true })
+        else window.location.href = next
       }
     } catch {
       setNotice({ message: 'Terjadi gangguan koneksi. Coba lagi.', error: true })
@@ -50,12 +56,13 @@ export default function Login() {
 
   return (
     <AuthShell title={showForgot ? 'Lupa kata sandi' : 'Masuk'}
-      description={showForgot ? 'Masukkan email akun OSNGEO untuk menerima tautan reset.' : 'Lanjutkan persiapan OSN Geografi.'}>
+      description={showForgot ? 'Masukkan email akun OSNGEO untuk menerima tautan reset.'
+        : next.startsWith('/pembayaran?') ? 'Masuk untuk melanjutkan pembayaran paket pilihanmu.' : 'Lanjutkan persiapan OSN Geografi.'}>
       <form className="atlas-auth-form" onSubmit={submit}>
         <label>
-          Email
-          <input className="atlas-field" type="email" name="email" autoComplete="email"
-            placeholder="nama@contoh.id" required value={showForgot ? forgotEmail : email}
+          {showForgot ? 'Email' : 'Email atau username'}
+          <input className="atlas-field" type="text" inputMode="email" name="email" autoComplete={showForgot ? 'email' : 'username'}
+            autoCapitalize="none" spellCheck={false} placeholder={showForgot ? 'nama@contoh.id' : 'nama@contoh.id atau username kelas'} required value={showForgot ? forgotEmail : email}
             onChange={event => (showForgot ? setForgotEmail : setEmail)(event.target.value)} />
         </label>
         {!showForgot && (
@@ -74,8 +81,13 @@ export default function Login() {
         <button className="atlas-link" type="button" disabled={loading} onClick={toggleForgot}>
           {showForgot ? 'Kembali ke masuk' : 'Lupa kata sandi?'}
         </button>
-        {!showForgot && <Link href="/register" className="atlas-link">Daftar akun</Link>}
+        {!showForgot && <Link href={authHref('register', next)} className="atlas-link">Daftar akun</Link>}
       </div>
     </AuthShell>
   )
 }
+
+export default function Login() {
+  return <Suspense fallback={<PageLoading>Memuat halaman masuk…</PageLoading>}><LoginForm /></Suspense>
+}
+

@@ -150,11 +150,13 @@ button:not(:disabled) { cursor: pointer; }
   display: flex; align-items: center; gap: .35rem; overflow-x: auto;
   padding: .5rem .1rem; scrollbar-width: thin; scrollbar-color: var(--color-gray-300) transparent;
 }
-.atlas-tabs button {
+.atlas-tabs :is(button, a) {
   display: inline-flex; align-items: center; gap: .42rem; flex: none; padding: .65rem .75rem;
   white-space: nowrap; border-radius: .5rem; color: var(--color-gray-600); font-size: .875rem; font-weight: 600;
 }
-.atlas-tabs button:hover, .atlas-tabs button[aria-current="page"] { background: var(--color-forest-100); color: var(--color-forest-800); }
+.atlas-tabs :is(button, a):hover, .atlas-tabs button[aria-current="page"] { background: var(--color-forest-100); color: var(--color-forest-800); }
+.atlas-tabs a { text-decoration: none; }
+.atlas-tab-new { padding: .05rem .4rem; border-radius: 99px; background: var(--color-clay-400); color: #1b1b1b; font-size: .65rem; font-weight: 800; }
 .atlas-work-content { padding-block: clamp(1.4rem, 4vw, 2.5rem); min-width: 0; }
 .atlas-work-content :is(h2.text-xl, h2.text-2xl) { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; line-height: 1.15; letter-spacing: -.03em; }
 .atlas-work-content :where(table th, table td) { overflow-wrap: break-word; }
@@ -354,3 +356,86 @@ button:not(:disabled) { cursor: pointer; }
 .upgrade-offer-actions .atlas-button:not(.atlas-button--primary) { background: transparent; color: var(--color-white); border-color: rgb(255 254 250 / .3); }
 .upgrade-offer-actions .atlas-button:not(.atlas-button--primary):hover { background: rgb(255 254 250 / .08); }
 .upgrade-offer-note { position: relative; z-index: 1; margin-top: .75rem; font-size: .75rem; color: rgb(255 254 250 / .6); }
+
+/* Paket Kelas tables (guru dashboard + admin) */
+.classroom-table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+.classroom-table th { padding: .7rem .9rem; text-align: left; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--color-gray-500); border-bottom: 1px solid var(--color-gray-200); white-space: nowrap; }
+.classroom-table td { padding: .75rem .9rem; vertical-align: top; border-bottom: 1px solid var(--color-gray-100); }
+.classroom-table tr:last-child td { border-bottom: 0; }
+.classroom-secret { margin-top: .2rem; display: inline-flex; align-items: center; gap: .35rem; border-radius: .4rem; padding: .1rem .4rem; font-size: .8rem; color: var(--color-forest-700); background: var(--color-forest-50); }
+.classroom-secret:hover { background: var(--color-forest-100); }
+.classroom-reset { min-height: 2.25rem; padding: .35rem .65rem; font-size: .8rem; white-space: nowrap; }
+
+/* Pemula access level */
+.access-badge[data-access="pemula"], .access-badge--pemula { background: #e3f1fb; border-color: #9cc7e6; color: #0f4a70; }
+.plan-card[data-access="pemula"] { border-top: 4px solid #5aa3d6; }
+
+/* ---------- Landing: prediction hook, pillars, class package ---------- */
+.landing-hero-new {
+  display: inline-flex; align-items: center; gap: .5rem; margin-bottom: 1.1rem; padding: .3rem .8rem .3rem .3rem;
+  border: 1px solid #e7c3b3; border-radius: 999px; background: #fff3ec; color: var(--color-clay-600);
+  font-size: .82rem; font-weight: 700; transition: background .2s ease;
+}
+.landing-hero-new:hover { background: #ffe8db; }
+.landing-hero-new span { padding: .18rem .55rem; border-radius: 999px; background: var(--color-clay-600); color: #fff; font-size: .7rem; letter-spacing: .04em; text-transform: uppercase; }
+
+.landing-pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.6rem; }
+.landing-pillar {
+  position: relative; display: flex; flex-direction: column; gap: .6rem; min-width: 0; padding: 1.5rem;
+  border: 1px solid var(--color-gray-200); border-radius: 1.1rem; background: var(--color-white);
+}
+.landing-pillar h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -.02em; }
+.landing-pillar p { color: var(--color-gray-600); font-size: .9rem; line-height: 1.6; }
+.landing-pillar ul { display: grid; gap: .35rem; margin-bottom: .4rem; font-size: .85rem; font-weight: 600; color: var(--color-gray-800); }
+.landing-pillar li { display: flex; align-items: center; gap: .45rem; }
+.landing-pillar li svg { color: var(--color-forest-500); flex: none; }
+.landing-pillar-num { position: absolute; top: 1.1rem; right: 1.3rem; color: var(--color-sand-200); font-size: 2.4rem; font-weight: 800; line-height: 1; }
+.landing-pillar--hero { background: var(--color-forest-800); border-color: var(--color-forest-800); color: #fff7e7; transform: translateY(-.5rem); box-shadow: 0 24px 48px -24px #1b322b99; }
+.landing-pillar--hero p, .landing-pillar--hero ul { color: #dfe9e2; }
+.landing-pillar--hero li svg { color: var(--color-clay-400); }
+.landing-pillar--hero .atlas-icon { background: #fffefa1f; color: #fff7e7; }
+.landing-pillar--hero .landing-pillar-num { color: #fffefa26; }
+.landing-pillar--hero .atlas-link { color: var(--color-clay-400); }
+
+.landing-prediction { position: relative; overflow: hidden; background: var(--color-forest-800); color: #fff7e7; scroll-margin-top: 4.5rem; }
+.landing-prediction::before {
+  content: ""; position: absolute; inset: 0; opacity: .14;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300'%3E%3Cg fill='none' stroke='%23fffefa' stroke-width='1.2'%3E%3Cpath d='M380 150c0-60 60-110 130-104s100 64 86 120-80 92-140 82-76-38-76-98z'/%3E%3Cpath d='M412 152c2-40 44-76 94-72s72 46 62 86-58 64-100 58-58-32-56-72z'/%3E%3Cpath d='M444 154c2-22 26-42 56-40s42 26 36 50-34 38-58 34-36-22-34-44z'/%3E%3Cpath d='M340 150c-6-86 70-150 170-146s130 84 112 160-110 132-196 120-80-48-86-134z'/%3E%3Cpath d='M-20 260c80-30 150-20 220 10s130 20 160-10'/%3E%3C/g%3E%3C/svg%3E") right center / cover no-repeat;
+}
+.landing-prediction-inner { position: relative; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; padding-block: clamp(3rem, 7vw, 5rem); }
+.landing-prediction h2 { margin-top: .9rem; font-size: clamp(1.9rem, 4vw, 3rem); font-weight: 700; line-height: 1.08; letter-spacing: -.04em; text-wrap: balance; }
+.landing-prediction p { margin-top: .9rem; max-width: 52ch; color: #dfe9e2; line-height: 1.6; }
+.landing-prediction-tag { display: inline-flex; align-items: center; gap: .4rem; padding: .35rem .8rem; border-radius: 999px; background: var(--color-clay-600); font-size: .8rem; font-weight: 700; }
+.landing-prediction-points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem 1rem; margin-top: 1.4rem; font-size: .9rem; font-weight: 650; }
+.landing-prediction-points li { display: flex; align-items: center; gap: .55rem; }
+.landing-prediction-points svg { color: var(--color-clay-400); flex: none; }
+.landing-prediction .atlas-button:not(.atlas-button--primary) { background: #fffefa1a; color: #fff7e7; border-color: #fffefa40; }
+.landing-prediction .atlas-button--primary { background: var(--color-clay-600); border-color: var(--color-clay-600); }
+.landing-prediction-ladder { display: grid; gap: .9rem; padding: 1.4rem; border: 1px solid #fffefa26; border-radius: 1.1rem; background: #0f1f1880; backdrop-filter: blur(4px); }
+.landing-ladder-row { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr) 4.5rem; align-items: center; gap: .8rem; }
+.landing-ladder-row strong { text-align: right; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.landing-ladder-bar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .3rem; }
+.landing-ladder-bar span { height: .8rem; border-radius: .25rem; background: #fffefa1f; }
+.landing-ladder-bar span[data-on="true"] { background: var(--color-clay-400); }
+.landing-ladder-row[data-access="platinum"] .landing-ladder-bar span[data-on="true"] { background: linear-gradient(135deg, #f7f9fb, #c5d1da); }
+
+.landing-class { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 3.5rem); align-items: center;
+  padding: clamp(1.4rem, 4vw, 2.5rem); border: 1px solid var(--color-sand-200); border-radius: 1.3rem; background: var(--color-sand-50); }
+.landing-class-steps { display: grid; gap: .8rem; }
+.landing-class-steps li { display: flex; gap: .9rem; padding: 1rem; border-radius: .9rem; background: var(--color-white); border: 1px solid var(--color-gray-200); }
+.landing-class-steps li > span { display: grid; place-items: center; flex: none; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--color-forest-700); color: #fff7e7; font-weight: 800; }
+.landing-class-steps strong { display: block; font-size: .95rem; }
+.landing-class-steps p { margin-top: .2rem; color: var(--color-gray-600); font-size: .85rem; line-height: 1.5; }
+
+@media (max-width: 60rem) {
+  .landing-pillars, .landing-prediction-inner, .landing-class { grid-template-columns: minmax(0, 1fr); }
+  .landing-pillar--hero { transform: none; }
+}
+@media (max-width: 30rem) {
+  .landing-prediction-points { grid-template-columns: minmax(0, 1fr); }
+  .landing-ladder-row { grid-template-columns: 5.6rem minmax(0, 1fr) 4rem; }
+}
+
+/* Tryout ranking card */
+.rank-card { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: 1.2rem 1.3rem; border-radius: 1rem; background: linear-gradient(135deg, var(--color-forest-800), #2c5a4b); color: #fff7e7; }
+.rank-card-badge { display: grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; background: var(--color-clay-600); color: #fff; flex: none; box-shadow: 0 0 0 6px #fffefa1f; }

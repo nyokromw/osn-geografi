@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useState, type ReactNode } from 'react'
 import type { User } from '@supabase/supabase-js'
-import { ArrowRight, BookOpen, CheckCircle2, CircleDashed, ClipboardList, Clock, FileText, LayoutDashboard, Layers3, Lock, LogOut, Megaphone, MessageCircle, ShieldCheck, Ticket, Video } from 'lucide-react'
+import { ArrowRight, BookOpen, CheckCircle2, CircleDashed, ClipboardList, Clock, FileText, LayoutDashboard, Layers3, Lock, LogOut, Megaphone, MessageCircle, Orbit, ShieldCheck, Ticket, UserRound, Users, Video } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { MembershipPlans } from '../components/membership-plans'
 import { PaymentHistory } from '../components/payment-history'
@@ -13,7 +13,9 @@ import { tryoutLevel, tryoutLevelLabels, tryoutLevelOptions, type TryoutLevelFil
 import { groupTryoutPackages, predictionYear, tryoutCategories, tryoutCategory, tryoutCategoryLabels, type TryoutCategoryFilter } from '../lib/tryout-catalog'
 import { LearningProgress, type StudyResult } from './learning-progress'
 import { VideoLibrary, isComingSoon, type LearningVideo } from './learning-video'
+import { ClassroomPanel } from './classroom'
 import { accuracy, activityByDay, ActivityHeatmap, DashboardHero, KpiCard, MeterBar, QuickLink, studyStreak } from './overview'
+import { DrillCard, Reminders, WhatsAppGroups } from './engagement'
 import './dashboard.css'
 
 const menu = [
@@ -24,10 +26,11 @@ const menu = [
   { key: 'modul', label: 'Modul', Icon: FileText },
   { key: 'pengumuman', label: 'Pengumuman', Icon: Megaphone },
   { key: 'paket', label: 'Paket dan akses', Icon: Ticket },
+  { key: 'kelas', label: 'Kelas saya', Icon: Users },
 ] as const
 
 type Tab = (typeof menu)[number]['key']
-type Profile = { nama: string | null; status: string | null; status_expired: string | null; role: string | null }
+type Profile = { nama: string | null; status: string | null; status_expired: string | null; role: string | null; username?: string | null }
 type TryoutPackage = {
   id: number
   nama: string
@@ -42,6 +45,7 @@ type TryoutPackage = {
 
 const questionAccessLabels: Record<AccessLevel, string> = {
   gratis: 'Gratis',
+  pemula: 'Pemula ke atas',
   premium: 'Premium + Platinum',
   platinum: 'Khusus Platinum',
 }
@@ -90,6 +94,8 @@ export default function DashboardPage() {
   const [riwayat, setRiwayat] = useState<StudyResult[]>([])
   const [practiceResults, setPracticeResults] = useState<StudyResult[]>([])
   const [practiceAll, setPracticeAll] = useState<PracticeRow[]>([])
+  const [savedTryouts, setSavedTryouts] = useState<Map<number, { answered: number; sisa: number }>>(new Map())
+  const [savedNotice, setSavedNotice] = useState(false)
   const [loadErrors, setLoadErrors] = useState({ tryout: false, latihan: false })
 
   const [paketTO, setPaketTO] = useState<TryoutPackage[]>([])
@@ -101,6 +107,7 @@ export default function DashboardPage() {
   const [membershipList, setMembershipList] = useState<MembershipPlan[]>([])
   const [upgradePlanId, setUpgradePlanId] = useState<number | null>(null)
   const [selectedTopik, setSelectedTopik] = useState<any>(null)
+  const [isGuru, setIsGuru] = useState(false)
 
   useEffect(() => {
     let active = true
@@ -116,13 +123,14 @@ export default function DashboardPage() {
         setAccessDenied(true)
         setActiveTab('paket')
         window.history.replaceState({}, '', '/dashboard')
-      } else if (tab === 'modul' || tab === 'video' || tab === 'tryout' || tab === 'paket') {
+      } else if (tab === 'modul' || tab === 'video' || tab === 'tryout' || tab === 'paket' || tab === 'kelas' || tab === 'pendalaman') {
         setActiveTab(tab)
+        if (params.get('tersimpan')) setSavedNotice(true)
         window.history.replaceState({}, '', '/dashboard')
       }
 
-      const [account, tryouts, practices, pt, tp, pp, v, m, pg, mb, allPractices] = await Promise.all([
-        supabase.from('profiles').select('nama, status, status_expired, role').eq('id', user.id).single(),
+      const [account, tryouts, practices, pt, tp, pp, v, m, pg, mb, allPractices, teaching, progress] = await Promise.all([
+        supabase.from('profiles').select('nama, status, status_expired, role, username').eq('id', user.id).single(),
         supabase.from('hasil_to').select(resultColumns + ', paket_to(nama)')
           .eq('user_id', user.id).order('created_at', { ascending: true, nullsFirst: true }).order('id')
           .overrideTypes<StudyResult[], { merge: false }>(),
@@ -135,16 +143,21 @@ export default function DashboardPage() {
         supabase.from('video_pembelajaran').select('*, topik_materi(nama)').order('urutan'),
         supabase.from('modul_materi').select('*, topik_materi(nama)').order('id'),
         supabase.from('pengumuman').select('*').eq('aktif', true).order('created_at', { ascending: false }),
-        supabase.from('paket_membership').select('*').order('id'),
+        supabase.from('paket_membership').select('*').eq('aktif', true).order('harga'),
         supabase.from('hasil_pendalaman').select('paket_id, created_at, poin_benar, poin_salah, poin_kosong, total_soal, total_poin')
           .eq('user_id', user.id).overrideTypes<PracticeRow[], { merge: false }>(),
+        supabase.from('kelas').select('id', { count: 'exact', head: true }).eq('guru_id', user.id),
+        supabase.from('progres_tryout').select('paket_id, jawaban, sisa_detik').eq('user_id', user.id),
       ])
       if (!active) return
 
       setProfile(account.data)
+      setIsGuru((teaching.count ?? 0) > 0)
       setRiwayat(tryouts.data ?? [])
       setPracticeResults((practices.data ?? []).slice().reverse())
       setPracticeAll(allPractices.data ?? [])
+      setSavedTryouts(new Map((progress.data ?? []).filter(row => row.sisa_detik > 0)
+        .map(row => [row.paket_id as number, { answered: Object.keys(row.jawaban ?? {}).length, sisa: row.sisa_detik as number }])))
       setLoadErrors({ tryout: !!tryouts.error, latihan: !!practices.error })
       setPaketTO(pt.data ?? [])
       setTopikList(tp.data ?? [])
@@ -169,7 +182,7 @@ export default function DashboardPage() {
 
   if (loading) return <PageLoading>Memuat dashboard…</PageLoading>
 
-  const nama = user?.user_metadata?.nama || profile?.nama || 'Siswa'
+  const nama = profile?.nama || user?.user_metadata?.nama || 'Siswa'
   const namaDepan = String(nama).trim().split(/\s+/)[0] || 'Siswa'
   const statusAkun = activeAccess(profile)
   const learningAccess = profile?.role === 'admin' ? 'platinum' : statusAkun
@@ -220,6 +233,9 @@ export default function DashboardPage() {
             <ShieldCheck size={16} aria-hidden="true" /><span className="hidden sm:inline">Admin</span>
           </Link>
         )}
+        <Link href="/akun" className="atlas-button" aria-label="Akun saya" title="Akun saya">
+          <UserRound size={16} aria-hidden="true" /><span className="hidden sm:inline">Akun</span>
+        </Link>
         <a href={adminWhatsApp} target="_blank" rel="noreferrer"
           className="atlas-button" aria-label="Bantuan WhatsApp" title="Bantuan WhatsApp">
           <MessageCircle size={16} aria-hidden="true" /><span className="hidden sm:inline">Bantuan</span>
@@ -231,17 +247,30 @@ export default function DashboardPage() {
       </WorkspaceHeader>
       <div className="atlas-tabs-wrap">
         <nav className="atlas-container atlas-tabs" aria-label="Ruang belajar">
-          {menu.map(({ key, label, Icon }) => (
+          {menu.filter(item => item.key !== 'kelas' || isGuru).map(({ key, label, Icon }) => (
             <button key={key} type="button" aria-current={activeTab === key ? 'page' : undefined} onClick={() => navTo(key)}>
               <Icon size={16} aria-hidden="true" /> {label}
             </button>
           ))}
+          <Link href="/simulasi"><Orbit size={16} aria-hidden="true" /> Simulasi <span className="atlas-tab-new">Baru</span></Link>
         </nav>
       </div>
 
       <main className="atlas-container atlas-work-content">
         {accessDenied && (
           <div className="mb-4"><Notice error>Konten ini memerlukan paket berbayar. Pilih tingkat akses yang sesuai.</Notice></div>
+        )}
+
+        {profile?.username && (!profile.nama || /^Siswa \d+$/.test(profile.nama)) && (
+          <div className="mb-4"><Notice>Akun ini dibuat oleh gurumu. <Link href="/akun" className="atlas-link">Lengkapi nama dan ganti kata sandi</Link> agar akunmu aman.</Notice></div>
+        )}
+
+        {/* ── KELAS SAYA (guru) ─────────────────────────────────── */}
+        {activeTab === 'kelas' && isGuru && user && (
+          <div>
+            <SectionHead eyebrow="Paket Kelas" title="Kelas saya" detail="Login siswa, nilai tryout, dan topik yang masih lemah." />
+            <ClassroomPanel userId={user.id} />
+          </div>
         )}
 
         {/* ── DASHBOARD ─────────────────────────────────────────── */}
@@ -255,6 +284,14 @@ export default function DashboardPage() {
                 <Ticket size={16} aria-hidden="true" /> Paket saya
               </button>
             </DashboardHero>
+
+            {user && <Reminders userId={user.id} savedCount={savedTryouts.size} started={riwayat.length + practiceAll.length > 0}
+              onTryout={() => navTo('tryout')} />}
+
+            <div className="grid items-stretch gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+              <DrillCard access={learningAccess} />
+              <WhatsAppGroups />
+            </div>
 
             <dl className="dash-kpis">
               <KpiCard label="Sesi selesai" value={loadErrors.tryout ? null : totalSessions}
@@ -322,7 +359,8 @@ export default function DashboardPage() {
         {/* ── TRYOUT ───────────────────────────────────────────── */}
         {activeTab === 'tryout' && (
           <div>
-            <SectionHead eyebrow="Ujian simulasi" title="Paket tryout" detail="Pilih paket tryout OSN Geografi yang ingin dikerjakan." />
+            <SectionHead eyebrow="Ujian simulasi" title="Paket tryout" detail="Pilih paket tryout OSN Geografi. Tidak sempat selesai? Simpan dan lanjutkan kapan saja, dari perangkat mana pun." />
+            {savedNotice && <div className="mb-4"><Notice>Tryout tersimpan. Waktu berhenti sampai kamu melanjutkan lewat tombol &ldquo;Lanjutkan tryout&rdquo;.</Notice></div>}
 
             {paketTO.length > 0 && (
               <div className="mb-2 flex flex-wrap gap-x-6">
@@ -370,6 +408,7 @@ export default function DashboardPage() {
                           const locked = !bisaAkses(learningAccess, access)
                           const done = tryoutByPackage.get(p.id) ?? []
                           const best = done.length ? Math.max(...done.map(row => row.total_poin ?? -Infinity)) : null
+                          const saved = savedTryouts.get(p.id)
                           return (
                             <article key={p.id} className="learn-card" data-locked={locked}>
                               <div className="learn-card-body">
@@ -384,6 +423,9 @@ export default function DashboardPage() {
                                   {done.length ? <><CheckCircle2 size={14} aria-hidden="true" /> Dikerjakan {done.length}× · terbaik {Number.isFinite(best) ? best : '—'} poin</>
                                     : <><CircleDashed size={14} aria-hidden="true" /> Belum dikerjakan</>}
                                 </span>
+                                {saved && !locked && <span className="tryout-saved">
+                                  Tersimpan: {saved.answered} soal dijawab · sisa {Math.floor(saved.sisa / 3600)}:{String(Math.floor(saved.sisa / 60) % 60).padStart(2, '0')}:{String(saved.sisa % 60).padStart(2, '0')}
+                                </span>}
                                 <div className="learn-card-foot">
                                   {locked ? (
                                     <button type="button" onClick={() => openUpgrade(access)} className="atlas-button w-full">
@@ -391,7 +433,7 @@ export default function DashboardPage() {
                                     </button>
                                   ) : (
                                     <Link href={`/tryout/${p.id}`} prefetch={false} className="atlas-button atlas-button--primary w-full">
-                                      {done.length ? 'Kerjakan lagi' : 'Mulai tryout'} <ArrowRight size={15} aria-hidden="true" />
+                                      {saved ? 'Lanjutkan tryout' : done.length ? 'Kerjakan lagi' : 'Mulai tryout'} <ArrowRight size={15} aria-hidden="true" />
                                     </Link>
                                   )}
                                 </div>

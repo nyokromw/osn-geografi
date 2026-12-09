@@ -1,17 +1,22 @@
 'use client'
 
 import Link from 'next/link'
-import { useState, type FormEvent } from 'react'
-import { AuthShell, Notice } from '../components/atlas'
+import { useSearchParams } from 'next/navigation'
+import { Suspense, useEffect, useState, type FormEvent } from 'react'
+import { AuthShell, Notice, PageLoading } from '../components/atlas'
 import { supabase } from '../lib/supabase'
 import { provinces } from '../lib/provinces'
+import { authHref, safePaymentReturn } from '../lib/checkout'
 
 function normalizePhone(value: string) {
   const digits = value.trim().replace(/[\s().-]/g, '')
   return /^\+?[0-9]{8,15}$/.test(digits) ? digits : null
 }
 
-export default function Register() {
+function RegisterForm() {
+  const searchParams = useSearchParams()
+  const next = safePaymentReturn(searchParams.get('next'))
+  const checkout = next.startsWith('/pembayaran?')
   const [nama, setNama] = useState('')
   const [email, setEmail] = useState('')
   const [provinsi, setProvinsi] = useState('')
@@ -20,6 +25,21 @@ export default function Register() {
   const [loading, setLoading] = useState(false)
   const [pesan, setPesan] = useState('')
   const [sukses, setSukses] = useState(false)
+  const [checkingSession, setCheckingSession] = useState(true)
+
+  useEffect(() => {
+    let active = true
+    async function checkSession() {
+      try {
+        const { data: { user }, error } = await supabase.auth.getUser()
+        if (!active) return
+        if (user && !error) { window.location.replace(next); return }
+      } catch { /* Guests can still register if the session check is unavailable. */ }
+      if (active) setCheckingSession(false)
+    }
+    void checkSession()
+    return () => { active = false }
+  }, [next])
 
   const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
@@ -32,12 +52,16 @@ export default function Register() {
     setLoading(true)
     setPesan('')
     try {
-      const { error } = await supabase.auth.signUp({
+      const { data, error } = await supabase.auth.signUp({
         email: email.trim(),
         password,
-        options: { data: { nama: fullName, provinsi, nomor_hp: phone } },
+        options: {
+          data: { nama: fullName, provinsi, nomor_hp: phone },
+          emailRedirectTo: window.location.origin + next,
+        },
       })
       if (error) setPesan('Gagal mendaftar. ' + error.message)
+      else if (data.session) window.location.replace(next)
       else setSukses(true)
     } catch {
       setPesan('Terjadi gangguan koneksi. Coba lagi.')
@@ -46,14 +70,21 @@ export default function Register() {
     }
   }
 
+  if (checkingSession) return <PageLoading>Memeriksa akun…</PageLoading>
+
   if (sukses) return (
-    <AuthShell title="Pendaftaran berhasil" description="Akun OSNGEO kamu sudah dibuat.">
-      <Link href="/login" className="atlas-button atlas-button--primary mt-6 w-full">Masuk</Link>
+    <AuthShell title="Periksa email kamu" description="Buka email konfirmasi dari OSNGEO.id untuk menyelesaikan pendaftaran.">
+      {checkout && <p className="mt-4 text-sm text-gray-600">Pilihan paketmu tetap tersimpan. Setelah email terkonfirmasi dan kamu masuk, lanjutkan pembayaran paket tersebut.</p>}
+      <Link href={authHref('login', next)} className="atlas-button atlas-button--primary mt-6 w-full">
+        {checkout ? 'Masuk dan lanjutkan pembayaran' : 'Masuk'}
+      </Link>
     </AuthShell>
   )
 
   return (
-    <AuthShell title="Daftar akun" description="Buat akun untuk mulai latihan OSN Geografi.">
+    <AuthShell title="Daftar akun" description={checkout
+      ? 'Buat akun terlebih dahulu, lalu lanjutkan pembayaran paket pilihanmu.'
+      : 'Buat akun untuk mulai latihan OSN Geografi.'}>
       <form className="atlas-auth-form" onSubmit={submit}>
         <label>
           Nama lengkap
@@ -85,10 +116,14 @@ export default function Register() {
         </label>
         {pesan && <Notice error>{pesan}</Notice>}
         <button className="atlas-button atlas-button--primary" type="submit" disabled={loading}>
-          {loading ? 'Mendaftarkan akun…' : 'Buat akun'}
+          {loading ? 'Mendaftarkan akun…' : checkout ? 'Buat akun dan lanjutkan' : 'Buat akun'}
         </button>
       </form>
-      <p className="mt-5 text-sm text-gray-500">Sudah punya akun? <Link href="/login" className="atlas-link">Masuk</Link></p>
+      <p className="mt-5 text-sm text-gray-500">Sudah punya akun? <Link href={authHref('login', next)} className="atlas-link">Masuk</Link></p>
     </AuthShell>
   )
+}
+
+export default function Register() {
+  return <Suspense fallback={<PageLoading>Memuat pendaftaran…</PageLoading>}><RegisterForm /></Suspense>
 }

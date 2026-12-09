@@ -1,18 +1,36 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { CheckCircle2, QrCode, RefreshCw } from 'lucide-react'
+import { CheckCircle2, CreditCard, RefreshCw } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
-import { accessLabels, activeAccess, adminWhatsApp, membershipExpiry, planWhatsAppLink, rupiah, type MembershipPlan } from '../lib/membership'
-import { paymentConfig, paymentDate, paymentRequest, paymentStatusLabels, type PaymentConfig, type PaymentOrder } from '../lib/payments'
+import { accessLabels, activeAccess, adminWhatsApp, membershipExpiry, rupiah, type MembershipPlan, accessRank } from '../lib/membership'
+import { paymentConfig, paymentDate, paymentMethodLabels, paymentRequest, paymentStatusLabels, safeCheckoutUrl, type PaymentConfig, type PaymentMethod, type PaymentOrder } from '../lib/payments'
 import { supabase } from '../lib/supabase'
+import { guestCheckoutHref } from '../lib/checkout'
+import styles from './payment-methods.module.css'
+
+const paymentBrands: Record<PaymentMethod, { name: string; logo?: string }> = {
+  qris: { name: 'QRIS', logo: 'qris.png' },
+  bca_va: { name: 'BCA', logo: 'bca.png' },
+  bni_va: { name: 'BNI', logo: 'bni.png' },
+  bri_va: { name: 'BRI', logo: 'bri.png' },
+  mandiri_va: { name: 'Mandiri', logo: 'mandiri.png' },
+  permata_va: { name: 'PermataBank', logo: 'permata_bank.png' },
+  cimb_va: { name: 'CIMB Niaga', logo: 'cimbniaga.png' },
+  shopeepay: { name: 'ShopeePay' },
+  dana: { name: 'DANA' },
+  seabank_va: { name: 'SeaBank' },
+}
 
 export default function PaymentPage() {
   const [loading, setLoading] = useState(true)
   const [plan, setPlan] = useState<MembershipPlan | null>(null)
   const [config, setConfig] = useState<PaymentConfig | null>(null)
   const [order, setOrder] = useState<PaymentOrder | null>(null)
+  const [method, setMethod] = useState<PaymentMethod>('qris')
+  const [copied, setCopied] = useState('')
   const [profile, setProfile] = useState<{ status: string | null; status_expired: string | null } | null>(null)
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState('')
@@ -25,7 +43,7 @@ export default function PaymentPage() {
       try {
         const { data: { user } } = await supabase.auth.getUser()
         if (!user) {
-          window.location.replace('/login?next=' + encodeURIComponent(window.location.pathname + window.location.search))
+          window.location.replace(guestCheckoutHref(window.location.search))
           return
         }
         const params = new URLSearchParams(window.location.search)
@@ -34,6 +52,7 @@ export default function PaymentPage() {
         const settings = await paymentConfig()
         if (!active) return
         setConfig(settings)
+        setMethod(settings.methods?.[0] ?? 'qris')
         if (orderId) {
           const result = await paymentRequest<{ order: PaymentOrder }>({ action: 'status', order_id: orderId })
           if (active) setOrder(result.order)
@@ -96,7 +115,7 @@ export default function PaymentPage() {
     if (!plan || busy) return
     setBusy(true); setNotice('')
     try {
-      const result = await paymentRequest<{ order: PaymentOrder }>({ action: 'create', paket_id: plan.id })
+      const result = await paymentRequest<{ order: PaymentOrder }>({ action: 'create', paket_id: plan.id, payment_method: method })
       setOrder(result.order)
       window.history.replaceState({}, '', '/pembayaran?pesanan=' + encodeURIComponent(result.order.order_id))
     } catch (error) {
@@ -104,13 +123,21 @@ export default function PaymentPage() {
     } finally { setBusy(false) }
   }
 
+  async function copyPayment(value: string, label: string) {
+    try { await navigator.clipboard.writeText(value); setCopied(label + ' disalin.') }
+    catch { setCopied('Salin nomor yang ditampilkan secara manual.') }
+  }
+
   if (loading) return <PageLoading>Memuat pembayaran…</PageLoading>
+  const classPlan = plan?.jenis === 'kelas'
   const canPay = config?.available || config?.test_available
+  const classOrder = classPlan || !!order?.kelas_id || !!order?.nama_paket?.startsWith('Paket Kelas')
   const currentAccess = activeAccess(profile)
   const renewing = !!plan && currentAccess === plan.akses && !!profile?.status_expired
-  const upgraded = !!plan && currentAccess === 'premium' && plan.akses === 'platinum'
+  const upgraded = !!plan && currentAccess !== 'gratis' && accessRank[plan.akses] > accessRank[currentAccess]
   const paid = order?.status === 'paid'
   const sandbox = order?.environment === 'sandbox' || (!order && config?.test_available)
+  const checkoutUrl = order ? safeCheckoutUrl(order.checkout_url, order.environment) : null
   const imageAllowed = order?.qr_url && (() => {
     try {
       const url = new URL(order.qr_url)
@@ -130,36 +157,91 @@ export default function PaymentPage() {
             {order ? accessLabels[order.akses] : plan ? accessLabels[plan.akses] : 'OSNGEO.id'}
           </span>
           <h1 id="payment-title" className="text-2xl font-bold text-forest-900">
-            {paid ? 'Pembayaran berhasil' : order ? paymentStatusLabels[order.status] : 'Pembayaran paket'}
+            {paid ? 'Pembayaran berhasil' : order ? order.status === 'created' && checkoutUrl ? 'Selesaikan pembayaran' : paymentStatusLabels[order.status] : 'Pembayaran paket'}
           </h1>
+          {!order && plan && <p className="mt-2 text-sm leading-relaxed text-gray-600">
+            Konfirmasi paket pilihanmu, pilih metode pembayaran, lalu selesaikan pembayaran melalui Midtrans.
+          </p>}
+          {!order && classPlan && <div className="mt-4 rounded-xl bg-forest-50 p-4 text-sm leading-relaxed text-forest-900">
+            <p className="font-semibold">Cara kerja Paket Kelas</p>
+            <ol className="mt-2 list-decimal space-y-1 pl-5">
+              <li>Bayar dengan akun ini. Akun ini menjadi <strong>akun guru</strong> dengan akses {accessLabels[plan!.akses]}.</li>
+              <li>Begitu pembayaran berhasil, <strong>{plan!.kuota_siswa ?? 10} akun siswa</strong> langsung dibuat otomatis.</li>
+              <li>Buka <strong>Dashboard → Kelas saya</strong>: cetak kartu login (username + kata sandi), bagikan ke siswa, lalu pantau nilai mereka.</li>
+            </ol>
+          </div>}
           {sandbox && <div className="mt-4"><Notice>Mode uji admin. Gunakan simulator Midtrans; pembayaran simulasi tidak mengubah akses akun.</Notice></div>}
           {(order || plan) && <div className="my-6 space-y-2 border-y border-gray-200 py-5 text-sm">
             <div className="flex justify-between gap-4"><span>Paket</span><strong>{order?.nama_paket ?? plan?.nama}</strong></div>
             <div className="flex justify-between gap-4"><span>Masa aktif</span><strong>{order?.durasi_hari ?? plan?.durasi_hari} hari</strong></div>
+            {order && <div className="flex justify-between gap-4"><span>Metode</span><strong>{paymentMethodLabels[order.payment_method ?? 'qris']}</strong></div>}
             <div className="flex justify-between gap-4 text-lg"><span>Total pembayaran</span><strong>{rupiah(order?.nominal ?? plan?.harga ?? 0)}</strong></div>
           </div>}
           {notice && <div className="my-4"><Notice error>{notice}</Notice></div>}
           {!order && plan && <>
-            <p className="mb-5 text-sm leading-relaxed text-gray-600">
+            {!classPlan ? <p className="mb-5 text-sm leading-relaxed text-gray-600">
               {renewing ? `Masa aktif akan ditambahkan setelah ${paymentDate(new Date(membershipExpiry(profile!.status_expired!)).toISOString())}.`
                 : 'Masa aktif dimulai setelah pembayaran berhasil diverifikasi.'}
-              {upgraded && ' Upgrade memulai masa aktif Platinum yang baru. Sisa masa aktif Premium tidak dikonversi.'}
-            </p>
-            {canPay ? <button type="button" disabled={busy} onClick={createPayment}
+              {upgraded && ` Upgrade memulai masa aktif ${accessLabels[plan.akses]} yang baru. Sisa masa aktif ${accessLabels[currentAccess]} tidak dikonversi.`}
+            </p> : <p className="mb-5 text-sm leading-relaxed text-gray-600">Masa aktif guru dan semua akun siswa: {plan.durasi_hari} hari sejak pembayaran berhasil.</p>}
+            {canPay ? <>
+              <fieldset className={styles.methods} disabled={busy}>
+                <legend className={styles.legend}>Metode pembayaran</legend>
+                <div className={styles.list}>
+                  {(config?.methods ?? ['qris'] as PaymentMethod[]).map(value => {
+                    const brand = paymentBrands[value]
+                    return <label key={value} className={styles.option} data-selected={method === value}>
+                      <input type="radio" name="payment-method" value={value} checked={method === value}
+                        onChange={() => setMethod(value)} className={styles.radio} />
+                      <span className={styles.label}>{paymentMethodLabels[value]}</span>
+                      <span className={styles.brand} aria-hidden="true">
+                        {brand.logo ? <Image src={'/payments/' + brand.logo} width={96} height={32} alt="" className={styles.logo} />
+                          : brand.name}
+                      </span>
+                    </label>
+                  })}
+                </div>
+              </fieldset>
+              <button type="button" disabled={busy} onClick={createPayment}
               className="atlas-button atlas-button--primary w-full">
-              <QrCode size={18} aria-hidden="true" />{busy ? 'Menyiapkan pembayaran…' : sandbox ? 'Buat QRIS uji' : 'Bayar dengan QRIS'}
-            </button> : <>
-              <Notice>Pembayaran QRIS sedang disiapkan. Pemesanan paket tetap tersedia melalui admin.</Notice>
-              <a className="atlas-button atlas-button--primary mt-4 w-full" href={planWhatsAppLink(plan)} target="_blank" rel="noreferrer">Hubungi admin</a>
+              <CreditCard size={18} aria-hidden="true" />{busy ? 'Menyiapkan pembayaran…' : sandbox ? 'Buat pembayaran uji' : 'Lanjutkan pembayaran'}
+            </button></> : <>
+              <Notice>Pembayaran online sedang disiapkan. Coba kembali nanti atau hubungi bantuan pembayaran.</Notice>
+              <button type="button" disabled className="atlas-button atlas-button--primary mt-4 w-full">Pembayaran online belum aktif</button>
+              <a className="atlas-link mt-4 inline-block text-sm" href={adminWhatsApp} target="_blank" rel="noreferrer">Bantuan pembayaran</a>
             </>}
           </>}
           {order && <>
             <p className="break-all text-xs text-gray-500">Nomor pesanan: {order.order_id}</p>
             {pending && <>
-              {imageAllowed && (remaining === null || remaining > 0) ? <div className="my-5 text-center">
+              {checkoutUrl && (remaining === null || remaining > 0) ? <div className="my-5 space-y-4">
+                <p className="text-sm leading-relaxed text-gray-600">Lanjutkan ke halaman pembayaran Midtrans untuk menyelesaikan pembayaran melalui {paymentMethodLabels[order.payment_method]}. Setelah selesai, kembali ke halaman ini untuk melihat statusnya.</p>
+                <a href={checkoutUrl} className="atlas-button atlas-button--primary w-full">{sandbox ? 'Buka pembayaran uji Midtrans' : `Bayar dengan ${paymentMethodLabels[order.payment_method]}`}</a>
+                {sandbox && <p className="text-sm text-gray-600">Gunakan simulator Sandbox. Jangan gunakan uang sungguhan.</p>}
+              </div> : order.va_number && (remaining === null || remaining > 0) ? <div className="my-5 space-y-4 rounded-xl bg-gray-50 p-4">
+                <p className="font-semibold text-forest-900">{paymentMethodLabels[order.payment_method]}</p>
+                {order.biller_code && <div>
+                  <p className="text-xs text-gray-600">Kode perusahaan</p>
+                  <p className="mt-1 break-all text-xl font-bold tabular-nums">{order.biller_code}</p>
+                  <button type="button" className="atlas-link mt-1 text-sm" onClick={() => void copyPayment(order.biller_code!, 'Kode perusahaan')}>Salin kode perusahaan</button>
+                </div>}
+                <div><p className="text-xs text-gray-600">{order.payment_method === 'mandiri_va' ? 'Nomor pembayaran' : 'Nomor Virtual Account'}</p>
+                  <p className="mt-1 break-all text-2xl font-bold tabular-nums text-forest-900">{order.va_number}</p>
+                  <button type="button" className="atlas-link mt-2 text-sm" onClick={() => void copyPayment(order.va_number!, 'Nomor pembayaran')}>Salin nomor pembayaran</button>
+                </div>
+                <p role="status" className="text-sm text-forest-700">{copied}</p>
+                <p className="text-sm leading-relaxed text-gray-600">{sandbox
+                  ? 'Gunakan simulator Virtual Account Sandbox Midtrans. Jangan transfer uang sungguhan.'
+                  : order.payment_method === 'mandiri_va'
+                    ? 'Gunakan menu Bayar / Multipayment di Mandiri. Masukkan kode perusahaan dan nomor pembayaran di atas, lalu periksa nominal dan penerima sebelum membayar.'
+                    : 'Buka menu pembayaran Virtual Account di aplikasi bank atau ATM, pilih bank sesuai metode di atas, lalu masukkan nomor VA. Periksa nominal dan penerima sebelum membayar.'}</p>
+                <p className="text-sm text-gray-600">Bayar tepat {rupiah(order.nominal)} sebelum {paymentDate(order.expires_at)}. {sandbox ? 'Simulasi tidak mengubah akses akun.' : 'Akses paket aktif otomatis setelah pembayaran terverifikasi.'}</p>
+              </div> : imageAllowed && (remaining === null || remaining > 0) ? <div className="my-5 text-center">
                 {/* eslint-disable-next-line @next/next/no-img-element -- QRIS image is rendered by the payment provider. */}
                 <img src={order.qr_url!} width={340} height={400} className="mx-auto h-auto max-w-full" alt="Kode QRIS pembayaran pesanan OSNGEO.id" />
-                <p className="mt-3 text-sm text-gray-600">Pindai melalui aplikasi bank atau dompet digital yang mendukung QRIS.</p>
+                <p className="mt-3 text-sm text-gray-600">{sandbox
+                  ? 'Selesaikan melalui simulator Sandbox Midtrans. Jangan gunakan aplikasi bank atau uang sungguhan untuk transaksi uji.'
+                  : 'Pindai melalui aplikasi bank atau dompet digital yang mendukung QRIS.'}</p>
                 <a href={order.qr_url!} target="_blank" rel="noreferrer" className="atlas-link mt-3 inline-block text-sm">Buka gambar QRIS untuk disimpan</a>
               </div> : <p className="my-5 text-sm text-gray-600">{remaining === 0 ? 'Waktu pembayaran telah habis. Periksa status sebelum membuat pesanan baru.' : 'Kode pembayaran sedang disiapkan. Periksa status kembali dalam beberapa saat.'}</p>}
               {remaining !== null && remaining > 0 && <p className="my-4 text-center text-sm tabular-nums">Sisa waktu {Math.floor(remaining / 60)}:{String(remaining % 60).padStart(2, '0')}</p>}
@@ -171,7 +253,13 @@ export default function PaymentPage() {
               <CheckCircle2 className="text-forest-600" size={32} aria-hidden="true" />
               <p>{sandbox ? 'Simulasi pembayaran berhasil. Akses akun tidak berubah.' : `Paket ${accessLabels[order.akses]} sudah aktif.`}</p>
               {order.membership_ends_at && <p>Berlaku hingga <strong>{paymentDate(order.membership_ends_at)}</strong>.</p>}
-              <Link className="atlas-button atlas-button--primary w-full" href="/dashboard?tab=paket">Buka dashboard</Link>
+              {classOrder ? <>
+                <p>{order.kelas_id ? 'Kelas dan akun siswa sudah dibuat. Cetak kartu login siswa dari dashboard guru.'
+                  : 'Akun siswa sedang dibuat. Tunggu sebentar, lalu cek status lagi atau buka dashboard guru.'}</p>
+                {!order.kelas_id && <button className="atlas-button w-full" type="button" disabled={busy}
+                  onClick={() => void checkStatus(order.order_id, true)}><RefreshCw size={16} aria-hidden="true" />Cek lagi</button>}
+                <Link className="atlas-button atlas-button--primary w-full" href="/dashboard?tab=kelas">Buka dashboard guru</Link>
+              </> : <Link className="atlas-button atlas-button--primary w-full" href="/dashboard?tab=paket">Buka dashboard</Link>}
             </div>}
             {order.review_reason && <div className="my-5"><Notice>{order.review_reason}</Notice>
               <a className="atlas-button mt-4" href={`${adminWhatsApp}?text=${encodeURIComponent('Halo, mohon bantu tinjau pesanan OSNGEO.id ' + order.order_id)}`} target="_blank" rel="noreferrer">Hubungi admin</a></div>}
@@ -183,3 +271,4 @@ export default function PaymentPage() {
     </>
   )
 }
+

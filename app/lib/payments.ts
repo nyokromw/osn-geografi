@@ -1,14 +1,24 @@
 import { supabase } from './supabase'
 
-export type PaymentConfig = { available: boolean; test_available: boolean; environment: 'sandbox' | 'production'; booking_mode?: 'whatsapp' | 'qris' }
+export const paymentMethodLabels = {
+  qris: 'QRIS', shopeepay: 'ShopeePay', dana: 'DANA', seabank_va: 'SeaBank Virtual Account',
+  bca_va: 'BCA Virtual Account', bni_va: 'BNI Virtual Account', bri_va: 'BRI Virtual Account',
+  permata_va: 'Permata Virtual Account', mandiri_va: 'Mandiri Bill Payment', cimb_va: 'CIMB Virtual Account',
+}
+export type PaymentMethod = keyof typeof paymentMethodLabels
+export type PaymentConfig = { available: boolean; test_available: boolean; environment: 'sandbox' | 'production'; methods?: PaymentMethod[]; booking_mode?: 'whatsapp' | 'qris' | 'midtrans' }
 export type PaymentOrder = {
   order_id: string
   environment: 'sandbox' | 'production'
   nama_paket: string
-  akses: 'premium' | 'platinum'
+  akses: 'pemula' | 'premium' | 'platinum'
   durasi_hari: number
   nominal: number
   status: 'created' | 'pending' | 'paid' | 'expired' | 'failed' | 'review' | 'refunded'
+  payment_method: PaymentMethod
+  checkout_url: string | null
+  va_number: string | null
+  biller_code: string | null
   qr_url: string | null
   expires_at: string
   paid_at: string | null
@@ -16,6 +26,8 @@ export type PaymentOrder = {
   membership_ends_at: string | null
   review_reason: string | null
   created_at: string
+  /** Paket Kelas: the class created for this order, once its student accounts exist. */
+  kelas_id?: string | null
 }
 
 export const paymentStatusLabels: Record<PaymentOrder['status'], string> = {
@@ -45,7 +57,15 @@ export function paymentDate(value: string) {
     .format(new Date(value)) + ' WIB'
 }
 
-export function safePaymentReturn(value: string | null) {
-  if (!value || !value.startsWith('/pembayaran?') || value.includes('\\')) return '/dashboard'
-  return value
+export { safePaymentReturn } from './checkout'
+
+export function safeCheckoutUrl(value: string | null, environment: 'sandbox' | 'production') {
+  if (!value) return null
+  try {
+    const url = new URL(value)
+    return url.origin === (environment === 'production' ? 'https://app.midtrans.com' : 'https://app.sandbox.midtrans.com')
+      && !url.username && !url.password && !url.search && !url.hash
+      && /^\/snap\/(?:v2\/vtweb|v4\/redirection)\/[a-zA-Z0-9-]{20,100}$/.test(url.pathname) ? value : null
+  } catch { return null }
 }
+
