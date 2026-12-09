@@ -286,3 +286,23 @@
 .wa-group strong { display: block; font-size: .9rem; }
 .wa-group small { display: block; margin-top: .15rem; color: var(--color-gray-600); font-size: .75rem; line-height: 1.4; }
 .wa-join { display: inline-flex; align-items: center; gap: .25rem; flex: none; padding: .35rem .7rem; border-radius: 999px; background: #1f8f4e; color: #fff; font-size: .78rem; font-weight: 700; }
+
+/* ── Mulai di sini (first steps for new accounts) ─────────── */
+.starter { padding: 1.1rem 1.1rem 1rem; border-color: #ecc9b9; }
+.starter-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.starter-head h2 { margin-top: .15rem; font-size: 1.15rem; font-weight: 700; }
+.starter-close { display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 999px; color: #5b6b64; }
+.starter-close:hover { background: #f3ece1; }
+.starter-meter { height: .45rem; margin: .8rem 0 .4rem; border-radius: 999px; background: #efe6d6; overflow: hidden; }
+.starter-meter span { display: block; height: 100%; border-radius: inherit; background: #e0794f; transition: width .4s ease; }
+.starter-steps { display: grid; gap: .5rem; margin-top: .6rem; }
+.starter-step { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; padding: .75rem .85rem; border: 1px solid #e7dccb; border-radius: .9rem; background: #fffefa; }
+.starter-step[data-next="true"] { border-color: #e0794f; background: #fff6f1; }
+.starter-step[data-done="true"] { opacity: .65; }
+.starter-step[data-done="true"] h3 { text-decoration: line-through; text-decoration-color: rgba(29, 65, 56, .4); }
+.starter-step-icon { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; flex-shrink: 0; border-radius: 999px; background: #e2ede4; color: #1d4138; }
+.starter-step[data-done="true"] .starter-step-icon { background: #3f8f5f; color: #fffefa; }
+.starter-step h3 { font-size: .95rem; font-weight: 700; }
+.starter-step p { margin-top: .1rem; font-size: .85rem; line-height: 1.4; color: #5b6b64; }
+.starter-step .grow { min-width: 12rem; flex: 1; }
+.starter-step .atlas-button { min-height: 2.4rem; }

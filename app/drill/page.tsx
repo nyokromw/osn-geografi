@@ -10,6 +10,7 @@ import type { AccessLevel } from '../lib/membership'
 import { PageLoading, WorkspaceHeader } from '../components/atlas'
 import { ExamResults, ExamScreen, type ExamScore, type Question } from '../components/exam'
 import { dayKey, drillAllowed } from '../dashboard/engagement'
+import { UpgradeOffer } from '../components/upgrade-offer'
 
 const DRILL_SIZE = 10
 const MAX_REVIEW = 5
@@ -25,6 +26,7 @@ export default function DrillPage() {
   const [answers, setAnswers] = useState<Record<number, string>>({})
   const [index, setIndex] = useState(0)
   const [score, setScore] = useState<ExamScore | null>(null)
+  const [access, setAccess] = useState<AccessLevel>('gratis')
 
   useEffect(() => {
     let active = true
@@ -32,6 +34,7 @@ export default function DrillPage() {
       const { data: { user } } = await supabase.auth.getUser()
       if (!user) { router.push('/login'); return }
       const access: AccessLevel = await getUserStatus(user.id)
+      if (active) setAccess(access)
       const { data: last } = await supabase.from('drill_harian').select('tanggal').order('tanggal', { ascending: false }).limit(1)
       const lastDrill = (last?.[0]?.tanggal as string | undefined) ?? null
       if (!drillAllowed(access, lastDrill)) {
@@ -122,7 +125,7 @@ export default function DrillPage() {
 
   if (score) return (
     <ExamResults mode="Latihan" title={`Drill harian · ${reviewIds.size} soal ulangan + ${questions.length - reviewIds.size} soal baru`}
-      score={score} questions={questions} answers={answers} />
+      score={score} questions={questions} answers={answers} offer={<UpgradeOffer access={access} mode="Latihan" />} />
   )
 
   return (

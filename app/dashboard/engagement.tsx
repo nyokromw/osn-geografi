@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react'
 import { ArrowRight, BellRing, Flame, MessageCircle, Repeat, Zap } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import type { AccessLevel } from '../lib/membership'
+import { markStep, waJoinedKey } from '../components/starter-path'
 
 type Group = { id: number; nama: string; deskripsi: string | null; link: string }
 
@@ -22,7 +23,7 @@ export function WhatsAppGroups() {
       <ul className="mt-3 grid gap-2">
         {groups.map(group => (
           <li key={group.id}>
-            <a className="wa-group" href={group.link} target="_blank" rel="noreferrer">
+            <a className="wa-group" href={group.link} target="_blank" rel="noreferrer" onClick={() => markStep(waJoinedKey)}>
               <span className="grow"><strong>{group.nama}</strong>{group.deskripsi && <small>{group.deskripsi}</small>}</span>
               <span className="wa-join">Gabung <ArrowRight size={14} aria-hidden="true" /></span>
             </a>
@@ -35,8 +36,8 @@ export function WhatsAppGroups() {
 
 type Pending = { order_id: string; nama_paket: string }
 
-/** Nudges for things left unfinished: an unpaid order, saved tryouts, or not having started at all. */
-export function Reminders({ userId, savedCount, started, onTryout }: { userId: string; savedCount: number; started: boolean; onTryout: () => void }) {
+/** Nudges for things left unfinished: an unpaid order or saved tryouts. (Getting started lives in StarterPath.) */
+export function Reminders({ userId, savedCount, onTryout }: { userId: string; savedCount: number; onTryout: () => void }) {
   const [pending, setPending] = useState<Pending | null>(null)
   useEffect(() => {
     void supabase.from('pembayaran_midtrans').select('order_id, nama_paket').eq('user_id', userId)
@@ -49,8 +50,6 @@ export function Reminders({ userId, savedCount, started, onTryout }: { userId: s
     action: <Link className="atlas-button atlas-button--primary" href={'/pembayaran?pesanan=' + encodeURIComponent(pending.order_id)}>Selesaikan</Link> })
   if (savedCount) items.push({ key: 'simpan', text: `Kamu punya ${savedCount} tryout tersimpan. Waktunya berhenti sampai kamu lanjutkan.`,
     action: <button type="button" className="atlas-button" onClick={onTryout}>Lanjutkan</button> })
-  if (!started) items.push({ key: 'mulai', text: 'Belum ada tryout yang kamu kerjakan. Mulai dari tryout gratis, lengkap dengan pembahasan.',
-    action: <button type="button" className="atlas-button atlas-button--primary" onClick={onTryout}>Mulai tryout</button> })
   if (!items.length) return null
   return (
     <div className="grid gap-2" role="status">
