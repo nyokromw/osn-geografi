@@ -1,0 +1,35 @@
+IKLAN "MALES BACA BUKU? PAKAI OSNGEO.ID" — narasi ±55 detik
+(generate di ElevenLabs akun satunya, suara sama seperti iklan siswa, upload mp3-nya ke sini)
+
+Mau latihan OSN Geografi, tapi bingung mulai dari mana?
+Mau beli buku... mahal. Udah dibeli... males bacanya.
+Udah, pakai OSNGEO titik id aja!
+Di sini ada tiga puluh sembilan paket tryout, lengkap sama pembahasan.
+Mau fokus per materi? Ada tujuh puluh delapan paket pendalaman, dari iklim sampai perpetaan.
+Tiap hari ada drill harian. Sepuluh soal, lima menit kelar.
+Butuh teori? Ada tiga belas modul lengkap, bisa dibaca langsung di HP.
+Plus video pembelajaran, dan lab simulasi. Kamu bisa bikin El Niño sendiri, bukan cuma ngapalin.
+Semuanya, lebih dari empat ribu soal, cuma seratus empat puluh sembilan ribu. Sekali bayar, berlaku setahun.
+Nggak perlu tumpukan buku. Cukup satu HP.
+Daftar gratis dulu di osngeo titik id!
+
+---
+Angka (dicek dari database 11 Des 2026, paket Platinum Rp149.000/tahun):
+- 39 paket tryout = 3.600 soal + pembahasan (24 OSN-K, 10 OSN-P, 5 Prediksi 2027)
+- 78 paket pendalaman = 780 soal (13 bab)
+- Total 4.380 soal  -> "lebih dari empat ribu soal"
+- 13 modul, 1.058 halaman
+- 111 video pembelajaran (gratis untuk semua)
+- 7 lab simulasi (gratis): iklim, gunung api, gempa, tsunami, lempeng, banjir, longsor
+- Drill harian 10 soal
+
+Rencana visual (9:16, semua UI digenerate, bukan screenshot):
+1. Hook: siswa bingung, tumpukan buku jatuh, label harga "mahal", ikon "zzz".
+2. Buku tertutup -> berubah jadi HP berlogo OSNGEO.id.
+3. Counter 39 paket tryout, kartu soal dengan pembahasan.
+4. Grid 13 bab (iklim ... perpetaan) menyala satu per satu, counter 78.
+5. Drill harian: timer 5 menit, 10 titik soal terisi.
+6. Modul: halaman membalik di HP, 13 modul.
+7. Video + lab El Niño (air hangat bergeser, awan pindah).
+8. Tumpukan isi melebur jadi angka 4.000+ soal, harga Rp149.000, "sekali bayar, 1 tahun".
+9. Tumpukan buku vs satu HP. End card: Daftar gratis di osngeo.id.
