@@ -75,7 +75,7 @@ Deno.serve(async (req: Request) => {
         p_currency: verified.currency,
       })
       if (error) throw error
-      if (payment.payment_method === 'qris' && payment.status === 'pending' && !payment.qr_url) {
+      if (payment.payment_method === 'qris' && !isSnapOrder(payment) && payment.status === 'pending' && !payment.qr_url) {
         const image = qrUrl(verified, order.environment)
         if (image) {
           const { error: imageError } = await db.from('pembayaran_midtrans').update({ qr_url: image })
@@ -154,7 +154,7 @@ Deno.serve(async (req: Request) => {
       const key = serverKey(environment)
       if (!created.is_new) {
         // A rejected/uncreated direct charge has no transaction to recover. Allow it to move to Snap.
-        const current = order.midtrans_transaction_id || !usesHostedCheckout(method) ? await gatewayStatus(order) : null
+        const current = order.midtrans_transaction_id || method === 'qris' || !usesHostedCheckout(method) ? await gatewayStatus(order) : null
         if (current) return json({ order: publicOrder(await reconcile(order, current)) })
         // A concurrent checkout owns a newly-created order. Avoid duplicate charge requests.
         if (Date.now() - Date.parse(order.created_at) < 30000) return json({ order: publicOrder(order) })
