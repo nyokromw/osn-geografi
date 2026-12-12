@@ -439,3 +439,43 @@ button:not(:disabled) { cursor: pointer; }
 /* Tryout ranking card */
 .rank-card { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: 1.2rem 1.3rem; border-radius: 1rem; background: linear-gradient(135deg, var(--color-forest-800), #2c5a4b); color: #fff7e7; }
 .rank-card-badge { display: grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; background: var(--color-clay-600); color: #fff; flex: none; box-shadow: 0 0 0 6px #fffefa1f; }
+
+/* Exam screen on phones: one-line header, sticky bottom bar, question list as a bottom sheet */
+.atlas-exam-short, .atlas-exam-bar, .atlas-exam-sheet-close, .atlas-exam-backdrop { display: none; }
+.atlas-exam-legend { display: flex; flex-wrap: wrap; gap: .3rem .85rem; margin-top: .6rem; color: var(--color-gray-500); font-size: .75rem; }
+.atlas-exam-legend span { display: inline-flex; align-items: center; gap: .3rem; }
+.atlas-exam-legend i { width: .8rem; height: .8rem; border-radius: .2rem; border: 1px solid var(--color-gray-200); background: var(--color-white); }
+.atlas-exam-legend i[data-kind="done"] { background: var(--color-forest-200); border-color: var(--color-forest-400); }
+.atlas-exam-number[data-answered]:not([data-current="true"]) { background: var(--color-forest-200); border-color: var(--color-forest-400); color: var(--color-forest-800); }
+.atlas-exam-legend i[data-kind="current"] { background: var(--color-forest-600); border-color: var(--color-forest-600); }
+@media (max-width: 44rem) {
+  .atlas-exam-long, .atlas-exam-inline-nav { display: none; }
+  .atlas-exam-short { display: inline; }
+  .atlas-exam-name, .atlas-exam-topic { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; overflow-wrap: normal; }
+  .atlas-exam-name { font-size: .8rem; }
+  .atlas-exam-top { gap: .6rem; }
+  .atlas-exam-grid { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+  .atlas-exam-answer { font-size: .95rem; padding-block: .75rem; }
+
+  .atlas-exam-bar {
+    position: fixed; inset: auto 0 0; z-index: 40; display: grid; grid-template-columns: 3.25rem minmax(0, 1fr) auto; gap: .5rem;
+    padding: .55rem .875rem calc(.55rem + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--color-gray-200); background: var(--color-white); box-shadow: 0 -6px 18px -12px #1b322b55;
+  }
+  .atlas-exam-bar .atlas-button { min-height: 3rem; padding-inline: .7rem; }
+  .atlas-exam-bar .atlas-button--primary { padding-inline: 1rem .75rem; font-size: .95rem; }
+  .atlas-exam-bar-list { gap: .45rem; font-variant-numeric: tabular-nums; }
+  .atlas-exam-bar-list strong { font-size: 1.05rem; }
+  .atlas-exam-bar-list small { color: var(--color-gray-500); font-size: .72rem; font-weight: 600; }
+
+  .atlas-exam-nav { display: none; }
+  .atlas-exam-nav[data-open] {
+    display: block; position: fixed; inset: auto 0 0; z-index: 60; max-height: 82dvh; overflow-y: auto;
+    padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom)); border-radius: 1.1rem 1.1rem 0 0; border: 0;
+    box-shadow: 0 -12px 40px #1b322b40;
+  }
+  .atlas-exam-backdrop { display: block; position: fixed; inset: 0; z-index: 55; background: #17292380; }
+  .atlas-exam-sheet-close { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; color: var(--color-gray-600); }
+  .atlas-exam-numbers { grid-template-columns: repeat(auto-fill, minmax(2.6rem, 1fr)); }
+  .atlas-exam-numbers .atlas-exam-number { min-height: 2.75rem; }
+}
