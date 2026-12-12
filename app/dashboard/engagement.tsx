@@ -67,11 +67,12 @@ export function Reminders({ userId, savedCount, started, onTryout }: { userId: s
 
 // Local calendar day (Indonesia), YYYY-MM-DD.
 export const dayKey = (d: Date) => d.toLocaleDateString('sv-SE')
-export const drillAllowed = (access: AccessLevel, lastDrill: string | null) => {
-  if (!lastDrill) return true
-  const today = dayKey(new Date())
-  if (access !== 'gratis') return lastDrill < today
-  return Date.parse(today) - Date.parse(lastDrill) >= 7 * 86400000
+/** Free accounts get a 3-day drill trial (enough to see yesterday's mistakes come back); paid plans drill every day. */
+export const FREE_DRILL_DAYS = 3
+/** `days`: the account's drill dates, newest first. */
+export const drillAllowed = (access: AccessLevel, days: string[]) => {
+  if (days.includes(dayKey(new Date()))) return false
+  return access !== 'gratis' || days.length < FREE_DRILL_DAYS
 }
 
 /** Daily drill: streak, today's status and how many mistakes are due for review. */
@@ -94,22 +95,27 @@ export function DrillCard({ access }: { access: AccessLevel }) {
   const cursor = new Date()
   if (!days.includes(today)) cursor.setDate(cursor.getDate() - 1)
   while (days.includes(dayKey(cursor))) { streak++; cursor.setDate(cursor.getDate() - 1) }
-  const allowed = drillAllowed(access, days[0] ?? null)
+  const allowed = drillAllowed(access, days)
+  const trialLeft = Math.max(FREE_DRILL_DAYS - days.length, 0)
   return (
     <section className="drill-card" aria-labelledby="drill-title">
       <div className="drill-card-icon"><Zap size={22} aria-hidden="true" /></div>
       <div className="grow">
         <h3 id="drill-title">Drill harian · 10 soal</h3>
         <p>
-          {days.includes(today) ? 'Drill hari ini selesai. Sampai besok!' : allowed ? 'Campuran soal acak + soal yang pernah kamu jawab salah.'
-            : 'Akun gratis: 1 drill per minggu. Upgrade untuk drill setiap hari.'}
+          {access === 'gratis' && trialLeft === 0
+            ? `Coba gratis ${FREE_DRILL_DAYS} hari sudah selesai. Paket Pemula ke atas bisa drill setiap hari.`
+            : days.includes(today) ? 'Drill hari ini selesai. Sampai besok!'
+            : 'Campuran soal acak + soal yang pernah kamu jawab salah.'}
+          {access === 'gratis' && trialLeft > 0 && ` Coba gratis: sisa ${trialLeft} dari ${FREE_DRILL_DAYS} hari.`}
         </p>
         <div className="drill-card-meta">
           <span><Flame size={14} aria-hidden="true" /> {streak} hari beruntun</span>
           <span><Repeat size={14} aria-hidden="true" /> {due} soal salah siap diulang</span>
         </div>
       </div>
-      {allowed && !days.includes(today) ? <Link href="/drill" className="atlas-button atlas-button--primary">Mulai drill <ArrowRight size={15} aria-hidden="true" /></Link>
+      {allowed ? <Link href="/drill" className="atlas-button atlas-button--primary">Mulai drill <ArrowRight size={15} aria-hidden="true" /></Link>
+        : access === 'gratis' && trialLeft === 0 ? <Link href="/dashboard?tab=paket" className="atlas-button atlas-button--primary">Lihat paket</Link>
         : <Link href="/drill" className="atlas-button">Lihat drill</Link>}
     </section>
   )

@@ -9,12 +9,12 @@ import { getUserStatus } from '../lib/checkAkses'
 import type { AccessLevel } from '../lib/membership'
 import { PageLoading, WorkspaceHeader } from '../components/atlas'
 import { ExamResults, ExamScreen, type ExamScore, type Question } from '../components/exam'
-import { dayKey, drillAllowed } from '../dashboard/engagement'
+import { dayKey, drillAllowed, FREE_DRILL_DAYS } from '../dashboard/engagement'
 
 const DRILL_SIZE = 10
 const MAX_REVIEW = 5
 
-type Blocked = { reason: 'done' | 'weekly'; next?: string }
+type Blocked = { reason: 'done' | 'trial'; due?: number }
 
 export default function DrillPage() {
   const router = useRouter()
@@ -34,13 +34,16 @@ export default function DrillPage() {
       const { data: { user } } = await supabase.auth.getUser()
       if (!user) { router.push('/login'); return }
       const access: AccessLevel = await getUserStatus(user.id)
-      const { data: last } = await supabase.from('drill_harian').select('tanggal').order('tanggal', { ascending: false }).limit(1)
-      const lastDrill = (last?.[0]?.tanggal as string | undefined) ?? null
-      if (!drillAllowed(access, lastDrill)) {
+      const { data: drills } = await supabase.from('drill_harian').select('tanggal').order('tanggal', { ascending: false }).limit(60)
+      const days = (drills ?? []).map(row => row.tanggal as string)
+      if (!drillAllowed(access, days)) {
+        const trialOver = access === 'gratis' && days.length >= FREE_DRILL_DAYS
+        const [dueTo, duePd] = trialOver ? await Promise.all([
+          supabase.from('soal_salah').select('soal_id', { count: 'exact', head: true }),
+          supabase.from('soal_pendalaman_salah').select('soal_id', { count: 'exact', head: true }),
+        ]) : [null, null]
         if (!active) return
-        const next = new Date(Date.parse(lastDrill!) + 7 * 86400000)
-        setBlocked(lastDrill === dayKey(new Date()) ? { reason: 'done' }
-          : { reason: 'weekly', next: next.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long' }) })
+        setBlocked(trialOver ? { reason: 'trial', due: (dueTo?.count ?? 0) + (duePd?.count ?? 0) } : { reason: 'done' })
         setLoading(false)
         return
       }
@@ -108,13 +111,13 @@ export default function DrillPage() {
         <section className="atlas-card mx-auto max-w-xl p-6 sm:p-8">
           <span className="dash-eyebrow">{blocked.reason === 'done' ? <><Zap size={13} className="mr-1 inline" aria-hidden="true" />Drill hari ini selesai</>
             : <><Lock size={13} className="mr-1 inline" aria-hidden="true" />Akun gratis</>}</span>
-          <h1 className="atlas-title">{blocked.reason === 'done' ? 'Mantap, sampai besok!' : 'Drill berikutnya minggu depan'}</h1>
+          <h1 className="atlas-title">{blocked.reason === 'done' ? 'Mantap, sampai besok!' : `Coba gratis ${FREE_DRILL_DAYS} hari sudah selesai`}</h1>
           <p className="mt-3 text-sm leading-relaxed text-gray-600">
             {blocked.reason === 'done' ? 'Kembali besok untuk menjaga hari beruntunmu. Soal yang tadi salah akan muncul lagi untuk diulang.'
-              : `Akun gratis bisa drill sekali seminggu. Drill berikutnya: ${blocked.next}. Paket Pemula ke atas bisa drill setiap hari.`}
+              : `${blocked.due ? `${blocked.due} soal yang pernah kamu jawab salah masih tersimpan dan menunggu diulang. ` : ''}Paket Pemula ke atas bisa drill setiap hari, dan soal yang salah terus muncul lagi sampai kamu kuasai.`}
           </p>
           <div className="mt-6 flex flex-wrap gap-2">
-            {blocked.reason === 'weekly' && <Link href="/dashboard?tab=paket" className="atlas-button atlas-button--primary">Lihat paket</Link>}
+            {blocked.reason === 'trial' && <Link href="/dashboard?tab=paket" className="atlas-button atlas-button--primary">Lihat paket</Link>}
             <Link href="/dashboard" className="atlas-button"><ArrowLeft size={16} aria-hidden="true" /> Dashboard</Link>
           </div>
         </section>
