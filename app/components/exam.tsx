@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { ArrowLeft, ArrowRight, Check, Clock3, CloudCheck, ListChecks, Maximize2, Save, X } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Check, ChevronLeft, ChevronRight, Clock3, CloudCheck, LayoutGrid, ListChecks, Maximize2, Save, X } from 'lucide-react'
 import { WorkspaceHeader } from './atlas'
 
 const options = ['a', 'b', 'c', 'd', 'e'] as const
@@ -73,6 +73,22 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
   }
   const [confirm, setConfirm] = useState(false)
   const [saving, setSaving] = useState(false)
+  const [sheet, setSheet] = useState(false)
+  const sheetRef = useRef<HTMLElement>(null)
+  // Phone question list opens as a bottom sheet: close it with Escape and bring the current number into view.
+  useEffect(() => {
+    if (!sheet) return
+    sheetRef.current?.querySelector<HTMLElement>('[data-current="true"]')?.scrollIntoView({ block: 'center' })
+    const key = (event: KeyboardEvent) => { if (event.key === 'Escape') setSheet(false) }
+    document.addEventListener('keydown', key)
+    return () => document.removeEventListener('keydown', key)
+  }, [sheet])
+  const go = (target: number) => {
+    setSheet(false)
+    onNavigate(target)
+    // On a phone the next question should start at its first line, not where the last one was scrolled to.
+    window.scrollTo({ top: 0, behavior: 'auto' })
+  }
   const current = questions[index]
   const answered = questions.filter(item => !!answers[item.id]).length
   const remaining = questions.length - answered
@@ -97,7 +113,7 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
         <div className="atlas-container atlas-topbar-inner atlas-exam-top">
           {onSaveExit ? (
             <button type="button" className="atlas-link inline-flex items-center gap-1.5 whitespace-nowrap text-sm" disabled={leaving} onClick={saveAndExit}>
-              <Save size={16} aria-hidden="true" /> {leaving ? 'Menyimpan…' : 'Simpan & keluar'}
+              <Save size={16} aria-hidden="true" /> {leaving ? 'Menyimpan…' : <><span className="atlas-exam-long">Simpan & keluar</span><span className="atlas-exam-short">Simpan</span></>}
             </button>
           ) : (
             <Link href="/dashboard" className="atlas-link inline-flex items-center gap-1.5 whitespace-nowrap text-sm">
@@ -106,7 +122,7 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
           )}
           <div className="min-w-0 border-l border-gray-200 pl-3">
             <p className="atlas-exam-name">{title}</p>
-            {topic && <p className="text-xs text-gray-500">{topic}</p>}
+            {topic && <p className="atlas-exam-topic text-xs text-gray-500">{topic}</p>}
           </div>
           {timeLeft !== undefined ? (
             <span className={'atlas-exam-timer rounded-lg px-2 py-1.5 font-bold sm:px-3 ' +
@@ -161,23 +177,32 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
               )
             })}
           </div>
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-2">
+          <div className="atlas-exam-inline-nav mt-5 flex flex-wrap items-center justify-between gap-2">
             <button type="button" className="atlas-button" disabled={index === 0} onClick={() => onNavigate(index - 1)}>
               <ArrowLeft size={15} className="hidden sm:block" aria-hidden="true" /> Sebelumnya
             </button>
             <button type="button" className="atlas-button atlas-button--primary" disabled={index + 1 === questions.length}
               onClick={() => onNavigate(index + 1)}>Selanjutnya <ArrowRight size={15} className="hidden sm:block" aria-hidden="true" /></button>
           </div>
-          <a className="atlas-link mt-4 block text-sm md:hidden" href="#nomor-soal">Lihat daftar soal</a>
         </main>
-        <aside className="atlas-exam-nav atlas-card scroll-mt-20" id="nomor-soal" aria-labelledby="exam-nav-title">
-          <h2 id="exam-nav-title" className="flex items-center gap-2 font-bold">
-            <ListChecks size={18} className="text-forest-600" aria-hidden="true" /> Daftar soal
-          </h2>
-          <div className="mt-4 grid grid-cols-5 gap-1.5 max-md:grid-cols-6">
+        {sheet && <div className="atlas-exam-backdrop" onClick={() => setSheet(false)} aria-hidden="true" />}
+        <aside ref={sheetRef} className="atlas-exam-nav atlas-card" id="nomor-soal" aria-labelledby="exam-nav-title" data-open={sheet || undefined}
+          role={sheet ? 'dialog' : undefined} aria-modal={sheet || undefined}>
+          <div className="flex items-center justify-between gap-2">
+            <h2 id="exam-nav-title" className="flex items-center gap-2 font-bold">
+              <ListChecks size={18} className="text-forest-600" aria-hidden="true" /> Daftar soal
+            </h2>
+            <button type="button" className="atlas-exam-sheet-close" aria-label="Tutup daftar soal" onClick={() => setSheet(false)}>
+              <X size={20} aria-hidden="true" />
+            </button>
+          </div>
+          <p className="atlas-exam-legend">
+            <span><i data-kind="done" /> Dijawab</span><span><i data-kind="empty" /> Kosong</span><span><i data-kind="current" /> Sekarang</span>
+          </p>
+          <div className="atlas-exam-numbers mt-3 grid grid-cols-5 gap-1.5">
             {questions.map((question, number) => (
-              <button key={question.id} type="button" onClick={() => onNavigate(number)}
-                aria-current={index === number ? 'step' : undefined} data-current={index === number}
+              <button key={question.id} type="button" onClick={() => go(number)}
+                aria-current={index === number ? 'step' : undefined} data-current={index === number} data-answered={!!answers[question.id] || undefined}
                 aria-label={'Soal ' + (number + 1) + (answers[question.id] ? ', sudah dijawab' : ', belum dijawab')}
                 className={'atlas-exam-number min-h-9 rounded-md border border-gray-200 text-sm font-semibold tabular-nums ' +
                   (answers[question.id] ? 'bg-forest-100 text-forest-800' : 'bg-white text-gray-600 hover:bg-gray-100')}>
@@ -197,11 +222,30 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
                 : 'Jawaban tersimpan otomatis. Waktu berhenti saat kamu keluar.'}
             </p>
           </>}
-          <button className={'atlas-button mt-4 w-full' + (onSaveExit ? ' atlas-button--primary' : '')} type="button" onClick={() => setConfirm(true)}>
+          <button className={'atlas-button mt-4 w-full' + (onSaveExit ? ' atlas-button--primary' : '')} type="button" onClick={() => { setSheet(false); setConfirm(true) }}>
             Selesaikan {mode.toLowerCase()}
           </button>
         </aside>
       </div>
+      <nav className="atlas-exam-bar" aria-label="Navigasi soal">
+        <button type="button" className="atlas-button" disabled={index === 0} onClick={() => go(index - 1)} aria-label="Soal sebelumnya">
+          <ChevronLeft size={20} aria-hidden="true" />
+        </button>
+        <button type="button" className="atlas-button atlas-exam-bar-list" onClick={() => setSheet(true)} aria-haspopup="dialog" aria-expanded={sheet}>
+          <LayoutGrid size={17} aria-hidden="true" />
+          <span><strong>{index + 1}</strong>/{questions.length}</span>
+          <small>{answered} dijawab</small>
+        </button>
+        {index + 1 < questions.length ? (
+          <button type="button" className="atlas-button atlas-button--primary" onClick={() => go(index + 1)}>
+            Lanjut <ChevronRight size={20} aria-hidden="true" />
+          </button>
+        ) : (
+          <button type="button" className="atlas-button atlas-button--primary" onClick={() => setConfirm(true)}>
+            Selesai <Check size={18} aria-hidden="true" />
+          </button>
+        )}
+      </nav>
       {zoom && current.gambar_url && (
         <ExamDialog title="Gambar soal" close={() => setZoom(false)} large>
           {/* eslint-disable-next-line @next/next/no-img-element */}
