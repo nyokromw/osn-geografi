@@ -110,6 +110,7 @@ export default function DashboardPage() {
   const [membershipList, setMembershipList] = useState<MembershipPlan[]>([])
   const [upgradePlanId, setUpgradePlanId] = useState<number | null>(null)
   const [selectedTopik, setSelectedTopik] = useState<any>(null)
+  const [videoBab, setVideoBab] = useState<number | undefined>()
   const [isGuru, setIsGuru] = useState(false)
 
   useEffect(() => {
@@ -129,6 +130,8 @@ export default function DashboardPage() {
       } else if (tab === 'modul' || tab === 'video' || tab === 'tryout' || tab === 'paket' || tab === 'kelas' || tab === 'pendalaman') {
         setActiveTab(tab)
         if (params.get('tersimpan')) setSavedNotice(true)
+        const bab = Number(params.get('bab'))
+        if (tab === 'video' && Number.isSafeInteger(bab) && bab > 0) setVideoBab(bab)
         window.history.replaceState({}, '', '/dashboard')
       }
 
@@ -563,7 +566,7 @@ export default function DashboardPage() {
           <div>
             <SectionHead eyebrow="Belajar konsep" title="Video pembelajaran"
               detail={'Penjelasan konsep 2–3 menit per bab, ditutup materi yang paling sering muncul di OSN.'} />
-            <VideoLibrary videos={videoList} topics={topikList} />
+            <VideoLibrary key={videoBab ?? 'semua'} videos={videoList} topics={topikList} initialBab={videoBab} />
           </div>
         )}
 

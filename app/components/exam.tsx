@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { ArrowLeft, ArrowRight, Check, ChevronLeft, ChevronRight, Clock3, CloudCheck, LayoutGrid, ListChecks, Maximize2, Save, X } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Check, ChevronLeft, ChevronRight, CircleCheck, CircleX, Clock3, CloudCheck, LayoutGrid, Lightbulb, ListChecks, Maximize2, PlayCircle, Save, X } from 'lucide-react'
 import { WorkspaceHeader } from './atlas'
 
 const options = ['a', 'b', 'c', 'd', 'e'] as const
@@ -49,7 +49,7 @@ function ExamDialog({ title, close, children, large = false }: {
   )
 }
 
-export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, index, onNavigate, onAnswer, onFinish, onSaveExit, saveState }: {
+export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, index, onNavigate, onAnswer, onFinish, onSaveExit, saveState, checked, onCheck, conceptHref }: {
   mode: ExamMode
   title: string
   topic?: string
@@ -63,6 +63,12 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
   /** Tryout only: save answers + remaining time on the server and leave; resume later on any device. */
   onSaveExit?: () => Promise<void>
   saveState?: SaveState
+  /** Practice mode: questions whose answer has been checked (locked, explanation shown). */
+  checked?: Record<number, boolean>
+  /** Practice mode: lock the current answer and show the explanation right away. */
+  onCheck?: (questionId: number) => void
+  /** Practice mode: where the chapter's concept videos are, if any are live. */
+  conceptHref?: string
 }) {
   const [zoom, setZoom] = useState(false)
   const [leaving, setLeaving] = useState(false)
@@ -107,6 +113,18 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
   )
 
   const progress = Math.round((index + 1) / questions.length * 100)
+  const instant = !!onCheck
+  const isChecked = !!checked?.[current.id]
+  const result = (question: Question) => !checked?.[question.id] ? undefined
+    : !answers[question.id] ? 'skip' : answers[question.id] === question.jawaban_benar ? 'right' : 'wrong'
+  const checkedCount = questions.filter(question => checked?.[question.id]).length
+  const rightCount = questions.filter(question => result(question) === 'right').length
+  const currentResult = result(current)
+  const check = (id: number) => {
+    onCheck?.(id)
+    // Bring the verdict and explanation into view; on a phone they sit below the options.
+    window.setTimeout(() => document.getElementById('review-' + id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60)
+  }
   return (
     <div className="atlas-exam">
       <header className="atlas-topbar">
@@ -165,6 +183,18 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
               const letter = option.toUpperCase()
               const selected = answers[current.id] === letter
               if (!value) return null
+              if (isChecked) {
+                const correct = current.jawaban_benar === letter
+                const state = correct ? 'right' : selected ? 'wrong' : 'other'
+                return (
+                  <div key={letter} className="atlas-exam-answer atlas-exam-answer--checked flex items-center gap-3 rounded-lg border px-3 py-2.5 text-sm" data-state={state}>
+                    <span className="atlas-exam-letter grid size-7 shrink-0 place-items-center rounded-full font-bold">{letter}</span>
+                    <span className="min-w-0 break-words">{value}</span>
+                    {correct && <span className="atlas-exam-tag ml-auto"><CircleCheck size={15} aria-hidden="true" /> Benar</span>}
+                    {state === 'wrong' && <span className="atlas-exam-tag ml-auto"><CircleX size={15} aria-hidden="true" /> Pilihanmu</span>}
+                  </div>
+                )
+              }
               return (
                 <button key={letter} type="button" aria-pressed={selected} onClick={() => onAnswer(current.id, letter)}
                   className={'atlas-exam-answer flex items-center gap-3 rounded-lg border px-3 py-2.5 text-left text-sm ' +
@@ -177,6 +207,33 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
               )
             })}
           </div>
+          {instant && !isChecked && (
+            <div className="atlas-exam-check mt-4">
+              <button type="button" className="atlas-button atlas-button--primary" disabled={!answers[current.id]} onClick={() => check(current.id)}>
+                <Check size={16} aria-hidden="true" /> Periksa jawaban
+              </button>
+              <button type="button" className="atlas-link text-sm" onClick={() => check(current.id)}>
+                {answers[current.id] ? 'Lihat pembahasan' : 'Belum tahu? Lihat pembahasan'}
+              </button>
+            </div>
+          )}
+          {instant && isChecked && (
+            <section className="atlas-exam-review mt-4" data-result={currentResult} aria-live="polite" aria-labelledby={'review-' + current.id}>
+              <h2 id={'review-' + current.id} className="atlas-exam-review-head">
+                {currentResult === 'right' ? <><CircleCheck size={20} aria-hidden="true" /> Benar! +4 poin</>
+                  : currentResult === 'wrong' ? <><CircleX size={20} aria-hidden="true" /> Belum tepat (−1). Jawaban benar: {current.jawaban_benar}</>
+                  : <><Lightbulb size={20} aria-hidden="true" /> Dilewati (0). Jawaban benar: {current.jawaban_benar}</>}
+              </h2>
+              {current.pembahasan
+                ? <div className="atlas-exam-review-body"><strong>Pembahasan</strong><p>{current.pembahasan}</p></div>
+                : <p className="atlas-exam-review-body">Pembahasan untuk soal ini belum tersedia.</p>}
+              {conceptHref && (
+                <Link href={conceptHref} target="_blank" className="atlas-exam-review-video">
+                  <PlayCircle size={18} aria-hidden="true" /> Masih bingung? Tonton video konsep bab ini
+                </Link>
+              )}
+            </section>
+          )}
           <div className="atlas-exam-inline-nav mt-5 flex flex-wrap items-center justify-between gap-2">
             <button type="button" className="atlas-button" disabled={index === 0} onClick={() => onNavigate(index - 1)}>
               <ArrowLeft size={15} className="hidden sm:block" aria-hidden="true" /> Sebelumnya
@@ -197,12 +254,14 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
             </button>
           </div>
           <p className="atlas-exam-legend">
-            <span><i data-kind="done" /> Dijawab</span><span><i data-kind="empty" /> Kosong</span><span><i data-kind="current" /> Sekarang</span>
+            {instant ? <><span><i data-kind="right" /> Benar</span><span><i data-kind="wrong" /> Salah</span><span><i data-kind="done" /> Belum diperiksa</span></>
+              : <span><i data-kind="done" /> Dijawab</span>}
+            <span><i data-kind="empty" /> Kosong</span><span><i data-kind="current" /> Sekarang</span>
           </p>
           <div className="atlas-exam-numbers mt-3 grid grid-cols-5 gap-1.5">
             {questions.map((question, number) => (
               <button key={question.id} type="button" onClick={() => go(number)}
-                aria-current={index === number ? 'step' : undefined} data-current={index === number} data-answered={!!answers[question.id] || undefined}
+                aria-current={index === number ? 'step' : undefined} data-current={index === number} data-answered={!!answers[question.id] || undefined} data-result={result(question)}
                 aria-label={'Soal ' + (number + 1) + (answers[question.id] ? ', sudah dijawab' : ', belum dijawab')}
                 className={'atlas-exam-number min-h-9 rounded-md border border-gray-200 text-sm font-semibold tabular-nums ' +
                   (answers[question.id] ? 'bg-forest-100 text-forest-800' : 'bg-white text-gray-600 hover:bg-gray-100')}>
@@ -211,6 +270,7 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
             ))}
           </div>
           <p className="mt-4 text-sm text-gray-600"><strong className="text-forest-800">{answered}</strong> dari {questions.length} terjawab</p>
+          {instant && checkedCount > 0 && <p className="mt-1 text-sm text-gray-600"><strong className="text-forest-800">{rightCount}</strong> benar dari {checkedCount} yang sudah diperiksa</p>}
           {onSaveExit && <>
             <button className="atlas-button mt-4 w-full" type="button" disabled={leaving} onClick={saveAndExit}>
               <Save size={16} aria-hidden="true" /> {leaving ? 'Menyimpan…' : 'Simpan & lanjut nanti'}
