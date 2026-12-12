@@ -7,7 +7,7 @@ import { ArrowRight, BookOpen, CheckCircle2, CircleDashed, ClipboardList, Clock,
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { MembershipPlans } from '../components/membership-plans'
 import { PaymentHistory } from '../components/payment-history'
-import { accessLabels, activeAccess, adminWhatsApp, bisaAkses, membershipExpiry, requiredAccess, type AccessLevel, type MembershipPlan } from '../lib/membership'
+import { accessLabels, activeAccess, adminWhatsApp, bisaAkses, membershipExpiry, requiredAccess, rupiah, type AccessLevel, type MembershipPlan } from '../lib/membership'
 import { supabase } from '../lib/supabase'
 import { tryoutLevel, tryoutLevelLabels, tryoutLevelOptions, type TryoutLevelFilter } from '../lib/tryout-levels'
 import { groupTryoutPackages, predictionYear, tryoutCategories, tryoutCategory, tryoutCategoryLabels, type TryoutCategoryFilter } from '../lib/tryout-catalog'
@@ -16,6 +16,7 @@ import { VideoLibrary, isComingSoon, type LearningVideo } from './learning-video
 import { ClassroomPanel } from './classroom'
 import { accuracy, activityByDay, ActivityHeatmap, DashboardHero, KpiCard, MeterBar, QuickLink, studyStreak } from './overview'
 import { DrillCard, Reminders, WhatsAppGroups } from './engagement'
+import { LockedSummary, MembershipStatus, upgradePlans } from './membership-status'
 import './dashboard.css'
 
 const menu = [
@@ -103,6 +104,7 @@ export default function DashboardPage() {
   const [paketPendalaman, setPaketPendalaman] = useState<any[]>([])
   const [videoList, setVideoList] = useState<LearningVideo[]>([])
   const [modulList, setModulList] = useState<any[]>([])
+  const [modulCatalog, setModulCatalog] = useState<{ id: number; akses?: string | null; is_premium?: boolean | null }[]>([])
   const [pengumumanList, setPengumumanList] = useState<any[]>([])
   const [membershipList, setMembershipList] = useState<MembershipPlan[]>([])
   const [upgradePlanId, setUpgradePlanId] = useState<number | null>(null)
@@ -164,6 +166,7 @@ export default function DashboardPage() {
       setPaketPendalaman(pp.data ?? [])
       const access = account.data?.role === 'admin' ? 'platinum' : activeAccess(account.data)
       setVideoList((v.data ?? []).filter(item => isComingSoon(item) || (item.aktif !== false && bisaAkses(access, requiredAccess(item, true)))))
+      setModulCatalog((m.data ?? []).filter(item => item.aktif !== false))
       setModulList((m.data ?? []).filter(item => item.aktif !== false && bisaAkses(access, requiredAccess(item, true))))
       setPengumumanList(pg.data ?? [])
       setMembershipList(mb.data ?? [])
@@ -217,6 +220,9 @@ export default function DashboardPage() {
     setUpgradePlanId(null)
     window.scrollTo({ top: 0, behavior: 'auto' })
   }
+
+  const cheapest = new Map(upgradePlans(membershipList).map(plan => [plan.akses, plan.harga]))
+  const priceFrom = (access: AccessLevel) => cheapest.has(access) ? ` · ${rupiah(cheapest.get(access)!)}` : ''
 
   const openUpgrade = (access: AccessLevel) => {
     const plans = membershipList.filter(plan => plan.akses === access)
@@ -281,9 +287,13 @@ export default function DashboardPage() {
                 Kerjakan tryout <ArrowRight size={16} aria-hidden="true" />
               </button>
               <button type="button" className="atlas-button" onClick={() => navTo('paket')}>
-                <Ticket size={16} aria-hidden="true" /> Paket saya
+                <Ticket size={16} aria-hidden="true" /> {learningAccess === 'platinum' ? 'Paket saya' : 'Lihat paket'}
               </button>
             </DashboardHero>
+
+            <MembershipStatus access={statusAkun} isAdmin={profile?.role === 'admin'} expiry={profile?.status_expired ?? null}
+              plans={membershipList} tryouts={paketTO} practices={paketPendalaman} modules={modulCatalog}
+              doneTryouts={new Set(tryoutByPackage.keys())} onCompare={() => navTo('paket')} />
 
             {user && <Reminders userId={user.id} savedCount={savedTryouts.size} started={riwayat.length + practiceAll.length > 0}
               onTryout={() => navTo('tryout')} />}
@@ -360,6 +370,7 @@ export default function DashboardPage() {
         {activeTab === 'tryout' && (
           <div>
             <SectionHead eyebrow="Ujian simulasi" title="Paket tryout" detail="Pilih paket tryout OSN Geografi. Tidak sempat selesai? Simpan dan lanjutkan kapan saja, dari perangkat mana pun." />
+            <LockedSummary access={learningAccess} items={paketTO} noun="paket tryout" plans={membershipList} onCompare={() => navTo('paket')} />
             {savedNotice && <div className="mb-4"><Notice>Tryout tersimpan. Waktu berhenti sampai kamu melanjutkan lewat tombol &ldquo;Lanjutkan tryout&rdquo;.</Notice></div>}
 
             {paketTO.length > 0 && (
@@ -429,7 +440,7 @@ export default function DashboardPage() {
                                 <div className="learn-card-foot">
                                   {locked ? (
                                     <button type="button" onClick={() => openUpgrade(access)} className="atlas-button w-full">
-                                      <Lock size={15} aria-hidden="true" /> Buka dengan {accessLabels[access]}
+                                      <Lock size={15} aria-hidden="true" /> Buka dengan {accessLabels[access]}{priceFrom(access)}
                                     </button>
                                   ) : (
                                     <Link href={`/tryout/${p.id}`} prefetch={false} className="atlas-button atlas-button--primary w-full">
@@ -461,6 +472,7 @@ export default function DashboardPage() {
             <SectionHead eyebrow="Latihan per topik" title="Soal Pendalaman Materi"
               detail={selectedTopik ? undefined : 'Pilih topik, kerjakan paketnya, dan lihat kemajuanmu per topik.'} />
 
+            {!selectedTopik && <LockedSummary access={learningAccess} items={paketPendalaman} noun="paket pendalaman" plans={membershipList} onCompare={() => navTo('paket')} />}
             {!selectedTopik ? (
               <div className="learn-grid">
                 {topikList.map((t, index) => {
@@ -518,7 +530,7 @@ export default function DashboardPage() {
                           <div className="learn-card-foot">
                             {locked ? (
                               <button type="button" onClick={() => openUpgrade(access)} className="atlas-button w-full">
-                                <Lock size={15} aria-hidden="true" /> Buka dengan {accessLabels[access]}
+                                <Lock size={15} aria-hidden="true" /> Buka dengan {accessLabels[access]}{priceFrom(access)}
                               </button>
                             ) : (
                               <a href={`/pendalaman/${p.id}`} className="atlas-button atlas-button--primary w-full">
