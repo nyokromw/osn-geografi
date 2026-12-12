@@ -1,0 +1,31 @@
+Pada awal tahun sembilan puluhan, perairan Grand Banks di lepas pantai Kanada adalah salah satu tempat penangkapan ikan kod terkaya di dunia. Selama ratusan tahun, ikannya seolah tidak pernah habis. Lalu pada tahun seribu sembilan ratus sembilan puluh dua, ikannya tiba-tiba nyaris lenyap, dan sekitar tiga puluh ribu nelayan kehilangan pekerjaan dalam semalam. Padahal ikan adalah sumber daya terbarukan. Kok bisa habis? Kita bahas: tragedi milik bersama dan MSY.
+
+Mulai dari gagasannya. Tahun seribu sembilan ratus enam puluh delapan, ahli ekologi Garrett Hardin menulis esai berjudul The Tragedy of the Commons, atau tragedi milik bersama. Bayangkan padang rumput yang terbuka untuk semua peternak. Setiap peternak berpikir: kalau saya menambah satu sapi, untungnya masuk ke kantong saya sendiri, sedangkan kerusakan rumputnya ditanggung bersama. Karena semua orang berpikir sama, sapi terus bertambah sampai padang rumput rusak dan semua peternak rugi.
+
+Kuncinya ada pada dua sifat. Sumber daya itu sulit dibatasi aksesnya, dan pemakaian satu orang mengurangi jatah orang lain. Laut lepas, udara, air tanah, dan hutan tanpa pengelola punya sifat ini. Ekonom menyebutnya sumber daya akses terbuka (open access).
+
+Lalu berapa banyak ikan yang boleh ditangkap tanpa merusak populasinya? Di sini kita pakai kurva pertumbuhan logistik (logistic growth). Populasi ikan tidak bisa tumbuh tanpa batas. Ada daya dukung (carrying capacity), dilambangkan K, yaitu jumlah maksimum yang bisa ditampung lingkungannya.
+
+Saat populasi masih sedikit, pertambahannya kecil karena induknya sedikit. Saat populasi hampir mencapai K, pertambahannya juga kecil karena makanan dan ruang sudah sesak. Pertambahan terbesar justru terjadi di tengah, yaitu saat populasi setengah dari daya dukung, K dibagi dua.
+
+Pertambahan terbesar itulah yang disebut hasil tangkapan maksimum lestari, atau maximum sustainable yield, disingkat MSY. Kalau kita hanya memanen sebesar pertambahan alaminya, populasi tetap stabil dari tahun ke tahun. Untuk model logistik, rumusnya MSY sama dengan r kali K dibagi empat, dengan r adalah laju pertumbuhan intrinsik.
+
+Kalau tangkapan melebihi MSY terus-menerus, terjadilah tangkap lebih (overfishing). Populasi turun di bawah setengah K, pertambahannya mengecil, nelayan menangkap makin keras, dan populasi makin jatuh. Itulah yang terjadi pada ikan kod di Grand Banks.
+
+Di Indonesia, laut dibagi menjadi sebelas wilayah pengelolaan perikanan, disingkat WPP. Pemerintah menghitung potensi lestari tiap WPP, lalu menetapkan jumlah tangkapan yang diperbolehkan, yaitu sekitar delapan puluh persen dari potensi lestari, sebagai batas aman.
+
+Ancaman lain adalah penangkapan ikan ilegal, tidak dilaporkan, dan tidak diatur, atau IUU fishing (illegal, unreported, and unregulated fishing). Kapal asing yang mencuri ikan di Laut Natuna dan Laut Arafura membuat data tangkapan kacau, sehingga perhitungan MSY pun meleset.
+
+Apakah tragedi milik bersama tidak bisa dihindari? Elinor Ostrom, peraih Nobel Ekonomi tahun dua ribu sembilan, menunjukkan bahwa komunitas lokal bisa mengelola sumber daya bersama dengan aturan mereka sendiri. Indonesia punya banyak contohnya, yaitu hak ulayat laut. Ada sasi di Maluku dan Papua, yang menutup musim tangkap untuk jenis tertentu dalam waktu tertentu. Ada awig-awig di Lombok, dan panglima laot di Aceh yang mengatur sengketa dan cara menangkap ikan.
+
+Sekarang contoh soal OSN. Sebuah populasi ikan pelagis memiliki daya dukung delapan ratus ribu ton dan laju pertumbuhan intrinsik nol koma lima per tahun. Berapa hasil tangkapan maksimum lestarinya, dan pada ukuran populasi berapa hasil itu dicapai? Coba hitung dulu.
+
+MSY sama dengan r kali K dibagi empat, yaitu nol koma lima kali delapan ratus ribu dibagi empat, hasilnya seratus ribu ton per tahun. Hasil itu dicapai saat populasi setengah dari daya dukung, yaitu empat ratus ribu ton. Kalau batas tangkapan yang diperbolehkan delapan puluh persen dari MSY, maka batasnya delapan puluh ribu ton per tahun.
+
+Sekarang dua jebakan. Jebakan pertama: mengira MSY dicapai saat populasi penuh. Justru saat populasi mencapai daya dukung, pertambahannya mendekati nol. Pertambahan terbesar ada di setengah K.
+
+Jebakan kedua: menyamakan akses terbuka dengan milik bersama yang dikelola. Tragedi Hardin terjadi pada sumber daya tanpa aturan. Kalau ada komunitas dengan aturan yang ditaati, seperti sasi, sumber daya bersama justru bisa lestari. Jadi yang salah bukan kebersamaannya, tapi ketiadaan aturannya.
+
+Ringkasannya. Tragedi milik bersama terjadi ketika sumber daya akses terbuka dipakai tanpa aturan. Populasi tumbuh mengikuti kurva logistik dengan batas daya dukung K. MSY dicapai pada setengah K, dengan rumus r kali K dibagi empat. Tangkapan di atas MSY menyebabkan overfishing. Indonesia mengelolanya lewat WPP, pemberantasan IUU fishing, dan hak ulayat laut seperti sasi.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber Daya. Di video berikutnya, kita naik ke darat: hutan dan sumber daya air.
