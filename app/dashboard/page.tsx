@@ -17,6 +17,7 @@ import { ClassroomPanel } from './classroom'
 import { accuracy, activityByDay, ActivityHeatmap, DashboardHero, KpiCard, MeterBar, QuickLink, studyStreak } from './overview'
 import { DrillCard, Reminders, WhatsAppGroups } from './engagement'
 import { LockedSummary, MembershipStatus, upgradePlans } from './membership-status'
+import { MobileNav } from './mobile-nav'
 import './dashboard.css'
 
 const menu = [
@@ -251,7 +252,7 @@ export default function DashboardPage() {
           <LogOut size={16} aria-hidden="true" /><span className="hidden sm:inline">Keluar</span>
         </button>
       </WorkspaceHeader>
-      <div className="atlas-tabs-wrap">
+      <div className="atlas-tabs-wrap dash-toptabs">
         <nav className="atlas-container atlas-tabs" aria-label="Ruang belajar">
           {menu.filter(item => item.key !== 'kelas' || isGuru).map(({ key, label, Icon }) => (
             <button key={key} type="button" aria-current={activeTab === key ? 'page' : undefined} onClick={() => navTo(key)}>
@@ -648,6 +649,7 @@ export default function DashboardPage() {
           </div>
         )}
       </main>
+      <MobileNav active={activeTab} onNavigate={navTo} isGuru={isGuru} upgrade={learningAccess !== 'platinum'} />
     </>
   )
 }
