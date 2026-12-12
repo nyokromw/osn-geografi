@@ -52,6 +52,18 @@ CFG = {
  "b03n08": dict(code="B03-08", acc="#2E6F8E", dark="#0A2230", t=["BAURAN &", "TRANSISI"],
    pts=["Energi primer vs listrik", "Target EBT 23%", "Rasio elektrifikasi", "Trilema energi"],
    line="Seberapa kecil potongan energi terbarukan?", img=(0, 1, 2)),
+ "b03n09": dict(code="B03-09", acc="#1F6F8B", dark="#08222C", t=["TRAGEDI", "MILIK BERSAMA"],
+   pts=["Tragedy of the commons", "Kurva logistik & MSY", "WPP, JTB, dan IUU fishing", "Sasi & hak ulayat"],
+   line="Kenapa ikan kod Kanada bisa habis?", img=(0, 1, 2)),
+ "b03n10": dict(code="B03-10", acc="#2E7A4A", dark="#0B2616", t=["HUTAN &", "AIR"],
+   pts=["Deforestasi vs degradasi", "Hutan mengatur tata air", "Gambut & karhutla", "Indeks Falkenmark"],
+   line="Kenapa asap gambut sampai Singapura?", img=(0, 1, 2)),
+ "b03n11": dict(code="B03-11", acc="#3A7D44", dark="#0F2612", t=["PEMBANGUNAN", "BERKELANJUTAN"],
+   pts=["Brundtland & tiga pilar", "SDGs 2030", "Ekonomi sirkular", "Daya dukung lahan"],
+   line="Ke mana sampah kita berakhir?", img=(0, 1, 2)),
+ "b03n12": dict(code="B03-12", acc="#7A4FA0", dark="#1E1028", t=["HITUNGAN", "SUMBER DAYA"],
+   pts=["Umur cadangan R/P", "Daya PLTA ρgQhη", "Rasio elektrifikasi", "Indeks Falkenmark"],
+   line="Empat soal hitungan + cara cepat", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():
