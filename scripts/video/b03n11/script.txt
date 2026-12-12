@@ -1,0 +1,29 @@
+Coba lihat isi tempat sampah di rumahmu hari ini. Ada bungkus makanan, botol plastik, mungkin sisa sayur. Semua itu dulunya sumber daya alam: minyak bumi, hutan, air, dan tanah pertanian. Kita mengambil, membuat, memakai, lalu membuangnya. Kalau delapan miliar manusia hidup seperti ini terus, apakah bumi cukup? Kita bahas: pembangunan berkelanjutan.
+
+Mulai dari definisinya. Tahun seribu sembilan ratus delapan puluh tujuh, Komisi Dunia untuk Lingkungan dan Pembangunan menerbitkan laporan Our Common Future, yang juga dikenal sebagai Laporan Brundtland. Di sana pembangunan berkelanjutan (sustainable development) didefinisikan sebagai pembangunan yang memenuhi kebutuhan generasi sekarang tanpa mengorbankan kemampuan generasi mendatang untuk memenuhi kebutuhan mereka.
+
+Pembangunan berkelanjutan bertumpu pada tiga pilar: ekonomi, sosial, dan lingkungan. Ketiganya harus seimbang. Pertumbuhan ekonomi yang merusak lingkungan tidak berkelanjutan, begitu juga perlindungan lingkungan yang membuat rakyat miskin.
+
+Gagasan ini lalu diterjemahkan menjadi target global. Tahun dua ribu lima belas, Perserikatan Bangsa-Bangsa menyepakati Tujuan Pembangunan Berkelanjutan, atau Sustainable Development Goals, disingkat SDGs. Isinya tujuh belas tujuan dan seratus enam puluh sembilan target, yang harus dicapai pada tahun dua ribu tiga puluh. SDGs menggantikan Tujuan Pembangunan Milenium, atau MDGs, yang berlaku tahun dua ribu sampai dua ribu lima belas. Di Indonesia, SDGs disebut TPB dan pelaksanaannya diatur dalam Peraturan Presiden Nomor seratus sebelas Tahun dua ribu dua puluh dua.
+
+Beberapa tujuan yang paling dekat dengan bab ini adalah tujuan enam, air bersih dan sanitasi. Tujuan tujuh, energi bersih dan terjangkau. Tujuan dua belas, konsumsi dan produksi yang bertanggung jawab. Tujuan tiga belas, penanganan perubahan iklim. Tujuan empat belas, ekosistem lautan. Dan tujuan lima belas, ekosistem daratan.
+
+Sekarang soal cara kita memakai barang. Ekonomi linear (linear economy) berpola ambil, buat, buang. Sebaliknya, ekonomi sirkular (circular economy) berusaha menjaga bahan tetap beredar selama mungkin, lewat desain yang awet, perbaikan, pemakaian ulang, dan daur ulang. Sampah satu industri dijadikan bahan baku industri lain.
+
+Prinsip yang sering ditanyakan adalah urutan pengelolaan sampah. Yang paling diutamakan adalah mengurangi (reduce), lalu memakai ulang (reuse), baru kemudian mendaur ulang (recycle). Setelah itu pemulihan energi, dan pilihan terakhir adalah pembuangan ke tempat pemrosesan akhir.
+
+Lalu, seberapa banyak yang bisa ditanggung lingkungan? Di sini ada konsep daya dukung lingkungan (carrying capacity), yaitu kemampuan lingkungan mendukung kehidupan manusia dan makhluk hidup lain. Pasangannya adalah daya tampung, yaitu kemampuan lingkungan menyerap zat atau limbah yang masuk ke dalamnya.
+
+Salah satu cara menghitung daya dukung adalah daya dukung lahan pertanian. Rumusnya, luas lahan panen per kapita dibagi luas lahan yang dibutuhkan per kapita untuk swasembada pangan. Kalau hasilnya lebih dari satu, wilayah itu mampu swasembada. Kalau sama dengan satu, seimbang. Kalau kurang dari satu, wilayah itu belum mampu swasembada.
+
+Di tingkat global, dipakai jejak ekologis (ecological footprint), yaitu luas lahan dan perairan yang dibutuhkan untuk memenuhi konsumsi dan menyerap limbah kita. Saat ini umat manusia memakai sumber daya lebih cepat daripada yang bisa dipulihkan bumi dalam setahun. Hari ketika batas tahunan itu terlampaui disebut Earth Overshoot Day, yang belakangan jatuh sekitar akhir Juli atau awal Agustus. Sekarang contoh soal OSN. Sebuah kabupaten memiliki lahan panen tiga puluh ribu hektare dan penduduk dua ratus ribu jiwa. Untuk swasembada pangan, setiap orang membutuhkan nol koma dua hektare lahan panen. Berapa daya dukung lahan pertaniannya, dan berapa jumlah penduduk maksimum yang bisa didukung? Coba hitung dulu.
+
+Lahan panen per kapita sama dengan tiga puluh ribu dibagi dua ratus ribu, yaitu nol koma satu lima hektare. Daya dukungnya nol koma satu lima dibagi nol koma dua, yaitu nol koma tujuh lima. Angkanya kurang dari satu, jadi kabupaten ini belum mampu swasembada pangan. Penduduk maksimum yang bisa didukung adalah tiga puluh ribu dibagi nol koma dua, yaitu seratus lima puluh ribu jiwa.
+
+Sekarang dua jebakan. Jebakan pertama: mengira pembangunan berkelanjutan berarti tidak boleh memakai sumber daya alam. Yang dituntut adalah pemakaian yang tidak melebihi kemampuan pulih dan daya dukungnya, bukan berhenti membangun.
+
+Jebakan kedua: menganggap daur ulang sebagai langkah utama. Dalam urutan pengelolaan sampah, daur ulang ada di urutan ketiga. Yang paling utama adalah mengurangi. Botol yang tidak pernah dibeli tidak perlu didaur ulang.
+
+Ringkasannya. Pembangunan berkelanjutan menurut Laporan Brundtland memenuhi kebutuhan sekarang tanpa mengorbankan generasi mendatang, dengan tiga pilar ekonomi, sosial, dan lingkungan. SDGs berisi tujuh belas tujuan untuk tahun dua ribu tiga puluh. Ekonomi sirkular menjaga bahan tetap beredar, dengan urutan reduce, reuse, recycle. Daya dukung lahan pertanian lebih dari satu berarti mampu swasembada.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber Daya. Di video berikutnya, kita tutup bab ini dengan latihan hitungan sumber daya.
