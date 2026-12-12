@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useState, type ReactNode } from 'react'
 import type { User } from '@supabase/supabase-js'
-import { ArrowRight, BookOpen, CheckCircle2, CircleDashed, ClipboardList, Clock, FileText, LayoutDashboard, Layers3, Lock, LogOut, Megaphone, MessageCircle, Orbit, ShieldCheck, Ticket, UserRound, Users, Video } from 'lucide-react'
+import { ArrowRight, BookOpen, CheckCircle2, CircleDashed, ClipboardList, Clock, FileText, LayoutDashboard, Layers3, Lock, LogOut, Megaphone, MessageCircle, Orbit, ShieldCheck, Ticket, Trophy, UserRound, Users, Video } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { MembershipPlans } from '../components/membership-plans'
 import { PaymentHistory } from '../components/payment-history'
@@ -441,6 +441,9 @@ export default function DashboardPage() {
                                   {done.length ? <><CheckCircle2 size={14} aria-hidden="true" /> Dikerjakan {done.length}× · terbaik {Number.isFinite(best) ? best : '—'} poin</>
                                     : <><CircleDashed size={14} aria-hidden="true" /> Belum dikerjakan</>}
                                 </span>
+                                {done.length > 0 && <Link href={`/peringkat/${p.id}`} prefetch={false} className="to-card-rank">
+                                  <Trophy size={13} aria-hidden="true" /> Lihat peringkat
+                                </Link>}
                                 {saved && !locked && <span className="tryout-saved to-card-saved">
                                   Tersimpan: {saved.answered} soal dijawab · sisa {Math.floor(saved.sisa / 3600)}:{String(Math.floor(saved.sisa / 60) % 60).padStart(2, '0')}:{String(saved.sisa % 60).padStart(2, '0')}
                                 </span>}

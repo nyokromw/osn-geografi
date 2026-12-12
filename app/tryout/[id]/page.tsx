@@ -9,6 +9,7 @@ import { PageLoading, WorkspaceHeader } from '../../components/atlas'
 import { ExamResults, ExamScreen, formatTime, type ExamScore, type Question, type SaveState } from '../../components/exam'
 import { UpgradeOffer } from '../../components/upgrade-offer'
 import { NextStep, RankCard, type Rank } from '../../components/next-step'
+import { Leaderboard } from '../../components/leaderboard'
 import type { AccessLevel } from '../../lib/membership'
 
 type Answers = Record<number, string>
@@ -181,7 +182,7 @@ export default function TryoutPage() {
   const title = paket?.nama || 'Tryout'
   if (submitted && hasil) return (
     <ExamResults mode="Tryout" title={title} score={hasil} questions={soalList} answers={jawaban} topics={topics}
-      offer={<>{rank && <RankCard rank={rank} />}<NextStep score={hasil} /><UpgradeOffer access={access} mode="Tryout" /></>} />
+      offer={<>{rank && <><RankCard rank={rank} /><div className="atlas-card mt-4 p-4 sm:p-5"><Leaderboard paketId={paketId} limit={10} more /></div></>}<NextStep score={hasil} /><UpgradeOffer access={access} mode="Tryout" /></>} />
   )
 
   if (resumeOffer && !started) {
