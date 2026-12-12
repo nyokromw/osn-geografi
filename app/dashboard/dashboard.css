@@ -407,3 +407,22 @@
   .dash-sheet strong { display: flex; align-items: center; gap: .4rem; font-size: .95rem; }
   .dash-sheet small { display: block; margin-top: .1rem; color: var(--color-gray-500); font-size: .8rem; }
 }
+
+/* Tryout list on phones: compact rows instead of tall cards */
+.to-short { display: none; }
+@media (max-width: 40rem) {
+  .learn-grid:has(> .to-card) { gap: .5rem; }
+  .to-card .learn-card-body {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .3rem .75rem; padding: .75rem .85rem;
+  }
+  .to-card .learn-card-body > * { grid-column: 1; }
+  .to-card-extra { display: none; }
+  .to-card-top { flex-wrap: wrap; justify-content: flex-start; gap: .3rem .6rem; }
+  .to-card-top .learn-status { white-space: nowrap; }
+  .to-card[data-locked="true"] .learn-status[data-done="false"] { display: none; }
+  .to-card-saved { grid-column: 1 / -1 !important; }
+  .to-card-foot { grid-column: 2 !important; grid-row: 1 / span 3; margin: 0; padding: 0; }
+  .to-card-foot .atlas-button { width: auto; min-height: 2.75rem; padding-inline: .8rem; }
+  .to-long { display: none; }
+  .to-short { display: inline; }
+}

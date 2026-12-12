@@ -422,30 +422,36 @@ export default function DashboardPage() {
                           const best = done.length ? Math.max(...done.map(row => row.total_poin ?? -Infinity)) : null
                           const saved = savedTryouts.get(p.id)
                           return (
-                            <article key={p.id} className="learn-card" data-locked={locked}>
+                            <article key={p.id} className="learn-card to-card" data-locked={locked}>
                               <div className="learn-card-body">
-                                <div className="flex items-start justify-between gap-2">
+                                <div className="to-card-top flex items-start justify-between gap-2">
                                   <QuestionAccessBadge access={access} />
                                   {p.durasi_menit ? <span className="learn-status"><Clock size={13} aria-hidden="true" /> {p.durasi_menit} menit</span> : null}
                                 </div>
                                 <h5>{p.nama}</h5>
-                                {p.tahun && <p className="learn-card-meta">Tahun {p.tahun}</p>}
-                                {p.deskripsi && <p className="text-xs leading-relaxed text-gray-600">{p.deskripsi}</p>}
+                                {p.tahun && <p className="learn-card-meta to-card-extra">Tahun {p.tahun}</p>}
+                                {p.deskripsi && <p className="to-card-extra text-xs leading-relaxed text-gray-600">{p.deskripsi}</p>}
                                 <span className="learn-status" data-done={done.length > 0}>
                                   {done.length ? <><CheckCircle2 size={14} aria-hidden="true" /> Dikerjakan {done.length}× · terbaik {Number.isFinite(best) ? best : '—'} poin</>
                                     : <><CircleDashed size={14} aria-hidden="true" /> Belum dikerjakan</>}
                                 </span>
-                                {saved && !locked && <span className="tryout-saved">
+                                {saved && !locked && <span className="tryout-saved to-card-saved">
                                   Tersimpan: {saved.answered} soal dijawab · sisa {Math.floor(saved.sisa / 3600)}:{String(Math.floor(saved.sisa / 60) % 60).padStart(2, '0')}:{String(saved.sisa % 60).padStart(2, '0')}
                                 </span>}
-                                <div className="learn-card-foot">
+                                <div className="learn-card-foot to-card-foot">
                                   {locked ? (
-                                    <button type="button" onClick={() => openUpgrade(access)} className="atlas-button w-full">
-                                      <Lock size={15} aria-hidden="true" /> Buka dengan {accessLabels[access]}{priceFrom(access)}
+                                    <button type="button" onClick={() => openUpgrade(access)} className="atlas-button w-full"
+                                      aria-label={`Buka ${p.nama} dengan ${accessLabels[access]}${priceFrom(access)}`}>
+                                      <Lock size={15} aria-hidden="true" />
+                                      <span className="to-long">Buka dengan {accessLabels[access]}{priceFrom(access)}</span>
+                                      <span className="to-short">{cheapest.has(access) ? rupiah(cheapest.get(access)!) : accessLabels[access]}</span>
                                     </button>
                                   ) : (
-                                    <Link href={`/tryout/${p.id}`} prefetch={false} className="atlas-button atlas-button--primary w-full">
-                                      {saved ? 'Lanjutkan tryout' : done.length ? 'Kerjakan lagi' : 'Mulai tryout'} <ArrowRight size={15} aria-hidden="true" />
+                                    <Link href={`/tryout/${p.id}`} prefetch={false} className="atlas-button atlas-button--primary w-full"
+                                      aria-label={`${saved ? 'Lanjutkan' : done.length ? 'Kerjakan lagi' : 'Mulai'} ${p.nama}`}>
+                                      <span className="to-long">{saved ? 'Lanjutkan tryout' : done.length ? 'Kerjakan lagi' : 'Mulai tryout'}</span>
+                                      <span className="to-short">{saved ? 'Lanjut' : done.length ? 'Ulangi' : 'Mulai'}</span>
+                                      <ArrowRight size={15} aria-hidden="true" />
                                     </Link>
                                   )}
                                 </div>
