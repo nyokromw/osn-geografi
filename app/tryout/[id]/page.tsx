@@ -45,6 +45,7 @@ export default function TryoutPage() {
   const [resumeOffer, setResumeOffer] = useState<SavedProgress | null>(null)
   const [submitted, setSubmitted] = useState(false)
   const [hasil, setHasil] = useState<ExamScore | null>(null)
+  const [topics, setTopics] = useState<Record<number, string>>()
   const [userId, setUserId] = useState<string | null>(null)
   const [access, setAccess] = useState<AccessLevel>('gratis')
   const [saveState, setSaveState] = useState<SaveState>({ status: 'idle' })
@@ -153,6 +154,10 @@ export default function TryoutPage() {
       supabase.rpc('peringkat_tryout', { p_paket: paketId }),
     ])
     if (ranking.data) setRank(ranking.data as Rank)
+    if (soalList.some(s => s.topik_id)) {
+      const { data } = await supabase.from('topik_materi').select('id, nama')
+      if (data) setTopics(Object.fromEntries(data.map(t => [t.id, t.nama])))
+    }
     setHasil({ benar, salah, kosong, totalPoin })
     setSubmitted(true)
   }, [userId, paket, soalList, jawaban, paketId])
@@ -175,7 +180,7 @@ export default function TryoutPage() {
 
   const title = paket?.nama || 'Tryout'
   if (submitted && hasil) return (
-    <ExamResults mode="Tryout" title={title} score={hasil} questions={soalList} answers={jawaban}
+    <ExamResults mode="Tryout" title={title} score={hasil} questions={soalList} answers={jawaban} topics={topics}
       offer={<>{rank && <RankCard rank={rank} />}<NextStep score={hasil} /><UpgradeOffer access={access} mode="Tryout" /></>} />
   )
 
