@@ -1,0 +1,376 @@
+1
+00:00:03,000 --> 00:00:06,250
+Banyak siswa takut dengan soal hitungan di OSN Geografi.
+
+2
+00:00:06,390 --> 00:00:09,590
+Padahal kalau dilihat lagi, rumusnya sedikit, dan yang paling sering membuat
+
+3
+00:00:09,640 --> 00:00:10,890
+salah justru satuannya.
+
+4
+00:00:11,260 --> 00:00:14,710
+Hari ini kita latihan empat soal hitungan dari bab sumber daya, satu per
+
+5
+00:00:14,760 --> 00:00:16,730
+satu, lengkap dengan cara cepatnya.
+
+6
+00:00:16,830 --> 00:00:18,350
+Siapkan kertas dan pensil.
+
+7
+00:00:18,490 --> 00:00:19,200
+Kita bahas:
+
+8
+00:00:19,220 --> 00:00:20,410
+hitungan sumber daya.
+
+9
+00:00:20,670 --> 00:00:23,100
+Soal pertama, umur cadangan.
+
+10
+00:00:23,450 --> 00:00:28,000
+Ingat lagi rasio cadangan terhadap produksi, atau reserve to production
+
+11
+00:00:28,050 --> 00:00:29,930
+ratio, disingkat R per P.
+
+12
+00:00:30,510 --> 00:00:33,970
+Rumusnya cadangan terbukti dibagi produksi per tahun.
+
+13
+00:00:34,370 --> 00:00:38,500
+Hasilnya adalah jumlah tahun cadangan itu akan habis jika produksi tetap.
+
+14
+00:00:39,200 --> 00:00:43,580
+Sebuah negara memiliki cadangan minyak terbukti tiga miliar barel dan memproduksi
+
+15
+00:00:43,630 --> 00:00:45,950
+seratus lima puluh juta barel per tahun.
+
+16
+00:00:46,320 --> 00:00:47,610
+Berapa umur cadangannya?
+
+17
+00:00:48,100 --> 00:00:48,950
+Coba hitung dulu.
+
+18
+00:00:53,730 --> 00:00:56,080
+Tiga miliar sama dengan tiga ribu juta.
+
+19
+00:00:56,470 --> 00:01:00,580
+Tiga ribu juta dibagi seratus lima puluh juta sama dengan dua puluh tahun.
+
+20
+00:01:01,170 --> 00:01:03,110
+Tapi ingat, angka ini anggapan.
+
+21
+00:01:03,400 --> 00:01:05,800
+Kalau produksi naik, umurnya lebih pendek.
+
+22
+00:01:05,970 --> 00:01:08,620
+Kalau ditemukan cadangan baru, umurnya lebih panjang.
+
+23
+00:01:08,890 --> 00:01:11,360
+Jadi R per P bukan ramalan pasti.
+
+24
+00:01:11,900 --> 00:01:14,330
+Soal kedua, daya PLTA.
+
+25
+00:01:14,790 --> 00:01:18,200
+Rumusnya P sama dengan rho g Q h eta.
+
+26
+00:01:18,710 --> 00:01:23,070
+Sebuah PLTA memiliki debit lima puluh meter kubik per detik, tinggi jatuh
+
+27
+00:01:23,120 --> 00:01:26,460
+delapan puluh meter, dan efisiensi delapan puluh lima persen.
+
+28
+00:01:26,890 --> 00:01:30,960
+Massa jenis air seribu kilogram per meter kubik, dan gravitasi sembilan
+
+29
+00:01:31,010 --> 00:01:33,060
+koma delapan meter per detik kuadrat.
+
+30
+00:01:33,330 --> 00:01:34,960
+Berapa dayanya dalam megawatt?
+
+31
+00:01:35,440 --> 00:01:36,770
+Kalikan satu per satu.
+
+32
+00:01:37,170 --> 00:01:40,850
+Seribu kali sembilan koma delapan sama dengan sembilan ribu delapan ratus.
+
+33
+00:01:41,110 --> 00:01:43,900
+Kali lima puluh sama dengan empat ratus sembilan puluh ribu.
+
+34
+00:01:44,170 --> 00:01:47,740
+Kali delapan puluh sama dengan tiga puluh sembilan juta dua ratus ribu.
+
+35
+00:01:48,090 --> 00:01:51,620
+Kali nol koma delapan lima sama dengan tiga puluh tiga juta tiga ratus dua
+
+36
+00:01:51,670 --> 00:01:52,560
+puluh ribu watt.
+
+37
+00:01:53,020 --> 00:01:55,710
+Bagi satu juta untuk mengubah watt menjadi megawatt.
+
+38
+00:01:55,940 --> 00:01:58,300
+Hasilnya sekitar tiga puluh tiga megawatt.
+
+39
+00:01:58,860 --> 00:02:03,060
+Cara cepatnya, untuk air, rho kali g kira-kira sepuluh ribu.
+
+40
+00:02:03,430 --> 00:02:07,570
+Jadi daya dalam kilowatt kira-kira sama dengan sepuluh kali Q kali h kali
+
+41
+00:02:07,620 --> 00:02:08,170
+eta.
+
+42
+00:02:08,520 --> 00:02:12,470
+Sepuluh kali lima puluh kali delapan puluh kali nol koma delapan lima, sekitar
+
+43
+00:02:12,520 --> 00:02:14,190
+tiga puluh empat ribu kilowatt.
+
+44
+00:02:14,530 --> 00:02:17,100
+Hasilnya mendekati, cukup untuk memilih jawaban.
+
+45
+00:02:17,710 --> 00:02:20,250
+Soal ketiga, rasio elektrifikasi.
+
+46
+00:02:20,810 --> 00:02:23,990
+Sebuah kabupaten memiliki dua belas ribu lima ratus rumah tangga.
+
+47
+00:02:24,300 --> 00:02:27,380
+Sebanyak sepuluh ribu tujuh ratus lima puluh rumah tangga sudah mendapat
+
+48
+00:02:27,430 --> 00:02:27,930
+listrik.
+
+49
+00:02:28,190 --> 00:02:32,420
+Berapa rasio elektrifikasinya, dan berapa rumah tangga lagi yang harus disambung
+
+50
+00:02:32,470 --> 00:02:34,870
+agar mencapai sembilan puluh lima persen?
+
+51
+00:02:35,630 --> 00:02:40,050
+Rasio elektrifikasi sama dengan sepuluh ribu tujuh ratus lima puluh dibagi
+
+52
+00:02:40,100 --> 00:02:44,270
+dua belas ribu lima ratus, kali seratus persen, yaitu delapan puluh enam
+
+53
+00:02:44,320 --> 00:02:44,830
+persen.
+
+54
+00:02:45,320 --> 00:02:48,920
+Target sembilan puluh lima persen dari dua belas ribu lima ratus adalah
+
+55
+00:02:48,970 --> 00:02:51,470
+sebelas ribu delapan ratus tujuh puluh lima.
+
+56
+00:02:51,680 --> 00:02:55,600
+Jadi masih harus disambung seribu seratus dua puluh lima rumah tangga.
+
+57
+00:02:56,320 --> 00:02:58,000
+Soal keempat, gabungan.
+
+58
+00:02:58,570 --> 00:03:02,930
+Sebuah pulau memiliki air terbarukan dua koma empat miliar meter kubik per
+
+59
+00:03:02,980 --> 00:03:04,990
+tahun dan penduduk dua juta jiwa.
+
+60
+00:03:05,330 --> 00:03:08,630
+Penduduknya tumbuh hingga dua kali lipat dalam tiga puluh tahun.
+
+61
+00:03:08,910 --> 00:03:13,160
+Bagaimana kategori indeks Falkenmark-nya sekarang dan tiga puluh tahun lagi?
+
+62
+00:03:13,650 --> 00:03:18,700
+Sekarang, dua koma empat miliar dibagi dua juta sama dengan seribu dua ratus
+
+63
+00:03:18,750 --> 00:03:21,990
+meter kubik per orang per tahun, kategori tekanan air.
+
+64
+00:03:22,350 --> 00:03:26,630
+Tiga puluh tahun lagi, penduduknya empat juta, sehingga indeksnya enam ratus,
+
+65
+00:03:26,680 --> 00:03:28,590
+kategori kelangkaan air.
+
+66
+00:03:28,990 --> 00:03:30,650
+Pola ini sering muncul di soal:
+
+67
+00:03:30,670 --> 00:03:34,730
+sumber dayanya tetap, tapi penduduk bertambah, sehingga ketersediaan per
+
+68
+00:03:34,780 --> 00:03:35,760
+kapita turun.
+
+69
+00:03:36,490 --> 00:03:39,520
+Sekarang dua jebakan yang paling sering membuat salah.
+
+70
+00:03:39,690 --> 00:03:40,740
+Jebakan pertama:
+
+71
+00:03:40,820 --> 00:03:41,820
+salah satuan.
+
+72
+00:03:42,000 --> 00:03:47,820
+Juta dan miliar, watt dan megawatt, megawatt dan megawatt jam, liter dan
+
+73
+00:03:47,870 --> 00:03:48,870
+meter kubik.
+
+74
+00:03:49,080 --> 00:03:51,250
+Satu meter kubik sama dengan seribu liter.
+
+75
+00:03:51,460 --> 00:03:55,050
+Biasakan menulis satuan di setiap langkah, jangan hanya angkanya.
+
+76
+00:03:55,100 --> 00:03:59,550
+Banyak jawaban benar caranya, tapi salah karena nolnya kurang tiga.
+
+77
+00:04:00,040 --> 00:04:00,970
+Jebakan kedua:
+
+78
+00:04:00,990 --> 00:04:03,210
+lupa mengubah persen menjadi desimal.
+
+79
+00:04:03,290 --> 00:04:07,550
+Efisiensi delapan puluh lima persen ditulis nol koma delapan lima, bukan
+
+80
+00:04:07,600 --> 00:04:08,810
+delapan puluh lima.
+
+81
+00:04:08,980 --> 00:04:11,470
+Kalau lupa, hasilnya seratus kali lipat.
+
+82
+00:04:12,170 --> 00:04:12,970
+Ringkasannya.
+
+83
+00:04:13,250 --> 00:04:16,590
+Umur cadangan sama dengan cadangan dibagi produksi per tahun.
+
+84
+00:04:16,900 --> 00:04:22,380
+Daya PLTA sama dengan rho g Q h eta, dengan cara cepat sepuluh kali Q kali
+
+85
+00:04:22,430 --> 00:04:24,130
+h kali eta dalam kilowatt.
+
+86
+00:04:24,150 --> 00:04:29,450
+Rasio elektrifikasi sama dengan rumah tangga berlistrik dibagi seluruh rumah
+
+87
+00:04:29,500 --> 00:04:30,130
+tangga.
+
+88
+00:04:30,530 --> 00:04:36,020
+Indeks Falkenmark sama dengan air terbarukan dibagi jumlah penduduk.
+
+89
+00:04:36,040 --> 00:04:37,940
+Dan selalu tulis satuannya.
+
+90
+00:04:38,350 --> 00:04:41,850
+Latihan soalnya ada di OSNGEO.
+
+91
+00:04:41,870 --> 00:04:47,260
+id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber
+
+92
+00:04:47,310 --> 00:04:47,890
+Daya.
+
+93
+00:04:47,910 --> 00:04:49,370
+Dengan ini Bab 3 selesai.
+
+94
+00:04:49,570 --> 00:04:51,080
+Sampai jumpa di bab berikutnya.
+

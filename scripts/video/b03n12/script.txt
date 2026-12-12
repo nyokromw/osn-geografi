@@ -1,0 +1,29 @@
+Banyak siswa takut dengan soal hitungan di OSN Geografi. Padahal kalau dilihat lagi, rumusnya sedikit, dan yang paling sering membuat salah justru satuannya. Hari ini kita latihan empat soal hitungan dari bab sumber daya, satu per satu, lengkap dengan cara cepatnya. Siapkan kertas dan pensil. Kita bahas: hitungan sumber daya.
+
+Soal pertama, umur cadangan. Ingat lagi rasio cadangan terhadap produksi, atau reserve to production ratio, disingkat R per P. Rumusnya cadangan terbukti dibagi produksi per tahun. Hasilnya adalah jumlah tahun cadangan itu akan habis jika produksi tetap.
+
+Sebuah negara memiliki cadangan minyak terbukti tiga miliar barel dan memproduksi seratus lima puluh juta barel per tahun. Berapa umur cadangannya? Coba hitung dulu.
+
+Tiga miliar sama dengan tiga ribu juta. Tiga ribu juta dibagi seratus lima puluh juta sama dengan dua puluh tahun. Tapi ingat, angka ini anggapan. Kalau produksi naik, umurnya lebih pendek. Kalau ditemukan cadangan baru, umurnya lebih panjang. Jadi R per P bukan ramalan pasti.
+
+Soal kedua, daya PLTA. Rumusnya P sama dengan rho g Q h eta. Sebuah PLTA memiliki debit lima puluh meter kubik per detik, tinggi jatuh delapan puluh meter, dan efisiensi delapan puluh lima persen. Massa jenis air seribu kilogram per meter kubik, dan gravitasi sembilan koma delapan meter per detik kuadrat. Berapa dayanya dalam megawatt?
+
+Kalikan satu per satu. Seribu kali sembilan koma delapan sama dengan sembilan ribu delapan ratus. Kali lima puluh sama dengan empat ratus sembilan puluh ribu. Kali delapan puluh sama dengan tiga puluh sembilan juta dua ratus ribu. Kali nol koma delapan lima sama dengan tiga puluh tiga juta tiga ratus dua puluh ribu watt. Bagi satu juta untuk mengubah watt menjadi megawatt. Hasilnya sekitar tiga puluh tiga megawatt.
+
+Cara cepatnya, untuk air, rho kali g kira-kira sepuluh ribu. Jadi daya dalam kilowatt kira-kira sama dengan sepuluh kali Q kali h kali eta. Sepuluh kali lima puluh kali delapan puluh kali nol koma delapan lima, sekitar tiga puluh empat ribu kilowatt. Hasilnya mendekati, cukup untuk memilih jawaban.
+
+Soal ketiga, rasio elektrifikasi. Sebuah kabupaten memiliki dua belas ribu lima ratus rumah tangga. Sebanyak sepuluh ribu tujuh ratus lima puluh rumah tangga sudah mendapat listrik. Berapa rasio elektrifikasinya, dan berapa rumah tangga lagi yang harus disambung agar mencapai sembilan puluh lima persen?
+
+Rasio elektrifikasi sama dengan sepuluh ribu tujuh ratus lima puluh dibagi dua belas ribu lima ratus, kali seratus persen, yaitu delapan puluh enam persen. Target sembilan puluh lima persen dari dua belas ribu lima ratus adalah sebelas ribu delapan ratus tujuh puluh lima. Jadi masih harus disambung seribu seratus dua puluh lima rumah tangga.
+
+Soal keempat, gabungan. Sebuah pulau memiliki air terbarukan dua koma empat miliar meter kubik per tahun dan penduduk dua juta jiwa. Penduduknya tumbuh hingga dua kali lipat dalam tiga puluh tahun. Bagaimana kategori indeks Falkenmark-nya sekarang dan tiga puluh tahun lagi?
+
+Sekarang, dua koma empat miliar dibagi dua juta sama dengan seribu dua ratus meter kubik per orang per tahun, kategori tekanan air. Tiga puluh tahun lagi, penduduknya empat juta, sehingga indeksnya enam ratus, kategori kelangkaan air. Pola ini sering muncul di soal: sumber dayanya tetap, tapi penduduk bertambah, sehingga ketersediaan per kapita turun.
+
+Sekarang dua jebakan yang paling sering membuat salah. Jebakan pertama: salah satuan. Juta dan miliar, watt dan megawatt, megawatt dan megawatt jam, liter dan meter kubik. Satu meter kubik sama dengan seribu liter. Biasakan menulis satuan di setiap langkah, jangan hanya angkanya. Banyak jawaban benar caranya, tapi salah karena nolnya kurang tiga.
+
+Jebakan kedua: lupa mengubah persen menjadi desimal. Efisiensi delapan puluh lima persen ditulis nol koma delapan lima, bukan delapan puluh lima. Kalau lupa, hasilnya seratus kali lipat.
+
+Ringkasannya. Umur cadangan sama dengan cadangan dibagi produksi per tahun. Daya PLTA sama dengan rho g Q h eta, dengan cara cepat sepuluh kali Q kali h kali eta dalam kilowatt. Rasio elektrifikasi sama dengan rumah tangga berlistrik dibagi seluruh rumah tangga. Indeks Falkenmark sama dengan air terbarukan dibagi jumlah penduduk. Dan selalu tulis satuannya.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber Daya. Dengan ini Bab 3 selesai. Sampai jumpa di bab berikutnya.
