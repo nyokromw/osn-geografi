@@ -123,6 +123,7 @@ export default function DashboardPage() {
 
       const params = new URLSearchParams(window.location.search)
       const tab = params.get('tab')
+      let openBab = 0
       if (params.get('akses') === 'ditolak') {
         setAccessDenied(true)
         setActiveTab('paket')
@@ -132,6 +133,7 @@ export default function DashboardPage() {
         if (params.get('tersimpan')) setSavedNotice(true)
         const bab = Number(params.get('bab'))
         if (tab === 'video' && Number.isSafeInteger(bab) && bab > 0) setVideoBab(bab)
+        if (tab === 'pendalaman' && Number.isSafeInteger(bab) && bab > 0) openBab = bab
         window.history.replaceState({}, '', '/dashboard')
       }
 
@@ -167,6 +169,7 @@ export default function DashboardPage() {
       setLoadErrors({ tryout: !!tryouts.error, latihan: !!practices.error })
       setPaketTO(pt.data ?? [])
       setTopikList(tp.data ?? [])
+      if (openBab) setSelectedTopik((tp.data ?? []).find(t => t.id === openBab) ?? null)
       setPaketPendalaman(pp.data ?? [])
       const access = account.data?.role === 'admin' ? 'platinum' : activeAccess(account.data)
       setVideoList((v.data ?? []).filter(item => isComingSoon(item) || (item.aktif !== false && bisaAkses(access, requiredAccess(item, true)))))

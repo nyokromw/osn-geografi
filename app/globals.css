@@ -575,3 +575,38 @@ button:not(:disabled) { cursor: pointer; }
 .pay-trust svg { flex: none; margin-top: .1rem; color: var(--color-forest-600); }
 .pay-help { display: flex; align-items: center; justify-content: center; gap: .4rem; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--color-gray-200); font-size: .85rem; font-weight: 600; color: var(--color-forest-700); text-align: center; }
 .pay-help:hover { text-decoration: underline; }
+
+/* Exam results: score ring, per-chapter analysis, review filter */
+.exam-score { display: flex; align-items: center; gap: 1.1rem; }
+.exam-score-ring { --pct: 0; flex: none; display: grid; place-items: center; width: 5.5rem; height: 5.5rem; border-radius: 50%;
+  background: radial-gradient(closest-side, var(--color-white) 76%, transparent 77%), conic-gradient(var(--color-forest-600) calc(var(--pct) * 1%), var(--color-gray-200) 0); }
+.exam-score-ring span { font-size: 1.25rem; font-weight: 800; color: var(--color-forest-900); font-variant-numeric: tabular-nums; }
+.exam-score-label { font-size: .8rem; font-weight: 600; color: var(--color-gray-500); }
+.exam-score-value { font-size: 2.25rem; font-weight: 800; line-height: 1.1; color: var(--color-gray-900); font-variant-numeric: tabular-nums; }
+.exam-score-value small { font-size: .9rem; font-weight: 600; color: var(--color-gray-500); }
+.exam-score-note { margin-top: .2rem; font-size: .85rem; color: var(--color-gray-600); }
+.exam-topics { padding: 1.25rem; }
+.exam-topics ol { margin-top: .9rem; display: grid; gap: .75rem; }
+.exam-topics li { display: grid; gap: .3rem; }
+.exam-topic-head { display: flex; justify-content: space-between; gap: .75rem; font-size: .85rem; }
+.exam-topic-head strong { min-width: 0; font-weight: 600; color: var(--color-gray-800); }
+.exam-topic-head span { flex: none; color: var(--color-gray-600); font-variant-numeric: tabular-nums; }
+.exam-topics li[data-weak] .exam-topic-head strong { color: var(--color-gray-900); font-weight: 700; }
+.exam-topic-bar { height: .45rem; border-radius: 99px; background: var(--color-gray-100); overflow: hidden; }
+.exam-topic-bar i { display: block; height: 100%; border-radius: inherit; background: var(--color-forest-500); }
+.exam-topic-bar i[data-level="mid"] { background: #e8a33d; }
+.exam-topic-bar i[data-level="low"] { background: #d9534f; }
+.exam-topic-link { display: inline-flex; align-items: center; gap: .25rem; font-size: .8rem; font-weight: 700; }
+.exam-review-filter { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; }
+.exam-review-filter button { display: inline-flex; align-items: center; gap: .35rem; padding: .4rem .75rem; border: 1px solid var(--color-gray-200); border-radius: 99px; background: var(--color-white); font-size: .85rem; font-weight: 600; color: var(--color-gray-700); }
+.exam-review-filter button span { min-width: 1.4rem; padding: 0 .35rem; border-radius: 99px; background: var(--color-gray-100); font-size: .75rem; text-align: center; font-variant-numeric: tabular-nums; }
+.exam-review-filter button[aria-pressed="true"] { border-color: var(--color-forest-700); background: var(--color-forest-700); color: var(--color-white); }
+.exam-review-filter button[aria-pressed="true"] span { background: rgba(255,255,255,.2); }
+.exam-review-filter button:disabled { opacity: .45; }
+.exam-review-answers { margin-top: .75rem; display: grid; gap: .35rem; }
+.exam-review-answers p { display: grid; gap: .05rem; padding: .45rem .65rem; border-radius: .55rem; font-size: .85rem; }
+.exam-review-answers span { font-size: .72rem; font-weight: 600; color: var(--color-gray-500); }
+.exam-review-answers strong { font-weight: 600; }
+.exam-review-answers p[data-kind="benar"] { background: var(--color-forest-50); color: var(--color-forest-900); }
+.exam-review-answers p[data-kind="salah"] { background: #fdecec; color: #8f1d1d; }
+.exam-review-answers p[data-kind="kosong"] { background: var(--color-gray-50, #f7f7f2); color: var(--color-gray-700); }

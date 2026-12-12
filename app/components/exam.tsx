@@ -13,6 +13,7 @@ export type Question = {
   jawaban_benar: string
   pembahasan?: string | null
   gambar_url?: string | null
+  topik_id?: number | null
 } & Partial<Record<`pilihan_${typeof options[number]}`, string | null>>
 
 export type ExamScore = { benar: number; salah: number; kosong: number; totalPoin: number }
@@ -333,11 +334,54 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
   )
 }
 
-export function ExamResults({ mode, title, score, questions, answers, offer }: {
-  mode: ExamMode; title: string; score: ExamScore; questions: Question[]; answers: Answers; offer?: ReactNode
+type ReviewFilter = 'salah' | 'kosong' | 'benar' | 'semua'
+const PAGE = 20
+
+/** Per-chapter accuracy, weakest first. Only for packages whose questions are tagged with a chapter. */
+function TopicBreakdown({ questions, answers, topics }: { questions: Question[]; answers: Answers; topics: Record<number, string> }) {
+  const [all, setAll] = useState(false)
+  const tagged = questions.filter(q => q.topik_id && topics[q.topik_id])
+  if (tagged.length < questions.length / 2) return null
+  const rows = Object.values(tagged.reduce<Record<number, { id: number; name: string; right: number; total: number }>>((acc, q) => {
+    const row = acc[q.topik_id!] ??= { id: q.topik_id!, name: topics[q.topik_id!], right: 0, total: 0 }
+    row.total++
+    if (answers[q.id] === q.jawaban_benar) row.right++
+    return acc
+  }, {})).map(r => ({ ...r, pct: Math.round(r.right / r.total * 100) })).sort((a, b) => a.pct - b.pct || b.total - a.total)
+  return (
+    <section className="atlas-card exam-topics mt-6" aria-labelledby="topics-title">
+      <span className="dash-eyebrow">Analisis per bab</span>
+      <h2 id="topics-title" className="text-lg font-bold">Bab yang perlu kamu kuatkan</h2>
+      <p className="mt-1 text-sm text-gray-600">Diurutkan dari akurasi terendah. Mulai latihan dari bab paling atas.</p>
+      <ol>
+        {(all ? rows : rows.slice(0, 5)).map((r, i) => (
+          <li key={r.id} data-weak={i < 3 && r.pct < 60 ? true : undefined}>
+            <div className="exam-topic-head"><strong>{r.name}</strong><span>{r.right}/{r.total} benar · {r.pct}%</span></div>
+            <div className="exam-topic-bar" aria-hidden="true"><i style={{ width: `${Math.max(2, r.pct)}%` }} data-level={r.pct >= 70 ? 'good' : r.pct >= 40 ? 'mid' : 'low'} /></div>
+            {i < 3 && r.pct < 60 && <Link href={`/dashboard?tab=pendalaman&bab=${r.id}`} className="atlas-link exam-topic-link">Latihan bab ini <ArrowRight size={14} aria-hidden="true" /></Link>}
+          </li>
+        ))}
+      </ol>
+      {rows.length > 5 && <button type="button" className="atlas-link mt-3 text-sm font-semibold" aria-expanded={all} onClick={() => setAll(v => !v)}>
+        {all ? 'Tampilkan 5 bab terlemah saja' : `Lihat semua ${rows.length} bab`}
+      </button>}
+    </section>
+  )
+}
+
+export function ExamResults({ mode, title, score, questions, answers, offer, topics }: {
+  mode: ExamMode; title: string; score: ExamScore; questions: Question[]; answers: Answers; offer?: ReactNode; topics?: Record<number, string>
 }) {
   // The exam screen is usually scrolled to the question list when it is submitted; start the result at the score.
   useEffect(() => { window.scrollTo({ top: 0, behavior: 'auto' }) }, [])
+  const total = questions.length || score.benar + score.salah + score.kosong
+  const accuracy = total ? Math.round(score.benar / total * 100) : 0
+  const stateOf = (q: Question): Exclude<ReviewFilter, 'semua'> => !answers[q.id] ? 'kosong' : answers[q.id] === q.jawaban_benar ? 'benar' : 'salah'
+  const counts = { salah: score.salah, kosong: score.kosong, benar: score.benar, semua: total }
+  const [filter, setFilter] = useState<ReviewFilter>(score.salah ? 'salah' : score.kosong ? 'kosong' : 'semua')
+  const [shown, setShown] = useState(PAGE)
+  const items = questions.map((q, index) => ({ q, index, state: stateOf(q) })).filter(item => filter === 'semua' || item.state === filter)
+  const optionText = (q: Question, letter?: string) => letter ? q[`pilihan_${letter.toLowerCase()}` as `pilihan_${typeof options[number]}`] : null
   return (
     <>
       <WorkspaceHeader title={'Hasil ' + mode.toLowerCase()} />
@@ -345,22 +389,39 @@ export function ExamResults({ mode, title, score, questions, answers, offer }: {
         <section className="atlas-exam-result mx-auto">
           <h1 className="atlas-title">{mode} selesai</h1>
           <p className="mt-2 text-gray-500">{title}</p>
-          <dl className="atlas-stat-strip mt-5">
+          <div className="exam-score mt-5">
+            <div className="exam-score-ring" style={{ ['--pct' as string]: accuracy }} aria-hidden="true"><span>{accuracy}%</span></div>
+            <div>
+              <p className="exam-score-label">Total poin</p>
+              <p className="exam-score-value">{score.totalPoin}<small> dari maks. {total * 4}</small></p>
+              <p className="exam-score-note">{score.benar} benar dari {total} soal · akurasi {accuracy}%</p>
+            </div>
+          </div>
+          <dl className="atlas-stat-strip mt-4">
             {[
-              ['Total poin', score.totalPoin],
               ['Benar (+4)', score.benar],
               ['Salah (−1)', score.salah],
               ['Kosong (0)', score.kosong],
+              ['Soal', total],
             ].map(([name, value]) => <div key={name}><dt>{name}</dt><dd>{value}</dd></div>)}
           </dl>
+          {topics && <TopicBreakdown questions={questions} answers={answers} topics={topics} />}
           {offer}
           <section className="mt-6" aria-labelledby="review-title">
             <h2 className="atlas-subtitle mb-3" id="review-title">Pembahasan</h2>
+            <div className="exam-review-filter" role="group" aria-label="Tampilkan soal">
+              {(['salah', 'kosong', 'benar', 'semua'] as const).map(f => (
+                <button key={f} type="button" aria-pressed={filter === f} data-kind={f} disabled={!counts[f]}
+                  onClick={() => { setFilter(f); setShown(PAGE) }}>
+                  {f === 'semua' ? 'Semua' : f[0].toUpperCase() + f.slice(1)} <span>{counts[f]}</span>
+                </button>
+              ))}
+            </div>
             <ol className="grid gap-2">
-              {questions.map((question, index) => {
+              {items.slice(0, shown).map(({ q: question, index, state }) => {
                 const answer = answers[question.id]
-                const color = !answer ? 'text-gray-600 bg-gray-100'
-                  : answer === question.jawaban_benar ? 'text-forest-800 bg-forest-100' : 'text-red-700 bg-red-100'
+                const color = state === 'kosong' ? 'text-gray-600 bg-gray-100' : state === 'benar' ? 'text-forest-800 bg-forest-100' : 'text-red-700 bg-red-100'
+                const mine = optionText(question, answer), right = optionText(question, question.jawaban_benar)
                 return (
                   <li key={question.id} className="atlas-card p-4">
                     <div className="flex gap-3">
@@ -371,15 +432,18 @@ export function ExamResults({ mode, title, score, questions, answers, offer }: {
                       /* eslint-disable-next-line @next/next/no-img-element */
                       <img src={question.gambar_url} alt="Gambar soal" className="mx-auto mt-3 max-h-80 w-full object-contain" loading="lazy" />
                     )}
-                    <div className="mt-3 flex flex-wrap gap-3 text-sm text-gray-600">
-                      <span>Jawaban kamu <strong>{answer || 'Kosong'}</strong></span>
-                      <span>Jawaban benar <strong className="text-forest-700">{question.jawaban_benar}</strong></span>
+                    <div className="exam-review-answers">
+                      {state !== 'benar' && <p data-kind={state}><span>Jawaban kamu</span><strong>{answer ? `${answer}${mine ? '. ' + mine : ''}` : 'Kosong'}</strong></p>}
+                      <p data-kind="benar"><span>Jawaban benar</span><strong>{question.jawaban_benar}{right ? '. ' + right : ''}</strong></p>
                     </div>
                     {question.pembahasan && <p className="mt-3 whitespace-pre-line border-t border-gray-200 pt-3 text-sm text-gray-600">{question.pembahasan}</p>}
                   </li>
                 )
               })}
             </ol>
+            {items.length > shown && <button type="button" className="atlas-button mt-3 w-full" onClick={() => setShown(n => n + PAGE)}>
+              Tampilkan {Math.min(PAGE, items.length - shown)} soal berikutnya <span className="text-gray-500">({items.length - shown} tersisa)</span>
+            </button>}
           </section>
           <Link href="/dashboard" className="atlas-button atlas-button--primary mt-6">
             <ArrowLeft size={17} aria-hidden="true" /> Kembali ke dashboard
