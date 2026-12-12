@@ -39,7 +39,11 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId, requi
                 <p className="mt-1 text-sm font-semibold text-gray-600">Segera tersedia</p>
               )}
               <p className="mt-3 text-2xl font-bold tabular-nums text-forest-900">{rupiah(plan.harga)}</p>
-              <p className="mt-1 text-xs text-gray-600">{free ? 'Tanpa batas waktu' : `Untuk ${plan.durasi_hari} hari`}</p>
+              <p className="mt-1 text-xs text-gray-600">{free ? 'Tanpa batas waktu' : plan.durasi_hari === 365 ? 'Untuk 1 tahun, sekali bayar' : `Untuk ${plan.durasi_hari} hari`}</p>
+              {!free && plan.jenis !== 'kelas' && plan.durasi_hari === 365 && (
+                // Rounded up to the nearest Rp100 so the monthly figure never understates the price.
+                <p className="mt-1 text-xs font-semibold text-forest-700">±{rupiah(Math.ceil(plan.harga / 12 / 100) * 100)} per bulan</p>
+              )}
               {annualComparison > plan.harga && (
                 <p className="mt-2 text-xs leading-relaxed text-forest-700">
                   <strong>Hemat {rupiah(annualComparison - plan.harga)}</strong> dari 12× harga bulanan ({rupiah(annualComparison)}).
@@ -81,7 +85,7 @@ export function MembershipPlans({ plans, loading, onFree, highlightPlanId, requi
       </div>
       <p className="mt-4 max-w-prose text-sm leading-relaxed text-gray-600">
         {requireRegistration ? 'Pilih paket, daftar atau masuk ke akun, lalu lanjutkan pembayaran melalui metode Midtrans yang tersedia.'
-          : 'Pilih paket individu dan lanjutkan ke checkout di website melalui metode Midtrans yang tersedia.'}
+          : 'Pilih paket individu dan lanjutkan ke checkout di website melalui metode Midtrans yang tersedia.'}{' '}
         Ketersediaan pembayaran online ditampilkan saat checkout. Paket Kelas: akun guru dan 10 akun siswa dibuat otomatis setelah pembayaran.
       </p>
       <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-link mt-3 inline-flex items-center gap-2 text-sm">
