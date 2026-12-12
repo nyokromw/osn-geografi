@@ -1,0 +1,384 @@
+1
+00:00:03,000 --> 00:00:07,510
+Tahun dua ribu lima belas, asap kebakaran hutan dan lahan gambut menyelimuti
+
+2
+00:00:07,560 --> 00:00:10,040
+Sumatra dan Kalimantan selama berminggu-minggu.
+
+3
+00:00:10,260 --> 00:00:14,280
+Sekolah diliburkan, penerbangan dibatalkan, dan asapnya sampai ke Singapura
+
+4
+00:00:14,330 --> 00:00:15,330
+dan Malaysia.
+
+5
+00:00:15,670 --> 00:00:17,860
+Lebih dari dua juta hektare terbakar.
+
+6
+00:00:18,220 --> 00:00:22,200
+Di sisi lain, setiap musim kemarau, beberapa daerah di Jawa dan Nusa Tenggara
+
+7
+00:00:22,250 --> 00:00:23,570
+kekurangan air bersih.
+
+8
+00:00:23,910 --> 00:00:26,350
+Hutan dan air ternyata saling terkait erat.
+
+9
+00:00:26,460 --> 00:00:27,170
+Kita bahas:
+
+10
+00:00:27,190 --> 00:00:28,960
+hutan dan sumber daya air.
+
+11
+00:00:29,660 --> 00:00:31,980
+Mulai dari istilahnya.
+
+12
+00:00:32,000 --> 00:00:35,980
+Deforestasi (deforestation) adalah perubahan permanen dari kawasan berhutan
+
+13
+00:00:36,030 --> 00:00:39,760
+menjadi bukan hutan, misalnya menjadi kebun, tambang, atau permukiman.
+
+14
+00:00:40,220 --> 00:00:45,200
+Beda dengan degradasi hutan (forest degradation), yaitu hutannya masih ada,
+
+15
+00:00:45,250 --> 00:00:49,300
+tapi kualitasnya menurun, misalnya karena pembalakan atau kebakaran ringan.
+
+16
+00:00:50,000 --> 00:00:54,680
+Penyebab utama deforestasi di Indonesia antara lain pembukaan perkebunan
+
+17
+00:00:54,730 --> 00:01:00,060
+kelapa sawit, hutan tanaman industri untuk bubur kertas, pertambangan, pertanian,
+
+18
+00:01:00,110 --> 00:01:01,820
+dan kebakaran hutan dan lahan.
+
+19
+00:01:02,400 --> 00:01:04,990
+Kenapa hutan begitu penting?
+
+20
+00:01:05,010 --> 00:01:08,560
+Pertama, hutan menyimpan karbon dalam batang, akar, dan tanahnya.
+
+21
+00:01:09,030 --> 00:01:12,320
+Kedua, hutan adalah rumah keanekaragaman hayati.
+
+22
+00:01:12,770 --> 00:01:17,350
+Ketiga, dan ini yang sering jadi soal, hutan mengatur tata air.
+
+23
+00:01:17,870 --> 00:01:22,660
+Tajuk pohon menahan hujan, serasah dan akar membuat tanah gembur, sehingga
+
+24
+00:01:22,710 --> 00:01:25,720
+air meresap ke dalam tanah dan mengisi air tanah.
+
+25
+00:01:26,300 --> 00:01:29,720
+Air itu lalu dilepas pelan-pelan ke sungai sepanjang tahun.
+
+26
+00:01:30,360 --> 00:01:34,950
+Kalau hutan di hulu daerah aliran sungai (watershed) gundul, air hujan langsung
+
+27
+00:01:35,000 --> 00:01:36,460
+mengalir di permukaan.
+
+28
+00:01:36,640 --> 00:01:40,580
+Akibatnya banjir saat musim hujan, dan sungai kering saat kemarau.
+
+29
+00:01:40,950 --> 00:01:44,480
+Erosinya juga membawa sedimen yang mendangkalkan sungai dan waduk.
+
+30
+00:01:44,970 --> 00:01:48,410
+Hutan gambut (peat swamp forest) punya masalah khusus.
+
+31
+00:01:48,760 --> 00:01:51,380
+Gambut menyimpan karbon dalam jumlah sangat besar.
+
+32
+00:01:51,670 --> 00:01:55,400
+Kalau dikeringkan dengan kanal untuk perkebunan, gambut menjadi kering,
+
+33
+00:01:55,450 --> 00:01:59,690
+mudah terbakar, dan apinya bisa merambat di bawah permukaan sehingga sulit
+
+34
+00:01:59,740 --> 00:02:00,580
+dipadamkan.
+
+35
+00:02:01,020 --> 00:02:02,610
+Sekarang sumber daya air.
+
+36
+00:02:02,910 --> 00:02:06,900
+Dari seluruh air di bumi, hanya sekitar dua setengah persen yang berupa
+
+37
+00:02:06,950 --> 00:02:10,480
+air tawar, dan sebagian besar terkunci di es kutub dan gletser.
+
+38
+00:02:10,830 --> 00:02:13,600
+Yang mudah dipakai manusia hanya sebagian kecil saja.
+
+39
+00:02:14,060 --> 00:02:19,020
+Untuk mengukur kecukupan air suatu wilayah, dipakai indeks Falkenmark (Falkenmark
+
+40
+00:02:19,070 --> 00:02:23,340
+water stress indicator), yaitu volume air terbarukan per kapita per tahun.
+
+41
+00:02:23,750 --> 00:02:25,100
+Batasnya perlu dihafal.
+
+42
+00:02:25,290 --> 00:02:28,970
+Di atas seribu tujuh ratus meter kubik per orang per tahun, airnya cukup.
+
+43
+00:02:29,180 --> 00:02:33,330
+Antara seribu sampai seribu tujuh ratus, wilayah itu mengalami tekanan air
+
+44
+00:02:33,380 --> 00:02:34,070
+(water stress).
+
+45
+00:02:34,330 --> 00:02:38,180
+Antara lima ratus sampai seribu, kelangkaan air (water scarcity).
+
+46
+00:02:38,440 --> 00:02:42,100
+Dan di bawah lima ratus, kelangkaan mutlak (absolute scarcity).
+
+47
+00:02:42,580 --> 00:02:46,910
+Secara nasional, Indonesia kaya air, rata-rata sekitar tujuh ribu meter
+
+48
+00:02:46,960 --> 00:02:48,280
+kubik per orang per tahun.
+
+49
+00:02:48,600 --> 00:02:50,160
+Masalahnya ada pada sebaran.
+
+50
+00:02:50,440 --> 00:02:55,670
+Pulau Jawa dihuni lebih dari separuh penduduk Indonesia, tapi hanya memiliki
+
+51
+00:02:55,720 --> 00:02:57,410
+sebagian kecil air tawarnya.
+
+52
+00:02:57,740 --> 00:03:02,980
+Akibatnya ketersediaan air per kapita di Jawa sudah masuk kategori tertekan.
+
+53
+00:03:03,370 --> 00:03:08,820
+Di kota besar seperti Jakarta, kekurangan air perpipaan membuat warga dan
+
+54
+00:03:08,870 --> 00:03:12,330
+industri menyedot air tanah berlebihan.
+
+55
+00:03:12,540 --> 00:03:17,640
+Akibatnya terjadi penurunan muka tanah (land subsidence), di beberapa titik
+
+56
+00:03:17,690 --> 00:03:22,840
+Jakarta Utara mencapai lebih dari sepuluh sentimeter per tahun, sehingga
+
+57
+00:03:22,890 --> 00:03:24,030
+banjir rob makin sering.
+
+58
+00:03:24,360 --> 00:03:26,260
+Sekarang contoh soal OSN.
+
+59
+00:03:26,660 --> 00:03:31,190
+Sebuah wilayah memiliki air terbarukan enam miliar meter kubik per tahun
+
+60
+00:03:31,240 --> 00:03:33,120
+dan penduduk empat juta jiwa.
+
+61
+00:03:33,430 --> 00:03:35,810
+Tentukan kategori indeks Falkenmark-nya.
+
+62
+00:03:36,190 --> 00:03:40,890
+Lalu, jika penduduknya bertambah menjadi tujuh setengah juta jiwa, apa kategorinya?
+
+63
+00:03:41,180 --> 00:03:42,760
+Coba hitung dulu.
+
+64
+00:03:47,060 --> 00:03:51,410
+Enam miliar dibagi empat juta sama dengan seribu lima ratus meter kubik
+
+65
+00:03:51,460 --> 00:03:52,690
+per orang per tahun.
+
+66
+00:03:52,890 --> 00:03:57,040
+Angka ini di antara seribu dan seribu tujuh ratus, jadi kategorinya tekanan
+
+67
+00:03:57,090 --> 00:03:57,640
+air.
+
+68
+00:03:58,110 --> 00:04:01,990
+Kalau penduduk menjadi tujuh setengah juta, enam miliar dibagi tujuh setengah
+
+69
+00:04:02,040 --> 00:04:03,720
+juta sama dengan delapan ratus.
+
+70
+00:04:03,760 --> 00:04:06,690
+Kategorinya turun menjadi kelangkaan air.
+
+71
+00:04:06,960 --> 00:04:11,360
+Perhatikan, airnya tidak berkurang sama sekali, tapi kategorinya memburuk
+
+72
+00:04:11,410 --> 00:04:13,330
+karena penduduknya bertambah.
+
+73
+00:04:13,530 --> 00:04:15,020
+Sekarang dua jebakan.
+
+74
+00:04:15,540 --> 00:04:16,480
+Jebakan pertama:
+
+75
+00:04:16,600 --> 00:04:18,800
+terbalik membaca indeks Falkenmark.
+
+76
+00:04:19,110 --> 00:04:21,440
+Makin besar angkanya, makin aman.
+
+77
+00:04:21,590 --> 00:04:24,810
+Ini kebalikan dari banyak indeks lain yang makin besar makin buruk.
+
+78
+00:04:25,470 --> 00:04:26,470
+Jebakan kedua:
+
+79
+00:04:26,490 --> 00:04:29,070
+menyamakan deforestasi dengan degradasi.
+
+80
+00:04:29,560 --> 00:04:33,290
+Pembalakan pilih yang masih menyisakan tegakan hutan adalah degradasi.
+
+81
+00:04:33,420 --> 00:04:37,670
+Baru disebut deforestasi kalau tutupan hutannya hilang dan berubah fungsi
+
+82
+00:04:37,720 --> 00:04:38,920
+secara permanen.
+
+83
+00:04:39,290 --> 00:04:40,180
+Ringkasannya.
+
+84
+00:04:40,600 --> 00:04:44,330
+Deforestasi adalah hilangnya hutan secara permanen, sedangkan degradasi
+
+85
+00:04:44,380 --> 00:04:46,310
+adalah penurunan kualitas hutan.
+
+86
+00:04:46,680 --> 00:04:50,860
+Hutan menyimpan karbon, menjaga keanekaragaman hayati, dan mengatur tata
+
+87
+00:04:50,910 --> 00:04:51,490
+air.
+
+88
+00:04:51,750 --> 00:04:54,150
+Hutan gambut yang dikeringkan mudah terbakar.
+
+89
+00:04:54,440 --> 00:04:57,080
+Indeks Falkenmark mengukur air per kapita per tahun dengan batas seribu
+
+90
+00:04:57,130 --> 00:04:59,290
+tujuh ratus, seribu, dan lima ratus meter kubik.
+
+91
+00:04:59,310 --> 00:05:03,240
+Indonesia kaya air, tapi sebarannya timpang, terutama di Jawa.
+
+92
+00:05:03,260 --> 00:05:05,590
+Latihan soalnya ada di OSNGEO.
+
+93
+00:05:06,000 --> 00:05:12,310
+id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber
+
+94
+00:05:12,360 --> 00:05:13,120
+Daya.
+
+95
+00:05:13,880 --> 00:05:16,150
+Di video berikutnya, kita rangkai semuanya:
+
+96
+00:05:16,240 --> 00:05:18,190
+pembangunan berkelanjutan.
+

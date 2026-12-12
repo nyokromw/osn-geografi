@@ -1,0 +1,29 @@
+Tahun dua ribu lima belas, asap kebakaran hutan dan lahan gambut menyelimuti Sumatra dan Kalimantan selama berminggu-minggu. Sekolah diliburkan, penerbangan dibatalkan, dan asapnya sampai ke Singapura dan Malaysia. Lebih dari dua juta hektare terbakar. Di sisi lain, setiap musim kemarau, beberapa daerah di Jawa dan Nusa Tenggara kekurangan air bersih. Hutan dan air ternyata saling terkait erat. Kita bahas: hutan dan sumber daya air.
+
+Mulai dari istilahnya. Deforestasi (deforestation) adalah perubahan permanen dari kawasan berhutan menjadi bukan hutan, misalnya menjadi kebun, tambang, atau permukiman. Beda dengan degradasi hutan (forest degradation), yaitu hutannya masih ada, tapi kualitasnya menurun, misalnya karena pembalakan atau kebakaran ringan.
+
+Penyebab utama deforestasi di Indonesia antara lain pembukaan perkebunan kelapa sawit, hutan tanaman industri untuk bubur kertas, pertambangan, pertanian, dan kebakaran hutan dan lahan.
+
+Kenapa hutan begitu penting? Pertama, hutan menyimpan karbon dalam batang, akar, dan tanahnya. Kedua, hutan adalah rumah keanekaragaman hayati. Ketiga, dan ini yang sering jadi soal, hutan mengatur tata air. Tajuk pohon menahan hujan, serasah dan akar membuat tanah gembur, sehingga air meresap ke dalam tanah dan mengisi air tanah. Air itu lalu dilepas pelan-pelan ke sungai sepanjang tahun.
+
+Kalau hutan di hulu daerah aliran sungai (watershed) gundul, air hujan langsung mengalir di permukaan. Akibatnya banjir saat musim hujan, dan sungai kering saat kemarau. Erosinya juga membawa sedimen yang mendangkalkan sungai dan waduk.
+
+Hutan gambut (peat swamp forest) punya masalah khusus. Gambut menyimpan karbon dalam jumlah sangat besar. Kalau dikeringkan dengan kanal untuk perkebunan, gambut menjadi kering, mudah terbakar, dan apinya bisa merambat di bawah permukaan sehingga sulit dipadamkan.
+
+Sekarang sumber daya air. Dari seluruh air di bumi, hanya sekitar dua setengah persen yang berupa air tawar, dan sebagian besar terkunci di es kutub dan gletser. Yang mudah dipakai manusia hanya sebagian kecil saja.
+
+Untuk mengukur kecukupan air suatu wilayah, dipakai indeks Falkenmark (Falkenmark water stress indicator), yaitu volume air terbarukan per kapita per tahun. Batasnya perlu dihafal. Di atas seribu tujuh ratus meter kubik per orang per tahun, airnya cukup. Antara seribu sampai seribu tujuh ratus, wilayah itu mengalami tekanan air (water stress). Antara lima ratus sampai seribu, kelangkaan air (water scarcity). Dan di bawah lima ratus, kelangkaan mutlak (absolute scarcity).
+
+Secara nasional, Indonesia kaya air, rata-rata sekitar tujuh ribu meter kubik per orang per tahun. Masalahnya ada pada sebaran. Pulau Jawa dihuni lebih dari separuh penduduk Indonesia, tapi hanya memiliki sebagian kecil air tawarnya. Akibatnya ketersediaan air per kapita di Jawa sudah masuk kategori tertekan. Di kota besar seperti Jakarta, kekurangan air perpipaan membuat warga dan industri menyedot air tanah berlebihan. Akibatnya terjadi penurunan muka tanah (land subsidence), di beberapa titik Jakarta Utara mencapai lebih dari sepuluh sentimeter per tahun, sehingga banjir rob makin sering.
+
+Sekarang contoh soal OSN. Sebuah wilayah memiliki air terbarukan enam miliar meter kubik per tahun dan penduduk empat juta jiwa. Tentukan kategori indeks Falkenmark-nya. Lalu, jika penduduknya bertambah menjadi tujuh setengah juta jiwa, apa kategorinya? Coba hitung dulu.
+
+Enam miliar dibagi empat juta sama dengan seribu lima ratus meter kubik per orang per tahun. Angka ini di antara seribu dan seribu tujuh ratus, jadi kategorinya tekanan air. Kalau penduduk menjadi tujuh setengah juta, enam miliar dibagi tujuh setengah juta sama dengan delapan ratus. Kategorinya turun menjadi kelangkaan air. Perhatikan, airnya tidak berkurang sama sekali, tapi kategorinya memburuk karena penduduknya bertambah.
+
+Sekarang dua jebakan. Jebakan pertama: terbalik membaca indeks Falkenmark. Makin besar angkanya, makin aman. Ini kebalikan dari banyak indeks lain yang makin besar makin buruk.
+
+Jebakan kedua: menyamakan deforestasi dengan degradasi. Pembalakan pilih yang masih menyisakan tegakan hutan adalah degradasi. Baru disebut deforestasi kalau tutupan hutannya hilang dan berubah fungsi secara permanen.
+
+Ringkasannya. Deforestasi adalah hilangnya hutan secara permanen, sedangkan degradasi adalah penurunan kualitas hutan. Hutan menyimpan karbon, menjaga keanekaragaman hayati, dan mengatur tata air. Hutan gambut yang dikeringkan mudah terbakar. Indeks Falkenmark mengukur air per kapita per tahun dengan batas seribu tujuh ratus, seribu, dan lima ratus meter kubik. Indonesia kaya air, tapi sebarannya timpang, terutama di Jawa.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 3 Sumber Daya dan Manajemen Sumber Daya. Di video berikutnya, kita rangkai semuanya: pembangunan berkelanjutan.
