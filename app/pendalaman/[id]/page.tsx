@@ -25,6 +25,12 @@ const [jawaban, setJawaban] = useState<Record<number, string>>(() => {
   }
   return {}
 })
+  // Practice mode: checked questions are locked and show their explanation immediately.
+  const [checked, setChecked] = useState<Record<number, boolean>>(() => {
+    if (typeof window === 'undefined') return {}
+    try { return JSON.parse(localStorage.getItem(`pendalaman-cek-${paketId}`) ?? '{}') } catch { return {} }
+  })
+  const [conceptHref, setConceptHref] = useState<string>()
   const [submitted, setSubmitted] = useState(false)
   const [hasil, setHasil] = useState<ExamScore | null>(null)
   useEffect(() => {
@@ -64,6 +70,11 @@ const [jawaban, setJawaban] = useState<Record<number, string>>(() => {
         .eq('paket_id', paketId)
         .order('id')
       setSoalList(soal || [])
+      if (p.topik_id) {
+        const { count } = await supabase.from('video_pembelajaran').select('id', { count: 'exact', head: true })
+          .eq('topik_id', p.topik_id).not('youtube_id', 'is', null).neq('youtube_id', '')
+        if (count) setConceptHref(`/dashboard?tab=video&bab=${p.topik_id}`)
+      }
       setLoading(false)
     }
     init()
@@ -90,6 +101,7 @@ const [jawaban, setJawaban] = useState<Record<number, string>>(() => {
     })
     setHasil({ benar, salah, kosong, totalPoin })
     localStorage.removeItem(`pendalaman-${paketId}`)
+    localStorage.removeItem(`pendalaman-cek-${paketId}`)
     setSubmitted(true)
   }, [userId, paket, soalList, jawaban, paketId])
 
@@ -104,6 +116,12 @@ const [jawaban, setJawaban] = useState<Record<number, string>>(() => {
   return (
     <ExamScreen mode="Latihan" title={title} topic={paket?.topik_materi?.nama} questions={soalList} answers={jawaban}
       index={currentIndex} onNavigate={setCurrentIndex} onFinish={handleSubmit}
-      onAnswer={(id, answer) => setJawaban(previous => ({ ...previous, [id]: answer }))} />
+      checked={checked} conceptHref={conceptHref}
+      onCheck={id => setChecked(previous => {
+        const next = { ...previous, [id]: true }
+        try { localStorage.setItem(`pendalaman-cek-${paketId}`, JSON.stringify(next)) } catch { /* storage unavailable */ }
+        return next
+      })}
+      onAnswer={(id, answer) => { if (!checked[id]) setJawaban(previous => ({ ...previous, [id]: answer })) }} />
   )
 }

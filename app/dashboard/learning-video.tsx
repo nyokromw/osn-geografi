@@ -174,8 +174,8 @@ function groupByStage(items: LearningVideo[]): [string, LearningVideo[]][] {
 }
 
 /** Student video library: grouped per chapter, live videos first-class, the rest shown as "segera tayang". */
-export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topics: Topic[] }) {
-  const [bab, setBab] = useState<number | 'semua'>('semua')
+export function VideoLibrary({ videos, topics, initialBab }: { videos: LearningVideo[]; topics: Topic[]; initialBab?: number }) {
+  const [bab, setBab] = useState<number | 'semua'>(() => initialBab && videos.some(v => v.topik_id === initialBab) ? initialBab : 'semua')
   const [liveOnly, setLiveOnly] = useState(false)
 
   const order = new Map(topics.map((t, i) => [t.id, t.urutan ?? i + 1]))

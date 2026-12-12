@@ -479,3 +479,33 @@ button:not(:disabled) { cursor: pointer; }
   .atlas-exam-numbers { grid-template-columns: repeat(auto-fill, minmax(2.6rem, 1fr)); }
   .atlas-exam-numbers .atlas-exam-number { min-height: 2.75rem; }
 }
+
+/* Practice mode: check each answer and read the explanation right away */
+.atlas-exam-check { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.1rem; }
+.atlas-exam-check .atlas-button { min-height: 2.9rem; }
+.atlas-exam-check .atlas-link { min-height: 2.75rem; display: inline-flex; align-items: center; }
+.atlas-exam-answer--checked { border-color: var(--color-gray-200); color: var(--color-gray-500); }
+.atlas-exam-answer--checked .atlas-exam-letter { background: var(--color-gray-100); color: var(--color-gray-500); }
+.atlas-exam-answer--checked[data-state="right"] { border-color: var(--color-forest-500); background: var(--color-forest-50); color: var(--color-forest-800); box-shadow: inset 0 0 0 1px var(--color-forest-500); }
+.atlas-exam-answer--checked[data-state="right"] .atlas-exam-letter { background: var(--color-forest-600); color: #fff; }
+.atlas-exam-answer--checked[data-state="wrong"] { border-color: #e5a3a3; background: #fdf0ef; color: #8f2a22; }
+.atlas-exam-answer--checked[data-state="wrong"] .atlas-exam-letter { background: #b3382e; color: #fff; }
+.atlas-exam-tag { display: inline-flex; flex: none; align-items: center; gap: .25rem; font-size: .75rem; font-weight: 700; }
+.atlas-exam-review { scroll-margin-top: 5.5rem; border-radius: .85rem; border: 1px solid var(--color-gray-200); background: var(--color-gray-50); overflow: hidden; }
+.atlas-exam-review-head { display: flex; align-items: center; gap: .5rem; padding: .75rem 1rem; font-size: .95rem; font-weight: 700; }
+.atlas-exam-review[data-result="right"] .atlas-exam-review-head { background: var(--color-forest-100); color: var(--color-forest-800); }
+.atlas-exam-review[data-result="wrong"] .atlas-exam-review-head { background: #fbe3e1; color: #8f2a22; }
+.atlas-exam-review[data-result="skip"] .atlas-exam-review-head { background: var(--color-sand-100); color: #7a4a1c; }
+.atlas-exam-review-body { padding: .85rem 1rem; color: var(--color-gray-700); font-size: .9rem; line-height: 1.6; }
+.atlas-exam-review-body strong { display: block; margin-bottom: .25rem; color: var(--color-gray-900); font-size: .8rem; letter-spacing: .04em; text-transform: uppercase; }
+.atlas-exam-review-body p { white-space: pre-line; }
+.atlas-exam-review-video {
+  display: flex; align-items: center; gap: .45rem; min-height: 2.9rem; padding: .6rem 1rem; border-top: 1px solid var(--color-gray-200);
+  color: var(--color-clay-600); font-size: .875rem; font-weight: 700;
+}
+.atlas-exam-review-video:hover { background: var(--color-sand-50); }
+.atlas-exam-number[data-result="right"]:not([data-current="true"]) { background: var(--color-forest-500); border-color: var(--color-forest-500); color: #fff; }
+.atlas-exam-number[data-result="wrong"]:not([data-current="true"]) { background: #f6d2cf; border-color: #d98880; color: #8f2a22; }
+.atlas-exam-number[data-result="skip"]:not([data-current="true"]) { background: var(--color-sand-100); border-color: var(--color-sand-200); color: #7a4a1c; }
+.atlas-exam-legend i[data-kind="right"] { background: var(--color-forest-500); border-color: var(--color-forest-500); }
+.atlas-exam-legend i[data-kind="wrong"] { background: #f6d2cf; border-color: #d98880; }
