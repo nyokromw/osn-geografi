@@ -3,10 +3,10 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { ArrowLeft, Lock, Zap } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ClipboardList, Lock, Zap } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { getUserStatus } from '../lib/checkAkses'
-import type { AccessLevel } from '../lib/membership'
+import { requiredAccess, type AccessLevel } from '../lib/membership'
 import { PageLoading, WorkspaceHeader } from '../components/atlas'
 import { ExamResults, ExamScreen, type ExamScore, type Question } from '../components/exam'
 import { dayKey, drillAllowed, FREE_DRILL_DAYS } from '../dashboard/engagement'
@@ -27,6 +27,8 @@ export default function DrillPage() {
   const [checked, setChecked] = useState<Record<number, boolean>>({})
   const [index, setIndex] = useState(0)
   const [score, setScore] = useState<ExamScore | null>(null)
+  // First-timers (no tryout yet) are pointed to the free tryout after the drill.
+  const [firstTryout, setFirstTryout] = useState<{ id: number; nama: string } | null>(null)
 
   useEffect(() => {
     let active = true
@@ -74,7 +76,13 @@ export default function DrillPage() {
       })
       const fresh = ((random ?? []) as (Question & { sumber: 'to' | 'pendalaman' })[])
         .map(({ sumber, ...q }) => (sumber === 'pendalaman' ? { ...q, id: -q.id } : q))
+      const [{ count: tryouts }, { data: packages }] = await Promise.all([
+        supabase.from('hasil_to').select('id', { count: 'exact', head: true }).eq('user_id', user.id),
+        supabase.from('paket_to').select('id, nama, akses, is_premium, kategori').eq('status', 'aktif').order('urutan'),
+      ])
+      const free = (packages ?? []).find(p => requiredAccess(p) === 'gratis' && (p.kategori ?? 'latihan') !== 'prediksi')
       if (!active) return
+      if (!tryouts && free) setFirstTryout({ id: free.id as number, nama: free.nama as string })
       setReviewIds(new Set(reviewList.map(q => q.id)))
       setQuestions([...reviewList, ...fresh])
       setLoading(false)
@@ -127,7 +135,16 @@ export default function DrillPage() {
 
   if (score) return (
     <ExamResults mode="Latihan" title={`Drill harian · ${reviewIds.size} soal ulangan + ${questions.length - reviewIds.size} soal baru`}
-      score={score} questions={questions} answers={answers} />
+      score={score} questions={questions} answers={answers}
+      offer={firstTryout && <section className="first-next mt-6" aria-labelledby="first-next-title">
+        <ClipboardList size={22} aria-hidden="true" className="shrink-0" />
+        <div className="grow">
+          <p className="first-steps-eyebrow">Langkah berikutnya</p>
+          <h2 id="first-next-title">Pemanasan selesai. Siap coba tryout pertamamu?</h2>
+          <p>{firstTryout.nama}: 100 soal model OSN-K, gratis. Setelah selesai kamu dapat peringkat, analisis per bab, dan pembahasan tiap soal.</p>
+        </div>
+        <Link href={`/tryout/${firstTryout.id}`} className="atlas-button atlas-button--primary">Mulai tryout <ArrowRight size={15} aria-hidden="true" /></Link>
+      </section>} />
   )
 
   return (

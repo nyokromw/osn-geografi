@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { ArrowRight, BellRing, Flame, MessageCircle, Repeat, Zap } from 'lucide-react'
+import { ArrowRight, BellRing, Check, ClipboardList, Flame, MessageCircle, Repeat, Trophy, Zap } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import type { AccessLevel } from '../lib/membership'
 
@@ -35,8 +35,8 @@ export function WhatsAppGroups() {
 
 type Pending = { order_id: string; nama_paket: string }
 
-/** Nudges for things left unfinished: an unpaid order, saved tryouts, or not having started at all. */
-export function Reminders({ userId, savedCount, started, onTryout }: { userId: string; savedCount: number; started: boolean; onTryout: () => void }) {
+/** Nudges for things left unfinished: an unpaid order or saved tryouts. (Getting started is FirstSteps.) */
+export function Reminders({ userId, savedCount, onTryout }: { userId: string; savedCount: number; onTryout: () => void }) {
   const [pending, setPending] = useState<Pending | null>(null)
   useEffect(() => {
     void supabase.from('pembayaran_midtrans').select('order_id, nama_paket').eq('user_id', userId)
@@ -49,8 +49,6 @@ export function Reminders({ userId, savedCount, started, onTryout }: { userId: s
     action: <Link className="atlas-button atlas-button--primary" href={'/pembayaran?pesanan=' + encodeURIComponent(pending.order_id)}>Selesaikan</Link> })
   if (savedCount) items.push({ key: 'simpan', text: `Kamu punya ${savedCount} tryout tersimpan. Waktunya berhenti sampai kamu lanjutkan.`,
     action: <button type="button" className="atlas-button" onClick={onTryout}>Lanjutkan</button> })
-  if (!started) items.push({ key: 'mulai', text: 'Belum ada tryout yang kamu kerjakan. Mulai dari tryout gratis, lengkap dengan pembahasan.',
-    action: <button type="button" className="atlas-button atlas-button--primary" onClick={onTryout}>Mulai tryout</button> })
   if (!items.length) return null
   return (
     <div className="grid gap-2" role="status">
@@ -117,6 +115,52 @@ export function DrillCard({ access }: { access: AccessLevel }) {
       {allowed ? <Link href="/drill" className="atlas-button atlas-button--primary">Mulai drill <ArrowRight size={15} aria-hidden="true" /></Link>
         : access === 'gratis' && trialLeft === 0 ? <Link href="/dashboard?tab=paket" className="atlas-button atlas-button--primary">Lihat paket</Link>
         : <Link href="/drill" className="atlas-button">Lihat drill</Link>}
+    </section>
+  )
+}
+
+type FreeTryout = { id: number; nama: string; durasi_menit?: number | null }
+
+/**
+ * First-run guide for accounts that have not studied yet: a 10-question drill first (small, quick win),
+ * then the free tryout, then the result analysis and leaderboard. Hidden once the free tryout is done.
+ */
+export function FirstSteps({ tryoutDone, freeTryout }: { tryoutDone: boolean; freeTryout: FreeTryout | null }) {
+  const [drilled, setDrilled] = useState<boolean | null>(null)
+  useEffect(() => {
+    void supabase.from('drill_harian').select('tanggal', { count: 'exact', head: true })
+      .then(({ count }) => setDrilled((count ?? 0) > 0))
+  }, [])
+  if (tryoutDone || drilled === null) return null
+  const steps = [
+    { key: 'drill', icon: <Zap size={18} aria-hidden="true" />, done: drilled, title: 'Pemanasan: drill 10 soal',
+      detail: '±10 menit. Jawaban langsung dicek dan dijelaskan per soal.',
+      action: <Link href="/drill" className="atlas-button atlas-button--primary">Mulai drill <ArrowRight size={15} aria-hidden="true" /></Link> },
+    { key: 'tryout', icon: <ClipboardList size={18} aria-hidden="true" />, done: false,
+      title: freeTryout ? `Coba ${freeTryout.nama}` : 'Coba tryout gratis',
+      detail: `100 soal model OSN-K${freeTryout?.durasi_menit ? `, ${freeTryout.durasi_menit} menit` : ''}. Bisa disimpan dan dilanjutkan nanti.`,
+      action: freeTryout ? <Link href={`/tryout/${freeTryout.id}`} prefetch={false} className={`atlas-button${drilled ? ' atlas-button--primary' : ''}`}>
+        Mulai tryout <ArrowRight size={15} aria-hidden="true" /></Link> : null },
+    { key: 'hasil', icon: <Trophy size={18} aria-hidden="true" />, done: false, title: 'Lihat peringkat dan bab terlemahmu',
+      detail: 'Setelah tryout: posisimu di antara peserta, analisis per bab, dan pembahasan tiap soal.', action: null },
+  ]
+  const current = steps.findIndex(step => !step.done)
+  return (
+    <section className="first-steps" aria-labelledby="first-steps-title">
+      <p className="first-steps-eyebrow">Mulai di sini · {steps.filter(step => step.done).length}/3 selesai</p>
+      <h2 id="first-steps-title">{drilled ? 'Pemanasan selesai! Sekarang coba tryout pertamamu.' : 'Langkah pertamamu cukup 10 menit'}</h2>
+      <ol className="first-steps-list">
+        {steps.map((step, i) => (
+          <li key={step.key} data-done={step.done || undefined} data-current={i === current || undefined}>
+            <span className="first-steps-icon">{step.done ? <Check size={18} aria-label="Selesai" /> : step.icon}</span>
+            <span className="grow">
+              <strong>{step.title}</strong>
+              <small>{step.detail}</small>
+            </span>
+            {!step.done && step.action && <span className="first-steps-action">{step.action}</span>}
+          </li>
+        ))}
+      </ol>
     </section>
   )
 }
