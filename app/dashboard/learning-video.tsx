@@ -1,7 +1,7 @@
 'use client'
 
 import { useId, useRef, useState } from 'react'
-import { Clock3, ExternalLink, Play, Sparkles, X } from 'lucide-react'
+import { ChevronDown, Clock3, ExternalLink, Play, Sparkles, X } from 'lucide-react'
 import { accessLabels, requiredAccess } from '../lib/membership'
 import { getYouTubeVideoId } from '../lib/youtube'
 
@@ -214,6 +214,15 @@ export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topi
             </button>
           ))}
         </div>
+        <label className="video-bab-select">
+          <span className="sr-only">Pilih bab</span>
+          <select value={String(bab)} onChange={e => setBab(e.target.value === 'semua' ? 'semua' : Number(e.target.value))}>
+            <option value="semua">Semua bab</option>
+            {chapterIds.map(id => (
+              <option key={id} value={id}>{order.has(id) ? `Bab ${order.get(id)} · ` : ''}{topicName(id)}</option>
+            ))}
+          </select>
+        </label>
         <label className="video-live-toggle">
           <input type="checkbox" checked={liveOnly} onChange={e => setLiveOnly(e.target.checked)} /> Sudah tayang saja
         </label>
@@ -223,6 +232,7 @@ export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topi
         const all = (groups.get(id) ?? []).slice().sort((a, b) => (a.urutan ?? 0) - (b.urutan ?? 0))
         const items = liveOnly ? all.filter(v => !isComingSoon(v)) : all
         const done = all.filter(v => !isComingSoon(v)).length
+        const soon = liveOnly ? [] : all.filter(isComingSoon)
         if (!items.length) return null
         return (
           <section key={id} className="video-chapter" aria-labelledby={'bab-' + id}>
@@ -235,14 +245,34 @@ export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topi
                 {done}/{all.length} tayang
               </span>
             </header>
-            {groupByStage(items).map(([stage, vids]) => (
+            {groupByStage(items.filter(v => !isComingSoon(v))).map(([stage, vids]) => (
               <div key={stage || 'semua'} className="video-stage">
                 {stage && <h4 className="video-stage-head">{stage}</h4>}
-                <div className="learn-grid">
+                <div className="learn-grid video-grid">
                   {vids.map(v => <LearningVideoCard key={v.id} video={v} lookup={lookup} />)}
                 </div>
               </div>
             ))}
+            {soon.length > 0 && (
+              <details className="video-soon-list" open={done === 0 && bab !== 'semua'}>
+                <summary>
+                  <Clock3 size={15} aria-hidden="true" />
+                  <span><strong>{soon.length} video segera tayang</strong> di bab ini</span>
+                  <ChevronDown size={16} className="video-soon-chevron" aria-hidden="true" />
+                </summary>
+                <ol>
+                  {soon.map(v => {
+                    const n = seqNo(v)
+                    return (
+                      <li key={v.id}>
+                        <span className="video-soon-no">{n !== null ? '#' + n : v.kode ?? '•'}</span>
+                        <span>{cleanTitle(v.judul)}{isConcept(v) && <em> · Konsep dasar</em>}</span>
+                      </li>
+                    )
+                  })}
+                </ol>
+              </details>
+            )}
           </section>
         )
       })}
