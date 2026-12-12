@@ -9,6 +9,7 @@ export type PaymentMethod = keyof typeof paymentMethodLabels
 export type PaymentConfig = { available: boolean; test_available: boolean; environment: 'sandbox' | 'production'; methods?: PaymentMethod[]; booking_mode?: 'whatsapp' | 'qris' | 'midtrans' }
 export type PaymentOrder = {
   order_id: string
+  paket_id?: number | null
   environment: 'sandbox' | 'production'
   nama_paket: string
   akses: 'pemula' | 'premium' | 'platinum'
