@@ -630,3 +630,11 @@ button:not(:disabled) { cursor: pointer; }
 .board-gap { text-align: center; color: var(--color-gray-400, #9a9a9a); line-height: 1; }
 .board-note { margin-top: .7rem; font-size: .72rem; color: var(--color-gray-500); }
 .board-more { display: inline-flex; align-items: center; gap: .3rem; margin-top: .5rem; font-size: .8rem; font-weight: 700; color: var(--color-clay-600); }
+
+/* Drill result: next step for first-timers */
+.first-next { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: 1.2rem 1.3rem; border-radius: 1rem; background: #fffaf3; border: 1.5px solid #ecc9b9; color: var(--color-clay-600); }
+.first-next .grow { flex: 1 1 14rem; min-width: 0; }
+.first-next .first-steps-eyebrow { font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.first-next h2 { font-size: 1.1rem; font-weight: 800; color: var(--color-forest-800); }
+.first-next p:not(.first-steps-eyebrow) { margin-top: .2rem; font-size: .85rem; color: var(--color-gray-600, #555); }
+@media (max-width: 30rem) { .first-next > svg { display: none; } }

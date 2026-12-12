@@ -15,7 +15,7 @@ import { LearningProgress, type StudyResult } from './learning-progress'
 import { VideoLibrary, isComingSoon, type LearningVideo } from './learning-video'
 import { ClassroomPanel } from './classroom'
 import { accuracy, activityByDay, ActivityHeatmap, DashboardHero, KpiCard, MeterBar, QuickLink, studyStreak } from './overview'
-import { DrillCard, Reminders, WhatsAppGroups } from './engagement'
+import { DrillCard, FirstSteps, Reminders, WhatsAppGroups } from './engagement'
 import { LockedSummary, MembershipStatus, upgradePlans } from './membership-status'
 import { MobileNav } from './mobile-nav'
 import './dashboard.css'
@@ -289,6 +289,9 @@ export default function DashboardPage() {
         {/* ── DASHBOARD ─────────────────────────────────────────── */}
         {activeTab === 'dashboard' && (
           <div className="space-y-6">
+            {!isGuru && <FirstSteps tryoutDone={riwayat.length > 0}
+              freeTryout={paketTO.find(p => requiredAccess(p) === 'gratis' && (p.kategori ?? 'latihan') !== 'prediksi') ?? null} />}
+
             <DashboardHero name={namaDepan} access={statusAkun} accessLabel={accessLabels[statusAkun]} expiry={expiry} streak={streak}>
               <button type="button" className="atlas-button atlas-button--primary" onClick={() => navTo('tryout')}>
                 Kerjakan tryout <ArrowRight size={16} aria-hidden="true" />
@@ -302,7 +305,7 @@ export default function DashboardPage() {
               plans={membershipList} tryouts={paketTO} practices={paketPendalaman} modules={modulCatalog}
               doneTryouts={new Set(tryoutByPackage.keys())} onCompare={() => navTo('paket')} />
 
-            {user && <Reminders userId={user.id} savedCount={savedTryouts.size} started={riwayat.length + practiceAll.length > 0}
+            {user && <Reminders userId={user.id} savedCount={savedTryouts.size}
               onTryout={() => navTo('tryout')} />}
 
             <div className="grid items-stretch gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
