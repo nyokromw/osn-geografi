@@ -23,6 +23,8 @@ export default function DrillPage() {
   const [questions, setQuestions] = useState<Question[]>([])
   const [reviewIds, setReviewIds] = useState<Set<number>>(new Set())
   const [answers, setAnswers] = useState<Record<number, string>>({})
+  // Practice mode: a checked question is locked and shows its explanation right away.
+  const [checked, setChecked] = useState<Record<number, boolean>>({})
   const [index, setIndex] = useState(0)
   const [score, setScore] = useState<ExamScore | null>(null)
 
@@ -128,6 +130,7 @@ export default function DrillPage() {
   return (
     <ExamScreen mode="Latihan" title="Drill harian" topic={reviewIds.size ? `${reviewIds.size} soal pertama: soal yang dulu kamu jawab salah` : 'Soal acak dari paket tryout dan pendalaman sesuai kelas paketmu'}
       questions={questions} answers={answers} index={index} onNavigate={setIndex} onFinish={finish}
-      onAnswer={(id, answer) => setAnswers(previous => ({ ...previous, [id]: answer }))} />
+      checked={checked} onCheck={id => setChecked(previous => ({ ...previous, [id]: true }))}
+      onAnswer={(id, answer) => { if (!checked[id]) setAnswers(previous => ({ ...previous, [id]: answer })) }} />
   )
 }
