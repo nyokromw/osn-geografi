@@ -610,3 +610,23 @@ button:not(:disabled) { cursor: pointer; }
 .exam-review-answers p[data-kind="benar"] { background: var(--color-forest-50); color: var(--color-forest-900); }
 .exam-review-answers p[data-kind="salah"] { background: #fdecec; color: #8f1d1d; }
 .exam-review-answers p[data-kind="kosong"] { background: var(--color-gray-50, #f7f7f2); color: var(--color-gray-700); }
+
+/* Leaderboard (censored names, first attempt only) */
+.board-head { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; margin-bottom: .6rem; }
+.board-head h2 { font-weight: 800; font-size: 1.05rem; color: var(--color-forest-800); }
+.board-head span { font-size: .75rem; color: var(--color-gray-500); }
+.board-list { display: grid; gap: .3rem; }
+.board-row { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr) auto; align-items: center; gap: .6rem; padding: .55rem .7rem; border-radius: .7rem; background: var(--color-gray-50, #f8f7f3); }
+.board-row[data-me] { background: #fff1e8; box-shadow: inset 0 0 0 1.5px var(--color-clay-600); }
+.board-rank { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; font-weight: 800; font-size: .85rem; color: var(--color-forest-800); background: #fff; }
+.board-row[data-top="1"] .board-rank { background: #f4c542; color: #5c4300; }
+.board-row[data-top="2"] .board-rank { background: #d5d9de; color: #3c4249; }
+.board-row[data-top="3"] .board-rank { background: #e2a46d; color: #57300c; }
+.board-who { display: grid; min-width: 0; }
+.board-name { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; font-size: .85rem; letter-spacing: .03em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--color-gray-900, #1c1c1c); }
+.board-prov em { font-style: normal; font-weight: 700; color: var(--color-clay-600); }
+.board-prov { font-size: .72rem; color: var(--color-gray-500); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.board-score { font-weight: 800; font-variant-numeric: tabular-nums; color: var(--color-forest-700, #24493d); }
+.board-gap { text-align: center; color: var(--color-gray-400, #9a9a9a); line-height: 1; }
+.board-note { margin-top: .7rem; font-size: .72rem; color: var(--color-gray-500); }
+.board-more { display: inline-flex; align-items: center; gap: .3rem; margin-top: .5rem; font-size: .8rem; font-weight: 700; color: var(--color-clay-600); }
