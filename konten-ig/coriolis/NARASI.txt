@@ -34,7 +34,7 @@ Ini juga yang bikin angin pasat datang dari timur laut dan tenggara.
 [5. INDONESIA]
 Karena butuh Coriolis untuk mulai berputar, siklon tropis hampir nggak pernah lahir di dekat ekuator.
 Pengecualian langka: Siklon Vamei tahun dua ribu satu, lahir cuma satu setengah derajat dari ekuator.
-Makanya sebagian besar Indonesia relatif aman dari siklon. Yang sering kita rasakan justru ekornya, seperti Seroja di NTT tahun dua ribu dua puluh satu.
+Makanya sebagian besar Indonesia jarang dilewati siklon. Kalaupun kena, biasanya wilayah selatan yang lebih jauh dari ekuator, seperti NTT saat Siklon Seroja tahun dua ribu dua puluh satu.
 
 [6. MITOS + TIPS OSN]
 Oh iya, air wastafel berputar karena Coriolis? Mitos. Terlalu kecil, kalah sama bentuk wastafelnya.
@@ -46,4 +46,4 @@ Cek fakta:
 - Kecepatan rotasi permukaan = 1.670 km/jam x cos(lintang): 60° = 835 km/jam, kutub = 0.
 - Parameter Coriolis f = 2Ω sin φ, Ω = 7,29 x 10^-5 rad/s.
 - Siklon Vamei: terbentuk 27 Des 2001 di Laut Cina Selatan sekitar 1,5° LU (siklon tropis terdekat ke ekuator yang tercatat).
-- Seroja: April 2021, NTT terdampak parah; siklon terbentuk di selatan Indonesia.
+- Seroja: April 2021, terbentuk di sekitar Laut Sawu (~9-10° LS), NTT terdampak parah.
