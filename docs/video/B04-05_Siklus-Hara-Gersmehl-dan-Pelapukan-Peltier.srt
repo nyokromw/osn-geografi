@@ -1,0 +1,388 @@
+1
+00:00:03,000 --> 00:00:05,980
+Hutan hujan tropis adalah hutan paling lebat di dunia.
+
+2
+00:00:06,000 --> 00:00:11,820
+Tapi anehnya, begitu hutan itu ditebang dan lahannya ditanami, tanahnya
+
+3
+00:00:11,870 --> 00:00:15,450
+hanya subur dua atau tiga tahun, lalu hasil panen anjlok.
+
+4
+00:00:16,170 --> 00:00:21,130
+Di padang rumput Ukraina yang tampak sederhana, tanahnya justru subur selama
+
+5
+00:00:21,180 --> 00:00:22,240
+ratusan tahun.
+
+6
+00:00:22,700 --> 00:00:24,750
+Di mana sebenarnya hara itu disimpan?
+
+7
+00:00:25,140 --> 00:00:25,990
+Kita bahas:
+
+8
+00:00:26,010 --> 00:00:28,930
+siklus hara Gersmehl dan pelapukan Peltier.
+
+9
+00:00:29,300 --> 00:00:34,130
+Mulai dari model siklus hara Gersmehl (Gersmehl nutrient cycle model), yang
+
+10
+00:00:34,180 --> 00:00:38,130
+dibuat Philip Gersmehl pada tahun seribu sembilan ratus tujuh puluh enam.
+
+11
+00:00:38,430 --> 00:00:42,480
+Model ini membagi tempat penyimpanan hara di ekosistem darat menjadi tiga.
+
+12
+00:00:42,770 --> 00:00:47,960
+Biomassa, disingkat B, yaitu hara yang tersimpan di tubuh tumbuhan dan hewan.
+
+13
+00:00:48,170 --> 00:00:53,430
+Serasah, disingkat L dari kata litter, yaitu daun dan ranting mati di permukaan
+
+14
+00:00:53,480 --> 00:00:54,110
+tanah.
+
+15
+00:00:54,480 --> 00:00:55,380
+Dan tanah, disingkat S dari kata soil.
+
+16
+00:00:55,400 --> 00:00:57,170
+Cara membacanya mudah.
+
+17
+00:00:57,560 --> 00:01:02,230
+Ukuran lingkaran menunjukkan banyaknya hara yang disimpan.
+
+18
+00:01:02,500 --> 00:01:05,070
+Tebal panah menunjukkan cepatnya hara berpindah.
+
+19
+00:01:05,390 --> 00:01:09,830
+Hara masuk dari pelapukan batuan dan air hujan, lalu keluar lewat limpasan
+
+20
+00:01:09,880 --> 00:01:10,930
+dan pencucian.
+
+21
+00:01:11,370 --> 00:01:13,620
+Sekarang bandingkan empat bioma.
+
+22
+00:01:13,950 --> 00:01:18,210
+Di hutan hujan tropis, lingkaran biomassa sangat besar, sedangkan serasah
+
+23
+00:01:18,260 --> 00:01:19,260
+dan tanah kecil.
+
+24
+00:01:19,590 --> 00:01:23,450
+Suhu dan kelembapan tinggi membuat serasah terurai sangat cepat, dan hara
+
+25
+00:01:23,500 --> 00:01:25,560
+langsung diserap kembali oleh akar.
+
+26
+00:01:25,720 --> 00:01:28,130
+Jadi hampir semua hara ada di dalam pohon.
+
+27
+00:01:28,330 --> 00:01:32,470
+Kalau hutan ditebang dan dibakar, hara ikut hilang, sisanya tercuci hujan,
+
+28
+00:01:32,520 --> 00:01:34,220
+dan tanah cepat tidak subur.
+
+29
+00:01:34,580 --> 00:01:38,600
+Inilah alasan ladang berpindah tradisional butuh masa bera yang panjang.
+
+30
+00:01:39,180 --> 00:01:41,790
+Di taiga, lingkaran serasah paling besar.
+
+31
+00:01:41,810 --> 00:01:46,410
+Suhu rendah memperlambat penguraian, dan daun jarum yang asam sukar diurai,
+
+32
+00:01:46,460 --> 00:01:48,150
+sehingga serasah menumpuk tebal.
+
+33
+00:01:48,640 --> 00:01:51,240
+Di padang rumput, lingkaran tanah paling besar.
+
+34
+00:01:51,440 --> 00:01:55,380
+Akar rumput mati setiap tahun dan menambah bahan organik ke dalam tanah,
+
+35
+00:01:55,430 --> 00:01:58,550
+membentuk tanah hitam yang sangat subur bernama chernozem.
+
+36
+00:01:59,250 --> 00:02:03,580
+Di gurun, semua lingkaran kecil, karena tumbuhan yang tumbuh sedikit sekali.
+
+37
+00:02:03,930 --> 00:02:06,940
+Hara di tanah berasal dari pelapukan batuan.
+
+38
+00:02:07,260 --> 00:02:12,360
+Jenis pelapukan yang dominan dikendalikan iklim, dan hubungan ini digambarkan
+
+39
+00:02:12,410 --> 00:02:16,920
+dalam diagram Peltier (Peltier diagram), dengan sumbu suhu rata-rata tahunan
+
+40
+00:02:16,970 --> 00:02:18,440
+dan curah hujan tahunan.
+
+41
+00:02:18,850 --> 00:02:22,590
+Di daerah panas dan basah, pelapukan kimia sangat kuat.
+
+42
+00:02:22,830 --> 00:02:27,890
+Hidrolisis, oksidasi, dan pelarutan bekerja cepat, membentuk tanah tebal
+
+43
+00:02:27,940 --> 00:02:30,000
+dan laterit, seperti di Kalimantan.
+
+44
+00:02:30,510 --> 00:02:34,650
+Di daerah dingin dengan curah hujan sedang, yang dominan adalah pelapukan
+
+45
+00:02:34,700 --> 00:02:39,060
+mekanis oleh pembekuan (frost action), karena air di celah batuan membeku
+
+46
+00:02:39,110 --> 00:02:41,820
+dan mencair berulang kali, lalu batuannya retak.
+
+47
+00:02:42,160 --> 00:02:45,630
+Di daerah sangat kering atau sangat dingin, pelapukan sangat lemah.
+
+48
+00:02:45,810 --> 00:02:49,880
+Di gurun panas, yang menonjol adalah pelapukan mekanis akibat perubahan
+
+49
+00:02:49,930 --> 00:02:52,770
+suhu siang dan malam, serta kristalisasi garam.
+
+50
+00:02:53,130 --> 00:02:54,830
+Cara menjawab soal Peltier:
+
+51
+00:02:54,850 --> 00:02:58,830
+tempatkan titik suhu dan curah hujan yang diberikan di diagram, lalu baca
+
+52
+00:02:58,880 --> 00:02:59,560
+zonanya.
+
+53
+00:02:59,970 --> 00:03:03,180
+Hasil pelapukan dan bahan organik membentuk tanah.
+
+54
+00:03:03,340 --> 00:03:06,400
+Hans Jenny merumuskan lima faktor pembentuk tanah:
+
+55
+00:03:06,640 --> 00:03:10,970
+iklim, organisme, relief, bahan induk, dan waktu.
+
+56
+00:03:11,260 --> 00:03:14,680
+Kalau digali, tanah berlapis-lapis membentuk profil tanah.
+
+57
+00:03:14,830 --> 00:03:15,760
+Dari atas:
+
+58
+00:03:15,780 --> 00:03:21,030
+horizon O berisi bahan organik, horizon A tanah atas kaya humus, horizon
+
+59
+00:03:21,080 --> 00:03:26,330
+E zona pencucian, horizon B zona penimbunan liat dan besi, horizon C bahan
+
+60
+00:03:26,380 --> 00:03:29,840
+induk yang setengah lapuk, dan horizon R batuan induk.
+
+61
+00:03:30,310 --> 00:03:32,100
+Sekarang contoh soal OSN.
+
+62
+00:03:32,390 --> 00:03:37,000
+Sebuah diagram Gersmehl menunjukkan lingkaran serasah paling besar, biomassa
+
+63
+00:03:37,050 --> 00:03:38,470
+sedang, dan tanah kecil.
+
+64
+00:03:38,740 --> 00:03:39,920
+Bioma apakah ini?
+
+65
+00:03:40,170 --> 00:03:45,510
+Pilihannya hutan hujan tropis, sabana, padang rumput, taiga, atau gurun.
+
+66
+00:03:45,630 --> 00:03:46,620
+Coba jawab dulu.
+
+67
+00:03:50,970 --> 00:03:53,970
+Serasah paling besar berarti penguraian sangat lambat.
+
+68
+00:03:54,050 --> 00:03:57,290
+Itu terjadi di iklim dingin dengan daun jarum yang asam.
+
+69
+00:03:57,430 --> 00:03:58,700
+Jawabannya taiga.
+
+70
+00:03:58,880 --> 00:04:00,540
+Kalau yang paling besar biomassa, itu hutan hujan tropis.
+
+71
+00:04:00,560 --> 00:04:02,990
+Kalau tanah, itu padang rumput.
+
+72
+00:04:03,010 --> 00:04:06,000
+Kalau semua kecil, itu gurun.
+
+73
+00:04:06,420 --> 00:04:08,020
+Sekarang dua jebakan.
+
+74
+00:04:08,060 --> 00:04:08,880
+Jebakan pertama:
+
+75
+00:04:08,900 --> 00:04:12,450
+mengira hutan hujan tropis punya tanah paling subur karena hutannya paling
+
+76
+00:04:12,500 --> 00:04:13,030
+lebat.
+
+77
+00:04:13,050 --> 00:04:14,180
+Justru sebaliknya.
+
+78
+00:04:14,310 --> 00:04:16,560
+Haranya ada di pohon, bukan di tanah.
+
+79
+00:04:16,780 --> 00:04:17,720
+Jebakan kedua:
+
+80
+00:04:17,920 --> 00:04:21,610
+langsung menebak zona diagram Peltier dari posisinya.
+
+81
+00:04:21,720 --> 00:04:26,080
+Pada banyak versi diagram Peltier, arah sumbunya terbalik, misalnya curah
+
+82
+00:04:26,130 --> 00:04:28,070
+hujan makin kecil ke kanan.
+
+83
+00:04:28,270 --> 00:04:32,940
+Jadi baca dulu angka di sumbunya, baru tentukan pojok mana yang panas dan
+
+84
+00:04:32,990 --> 00:04:33,590
+basah.
+
+85
+00:04:33,960 --> 00:04:35,600
+Ringkasannya.
+
+86
+00:04:35,730 --> 00:04:40,320
+Model Gersmehl membagi simpanan hara menjadi biomassa, serasah, dan tanah.
+
+87
+00:04:40,360 --> 00:04:45,110
+Hutan hujan tropis menyimpan hara di biomassa, taiga di serasah, padang
+
+88
+00:04:45,160 --> 00:04:48,250
+rumput di tanah, dan gurun semuanya kecil.
+
+89
+00:04:48,480 --> 00:04:52,760
+Diagram Peltier menunjukkan pelapukan kimia kuat di daerah panas basah,
+
+90
+00:04:52,810 --> 00:04:57,050
+pelapukan pembekuan di daerah dingin, dan pelapukan lemah di daerah sangat
+
+91
+00:04:57,100 --> 00:04:57,670
+kering.
+
+92
+00:04:57,840 --> 00:05:02,620
+Profil tanah dari atas adalah O, A, E, B, C, dan R.
+
+93
+00:05:03,350 --> 00:05:06,090
+Latihan soalnya ada di OSNGEO.
+
+94
+00:05:06,160 --> 00:05:10,280
+id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan
+
+95
+00:05:10,330 --> 00:05:11,350
+Berkelanjutan.
+
+96
+00:05:11,410 --> 00:05:16,010
+Di video berikutnya, kita lihat bagaimana kehidupan kembali ke pulau yang
+
+97
+00:05:16,060 --> 00:05:20,550
+hangus, dan apa saja jasa yang diberikan ekosistem kepada manusia.
+

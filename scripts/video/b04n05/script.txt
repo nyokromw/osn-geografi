@@ -1,0 +1,33 @@
+Hutan hujan tropis adalah hutan paling lebat di dunia. Tapi anehnya, begitu hutan itu ditebang dan lahannya ditanami, tanahnya hanya subur dua atau tiga tahun, lalu hasil panen anjlok. Di padang rumput Ukraina yang tampak sederhana, tanahnya justru subur selama ratusan tahun. Di mana sebenarnya hara itu disimpan? Kita bahas: siklus hara Gersmehl dan pelapukan Peltier.
+
+Mulai dari model siklus hara Gersmehl (Gersmehl nutrient cycle model), yang dibuat Philip Gersmehl pada tahun seribu sembilan ratus tujuh puluh enam. Model ini membagi tempat penyimpanan hara di ekosistem darat menjadi tiga. Biomassa, disingkat B, yaitu hara yang tersimpan di tubuh tumbuhan dan hewan. Serasah, disingkat L dari kata litter, yaitu daun dan ranting mati di permukaan tanah. Dan tanah, disingkat S dari kata soil.
+
+Cara membacanya mudah. Ukuran lingkaran menunjukkan banyaknya hara yang disimpan. Tebal panah menunjukkan cepatnya hara berpindah. Hara masuk dari pelapukan batuan dan air hujan, lalu keluar lewat limpasan dan pencucian.
+
+Sekarang bandingkan empat bioma. Di hutan hujan tropis, lingkaran biomassa sangat besar, sedangkan serasah dan tanah kecil. Suhu dan kelembapan tinggi membuat serasah terurai sangat cepat, dan hara langsung diserap kembali oleh akar. Jadi hampir semua hara ada di dalam pohon. Kalau hutan ditebang dan dibakar, hara ikut hilang, sisanya tercuci hujan, dan tanah cepat tidak subur. Inilah alasan ladang berpindah tradisional butuh masa bera yang panjang.
+
+Di taiga, lingkaran serasah paling besar. Suhu rendah memperlambat penguraian, dan daun jarum yang asam sukar diurai, sehingga serasah menumpuk tebal.
+
+Di padang rumput, lingkaran tanah paling besar. Akar rumput mati setiap tahun dan menambah bahan organik ke dalam tanah, membentuk tanah hitam yang sangat subur bernama chernozem.
+
+Di gurun, semua lingkaran kecil, karena tumbuhan yang tumbuh sedikit sekali.
+
+Hara di tanah berasal dari pelapukan batuan. Jenis pelapukan yang dominan dikendalikan iklim, dan hubungan ini digambarkan dalam diagram Peltier (Peltier diagram), dengan sumbu suhu rata-rata tahunan dan curah hujan tahunan.
+
+Di daerah panas dan basah, pelapukan kimia sangat kuat. Hidrolisis, oksidasi, dan pelarutan bekerja cepat, membentuk tanah tebal dan laterit, seperti di Kalimantan. Di daerah dingin dengan curah hujan sedang, yang dominan adalah pelapukan mekanis oleh pembekuan (frost action), karena air di celah batuan membeku dan mencair berulang kali, lalu batuannya retak. Di daerah sangat kering atau sangat dingin, pelapukan sangat lemah. Di gurun panas, yang menonjol adalah pelapukan mekanis akibat perubahan suhu siang dan malam, serta kristalisasi garam.
+
+Cara menjawab soal Peltier: tempatkan titik suhu dan curah hujan yang diberikan di diagram, lalu baca zonanya.
+
+Hasil pelapukan dan bahan organik membentuk tanah. Hans Jenny merumuskan lima faktor pembentuk tanah: iklim, organisme, relief, bahan induk, dan waktu. Kalau digali, tanah berlapis-lapis membentuk profil tanah. Dari atas: horizon O berisi bahan organik, horizon A tanah atas kaya humus, horizon E zona pencucian, horizon B zona penimbunan liat dan besi, horizon C bahan induk yang setengah lapuk, dan horizon R batuan induk.
+
+Sekarang contoh soal OSN. Sebuah diagram Gersmehl menunjukkan lingkaran serasah paling besar, biomassa sedang, dan tanah kecil. Bioma apakah ini? Pilihannya hutan hujan tropis, sabana, padang rumput, taiga, atau gurun. Coba jawab dulu.
+
+Serasah paling besar berarti penguraian sangat lambat. Itu terjadi di iklim dingin dengan daun jarum yang asam. Jawabannya taiga. Kalau yang paling besar biomassa, itu hutan hujan tropis. Kalau tanah, itu padang rumput. Kalau semua kecil, itu gurun.
+
+Sekarang dua jebakan. Jebakan pertama: mengira hutan hujan tropis punya tanah paling subur karena hutannya paling lebat. Justru sebaliknya. Haranya ada di pohon, bukan di tanah.
+
+Jebakan kedua: langsung menebak zona diagram Peltier dari posisinya. Pada banyak versi diagram Peltier, arah sumbunya terbalik, misalnya curah hujan makin kecil ke kanan. Jadi baca dulu angka di sumbunya, baru tentukan pojok mana yang panas dan basah.
+
+Ringkasannya. Model Gersmehl membagi simpanan hara menjadi biomassa, serasah, dan tanah. Hutan hujan tropis menyimpan hara di biomassa, taiga di serasah, padang rumput di tanah, dan gurun semuanya kecil. Diagram Peltier menunjukkan pelapukan kimia kuat di daerah panas basah, pelapukan pembekuan di daerah dingin, dan pelapukan lemah di daerah sangat kering. Profil tanah dari atas adalah O, A, E, B, C, dan R.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Di video berikutnya, kita lihat bagaimana kehidupan kembali ke pulau yang hangus, dan apa saja jasa yang diberikan ekosistem kepada manusia.

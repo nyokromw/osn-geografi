@@ -76,6 +76,18 @@ CFG = {
  "b04n04": dict(code="B04-04", acc="#2E7A6A", dark="#0A2420", t=["BIOMA &", "GARIS WALLACE"],
    pts=["Bioma dunia: suhu & hujan", "Zonasi vertikal", "Paparan Sunda & Sahul", "Selat Lombok & Wallacea"],
    line="Selat 35 km yang memisahkan dua dunia", img=(0, 2, 2), fpos="22% 50%"),
+ "b04n05": dict(code="B04-05", acc="#8A5A2B", dark="#24160A", t=["GERSMEHL &", "PELTIER"],
+   pts=["Model hara B · L · S", "Hutan hujan, taiga, padang rumput, gurun", "Diagram pelapukan Peltier", "Faktor & profil tanah"],
+   line="Hutan paling lebat, tanah paling miskin?", img=(0, 1, 2)),
+ "b04n06": dict(code="B04-06", acc="#3E8A4A", dark="#0E2412", t=["SUKSESI &", "BIODIVERSITAS"],
+   pts=["Suksesi primer vs sekunder", "Tiga tingkat biodiversitas", "Hotspot, HIPPO & IUCN", "Empat jasa ekosistem"],
+   line="Krakatau: dari abu jadi hutan", img=(0, 1, 2)),
+ "b04n07": dict(code="B04-07", acc="#1F6F8B", dark="#08202A", t=["PENCEMARAN", "AIR"],
+   pts=["Sumber titik & tersebar", "ppm, DO, BOD, COD", "Lima langkah eutrofikasi", "Tiga tipe sungai Amazon"],
+   line="Ikan mati, padahal air tak beracun", img=(0, 1, 2)),
+ "b04n08": dict(code="B04-08", acc="#4A6A8A", dark="#121C26", t=["PENCEMARAN", "UDARA & ISPU"],
+   pts=["PM2,5, SO₂, NOₓ, CO, ozon", "ISPU & parameter kritis", "Inversi suhu di cekungan", "Smog klasik vs fotokimia"],
+   line="Kenapa asap bisa terperangkap?", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():
