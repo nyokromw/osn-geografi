@@ -1,0 +1,25 @@
+Tahun seribu sembilan ratus lima puluh delapan, ilmuwan Charles David Keeling mulai mengukur karbon dioksida di puncak Gunung Mauna Loa, Hawaii. Saat itu kadarnya sekitar tiga ratus lima belas ppm. Sekarang sudah lebih dari empat ratus dua puluh ppm. Grafiknya terus naik, tapi bentuknya bergerigi, naik turun setiap tahun. Kenapa bisa begitu? Kita bahas: perubahan global dan perjanjian lingkungan.
+
+Grafik ini disebut kurva Keeling (Keeling curve). Trennya naik karena pembakaran bahan bakar fosil dan penggundulan hutan. Gerigi tahunannya berasal dari musim di belahan bumi utara, yang daratan dan hutannya jauh lebih luas. Saat musim panas di utara, tumbuhan aktif berfotosintesis dan menyerap karbon dioksida, sehingga kadarnya turun. Saat musim dingin, daun gugur dan terurai, sehingga kadarnya naik lagi.
+
+Masalah global berikutnya adalah penipisan ozon. Senyawa CFC dari kulkas, AC, dan semprotan aerosol naik ke stratosfer, lalu klorinnya memecah ozon. Lubang ozon di atas Antartika dilaporkan tahun seribu sembilan ratus delapan puluh lima. Dua tahun kemudian, dunia menyepakati Protokol Montreal untuk menghentikan produksi CFC. Ini dianggap perjanjian lingkungan paling berhasil. Tapi pemulihannya lambat, karena CFC bertahan puluhan sampai lebih dari seratus tahun di atmosfer. Lapisan ozon di atas Antartika diperkirakan baru pulih sekitar tahun dua ribu enam puluhan.
+
+Untuk melihat semua masalah sekaligus, ilmuwan Johan Rockström dan rekannya mengusulkan konsep batas planet (planetary boundaries) tahun dua ribu sembilan. Ada sembilan batas, misalnya perubahan iklim, integritas biosfer, aliran nitrogen dan fosfor, perubahan lahan, dan air tawar. Kalau suatu batas dilampaui, sistem bumi berisiko berubah secara tidak terkendali. Menurut kajian terbaru, lebih dari separuh batas itu sudah terlampaui, sedangkan lapisan ozon termasuk yang masih berada di ruang aman.
+
+Untuk iklim, dasarnya adalah Konvensi Kerangka Kerja PBB tentang Perubahan Iklim, atau UNFCCC, tahun seribu sembilan ratus sembilan puluh dua. Protokol Kyoto tahun seribu sembilan ratus sembilan puluh tujuh hanya mewajibkan negara maju menurunkan emisi. Perjanjian Paris tahun dua ribu lima belas melibatkan semua negara, masing-masing dengan target sendiri yang disebut NDC, untuk menahan pemanasan jauh di bawah dua derajat dan berupaya satu koma lima derajat.
+
+Ada juga perjanjian lain yang sering ditanyakan berpasangan. Konvensi Ramsar tahun seribu sembilan ratus tujuh puluh satu melindungi lahan basah penting, dan situs Ramsar pertama Indonesia adalah Taman Nasional Berbak di Jambi. CITES mengatur perdagangan satwa dan tumbuhan liar yang terancam. Konvensi Basel mengatur perpindahan limbah B3 antarnegara. Konvensi Minamata mengatur merkuri. Dan Konvensi Keanekaragaman Hayati, atau CBD, melindungi biodiversitas.
+
+Di Indonesia, payung hukumnya adalah Undang-Undang Nomor tiga puluh dua tahun dua ribu sembilan tentang Perlindungan dan Pengelolaan Lingkungan Hidup. Usaha yang berdampak penting wajib menyusun AMDAL, atau analisis mengenai dampak lingkungan. Urutannya: penapisan, kerangka acuan, ANDAL, lalu RKL-RPL, yaitu rencana pengelolaan dan rencana pemantauan lingkungan, sebelum mendapat persetujuan lingkungan. Usaha yang dampaknya lebih kecil cukup menyusun UKL-UPL.
+
+Sekarang contoh soal OSN. Indonesia menetapkan Taman Nasional Berbak sebagai lahan basah penting internasional. Perjanjian yang menjadi dasarnya adalah? Pilihannya Konvensi Ramsar, CITES, Konvensi Basel, Protokol Montreal, atau Protokol Kyoto. Coba jawab dulu.
+
+Jawabannya Konvensi Ramsar, karena Ramsar khusus untuk lahan basah. CITES untuk perdagangan satwa, Basel untuk limbah B3, Montreal untuk ozon, dan Kyoto untuk emisi gas rumah kaca.
+
+Sekarang dua jebakan. Jebakan pertama: menganggap lubang ozon sebagai penyebab pemanasan global. Keduanya masalah yang berbeda. Lubang ozon membuat ultraviolet lebih banyak masuk, sedangkan pemanasan global disebabkan gas rumah kaca yang menahan panas.
+
+Jebakan kedua: menyamakan Protokol Kyoto dan Perjanjian Paris. Kyoto hanya mewajibkan negara maju. Paris melibatkan semua negara lewat NDC.
+
+Ringkasannya. Kurva Keeling naik karena bahan bakar fosil, dan bergerigi karena musim tumbuh di belahan bumi utara. Protokol Montreal menghentikan CFC, tapi ozon pulih lambat. Batas planet terdiri atas sembilan batas, dan sebagian sudah terlampaui. Ramsar untuk lahan basah, CITES untuk perdagangan satwa, Basel untuk limbah B3, Montreal untuk ozon. Di Indonesia, AMDAL berurutan dari penapisan, kerangka acuan, ANDAL, sampai RKL-RPL.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Di video berikutnya, kita tutup Bab 4 dengan teori hubungan penduduk dan lingkungan, dari Malthus sampai skenario masa depan dunia.

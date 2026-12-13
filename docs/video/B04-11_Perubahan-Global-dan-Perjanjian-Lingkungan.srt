@@ -1,0 +1,364 @@
+1
+00:00:03,000 --> 00:00:07,200
+Tahun seribu sembilan ratus lima puluh delapan, ilmuwan Charles David Keeling
+
+2
+00:00:07,250 --> 00:00:11,430
+mulai mengukur karbon dioksida di puncak Gunung Mauna Loa, Hawaii.
+
+3
+00:00:11,910 --> 00:00:14,680
+Saat itu kadarnya sekitar tiga ratus lima belas ppm.
+
+4
+00:00:15,050 --> 00:00:17,570
+Sekarang sudah lebih dari empat ratus dua puluh ppm.
+
+5
+00:00:17,940 --> 00:00:21,330
+Grafiknya terus naik, tapi bentuknya bergerigi, naik turun setiap tahun.
+
+6
+00:00:21,360 --> 00:00:22,610
+Kenapa bisa begitu?
+
+7
+00:00:22,960 --> 00:00:23,890
+Kita bahas:
+
+8
+00:00:24,460 --> 00:00:27,620
+perubahan global dan perjanjian lingkungan.
+
+9
+00:00:28,500 --> 00:00:32,290
+Grafik ini disebut kurva Keeling (Keeling curve).
+
+10
+00:00:32,670 --> 00:00:37,080
+Trennya naik karena pembakaran bahan bakar fosil dan penggundulan hutan.
+
+11
+00:00:37,560 --> 00:00:41,370
+Gerigi tahunannya berasal dari musim di belahan bumi utara, yang daratan
+
+12
+00:00:41,420 --> 00:00:43,100
+dan hutannya jauh lebih luas.
+
+13
+00:00:43,600 --> 00:00:48,430
+Saat musim panas di utara, tumbuhan aktif berfotosintesis dan menyerap karbon
+
+14
+00:00:48,480 --> 00:00:50,370
+dioksida, sehingga kadarnya turun.
+
+15
+00:00:50,790 --> 00:00:55,250
+Saat musim dingin, daun gugur dan terurai, sehingga kadarnya naik lagi.
+
+16
+00:00:56,240 --> 00:00:59,310
+Masalah global berikutnya adalah penipisan ozon.
+
+17
+00:00:59,580 --> 00:01:03,160
+Senyawa CFC dari kulkas, AC, dan semprotan aerosol naik ke stratosfer, lalu
+
+18
+00:01:03,210 --> 00:01:04,620
+klorinnya memecah ozon.
+
+19
+00:01:04,850 --> 00:01:10,260
+Lubang ozon di atas Antartika dilaporkan tahun seribu sembilan ratus delapan
+
+20
+00:01:10,310 --> 00:01:11,340
+puluh lima.
+
+21
+00:01:11,820 --> 00:01:15,950
+Dua tahun kemudian, dunia menyepakati Protokol Montreal untuk menghentikan
+
+22
+00:01:16,000 --> 00:01:16,850
+produksi CFC.
+
+23
+00:01:17,360 --> 00:01:19,950
+Ini dianggap perjanjian lingkungan paling berhasil.
+
+24
+00:01:20,460 --> 00:01:24,100
+Tapi pemulihannya lambat, karena CFC bertahan puluhan sampai lebih dari
+
+25
+00:01:24,150 --> 00:01:25,560
+seratus tahun di atmosfer.
+
+26
+00:01:26,120 --> 00:01:29,290
+Lapisan ozon di atas Antartika diperkirakan baru pulih sekitar tahun dua
+
+27
+00:01:29,340 --> 00:01:30,400
+ribu enam puluhan.
+
+28
+00:01:31,580 --> 00:01:35,580
+Untuk melihat semua masalah sekaligus, ilmuwan Johan Rockström dan rekannya
+
+29
+00:01:35,630 --> 00:01:40,200
+mengusulkan konsep batas planet (planetary boundaries) tahun dua ribu sembilan.
+
+30
+00:01:40,610 --> 00:01:44,760
+Ada sembilan batas, misalnya perubahan iklim, integritas biosfer, aliran
+
+31
+00:01:44,810 --> 00:01:47,680
+nitrogen dan fosfor, perubahan lahan, dan air tawar.
+
+32
+00:01:47,700 --> 00:01:54,300
+Kalau suatu batas dilampaui, sistem bumi berisiko berubah secara tidak terkendali.
+
+33
+00:01:54,880 --> 00:02:00,070
+Menurut kajian terbaru, lebih dari separuh batas itu sudah terlampaui, sedangkan
+
+34
+00:02:00,120 --> 00:02:03,570
+lapisan ozon termasuk yang masih berada di ruang aman.
+
+35
+00:02:03,590 --> 00:02:08,350
+Untuk iklim, dasarnya adalah Konvensi Kerangka Kerja PBB tentang Perubahan
+
+36
+00:02:08,400 --> 00:02:11,740
+Iklim, atau UNFCCC, tahun seribu sembilan ratus sembilan puluh dua.
+
+37
+00:02:12,250 --> 00:02:16,120
+Protokol Kyoto tahun seribu sembilan ratus sembilan puluh tujuh hanya mewajibkan
+
+38
+00:02:16,170 --> 00:02:18,100
+negara maju menurunkan emisi.
+
+39
+00:02:18,410 --> 00:02:23,400
+Perjanjian Paris tahun dua ribu lima belas melibatkan semua negara, masing-masing
+
+40
+00:02:23,450 --> 00:02:27,870
+dengan target sendiri yang disebut NDC, untuk menahan pemanasan jauh di
+
+41
+00:02:27,920 --> 00:02:31,750
+bawah dua derajat dan berupaya satu koma lima derajat.
+
+42
+00:02:32,310 --> 00:02:35,360
+Ada juga perjanjian lain yang sering ditanyakan berpasangan.
+
+43
+00:02:35,560 --> 00:02:39,590
+Konvensi Ramsar tahun seribu sembilan ratus tujuh puluh satu melindungi
+
+44
+00:02:39,640 --> 00:02:44,150
+lahan basah penting, dan situs Ramsar pertama Indonesia adalah Taman Nasional
+
+45
+00:02:44,200 --> 00:02:45,270
+Berbak di Jambi.
+
+46
+00:02:45,760 --> 00:02:49,980
+CITES mengatur perdagangan satwa dan tumbuhan liar yang terancam.
+
+47
+00:02:50,400 --> 00:02:54,530
+Konvensi Basel mengatur perpindahan limbah B3 antarnegara.
+
+48
+00:02:54,900 --> 00:02:57,570
+Konvensi Minamata mengatur merkuri.
+
+49
+00:02:57,590 --> 00:03:02,900
+Dan Konvensi Keanekaragaman Hayati, atau CBD, melindungi biodiversitas.
+
+50
+00:03:03,130 --> 00:03:07,060
+Di Indonesia, payung hukumnya adalah Undang-Undang Nomor tiga puluh dua
+
+51
+00:03:07,110 --> 00:03:10,680
+tahun dua ribu sembilan tentang Perlindungan dan Pengelolaan Lingkungan
+
+52
+00:03:10,730 --> 00:03:11,280
+Hidup.
+
+53
+00:03:11,630 --> 00:03:16,160
+Usaha yang berdampak penting wajib menyusun AMDAL, atau analisis mengenai
+
+54
+00:03:16,210 --> 00:03:17,170
+dampak lingkungan.
+
+55
+00:03:17,440 --> 00:03:18,300
+Urutannya:
+
+56
+00:03:18,470 --> 00:03:23,560
+penapisan, kerangka acuan, ANDAL, lalu RKL-RPL, yaitu rencana pengelolaan
+
+57
+00:03:23,610 --> 00:03:29,000
+dan rencana pemantauan lingkungan, sebelum mendapat persetujuan lingkungan.
+
+58
+00:03:29,310 --> 00:03:33,020
+Usaha yang dampaknya lebih kecil cukup menyusun UKL-UPL.
+
+59
+00:03:33,420 --> 00:03:35,490
+Sekarang contoh soal OSN.
+
+60
+00:03:35,510 --> 00:03:40,940
+Indonesia menetapkan Taman Nasional Berbak sebagai lahan basah penting internasional.
+
+61
+00:03:41,140 --> 00:03:43,280
+Perjanjian yang menjadi dasarnya adalah?
+
+62
+00:03:43,580 --> 00:03:48,890
+Pilihannya Konvensi Ramsar, CITES, Konvensi Basel, Protokol Montreal, atau
+
+63
+00:03:48,940 --> 00:03:50,680
+Protokol Kyoto.
+
+64
+00:03:51,120 --> 00:03:52,040
+Coba jawab dulu.
+
+65
+00:03:56,670 --> 00:04:00,970
+Jawabannya Konvensi Ramsar, karena Ramsar khusus untuk lahan basah.
+
+66
+00:04:01,030 --> 00:04:05,930
+CITES untuk perdagangan satwa, Basel untuk limbah B3, Montreal untuk ozon,
+
+67
+00:04:05,980 --> 00:04:08,910
+dan Kyoto untuk emisi gas rumah kaca.
+
+68
+00:04:09,360 --> 00:04:11,010
+Sekarang dua jebakan.
+
+69
+00:04:11,080 --> 00:04:12,210
+Jebakan pertama:
+
+70
+00:04:12,230 --> 00:04:15,530
+menganggap lubang ozon sebagai penyebab pemanasan global.
+
+71
+00:04:15,600 --> 00:04:18,170
+Keduanya masalah yang berbeda.
+
+72
+00:04:18,740 --> 00:04:23,110
+Lubang ozon membuat ultraviolet lebih banyak masuk, sedangkan pemanasan
+
+73
+00:04:23,160 --> 00:04:26,360
+global disebabkan gas rumah kaca yang menahan panas.
+
+74
+00:04:26,940 --> 00:04:27,920
+Jebakan kedua:
+
+75
+00:04:28,090 --> 00:04:31,530
+menyamakan Protokol Kyoto dan Perjanjian Paris.
+
+76
+00:04:31,790 --> 00:04:34,100
+Kyoto hanya mewajibkan negara maju.
+
+77
+00:04:34,320 --> 00:04:37,410
+Paris melibatkan semua negara lewat NDC.
+
+78
+00:04:37,980 --> 00:04:38,960
+Ringkasannya.
+
+79
+00:04:39,240 --> 00:04:43,370
+Kurva Keeling naik karena bahan bakar fosil, dan bergerigi karena musim
+
+80
+00:04:43,420 --> 00:04:45,350
+tumbuh di belahan bumi utara.
+
+81
+00:04:45,950 --> 00:04:49,950
+Protokol Montreal menghentikan CFC, tapi ozon pulih lambat.
+
+82
+00:04:50,330 --> 00:04:54,720
+Batas planet terdiri atas sembilan batas, dan sebagian sudah terlampaui.
+
+83
+00:04:55,080 --> 00:05:00,550
+Ramsar untuk lahan basah, CITES untuk perdagangan satwa, Basel untuk limbah
+
+84
+00:05:00,600 --> 00:05:02,290
+B3, Montreal untuk ozon.
+
+85
+00:05:02,990 --> 00:05:09,080
+Di Indonesia, AMDAL berurutan dari penapisan, kerangka acuan, ANDAL, sampai
+
+86
+00:05:09,130 --> 00:05:09,590
+RKL-RPL.
+
+87
+00:05:10,130 --> 00:05:12,830
+Latihan soalnya ada di OSNGEO.
+
+88
+00:05:12,850 --> 00:05:16,850
+id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan
+
+89
+00:05:16,900 --> 00:05:17,970
+Berkelanjutan.
+
+90
+00:05:18,580 --> 00:05:22,500
+Di video berikutnya, kita tutup Bab 4 dengan teori hubungan penduduk dan
+
+91
+00:05:22,550 --> 00:05:26,000
+lingkungan, dari Malthus sampai skenario masa depan dunia.
+

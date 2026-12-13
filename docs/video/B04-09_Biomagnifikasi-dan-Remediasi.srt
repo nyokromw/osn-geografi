@@ -1,0 +1,396 @@
+1
+00:00:03,000 --> 00:00:07,040
+Tahun seribu sembilan ratus lima puluhan, di kota nelayan Minamata, Jepang,
+
+2
+00:00:07,090 --> 00:00:10,520
+kucing-kucing berjalan sempoyongan seperti menari, lalu mati.
+
+3
+00:00:11,010 --> 00:00:15,020
+Tidak lama kemudian, nelayan dan anak-anak mereka mulai kejang dan lumpuh.
+
+4
+00:00:15,490 --> 00:00:19,130
+Penyebabnya merkuri dari limbah pabrik yang dibuang ke teluk.
+
+5
+00:00:19,580 --> 00:00:23,180
+Anehnya, kadar merkuri di air lautnya sangat kecil.
+
+6
+00:00:23,430 --> 00:00:27,640
+Tapi di tubuh ikan, kucing, dan manusia, kadarnya ribuan kali lebih tinggi.
+
+7
+00:00:27,920 --> 00:00:30,350
+Bagaimana racun yang encer bisa menjadi pekat?
+
+8
+00:00:30,610 --> 00:00:31,380
+Kita bahas:
+
+9
+00:00:31,400 --> 00:00:33,520
+biomagnifikasi dan remediasi.
+
+10
+00:00:33,930 --> 00:00:35,890
+Ada dua istilah yang sering tertukar.
+
+11
+00:00:35,980 --> 00:00:40,560
+Bioakumulasi (bioaccumulation) adalah penumpukan zat di dalam tubuh satu
+
+12
+00:00:40,610 --> 00:00:43,960
+organisme sepanjang hidupnya, karena zat itu masuk lebih cepat daripada
+
+13
+00:00:44,010 --> 00:00:45,180
+yang bisa dikeluarkan.
+
+14
+00:00:45,460 --> 00:00:50,250
+Biomagnifikasi (biomagnification) adalah kenaikan konsentrasi zat dari satu
+
+15
+00:00:50,300 --> 00:00:52,580
+tingkat trofik ke tingkat trofik di atasnya.
+
+16
+00:00:52,740 --> 00:00:56,880
+Jadi bioakumulasi terjadi di dalam satu individu, sedangkan biomagnifikasi
+
+17
+00:00:56,930 --> 00:00:58,980
+terjadi di sepanjang rantai makanan.
+
+18
+00:00:59,450 --> 00:01:03,160
+Tidak semua pencemar mengalami biomagnifikasi.
+
+19
+00:01:03,260 --> 00:01:04,500
+Syaratnya ada tiga.
+
+20
+00:01:04,520 --> 00:01:07,710
+Pertama, persisten, artinya tidak mudah terurai.
+
+21
+00:01:07,730 --> 00:01:11,530
+Kedua, larut dalam lemak, sehingga tidak ikut terbuang bersama urin dan
+
+22
+00:01:11,580 --> 00:01:13,220
+tersimpan di jaringan lemak.
+
+23
+00:01:13,380 --> 00:01:15,100
+Ketiga, beracun bagi makhluk hidup.
+
+24
+00:01:15,120 --> 00:01:17,440
+Contohnya pestisida DDT, senyawa PCB, dan metilmerkuri.
+
+25
+00:01:17,910 --> 00:01:21,830
+Di Minamata, bakteri di sedimen mengubah merkuri menjadi metilmerkuri, bentuk
+
+26
+00:01:21,880 --> 00:01:23,830
+yang paling mudah diserap makhluk hidup.
+
+27
+00:01:24,240 --> 00:01:25,620
+Kenapa konsentrasinya naik?
+
+28
+00:01:26,140 --> 00:01:27,740
+Ingat aturan sepuluh persen.
+
+29
+00:01:27,950 --> 00:01:31,070
+Seekor ikan besar memakan ratusan ikan kecil seumur hidupnya.
+
+30
+00:01:31,170 --> 00:01:34,580
+Energinya sebagian besar hilang sebagai panas, tapi racunnya tidak ikut
+
+31
+00:01:34,630 --> 00:01:35,160
+hilang.
+
+32
+00:01:35,340 --> 00:01:38,630
+Racun dari ratusan mangsa itu terkumpul di satu tubuh pemangsa.
+
+33
+00:01:39,080 --> 00:01:42,400
+Contoh klasiknya DDT di sebuah estuari di Amerika Serikat.
+
+34
+00:01:42,510 --> 00:01:47,010
+Kadar DDT di air hanya nol koma nol nol nol nol lima ppm.
+
+35
+00:01:47,120 --> 00:01:49,230
+Di plankton nol koma nol empat ppm.
+
+36
+00:01:49,400 --> 00:01:51,530
+Di ikan kecil nol koma lima ppm.
+
+37
+00:01:51,630 --> 00:01:53,220
+Di ikan besar dua ppm.
+
+38
+00:01:53,240 --> 00:01:55,910
+Dan di burung pemakan ikan dua puluh lima ppm.
+
+39
+00:01:56,060 --> 00:01:59,640
+Burung-burung itu bertelur dengan cangkang tipis yang pecah saat dierami.
+
+40
+00:02:00,060 --> 00:02:04,300
+Kasus ini diangkat Rachel Carson dalam buku Silent Spring tahun seribu sembilan
+
+41
+00:02:04,350 --> 00:02:05,920
+ratus enam puluh dua.
+
+42
+00:02:06,440 --> 00:02:11,670
+Merkuri dan DDT termasuk limbah B3, yaitu bahan berbahaya dan beracun.
+
+43
+00:02:11,950 --> 00:02:17,310
+Ciri limbah B3 adalah mudah meledak, mudah menyala, reaktif, infeksius,
+
+44
+00:02:17,360 --> 00:02:18,930
+korosif, atau beracun.
+
+45
+00:02:19,470 --> 00:02:23,480
+Limbah B3 wajib dikelola khusus dan tidak boleh dibuang ke lingkungan.
+
+46
+00:02:24,080 --> 00:02:26,340
+Pencemar juga bisa menyebar lewat air tanah.
+
+47
+00:02:26,570 --> 00:02:30,440
+Bocoran dari tangki septik, tempat pembuangan sampah, atau tangki bensin
+
+48
+00:02:30,490 --> 00:02:34,530
+bawah tanah terbawa aliran air tanah dan membentuk rembesan memanjang yang
+
+49
+00:02:34,580 --> 00:02:35,650
+disebut plume.
+
+50
+00:02:36,160 --> 00:02:40,710
+Plume selalu bergerak searah aliran air tanah, dari muka air tanah tinggi
+
+51
+00:02:40,760 --> 00:02:42,830
+ke rendah, dan makin melebar ke hilir.
+
+52
+00:02:43,070 --> 00:02:47,120
+Karena itu, sumur di hilir sumber pencemar paling berisiko, sedangkan sumur
+
+53
+00:02:47,170 --> 00:02:48,690
+di hulunya relatif aman.
+
+54
+00:02:49,130 --> 00:02:52,930
+Lingkungan yang telanjur tercemar bisa dipulihkan dengan remediasi.
+
+55
+00:02:53,120 --> 00:02:57,620
+Bioremediasi (bioremediation) memakai mikroba, yaitu bakteri dan jamur,
+
+56
+00:02:57,670 --> 00:03:00,860
+untuk menguraikan pencemar, misalnya pada tumpahan minyak.
+
+57
+00:03:01,160 --> 00:03:04,860
+Fitoremediasi (phytoremediation) memakai tumbuhan.
+
+58
+00:03:05,000 --> 00:03:05,970
+Caranya beragam.
+
+59
+00:03:06,250 --> 00:03:10,490
+Fitoekstraksi, tumbuhan menyerap logam berat lalu menimbunnya di daun dan
+
+60
+00:03:10,540 --> 00:03:11,970
+batang, kemudian dipanen.
+
+61
+00:03:12,130 --> 00:03:16,300
+Fitostabilisasi, pencemar ditahan di akar supaya tidak menyebar.
+
+62
+00:03:16,590 --> 00:03:19,910
+Rizofiltrasi, akar menyaring pencemar dari air.
+
+63
+00:03:20,280 --> 00:03:25,000
+Tumbuhan yang mampu menimbun logam dalam jumlah sangat besar disebut hiperakumulator.
+
+64
+00:03:25,070 --> 00:03:30,040
+Eceng gondok dipakai untuk menyerap logam berat di kolam limbah, dan akar
+
+65
+00:03:30,090 --> 00:03:32,950
+wangi dipakai di lahan bekas tambang.
+
+66
+00:03:33,240 --> 00:03:34,610
+Sekarang contoh soal OSN.
+
+67
+00:03:34,630 --> 00:03:37,920
+Di sebuah estuari, konsentrasi DDT pada plankton nol koma nol empat ppm,
+
+68
+00:03:37,970 --> 00:03:40,580
+dan pada burung pemakan ikan dua puluh lima ppm.
+
+69
+00:03:40,840 --> 00:03:45,070
+Berapa faktor biomagnifikasinya, dan kenapa burung memiliki kadar tertinggi?
+
+70
+00:03:45,540 --> 00:03:46,390
+Coba hitung dulu.
+
+71
+00:03:50,730 --> 00:03:54,700
+Faktor biomagnifikasi adalah konsentrasi tingkat atas dibagi konsentrasi
+
+72
+00:03:54,750 --> 00:03:55,590
+tingkat bawah.
+
+73
+00:03:55,770 --> 00:03:59,170
+Dua puluh lima dibagi nol koma nol empat sama dengan enam ratus dua puluh
+
+74
+00:03:59,220 --> 00:03:59,980
+lima kali.
+
+75
+00:04:00,180 --> 00:04:05,000
+Burung paling tinggi karena berada di puncak rantai makanan, dan DDT persisten
+
+76
+00:04:05,050 --> 00:04:09,000
+serta larut lemak sehingga terus terkumpul dari setiap mangsa.
+
+77
+00:04:09,560 --> 00:04:10,890
+Sekarang dua jebakan.
+
+78
+00:04:11,150 --> 00:04:12,150
+Jebakan pertama:
+
+79
+00:04:12,270 --> 00:04:16,600
+menyebut kenaikan racun di sepanjang rantai makanan sebagai bioakumulasi.
+
+80
+00:04:16,620 --> 00:04:18,740
+Itu biomagnifikasi.
+
+81
+00:04:18,870 --> 00:04:21,840
+Bioakumulasi hanya penumpukan di satu individu.
+
+82
+00:04:22,520 --> 00:04:23,430
+Jebakan kedua:
+
+83
+00:04:23,500 --> 00:04:26,650
+tertukar bioremediasi dan fitoremediasi.
+
+84
+00:04:27,060 --> 00:04:31,420
+Bioremediasi memakai mikroba, fitoremediasi memakai tumbuhan.
+
+85
+00:04:31,610 --> 00:04:33,990
+Kata fito artinya tumbuhan.
+
+86
+00:04:34,500 --> 00:04:35,260
+Ringkasannya.
+
+87
+00:04:35,400 --> 00:04:40,220
+Bioakumulasi terjadi di satu organisme, biomagnifikasi naik di setiap tingkat
+
+88
+00:04:40,270 --> 00:04:40,840
+trofik.
+
+89
+00:04:41,100 --> 00:04:45,790
+Pencemar yang mengalami biomagnifikasi bersifat persisten, larut lemak,
+
+90
+00:04:45,840 --> 00:04:48,940
+dan beracun, seperti DDT, PCB, dan metilmerkuri.
+
+91
+00:04:49,390 --> 00:04:53,810
+Faktor biomagnifikasi adalah konsentrasi atas dibagi konsentrasi bawah.
+
+92
+00:04:54,270 --> 00:04:56,810
+Plume bergerak searah aliran air tanah.
+
+93
+00:04:57,000 --> 00:05:00,770
+Bioremediasi memakai mikroba, fitoremediasi memakai tumbuhan.
+
+94
+00:05:01,280 --> 00:05:03,660
+Latihan soalnya ada di OSNGEO.
+
+95
+00:05:03,680 --> 00:05:07,690
+id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan
+
+96
+00:05:07,740 --> 00:05:08,760
+Berkelanjutan.
+
+97
+00:05:09,030 --> 00:05:10,890
+Di video berikutnya, kita ke laut:
+
+98
+00:05:10,920 --> 00:05:15,820
+ke mana perginya sampah plastik, dan kenapa mangrove disebut penyimpan karbon
+
+99
+00:05:15,870 --> 00:05:16,520
+biru.
+

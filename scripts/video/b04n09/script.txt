@@ -1,0 +1,27 @@
+Tahun seribu sembilan ratus lima puluhan, di kota nelayan Minamata, Jepang, kucing-kucing berjalan sempoyongan seperti menari, lalu mati. Tidak lama kemudian, nelayan dan anak-anak mereka mulai kejang dan lumpuh. Penyebabnya merkuri dari limbah pabrik yang dibuang ke teluk. Anehnya, kadar merkuri di air lautnya sangat kecil. Tapi di tubuh ikan, kucing, dan manusia, kadarnya ribuan kali lebih tinggi. Bagaimana racun yang encer bisa menjadi pekat? Kita bahas: biomagnifikasi dan remediasi.
+
+Ada dua istilah yang sering tertukar. Bioakumulasi (bioaccumulation) adalah penumpukan zat di dalam tubuh satu organisme sepanjang hidupnya, karena zat itu masuk lebih cepat daripada yang bisa dikeluarkan. Biomagnifikasi (biomagnification) adalah kenaikan konsentrasi zat dari satu tingkat trofik ke tingkat trofik di atasnya. Jadi bioakumulasi terjadi di dalam satu individu, sedangkan biomagnifikasi terjadi di sepanjang rantai makanan.
+
+Tidak semua pencemar mengalami biomagnifikasi. Syaratnya ada tiga. Pertama, persisten, artinya tidak mudah terurai. Kedua, larut dalam lemak, sehingga tidak ikut terbuang bersama urin dan tersimpan di jaringan lemak. Ketiga, beracun bagi makhluk hidup. Contohnya pestisida DDT, senyawa PCB, dan metilmerkuri. Di Minamata, bakteri di sedimen mengubah merkuri menjadi metilmerkuri, bentuk yang paling mudah diserap makhluk hidup.
+
+Kenapa konsentrasinya naik? Ingat aturan sepuluh persen. Seekor ikan besar memakan ratusan ikan kecil seumur hidupnya. Energinya sebagian besar hilang sebagai panas, tapi racunnya tidak ikut hilang. Racun dari ratusan mangsa itu terkumpul di satu tubuh pemangsa.
+
+Contoh klasiknya DDT di sebuah estuari di Amerika Serikat. Kadar DDT di air hanya nol koma nol nol nol nol lima ppm. Di plankton nol koma nol empat ppm. Di ikan kecil nol koma lima ppm. Di ikan besar dua ppm. Dan di burung pemakan ikan dua puluh lima ppm. Burung-burung itu bertelur dengan cangkang tipis yang pecah saat dierami. Kasus ini diangkat Rachel Carson dalam buku Silent Spring tahun seribu sembilan ratus enam puluh dua.
+
+Merkuri dan DDT termasuk limbah B3, yaitu bahan berbahaya dan beracun. Ciri limbah B3 adalah mudah meledak, mudah menyala, reaktif, infeksius, korosif, atau beracun. Limbah B3 wajib dikelola khusus dan tidak boleh dibuang ke lingkungan.
+
+Pencemar juga bisa menyebar lewat air tanah. Bocoran dari tangki septik, tempat pembuangan sampah, atau tangki bensin bawah tanah terbawa aliran air tanah dan membentuk rembesan memanjang yang disebut plume. Plume selalu bergerak searah aliran air tanah, dari muka air tanah tinggi ke rendah, dan makin melebar ke hilir. Karena itu, sumur di hilir sumber pencemar paling berisiko, sedangkan sumur di hulunya relatif aman.
+
+Lingkungan yang telanjur tercemar bisa dipulihkan dengan remediasi. Bioremediasi (bioremediation) memakai mikroba, yaitu bakteri dan jamur, untuk menguraikan pencemar, misalnya pada tumpahan minyak. Fitoremediasi (phytoremediation) memakai tumbuhan. Caranya beragam. Fitoekstraksi, tumbuhan menyerap logam berat lalu menimbunnya di daun dan batang, kemudian dipanen. Fitostabilisasi, pencemar ditahan di akar supaya tidak menyebar. Rizofiltrasi, akar menyaring pencemar dari air. Tumbuhan yang mampu menimbun logam dalam jumlah sangat besar disebut hiperakumulator. Eceng gondok dipakai untuk menyerap logam berat di kolam limbah, dan akar wangi dipakai di lahan bekas tambang.
+
+Sekarang contoh soal OSN. Di sebuah estuari, konsentrasi DDT pada plankton nol koma nol empat ppm, dan pada burung pemakan ikan dua puluh lima ppm. Berapa faktor biomagnifikasinya, dan kenapa burung memiliki kadar tertinggi? Coba hitung dulu.
+
+Faktor biomagnifikasi adalah konsentrasi tingkat atas dibagi konsentrasi tingkat bawah. Dua puluh lima dibagi nol koma nol empat sama dengan enam ratus dua puluh lima kali. Burung paling tinggi karena berada di puncak rantai makanan, dan DDT persisten serta larut lemak sehingga terus terkumpul dari setiap mangsa.
+
+Sekarang dua jebakan. Jebakan pertama: menyebut kenaikan racun di sepanjang rantai makanan sebagai bioakumulasi. Itu biomagnifikasi. Bioakumulasi hanya penumpukan di satu individu.
+
+Jebakan kedua: tertukar bioremediasi dan fitoremediasi. Bioremediasi memakai mikroba, fitoremediasi memakai tumbuhan. Kata fito artinya tumbuhan.
+
+Ringkasannya. Bioakumulasi terjadi di satu organisme, biomagnifikasi naik di setiap tingkat trofik. Pencemar yang mengalami biomagnifikasi bersifat persisten, larut lemak, dan beracun, seperti DDT, PCB, dan metilmerkuri. Faktor biomagnifikasi adalah konsentrasi atas dibagi konsentrasi bawah. Plume bergerak searah aliran air tanah. Bioremediasi memakai mikroba, fitoremediasi memakai tumbuhan.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Di video berikutnya, kita ke laut: ke mana perginya sampah plastik, dan kenapa mangrove disebut penyimpan karbon biru.
