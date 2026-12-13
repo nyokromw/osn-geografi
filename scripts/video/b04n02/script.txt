@@ -1,0 +1,31 @@
+Seekor harimau sumatra butuh wilayah jelajah puluhan sampai ratusan kilometer persegi. Seekor rusa cukup beberapa kilometer persegi saja. Kenapa predator besar butuh wilayah yang begitu luas, dan kenapa jumlahnya di alam selalu sedikit? Jawabannya ada pada cara energi mengalir dalam ekosistem. Kita bahas: aliran energi dan aturan sepuluh persen.
+
+Semua energi dalam ekosistem berasal dari matahari. Produsen menangkap energi cahaya lewat fotosintesis dan menyimpannya sebagai energi kimia. Energi ini lalu berpindah ke herbivor yang memakan produsen, lalu ke karnivor yang memakan herbivor, dan seterusnya.
+
+Urutan makan-dimakan dalam satu jalur disebut rantai makanan (food chain). Di alam, satu organisme biasanya makan dan dimakan oleh banyak organisme lain, sehingga rantai-rantai itu saling bersilangan membentuk jaring makanan (food web). Ekosistem dengan jaring makanan yang rumit lebih stabil, karena jika satu jalur putus, masih ada jalur lain.
+
+Setiap posisi dalam rantai disebut tingkat trofik (trophic level). Produsen adalah tingkat trofik pertama. Herbivor adalah konsumen tingkat satu, atau tingkat trofik kedua. Karnivor pemakan herbivor adalah konsumen tingkat dua, dan begitu seterusnya.
+
+Nah, energi yang berpindah dari satu tingkat ke tingkat berikutnya tidak utuh. Sebagian besar dipakai untuk bernapas, bergerak, dan menjaga suhu tubuh, lalu lepas sebagai panas. Sebagian lagi tidak dimakan atau tidak tercerna. Raymond Lindeman pada tahun seribu sembilan ratus empat puluh dua merumuskan bahwa rata-rata hanya sekitar sepuluh persen energi yang berpindah ke tingkat trofik berikutnya. Inilah aturan sepuluh persen (ten percent rule). Di alam nyata efisiensinya berkisar lima sampai dua puluh persen.
+
+Akibatnya, makin tinggi tingkat trofik, makin sedikit energi yang tersisa. Itu sebabnya rantai makanan jarang lebih dari empat atau lima tingkat, dan predator puncak seperti harimau jumlahnya sedikit serta butuh wilayah jelajah luas.
+
+Hubungan antartingkat trofik digambarkan dengan piramida ekologi. Ada tiga jenis. Piramida jumlah menunjukkan banyaknya individu. Piramida biomassa menunjukkan massa total makhluk hidup. Piramida energi menunjukkan energi di tiap tingkat.
+
+Piramida jumlah bisa terbalik, misalnya satu pohon besar dihuni ribuan ulat. Piramida biomassa juga bisa terbalik di laut, karena fitoplankton bermassa kecil tapi berkembang biak sangat cepat. Tapi piramida energi tidak pernah terbalik, karena energi selalu berkurang di setiap tingkat.
+
+Seberapa banyak energi yang ditangkap produsen disebut produktivitas primer. Produktivitas primer kotor (gross primary productivity) adalah seluruh energi hasil fotosintesis. Setelah dikurangi energi untuk respirasi tumbuhan itu sendiri, sisanya disebut produktivitas primer bersih (net primary productivity). Produktivitas primer bersih inilah yang tersedia bagi herbivor.
+
+Ekosistem paling produktif per meter persegi adalah terumbu karang, hutan hujan tropis, dan estuari. Yang paling rendah adalah gurun dan laut lepas. Tapi karena laut lepas sangat luas, total produktivitasnya tetap sangat besar.
+
+Sekarang contoh soal OSN. Produsen di sebuah danau menghasilkan lima puluh ribu kilokalori per meter persegi per tahun. Berapa energi yang sampai ke ikan predator sebagai konsumen tingkat tiga? Coba hitung dulu.
+
+Hitung langkah dari produsen. Ke konsumen tingkat satu, sepuluh persen dari lima puluh ribu, yaitu lima ribu. Ke konsumen tingkat dua, lima ratus. Ke konsumen tingkat tiga, lima puluh kilokalori per meter persegi per tahun. Artinya hanya nol koma satu persen energi produsen yang sampai ke predator itu.
+
+Sekarang dua jebakan. Jebakan pertama: salah menghitung langkah. Konsumen tingkat tiga berarti tiga langkah dari produsen, bukan empat. Hitung jumlah panahnya, bukan jumlah organismenya.
+
+Jebakan kedua: mengira semua piramida tidak bisa terbalik. Piramida jumlah dan biomassa bisa terbalik. Hanya piramida energi yang selalu tegak. Energi tidak bisa diciptakan di tengah jalan.
+
+Ringkasannya. Energi mengalir satu arah dari matahari ke produsen lalu ke konsumen, dan sebagian besar hilang sebagai panas. Menurut aturan sepuluh persen Lindeman, hanya sekitar sepuluh persen energi berpindah ke tingkat trofik berikutnya. Piramida energi selalu tegak. Produktivitas primer bersih sama dengan produktivitas kotor dikurangi respirasi.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Di video berikutnya, kita lihat bedanya energi dan materi: materi justru berputar dalam siklus biogeokimia.

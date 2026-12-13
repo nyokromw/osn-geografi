@@ -1,0 +1,368 @@
+1
+00:00:03,000 --> 00:00:07,860
+Seekor harimau sumatra butuh wilayah jelajah puluhan sampai ratusan kilometer
+
+2
+00:00:07,910 --> 00:00:08,640
+persegi.
+
+3
+00:00:09,090 --> 00:00:11,890
+Seekor rusa cukup beberapa kilometer persegi saja.
+
+4
+00:00:12,380 --> 00:00:16,360
+Kenapa predator besar butuh wilayah yang begitu luas, dan kenapa jumlahnya
+
+5
+00:00:16,410 --> 00:00:17,900
+di alam selalu sedikit?
+
+6
+00:00:18,410 --> 00:00:21,810
+Jawabannya ada pada cara energi mengalir dalam ekosistem.
+
+7
+00:00:22,310 --> 00:00:23,120
+Kita bahas:
+
+8
+00:00:23,300 --> 00:00:25,810
+aliran energi dan aturan sepuluh persen.
+
+9
+00:00:26,270 --> 00:00:29,220
+Semua energi dalam ekosistem berasal dari matahari.
+
+10
+00:00:29,720 --> 00:00:33,770
+Produsen menangkap energi cahaya lewat fotosintesis dan menyimpannya sebagai
+
+11
+00:00:33,820 --> 00:00:34,950
+energi kimia.
+
+12
+00:00:35,450 --> 00:00:39,770
+Energi ini lalu berpindah ke herbivor yang memakan produsen, lalu ke karnivor
+
+13
+00:00:39,820 --> 00:00:42,000
+yang memakan herbivor, dan seterusnya.
+
+14
+00:00:42,500 --> 00:00:47,340
+Urutan makan-dimakan dalam satu jalur disebut rantai makanan (food chain).
+
+15
+00:00:47,870 --> 00:00:52,090
+Di alam, satu organisme biasanya makan dan dimakan oleh banyak organisme
+
+16
+00:00:52,140 --> 00:00:56,220
+lain, sehingga rantai-rantai itu saling bersilangan membentuk jaring makanan
+
+17
+00:00:56,270 --> 00:00:56,980
+(food web).
+
+18
+00:00:57,120 --> 00:01:01,630
+Ekosistem dengan jaring makanan yang rumit lebih stabil, karena jika satu
+
+19
+00:01:01,680 --> 00:01:04,040
+jalur putus, masih ada jalur lain.
+
+20
+00:01:04,960 --> 00:01:08,960
+Setiap posisi dalam rantai disebut tingkat trofik (trophic level).
+
+21
+00:01:09,390 --> 00:01:11,490
+Produsen adalah tingkat trofik pertama.
+
+22
+00:01:11,730 --> 00:01:15,580
+Herbivor adalah konsumen tingkat satu, atau tingkat trofik kedua.
+
+23
+00:01:16,030 --> 00:01:20,380
+Karnivor pemakan herbivor adalah konsumen tingkat dua, dan begitu seterusnya.
+
+24
+00:01:21,280 --> 00:01:24,980
+Nah, energi yang berpindah dari satu tingkat ke tingkat berikutnya tidak
+
+25
+00:01:25,030 --> 00:01:25,610
+utuh.
+
+26
+00:01:25,870 --> 00:01:30,420
+Sebagian besar dipakai untuk bernapas, bergerak, dan menjaga suhu tubuh,
+
+27
+00:01:30,470 --> 00:01:32,050
+lalu lepas sebagai panas.
+
+28
+00:01:32,680 --> 00:01:35,600
+Sebagian lagi tidak dimakan atau tidak tercerna.
+
+29
+00:01:36,210 --> 00:01:40,200
+Raymond Lindeman pada tahun seribu sembilan ratus empat puluh dua merumuskan
+
+30
+00:01:40,250 --> 00:01:44,090
+bahwa rata-rata hanya sekitar sepuluh persen energi yang berpindah ke tingkat
+
+31
+00:01:44,140 --> 00:01:45,290
+trofik berikutnya.
+
+32
+00:01:45,730 --> 00:01:48,900
+Inilah aturan sepuluh persen (ten percent rule).
+
+33
+00:01:49,600 --> 00:01:53,460
+Di alam nyata efisiensinya berkisar lima sampai dua puluh persen.
+
+34
+00:01:54,420 --> 00:01:58,730
+Akibatnya, makin tinggi tingkat trofik, makin sedikit energi yang tersisa.
+
+35
+00:01:59,150 --> 00:02:03,540
+Itu sebabnya rantai makanan jarang lebih dari empat atau lima tingkat, dan
+
+36
+00:02:03,590 --> 00:02:08,260
+predator puncak seperti harimau jumlahnya sedikit serta butuh wilayah jelajah
+
+37
+00:02:08,310 --> 00:02:08,900
+luas.
+
+38
+00:02:09,490 --> 00:02:13,150
+Hubungan antartingkat trofik digambarkan dengan piramida ekologi.
+
+39
+00:02:13,280 --> 00:02:14,240
+Ada tiga jenis.
+
+40
+00:02:14,840 --> 00:02:17,590
+Piramida jumlah menunjukkan banyaknya individu.
+
+41
+00:02:18,090 --> 00:02:21,470
+Piramida biomassa menunjukkan massa total makhluk hidup.
+
+42
+00:02:21,840 --> 00:02:25,040
+Piramida energi menunjukkan energi di tiap tingkat.
+
+43
+00:02:25,480 --> 00:02:29,920
+Piramida jumlah bisa terbalik, misalnya satu pohon besar dihuni ribuan ulat.
+
+44
+00:02:30,380 --> 00:02:34,520
+Piramida biomassa juga bisa terbalik di laut, karena fitoplankton bermassa
+
+45
+00:02:34,570 --> 00:02:36,780
+kecil tapi berkembang biak sangat cepat.
+
+46
+00:02:37,310 --> 00:02:41,650
+Tapi piramida energi tidak pernah terbalik, karena energi selalu berkurang
+
+47
+00:02:41,700 --> 00:02:42,800
+di setiap tingkat.
+
+48
+00:02:43,320 --> 00:02:47,600
+Seberapa banyak energi yang ditangkap produsen disebut produktivitas primer.
+
+49
+00:02:48,070 --> 00:02:52,330
+Produktivitas primer kotor (gross primary productivity) adalah seluruh energi
+
+50
+00:02:52,380 --> 00:02:53,840
+hasil fotosintesis.
+
+51
+00:02:54,280 --> 00:02:58,650
+Setelah dikurangi energi untuk respirasi tumbuhan itu sendiri, sisanya disebut
+
+52
+00:02:58,700 --> 00:03:02,160
+produktivitas primer bersih (net primary productivity).
+
+53
+00:03:02,490 --> 00:03:06,260
+Produktivitas primer bersih inilah yang tersedia bagi herbivor.
+
+54
+00:03:06,840 --> 00:03:11,680
+Ekosistem paling produktif per meter persegi adalah terumbu karang, hutan
+
+55
+00:03:11,730 --> 00:03:13,460
+hujan tropis, dan estuari.
+
+56
+00:03:13,810 --> 00:03:16,480
+Yang paling rendah adalah gurun dan laut lepas.
+
+57
+00:03:16,570 --> 00:03:20,470
+Tapi karena laut lepas sangat luas, total produktivitasnya tetap sangat
+
+58
+00:03:20,520 --> 00:03:21,090
+besar.
+
+59
+00:03:21,700 --> 00:03:23,970
+Sekarang contoh soal OSN.
+
+60
+00:03:24,410 --> 00:03:28,540
+Produsen di sebuah danau menghasilkan lima puluh ribu kilokalori per meter
+
+61
+00:03:28,590 --> 00:03:29,730
+persegi per tahun.
+
+62
+00:03:30,040 --> 00:03:33,970
+Berapa energi yang sampai ke ikan predator sebagai konsumen tingkat tiga?
+
+63
+00:03:34,450 --> 00:03:35,410
+Coba hitung dulu.
+
+64
+00:03:40,140 --> 00:03:42,330
+Hitung langkah dari produsen.
+
+65
+00:03:42,590 --> 00:03:46,390
+Ke konsumen tingkat satu, sepuluh persen dari lima puluh ribu, yaitu lima
+
+66
+00:03:46,440 --> 00:03:46,890
+ribu.
+
+67
+00:03:47,250 --> 00:03:49,560
+Ke konsumen tingkat dua, lima ratus.
+
+68
+00:03:49,720 --> 00:03:54,370
+Ke konsumen tingkat tiga, lima puluh kilokalori per meter persegi per tahun.
+
+69
+00:03:54,630 --> 00:03:58,450
+Artinya hanya nol koma satu persen energi produsen yang sampai ke predator
+
+70
+00:03:58,500 --> 00:03:59,050
+itu.
+
+71
+00:03:59,910 --> 00:04:01,390
+Sekarang dua jebakan.
+
+72
+00:04:01,410 --> 00:04:02,880
+Jebakan pertama:
+
+73
+00:04:02,930 --> 00:04:04,640
+salah menghitung langkah.
+
+74
+00:04:04,880 --> 00:04:08,700
+Konsumen tingkat tiga berarti tiga langkah dari produsen, bukan empat.
+
+75
+00:04:08,790 --> 00:04:11,810
+Hitung jumlah panahnya, bukan jumlah organismenya.
+
+76
+00:04:12,340 --> 00:04:13,390
+Jebakan kedua:
+
+77
+00:04:13,410 --> 00:04:15,900
+mengira semua piramida tidak bisa terbalik.
+
+78
+00:04:16,030 --> 00:04:18,640
+Piramida jumlah dan biomassa bisa terbalik.
+
+79
+00:04:18,670 --> 00:04:20,650
+Hanya piramida energi yang selalu tegak.
+
+80
+00:04:20,730 --> 00:04:23,310
+Energi tidak bisa diciptakan di tengah jalan.
+
+81
+00:04:23,940 --> 00:04:25,170
+Ringkasannya.
+
+82
+00:04:25,190 --> 00:04:29,900
+Energi mengalir satu arah dari matahari ke produsen lalu ke konsumen, dan
+
+83
+00:04:29,950 --> 00:04:32,200
+sebagian besar hilang sebagai panas.
+
+84
+00:04:32,390 --> 00:04:36,160
+Menurut aturan sepuluh persen Lindeman, hanya sekitar sepuluh persen energi
+
+85
+00:04:36,210 --> 00:04:38,160
+berpindah ke tingkat trofik berikutnya.
+
+86
+00:04:38,670 --> 00:04:40,920
+Piramida energi selalu tegak.
+
+87
+00:04:40,940 --> 00:04:45,180
+Produktivitas primer bersih sama dengan produktivitas kotor dikurangi respirasi.
+
+88
+00:04:45,670 --> 00:04:48,710
+Latihan soalnya ada di OSNGEO.
+
+89
+00:04:48,730 --> 00:04:53,050
+id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan
+
+90
+00:04:53,100 --> 00:04:53,960
+Berkelanjutan.
+
+91
+00:04:54,340 --> 00:04:57,770
+Di video berikutnya, kita lihat bedanya energi dan materi:
+
+92
+00:04:57,820 --> 00:05:02,250
+materi justru berputar dalam siklus biogeokimia.
+
