@@ -64,6 +64,18 @@ CFG = {
  "b03n12": dict(code="B03-12", acc="#7A4FA0", dark="#1E1028", t=["HITUNGAN", "SUMBER DAYA"],
    pts=["Umur cadangan R/P", "Daya PLTA ρgQhη", "Rasio elektrifikasi", "Indeks Falkenmark"],
    line="Empat soal hitungan + cara cepat", img=(0, 1, 2)),
+ "b04n01": dict(code="B04-01", acc="#2E7D5B", dark="#0B2418", t=["EKOSISTEM", "SEBAGAI SISTEM"],
+   pts=["Biotik & abiotik", "Produsen, konsumen, pengurai", "Habitat vs relung", "Efek berantai rantai makanan"],
+   line="Kalau ular diburu, padi ikut rugi?", img=(0, 1, 2)),
+ "b04n02": dict(code="B04-02", acc="#C56A1C", dark="#2A1406", t=["ALIRAN ENERGI", "ATURAN 10%"],
+   pts=["Rantai & jaring makanan", "Tingkat trofik", "Hukum 10% Lindeman", "Piramida ekologi & produktivitas"],
+   line="Kenapa harimau selalu sedikit?", img=(0, 1, 2)),
+ "b04n03": dict(code="B04-03", acc="#2E6FA0", dark="#0A1E2E", t=["SIKLUS", "BIOGEOKIMIA"],
+   pts=["Siklus karbon", "Siklus nitrogen & Rhizobium", "Siklus fosfor (sedimen)", "Siklus sulfur & Kawah Ijen"],
+   line="Unsur yang tak pernah lewat udara?", img=(0, 1, 2)),
+ "b04n04": dict(code="B04-04", acc="#2E7A6A", dark="#0A2420", t=["BIOMA &", "GARIS WALLACE"],
+   pts=["Bioma dunia: suhu & hujan", "Zonasi vertikal", "Paparan Sunda & Sahul", "Selat Lombok & Wallacea"],
+   line="Selat 35 km yang memisahkan dua dunia", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():
@@ -72,7 +84,7 @@ for film, c in CFG.items():
     for k, i in zip("afu", c["img"]):
         shutil.copy(f"{V}/out/{film}/stills/t{dur + 100 + i + 0.5:.3f}.png", f"{B}/thumb_{k}.png")
     acc, dark = c["acc"], c["dark"]; t1, t2 = c["t"]
-    bab = c["code"][2]; babn = {"2": "KEBENCANAAN DAN MANAJEMEN BENCANA", "3": "SUMBER DAYA DAN MANAJEMEN SUMBER DAYA"}[bab]; babs = {"2": "KEBENCANAAN", "3": "MANAJEMEN SUMBER DAYA"}[bab]
+    bab = c["code"][2]; babn = {"2": "KEBENCANAAN DAN MANAJEMEN BENCANA", "3": "SUMBER DAYA DAN MANAJEMEN SUMBER DAYA", "4": "LINGKUNGAN DAN PEMBANGUNAN BERKELANJUTAN"}[bab]; babs = {"2": "KEBENCANAAN", "3": "MANAJEMEN SUMBER DAYA", "4": "GEOGRAFI LINGKUNGAN"}[bab]
     big = 104 if max(len(t1), len(t2)) <= 8 else (88 if max(len(t1), len(t2)) <= 10 else 76)
     pts = "".join(f"<li><b></b>{p}</li>" for p in c["pts"])
     html = f"""<!doctype html><html><head><meta charset="utf-8"><style>
