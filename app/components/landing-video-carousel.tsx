@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { ChevronLeft, ChevronRight, ExternalLink, Play } from 'lucide-react'
 import { getYouTubeVideoId } from '../lib/youtube'
+import { StudyPlayer } from './study-player'
 import { landingThumbnail, type LandingVideo } from '../lib/landing-videos'
 
 
@@ -28,9 +29,7 @@ export function LandingVideoCarousel({ videos }: { videos: LandingVideo[] }) {
       <figure className="landing-video-frame">
         <div className="landing-video-cover">
           {playing ? (
-            <iframe className="size-full border-0" src={'https://www.youtube-nocookie.com/embed/' + video.id + '?autoplay=1&playsinline=1&rel=0'}
-              title={'Video YouTube · ' + video.judul} referrerPolicy="strict-origin-when-cross-origin"
-              allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
+            <div className="absolute inset-0"><StudyPlayer key={video.id} videoId={video.id} title={video.judul} thumbnail={landingThumbnail(video, video.id)} /></div>
           ) : (
             <button type="button" className="landing-video-play" aria-label={'Putar ' + video.judul} onClick={() => setPlaying(true)}>
               {/* The public thumbnail is hosted by YouTube. */}

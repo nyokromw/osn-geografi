@@ -80,11 +80,11 @@ export default function LatihanMateriPage() {
 
   if (score) return (
     <ExamResults mode="Latihan" title={materi.nama} score={score} questions={questions} answers={answers}
-      offer={<UpgradeOffer access={access} mode="Latihan" />} />
+      offer={<UpgradeOffer access={access} mode="Latihan" />} backHref={back} backLabel="Kembali ke daftar materi" />
   )
 
   return (
-    <ExamScreen mode="Latihan" title={materi.nama} topic={materi.topik_materi?.nama ?? undefined}
+    <ExamScreen mode="Latihan" title={materi.nama} backHref={back} topic={materi.topik_materi?.nama ?? undefined}
       questions={questions} answers={answers} index={index} onNavigate={setIndex} onFinish={finish}
       checked={checked} onCheck={id => setChecked(previous => ({ ...previous, [id]: true }))}
       onAnswer={(id, answer) => { if (!checked[id]) setAnswers(previous => ({ ...previous, [id]: answer })) }} />
