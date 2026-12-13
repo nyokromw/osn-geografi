@@ -1,0 +1,31 @@
+Di sebuah desa di Jawa, petani kesal karena ular sering masuk sawah. Mereka lalu memburu ular sampai habis. Beberapa bulan kemudian, panen justru gagal. Tikus berkembang biak tanpa ada yang memangsa, dan padi habis dimakan. Ular yang dianggap pengganggu ternyata bagian penting dari sistem sawah itu. Kita bahas: ekosistem sebagai sistem.
+
+Mulai dari definisinya. Ekosistem (ecosystem) adalah kesatuan makhluk hidup dengan lingkungan tak hidupnya yang saling berinteraksi di suatu tempat. Kata kuncinya adalah interaksi. Ekosistem bukan sekadar kumpulan benda, tapi sebuah sistem yang komponennya saling memengaruhi.
+
+Komponennya ada dua. Komponen abiotik (abiotic), yaitu benda tak hidup seperti cahaya matahari, suhu, air, udara, tanah, dan mineral. Komponen biotik (biotic), yaitu makhluk hidup.
+
+Komponen biotik dibagi menurut perannya. Produsen (producer) adalah tumbuhan hijau dan alga yang membuat makanan sendiri lewat fotosintesis. Konsumen (consumer) adalah organisme yang memakan organisme lain. Pemakan tumbuhan disebut herbivor, pemakan hewan disebut karnivor, dan pemakan keduanya disebut omnivor. Lalu ada pengurai (decomposer), yaitu bakteri dan jamur yang menguraikan sisa makhluk hidup menjadi zat hara yang bisa dipakai lagi oleh produsen.
+
+Tanpa pengurai, bumi akan penuh bangkai dan serasah, dan hara tidak kembali ke tanah. Jadi meskipun kecil, pengurai memegang peran kunci dalam siklus materi.
+
+Ekosistem juga punya tingkatan organisasi. Satu makhluk hidup disebut individu. Kumpulan individu sejenis di satu tempat disebut populasi. Kumpulan berbagai populasi disebut komunitas. Komunitas bersama lingkungan abiotiknya membentuk ekosistem. Ekosistem yang mirip dalam skala luas, misalnya seluruh hutan hujan tropis, disebut bioma. Dan seluruh bagian bumi yang dihuni makhluk hidup disebut biosfer.
+
+Ada dua istilah yang sering tertukar. Habitat adalah tempat hidup suatu organisme, ibarat alamat rumahnya. Relung atau niche adalah peran dan cara hidup organisme itu dalam ekosistem, ibarat pekerjaannya. Burung hantu dan elang bisa tinggal di hutan yang sama, tapi relungnya berbeda karena yang satu berburu malam hari dan yang lain siang hari.
+
+Sekarang interaksi antarorganisme. Predasi adalah hubungan pemangsa dan mangsa, seperti ular dan tikus. Kompetisi adalah persaingan memperebutkan sumber daya yang sama. Lalu ada simbiosis, yaitu hidup bersama dalam hubungan yang erat. Simbiosis mutualisme menguntungkan kedua pihak, misalnya lebah dan bunga. Simbiosis komensalisme menguntungkan satu pihak tanpa merugikan pihak lain, misalnya anggrek yang menempel di pohon. Simbiosis parasitisme menguntungkan satu pihak dan merugikan pihak lain, misalnya benalu pada pohon mangga.
+
+Karena semua komponen saling terhubung, gangguan pada satu bagian merambat ke bagian lain. Inilah yang terjadi di sawah tadi. Saat ular hilang, mangsanya yaitu tikus meledak, lalu produsennya yaitu padi habis.
+
+Sekarang contoh soal OSN. Dalam sebuah ekosistem sawah terdapat rantai padi, tikus, ular, dan elang. Jika ular diburu habis, apa yang paling mungkin terjadi dalam jangka pendek? Coba pikirkan dulu.
+
+Telusuri satu per satu. Mangsa ular adalah tikus, jadi populasi tikus naik. Tikus memakan padi, jadi hasil padi turun. Pemangsa ular adalah elang, jadi elang kehilangan sebagian makanannya, dan populasinya bisa turun, kecuali elang punya mangsa lain, misalnya memakan tikus secara langsung. Jawaban yang paling tepat: tikus meningkat dan padi menurun.
+
+Sekarang dua jebakan. Jebakan pertama: menganggap pengurai termasuk konsumen biasa. Pengurai punya peran tersendiri, yaitu mengembalikan hara ke tanah, dan ia bekerja di semua tingkat rantai makanan.
+
+Jebakan kedua: menyamakan habitat dengan relung. Habitat adalah tempat, relung adalah peran. Dua spesies bisa punya habitat yang sama, tapi kalau relungnya persis sama, keduanya akan bersaing sampai salah satu tersingkir.
+
+Sebelum menutup, ini peta materi Bab 4 yang sering muncul di OSN. Paling sering adalah pencemaran: satuan ppm, BOD dan oksigen terlarut, indeks kualitas udara, biomagnifikasi, dan fitoremediasi. Yang juga sering muncul: aliran energi dan aturan sepuluh persen, siklus biogeokimia, bioma, model siklus hara Gersmehl dan diagram pelapukan Peltier, ekosistem pesisir, perubahan lingkungan global, serta teori hubungan penduduk dan lingkungan. Semuanya kita bahas di jalur belajar ini.
+
+Ringkasannya. Ekosistem adalah kesatuan komponen biotik dan abiotik yang saling berinteraksi. Biotik terdiri dari produsen, konsumen, dan pengurai. Tingkatannya mulai dari individu, populasi, komunitas, ekosistem, bioma, sampai biosfer. Habitat adalah tempat, relung adalah peran. Gangguan pada satu komponen merambat ke seluruh sistem.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Di video berikutnya, kita ikuti perjalanan energi dari matahari sampai ke predator puncak.
