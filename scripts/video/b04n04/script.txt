@@ -1,0 +1,29 @@
+Bali dan Lombok hanya dipisahkan selat selebar sekitar tiga puluh lima kilometer. Tapi pada pertengahan abad kesembilan belas, naturalis Alfred Russel Wallace memperhatikan sesuatu yang aneh. Burung-burung di Bali mirip burung Asia, sedangkan di Lombok mulai muncul burung kakatua yang mirip burung Australia. Kenapa selat sesempit itu bisa memisahkan dua dunia hewan? Kita bahas: bioma dunia dan garis Wallace dan Weber.
+
+Mulai dari bioma. Bioma (biome) adalah ekosistem berskala sangat luas yang memiliki vegetasi khas, dan pengendali utamanya adalah iklim, terutama suhu dan curah hujan. Hubungan ini digambarkan dalam diagram Whittaker, dengan sumbu suhu rata-rata tahunan dan sumbu curah hujan tahunan. Setiap bioma menempati wilayahnya sendiri di diagram itu.
+
+Mari keliling dunia. Hutan hujan tropis berada di sekitar khatulistiwa, panas dan basah sepanjang tahun, dengan keanekaragaman hayati tertinggi di bumi, seperti di Kalimantan, Amazon, dan Kongo. Sabana adalah padang rumput tropis dengan pohon yang jarang dan musim kemarau yang tegas, seperti di Afrika Timur dan Nusa Tenggara Timur. Gurun memiliki curah hujan sangat rendah, biasanya kurang dari dua ratus lima puluh milimeter per tahun, dengan tumbuhan yang tahan kering seperti kaktus.
+
+Di lintang sedang, ada padang rumput stepa dan prairi dengan tanah yang sangat subur, serta hutan gugur yang daunnya rontok saat musim dingin. Makin ke utara, ada taiga atau hutan boreal, berupa hutan pohon jarum seperti pinus dan cemara, dengan musim dingin yang panjang. Dan paling utara ada tundra, dengan tanah beku abadi atau permafrost, tanpa pohon, hanya lumut, liken, dan rumput pendek.
+
+Pola serupa juga terjadi secara vertikal. Mendaki gunung tinggi di daerah tropis mirip berjalan dari khatulistiwa ke kutub, karena suhu turun seiring ketinggian. Di Pegunungan Jayawijaya, kita bisa menemukan hutan hujan di kaki gunung dan salju abadi di puncaknya.
+
+Sekarang Indonesia. Pada zaman es, permukaan laut turun jauh. Paparan Sunda di barat, yaitu Sumatra, Jawa, Kalimantan, dan Bali, tersambung dengan daratan Asia. Paparan Sahul di timur, yaitu Papua dan Kepulauan Aru, tersambung dengan Australia. Di antara keduanya ada wilayah laut dalam yang tidak pernah kering, yang sekarang disebut Wallacea, meliputi Sulawesi, Nusa Tenggara, dan Maluku.
+
+Garis Wallace (Wallace line) membatasi Paparan Sunda dengan Wallacea. Garis ini lewat Selat Lombok di antara Bali dan Lombok, lalu Selat Makassar di antara Kalimantan dan Sulawesi. Di barat garis Wallace, faunanya bertipe Asiatis, seperti harimau, gajah, orangutan, dan badak.
+
+Garis Lydekker membatasi Wallacea dengan Paparan Sahul. Di timurnya, faunanya bertipe Australis, seperti kanguru pohon, kasuari, burung cenderawasih, dan hewan berkantung.
+
+Lalu garis Weber (Weber line) berada di dalam Wallacea, lebih dekat ke Papua, sebagai garis keseimbangan tempat fauna Asiatis dan Australis kurang lebih berimbang. Wallacea sendiri disebut wilayah peralihan, dengan banyak hewan endemik seperti anoa, babirusa, komodo, dan tarsius.
+
+Sekarang contoh soal OSN. Sebuah wilayah memiliki suhu rata-rata tahunan minus lima derajat Celsius dan curah hujan sekitar tiga ratus milimeter per tahun, dengan tanah membeku hampir sepanjang tahun dan tanpa pohon. Bioma apakah ini? Coba jawab dulu.
+
+Suhu sangat dingin dan curah hujan rendah menempatkan titik ini di pojok dingin diagram Whittaker. Tanpa pohon dan ada tanah beku abadi, jawabannya tundra. Kalau masih ada pohon jarum, jawabannya taiga.
+
+Sekarang dua jebakan. Jebakan pertama: mengira garis Wallace memisahkan Jawa dan Bali. Garis Wallace lewat Selat Lombok, di timur Bali. Bali masih termasuk Paparan Sunda.
+
+Jebakan kedua: menyamakan garis Weber dengan garis Lydekker. Lydekker adalah batas tepi Paparan Sahul. Weber adalah garis keseimbangan di dalam Wallacea. Urutan dari barat ke timur: Wallace, Weber, lalu Lydekker.
+
+Ringkasannya. Bioma dikendalikan oleh iklim, terutama suhu dan curah hujan, seperti pada diagram Whittaker. Urutan bioma dari khatulistiwa ke kutub adalah hutan hujan tropis, sabana, gurun, padang rumput dan hutan gugur, taiga, dan tundra. Indonesia terbagi menjadi Paparan Sunda dengan fauna Asiatis, Wallacea sebagai peralihan, dan Paparan Sahul dengan fauna Australis, dibatasi garis Wallace, Weber, dan Lydekker.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Di video berikutnya, kita lihat di mana hara disimpan di tiap bioma lewat model Gersmehl, dan cara membaca diagram pelapukan Peltier.

@@ -75,7 +75,7 @@ CFG = {
    line="Unsur yang tak pernah lewat udara?", img=(0, 1, 2)),
  "b04n04": dict(code="B04-04", acc="#2E7A6A", dark="#0A2420", t=["BIOMA &", "GARIS WALLACE"],
    pts=["Bioma dunia: suhu & hujan", "Zonasi vertikal", "Paparan Sunda & Sahul", "Selat Lombok & Wallacea"],
-   line="Selat 35 km yang memisahkan dua dunia", img=(0, 1, 2)),
+   line="Selat 35 km yang memisahkan dua dunia", img=(0, 2, 2), fpos="22% 50%"),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():
@@ -105,7 +105,7 @@ ul{{list-style:none}}li{{display:flex;align-items:center;gap:14px;font-weight:70
 #a li{{font-size:30px;margin-bottom:16px}}
 #a .wm{{right:36px;top:32px}}#a .code{{position:absolute;left:56px;bottom:40px;font-family:JB;font-weight:700;font-size:22px;color:#ffffffb0}}
 /* B: light page, image right, title + points */
-#b{{background:#F3F1EC;color:#1C2A30}}#b .img{{position:absolute;right:40px;top:40px;width:600px;height:640px;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px #0003}}#b .img img{{width:100%;height:100%;object-fit:cover}}
+#b{{background:#F3F1EC;color:#1C2A30}}#b .img{{position:absolute;right:40px;top:40px;width:600px;height:640px;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px #0003}}#b .img img{{width:100%;height:100%;object-fit:cover;object-position:{c.get('fpos', '50% 50%')}}}
 #b .r{{position:absolute;left:60px;top:64px;width:560px}}#b .kick{{color:{acc}}}#b h1{{font-weight:700;font-size:{int(big*0.72)}px;line-height:1;letter-spacing:-2px;margin:18px 0 30px}}
 #b li{{font-size:28px;margin-bottom:14px;color:#1C2A30}}#b .meta{{position:absolute;left:60px;bottom:52px;font-family:JB;font-weight:700;font-size:20px;color:#5E6B70}}
 /* C: full image, title band bottom */

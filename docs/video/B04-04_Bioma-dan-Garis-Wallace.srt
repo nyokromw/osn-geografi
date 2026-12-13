@@ -1,0 +1,356 @@
+1
+00:00:03,000 --> 00:00:08,990
+Bali dan Lombok hanya dipisahkan selat selebar sekitar tiga puluh lima kilometer.
+
+2
+00:00:09,100 --> 00:00:16,340
+Tapi pada pertengahan abad kesembilan belas, naturalis Alfred Russel Wallace
+
+3
+00:00:16,390 --> 00:00:19,960
+memperhatikan sesuatu yang aneh.
+
+4
+00:00:20,150 --> 00:00:25,790
+Burung-burung di Bali mirip burung Asia, sedangkan di Lombok mulai muncul
+
+5
+00:00:25,840 --> 00:00:28,600
+burung kakatua yang mirip burung Australia.
+
+6
+00:00:28,790 --> 00:00:34,710
+Kenapa selat sesempit itu bisa memisahkan dua dunia hewan?
+
+7
+00:00:34,830 --> 00:00:36,330
+Kita bahas:
+
+8
+00:00:36,790 --> 00:00:39,850
+bioma dunia dan garis Wallace dan Weber.
+
+9
+00:00:39,870 --> 00:00:41,580
+Mulai dari bioma.
+
+10
+00:00:41,600 --> 00:00:46,780
+Bioma (biome) adalah ekosistem berskala sangat luas yang memiliki vegetasi
+
+11
+00:00:46,830 --> 00:00:52,860
+khas, dan pengendali utamanya adalah iklim, terutama suhu dan curah hujan.
+
+12
+00:00:53,070 --> 00:00:58,170
+Hubungan ini digambarkan dalam diagram Whittaker, dengan sumbu suhu rata-rata
+
+13
+00:00:58,220 --> 00:01:01,110
+tahunan dan sumbu curah hujan tahunan.
+
+14
+00:01:02,040 --> 00:01:09,120
+Setiap bioma menempati wilayahnya sendiri di diagram itu.
+
+15
+00:01:09,140 --> 00:01:10,760
+Mari keliling dunia.
+
+16
+00:01:11,130 --> 00:01:17,430
+Hutan hujan tropis berada di sekitar khatulistiwa, panas dan basah sepanjang
+
+17
+00:01:17,480 --> 00:01:23,690
+tahun, dengan keanekaragaman hayati tertinggi di bumi, seperti di Kalimantan,
+
+18
+00:01:23,740 --> 00:01:26,040
+Amazon, dan Kongo.
+
+19
+00:01:26,430 --> 00:01:32,920
+Sabana adalah padang rumput tropis dengan pohon yang jarang dan musim kemarau
+
+20
+00:01:32,970 --> 00:01:36,670
+yang tegas, seperti di Afrika Timur dan Nusa Tenggara Timur.
+
+21
+00:01:36,720 --> 00:01:43,430
+Gurun memiliki curah hujan sangat rendah, biasanya kurang dari dua ratus
+
+22
+00:01:43,480 --> 00:01:49,680
+lima puluh milimeter per tahun, dengan tumbuhan yang tahan kering seperti
+
+23
+00:01:49,730 --> 00:01:50,500
+kaktus.
+
+24
+00:01:51,260 --> 00:01:56,460
+Di lintang sedang, ada padang rumput stepa dan prairi dengan tanah yang
+
+25
+00:01:56,510 --> 00:02:03,440
+sangat subur, serta hutan gugur yang daunnya rontok saat musim dingin.
+
+26
+00:02:03,550 --> 00:02:10,900
+Makin ke utara, ada taiga atau hutan boreal, berupa hutan pohon jarum seperti
+
+27
+00:02:10,950 --> 00:02:14,930
+pinus dan cemara, dengan musim dingin yang panjang.
+
+28
+00:02:15,090 --> 00:02:20,450
+Dan paling utara ada tundra, dengan tanah beku abadi atau permafrost, tanpa
+
+29
+00:02:20,500 --> 00:02:24,030
+pohon, hanya lumut, liken, dan rumput pendek.
+
+30
+00:02:24,450 --> 00:02:28,930
+Pola serupa juga terjadi secara vertikal.
+
+31
+00:02:28,950 --> 00:02:34,830
+Mendaki gunung tinggi di daerah tropis mirip berjalan dari khatulistiwa
+
+32
+00:02:34,880 --> 00:02:40,670
+ke kutub, karena suhu turun seiring ketinggian.
+
+33
+00:02:40,690 --> 00:02:47,440
+Di Pegunungan Jayawijaya, kita bisa menemukan hutan hujan di kaki gunung
+
+34
+00:02:47,490 --> 00:02:50,700
+dan salju abadi di puncaknya.
+
+35
+00:02:50,980 --> 00:02:53,010
+Sekarang Indonesia.
+
+36
+00:02:53,030 --> 00:02:57,180
+Pada zaman es, permukaan laut turun jauh.
+
+37
+00:02:57,200 --> 00:03:04,130
+Paparan Sunda di barat, yaitu Sumatra, Jawa, Kalimantan, dan Bali, tersambung
+
+38
+00:03:04,180 --> 00:03:06,580
+dengan daratan Asia.
+
+39
+00:03:06,600 --> 00:03:13,440
+Paparan Sahul di timur, yaitu Papua dan Kepulauan Aru, tersambung dengan
+
+40
+00:03:13,490 --> 00:03:15,020
+Australia.
+
+41
+00:03:15,520 --> 00:03:20,130
+Di antara keduanya ada wilayah laut dalam yang tidak pernah kering, yang
+
+42
+00:03:20,180 --> 00:03:26,170
+sekarang disebut Wallacea, meliputi Sulawesi, Nusa Tenggara, dan Maluku.
+
+43
+00:03:26,510 --> 00:03:31,670
+Garis Wallace (Wallace line) membatasi Paparan Sunda dengan Wallacea.
+
+44
+00:03:32,020 --> 00:03:37,130
+Garis ini lewat Selat Lombok di antara Bali dan Lombok, lalu Selat Makassar
+
+45
+00:03:37,180 --> 00:03:40,440
+di antara Kalimantan dan Sulawesi.
+
+46
+00:03:40,870 --> 00:03:46,880
+Di barat garis Wallace, faunanya bertipe Asiatis, seperti harimau, gajah,
+
+47
+00:03:46,930 --> 00:03:48,590
+orangutan, dan badak.
+
+48
+00:03:48,610 --> 00:03:53,310
+Garis Lydekker membatasi Wallacea dengan Paparan Sahul.
+
+49
+00:03:53,330 --> 00:03:59,920
+Di timurnya, faunanya bertipe Australis, seperti kanguru pohon, kasuari,
+
+50
+00:03:59,970 --> 00:04:02,320
+burung cenderawasih, dan hewan berkantung.
+
+51
+00:04:02,580 --> 00:04:08,420
+Lalu garis Weber (Weber line) berada di dalam Wallacea, lebih dekat ke Papua,
+
+52
+00:04:08,470 --> 00:04:14,170
+sebagai garis keseimbangan tempat fauna Asiatis dan Australis kurang lebih
+
+53
+00:04:14,220 --> 00:04:15,060
+berimbang.
+
+54
+00:04:15,150 --> 00:04:21,810
+Wallacea sendiri disebut wilayah peralihan, dengan banyak hewan endemik
+
+55
+00:04:21,860 --> 00:04:25,900
+seperti anoa, babirusa, komodo, dan tarsius.
+
+56
+00:04:25,940 --> 00:04:27,550
+Sekarang contoh soal OSN.
+
+57
+00:04:27,990 --> 00:04:33,510
+Sebuah wilayah memiliki suhu rata-rata tahunan minus lima derajat Celsius
+
+58
+00:04:33,560 --> 00:04:38,380
+dan curah hujan sekitar tiga ratus milimeter per tahun, dengan tanah membeku
+
+59
+00:04:38,430 --> 00:04:40,780
+hampir sepanjang tahun dan tanpa pohon.
+
+60
+00:04:41,070 --> 00:04:42,270
+Bioma apakah ini?
+
+61
+00:04:42,550 --> 00:04:43,430
+Coba jawab dulu.
+
+62
+00:04:47,890 --> 00:04:51,540
+Suhu sangat dingin dan curah hujan rendah menempatkan titik ini di pojok
+
+63
+00:04:51,590 --> 00:04:53,080
+dingin diagram Whittaker.
+
+64
+00:04:53,530 --> 00:04:57,820
+Tanpa pohon dan ada tanah beku abadi, jawabannya tundra.
+
+65
+00:04:57,980 --> 00:05:01,300
+Kalau masih ada pohon jarum, jawabannya taiga.
+
+66
+00:05:01,580 --> 00:05:03,350
+Sekarang dua jebakan.
+
+67
+00:05:03,580 --> 00:05:04,820
+Jebakan pertama:
+
+68
+00:05:04,840 --> 00:05:08,450
+mengira garis Wallace memisahkan Jawa dan Bali.
+
+69
+00:05:08,650 --> 00:05:11,380
+Garis Wallace lewat Selat Lombok, di timur Bali.
+
+70
+00:05:11,520 --> 00:05:13,480
+Bali masih termasuk Paparan Sunda.
+
+71
+00:05:13,850 --> 00:05:15,210
+Jebakan kedua:
+
+72
+00:05:15,230 --> 00:05:18,060
+menyamakan garis Weber dengan garis Lydekker.
+
+73
+00:05:18,270 --> 00:05:20,960
+Lydekker adalah batas tepi Paparan Sahul.
+
+74
+00:05:21,020 --> 00:05:24,570
+Weber adalah garis keseimbangan di dalam Wallacea.
+
+75
+00:05:24,850 --> 00:05:27,230
+Urutan dari barat ke timur:
+
+76
+00:05:27,300 --> 00:05:30,900
+Wallace, Weber, lalu Lydekker.
+
+77
+00:05:31,100 --> 00:05:32,170
+Ringkasannya.
+
+78
+00:05:32,270 --> 00:05:36,560
+Bioma dikendalikan oleh iklim, terutama suhu dan curah hujan, seperti pada
+
+79
+00:05:36,610 --> 00:05:37,720
+diagram Whittaker.
+
+80
+00:05:37,900 --> 00:05:43,730
+Urutan bioma dari khatulistiwa ke kutub adalah hutan hujan tropis, sabana,
+
+81
+00:05:43,780 --> 00:05:47,250
+gurun, padang rumput dan hutan gugur, taiga, dan tundra.
+
+82
+00:05:47,650 --> 00:05:52,980
+Indonesia terbagi menjadi Paparan Sunda dengan fauna Asiatis, Wallacea sebagai
+
+83
+00:05:53,030 --> 00:05:58,690
+peralihan, dan Paparan Sahul dengan fauna Australis, dibatasi garis Wallace,
+
+84
+00:05:58,740 --> 00:05:59,620
+Weber, dan Lydekker.
+
+85
+00:05:59,900 --> 00:06:03,540
+Latihan soalnya ada di OSNGEO.
+
+86
+00:06:03,670 --> 00:06:08,000
+id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan
+
+87
+00:06:08,050 --> 00:06:09,230
+Berkelanjutan.
+
+88
+00:06:09,340 --> 00:06:14,030
+Di video berikutnya, kita lihat di mana hara disimpan di tiap bioma lewat
+
+89
+00:06:14,080 --> 00:06:17,310
+model Gersmehl, dan cara membaca diagram pelapukan Peltier.
+
