@@ -1,0 +1,376 @@
+1
+00:00:03,000 --> 00:00:06,940
+Tahun seribu sembilan ratus enam puluh delapan, ahli biologi Paul Ehrlich
+
+2
+00:00:06,990 --> 00:00:10,160
+menerbitkan buku The Population Bomb.
+
+3
+00:00:10,470 --> 00:00:14,170
+Ia meramalkan ratusan juta orang akan mati kelaparan pada tahun tujuh puluhan,
+
+4
+00:00:14,220 --> 00:00:16,270
+karena penduduk tumbuh terlalu cepat.
+
+5
+00:00:16,650 --> 00:00:18,670
+Ramalan itu tidak terjadi.
+
+6
+00:00:19,110 --> 00:00:22,510
+Penduduk dunia bertambah dua kali lipat, tapi produksi pangan juga ikut
+
+7
+00:00:22,560 --> 00:00:23,070
+naik.
+
+8
+00:00:23,610 --> 00:00:25,070
+Jadi siapa yang benar?
+
+9
+00:00:25,550 --> 00:00:26,390
+Kita bahas:
+
+10
+00:00:26,550 --> 00:00:29,720
+teori penduduk dan lingkungan, serta skenario masa depan.
+
+11
+00:00:30,360 --> 00:00:33,570
+Mulai dari Thomas Robert Malthus, tahun seribu tujuh ratus sembilan puluh
+
+12
+00:00:33,620 --> 00:00:34,260
+delapan.
+
+13
+00:00:34,690 --> 00:00:37,700
+Menurut Malthus, penduduk tumbuh menurut deret ukur:
+
+14
+00:00:37,720 --> 00:00:40,820
+satu, dua, empat, delapan, enam belas.
+
+15
+00:00:41,100 --> 00:00:43,310
+Sedangkan pangan tumbuh menurut deret hitung:
+
+16
+00:00:43,410 --> 00:00:46,000
+satu, dua, tiga, empat, lima.
+
+17
+00:00:46,580 --> 00:00:49,190
+Cepat atau lambat penduduk akan melampaui pangan.
+
+18
+00:00:49,680 --> 00:00:52,490
+Pertumbuhan penduduk lalu ditekan oleh dua jenis pengendali.
+
+19
+00:00:52,600 --> 00:00:56,940
+Pengendali positif (positive checks), yaitu kelaparan, wabah, dan perang.
+
+20
+00:00:57,240 --> 00:01:01,180
+Dan pengendali preventif (preventive checks), seperti menunda pernikahan.
+
+21
+00:01:01,810 --> 00:01:05,150
+Pengikut pandangan ini di zaman modern disebut Neo-Malthusian, termasuk
+
+22
+00:01:05,200 --> 00:01:05,640
+Ehrlich.
+
+23
+00:01:05,660 --> 00:01:09,340
+Pandangan yang berlawanan datang dari Ester Boserup tahun seribu sembilan
+
+24
+00:01:09,390 --> 00:01:10,830
+ratus enam puluh lima.
+
+25
+00:01:11,570 --> 00:01:15,740
+Menurut Boserup, kepadatan penduduk justru mendorong manusia berinovasi.
+
+26
+00:01:16,140 --> 00:01:20,800
+Saat lahan makin sempit, petani memperpendek masa bera, membuat irigasi
+
+27
+00:01:20,850 --> 00:01:22,660
+dan terasering, dan memakai pupuk.
+
+28
+00:01:23,240 --> 00:01:26,880
+Jadi tekanan penduduk menjadi pemicu intensifikasi pertanian.
+
+29
+00:01:27,690 --> 00:01:30,460
+Sawah berteras di Jawa dan Bali adalah contohnya.
+
+30
+00:01:30,860 --> 00:01:34,200
+Revolusi Hijau juga sering dipakai sebagai bukti pandangan optimis ini.
+
+31
+00:01:35,430 --> 00:01:39,280
+Tahun seribu sembilan ratus tujuh puluh dua, Klub Roma menerbitkan laporan
+
+32
+00:01:39,330 --> 00:01:40,330
+Limits to Growth.
+
+33
+00:01:40,800 --> 00:01:45,060
+Dengan model komputer, mereka menunjukkan bahwa kalau penduduk, industri,
+
+34
+00:01:45,110 --> 00:01:49,550
+pencemaran, dan pemakaian sumber daya terus tumbuh, batas daya dukung bumi
+
+35
+00:01:49,600 --> 00:01:54,180
+akan terlampaui dalam seratus tahun, lalu diikuti keruntuhan.
+
+36
+00:01:54,830 --> 00:01:58,690
+Hubungan penduduk dan dampak lingkungan bisa ditulis dengan persamaan IPAT.
+
+37
+00:01:59,220 --> 00:02:01,800
+I sama dengan P kali A kali T.
+
+38
+00:02:02,550 --> 00:02:07,830
+I adalah dampak (impact), P penduduk (population), A tingkat konsumsi per
+
+39
+00:02:07,880 --> 00:02:12,950
+orang (affluence), dan T teknologi (technology), yaitu dampak per satuan
+
+40
+00:02:13,000 --> 00:02:13,840
+konsumsi.
+
+41
+00:02:14,240 --> 00:02:18,040
+Persamaan ini menunjukkan bahwa dampak tidak hanya ditentukan jumlah penduduk,
+
+42
+00:02:18,090 --> 00:02:21,520
+tapi juga gaya hidup dan kebersihan teknologinya.
+
+43
+00:02:22,040 --> 00:02:25,870
+Lalu kurva Kuznets lingkungan (environmental Kuznets curve).
+
+44
+00:02:26,180 --> 00:02:27,430
+Bentuknya U terbalik.
+
+45
+00:02:27,900 --> 00:02:30,490
+Saat negara masih agraris, pencemaran rendah.
+
+46
+00:02:30,920 --> 00:02:34,060
+Saat industrialisasi pesat, pencemaran naik sampai puncak.
+
+47
+00:02:34,720 --> 00:02:41,100
+Setelah pendapatan per orang tinggi, pencemaran turun lagi karena teknologi
+
+48
+00:02:41,150 --> 00:02:46,740
+lebih bersih, aturan lebih ketat, dan ekonomi beralih ke jasa.
+
+49
+00:02:47,240 --> 00:02:51,810
+Tapi kurva ini tidak berlaku untuk semua pencemar, terutama karbon dioksida.
+
+50
+00:02:52,470 --> 00:02:58,570
+Dan sebagian penurunan terjadi karena industri kotor dipindahkan ke negara
+
+51
+00:02:58,620 --> 00:02:59,310
+lain.
+
+52
+00:02:59,330 --> 00:03:03,440
+Terakhir, skenario masa depan dari Global Scenario Group.
+
+53
+00:03:03,860 --> 00:03:05,240
+Ada tiga kelompok besar.
+
+54
+00:03:05,260 --> 00:03:10,730
+Dunia konvensional (Conventional Worlds), yaitu pasar bebas atau reformasi
+
+55
+00:03:10,780 --> 00:03:11,630
+kebijakan.
+
+56
+00:03:11,850 --> 00:03:16,150
+Barbarisasi (Barbarization), yaitu keruntuhan total, atau Dunia Benteng
+
+57
+00:03:16,200 --> 00:03:19,540
+(Fortress World), ketika kelompok kaya hidup terlindung di dalam benteng,
+
+58
+00:03:19,590 --> 00:03:23,230
+sedangkan mayoritas miskin hidup di luar dengan lingkungan yang rusak.
+
+59
+00:03:23,380 --> 00:03:28,640
+Dan Transisi Besar (Great Transitions), yaitu perubahan nilai menuju keberlanjutan.
+
+60
+00:03:29,210 --> 00:03:30,250
+Sekarang contoh soal OSN.
+
+61
+00:03:30,270 --> 00:03:33,910
+Menurut persamaan IPAT, jumlah penduduk suatu negara naik dua kali lipat,
+
+62
+00:03:33,960 --> 00:03:36,960
+dan konsumsi per orang juga naik dua kali lipat.
+
+63
+00:03:37,250 --> 00:03:41,560
+Agar dampak lingkungan tetap sama, faktor teknologi harus turun berapa persen?
+
+64
+00:03:41,870 --> 00:03:42,690
+Coba hitung dulu.
+
+65
+00:03:47,330 --> 00:03:51,550
+P kali A menjadi dua kali dua, yaitu empat kali semula.
+
+66
+00:03:51,890 --> 00:03:55,460
+Agar I tetap, T harus menjadi seperempat dari semula.
+
+67
+00:03:55,850 --> 00:03:59,760
+Jadi teknologi harus turun tujuh puluh lima persen, atau empat kali lebih
+
+68
+00:03:59,810 --> 00:04:00,360
+bersih.
+
+69
+00:04:00,880 --> 00:04:02,200
+Sekarang dua jebakan.
+
+70
+00:04:02,610 --> 00:04:03,560
+Jebakan pertama:
+
+71
+00:04:03,850 --> 00:04:05,440
+tertukar deret Malthus.
+
+72
+00:04:05,460 --> 00:04:10,210
+Penduduk tumbuh menurut deret ukur, pangan menurut deret hitung.
+
+73
+00:04:10,530 --> 00:04:12,270
+Ukur lebih cepat daripada hitung.
+
+74
+00:04:13,020 --> 00:04:13,920
+Jebakan kedua:
+
+75
+00:04:14,120 --> 00:04:18,080
+menganggap kurva Kuznets berarti pertumbuhan ekonomi otomatis membersihkan
+
+76
+00:04:18,130 --> 00:04:18,840
+lingkungan.
+
+77
+00:04:19,370 --> 00:04:23,530
+Penurunan itu butuh teknologi dan kebijakan, dan tidak berlaku untuk semua
+
+78
+00:04:23,580 --> 00:04:24,240
+pencemar.
+
+79
+00:04:24,900 --> 00:04:25,720
+Ringkasannya.
+
+80
+00:04:26,200 --> 00:04:26,910
+Malthus:
+
+81
+00:04:27,260 --> 00:04:29,640
+penduduk deret ukur, pangan deret hitung.
+
+82
+00:04:30,300 --> 00:04:31,020
+Boserup:
+
+83
+00:04:31,300 --> 00:04:34,000
+tekanan penduduk mendorong inovasi pertanian.
+
+84
+00:04:34,580 --> 00:04:37,780
+Limits to Growth memperingatkan batas pertumbuhan.
+
+85
+00:04:38,390 --> 00:04:39,060
+IPAT:
+
+86
+00:04:39,380 --> 00:04:42,890
+dampak sama dengan penduduk kali konsumsi kali teknologi.
+
+87
+00:04:43,480 --> 00:04:45,810
+Kurva Kuznets berbentuk U terbalik.
+
+88
+00:04:46,440 --> 00:04:51,330
+Skenario Global Scenario Group terdiri atas dunia konvensional, barbarisasi
+
+89
+00:04:51,380 --> 00:04:54,260
+termasuk Dunia Benteng, dan Transisi Besar.
+
+90
+00:04:54,890 --> 00:04:57,690
+Latihan soalnya ada di OSNGEO.
+
+91
+00:04:57,710 --> 00:05:01,860
+id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan
+
+92
+00:05:01,910 --> 00:05:02,990
+Berkelanjutan.
+
+93
+00:05:03,480 --> 00:05:04,880
+Dengan ini Bab 4 selesai.
+
+94
+00:05:05,090 --> 00:05:08,830
+Ulangi soal-soalnya sampai kamu yakin, lalu lanjut ke bab berikutnya.
+

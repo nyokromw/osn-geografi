@@ -1,0 +1,25 @@
+Tahun seribu sembilan ratus enam puluh delapan, ahli biologi Paul Ehrlich menerbitkan buku The Population Bomb. Ia meramalkan ratusan juta orang akan mati kelaparan pada tahun tujuh puluhan, karena penduduk tumbuh terlalu cepat. Ramalan itu tidak terjadi. Penduduk dunia bertambah dua kali lipat, tapi produksi pangan juga ikut naik. Jadi siapa yang benar? Kita bahas: teori penduduk dan lingkungan, serta skenario masa depan.
+
+Mulai dari Thomas Robert Malthus, tahun seribu tujuh ratus sembilan puluh delapan. Menurut Malthus, penduduk tumbuh menurut deret ukur: satu, dua, empat, delapan, enam belas. Sedangkan pangan tumbuh menurut deret hitung: satu, dua, tiga, empat, lima. Cepat atau lambat penduduk akan melampaui pangan. Pertumbuhan penduduk lalu ditekan oleh dua jenis pengendali. Pengendali positif (positive checks), yaitu kelaparan, wabah, dan perang. Dan pengendali preventif (preventive checks), seperti menunda pernikahan. Pengikut pandangan ini di zaman modern disebut Neo-Malthusian, termasuk Ehrlich.
+
+Pandangan yang berlawanan datang dari Ester Boserup tahun seribu sembilan ratus enam puluh lima. Menurut Boserup, kepadatan penduduk justru mendorong manusia berinovasi. Saat lahan makin sempit, petani memperpendek masa bera, membuat irigasi dan terasering, dan memakai pupuk. Jadi tekanan penduduk menjadi pemicu intensifikasi pertanian. Sawah berteras di Jawa dan Bali adalah contohnya. Revolusi Hijau juga sering dipakai sebagai bukti pandangan optimis ini.
+
+Tahun seribu sembilan ratus tujuh puluh dua, Klub Roma menerbitkan laporan Limits to Growth. Dengan model komputer, mereka menunjukkan bahwa kalau penduduk, industri, pencemaran, dan pemakaian sumber daya terus tumbuh, batas daya dukung bumi akan terlampaui dalam seratus tahun, lalu diikuti keruntuhan.
+
+Hubungan penduduk dan dampak lingkungan bisa ditulis dengan persamaan IPAT. I sama dengan P kali A kali T. I adalah dampak (impact), P penduduk (population), A tingkat konsumsi per orang (affluence), dan T teknologi (technology), yaitu dampak per satuan konsumsi. Persamaan ini menunjukkan bahwa dampak tidak hanya ditentukan jumlah penduduk, tapi juga gaya hidup dan kebersihan teknologinya.
+
+Lalu kurva Kuznets lingkungan (environmental Kuznets curve). Bentuknya U terbalik. Saat negara masih agraris, pencemaran rendah. Saat industrialisasi pesat, pencemaran naik sampai puncak. Setelah pendapatan per orang tinggi, pencemaran turun lagi karena teknologi lebih bersih, aturan lebih ketat, dan ekonomi beralih ke jasa. Tapi kurva ini tidak berlaku untuk semua pencemar, terutama karbon dioksida. Dan sebagian penurunan terjadi karena industri kotor dipindahkan ke negara lain.
+
+Terakhir, skenario masa depan dari Global Scenario Group. Ada tiga kelompok besar. Dunia konvensional (Conventional Worlds), yaitu pasar bebas atau reformasi kebijakan. Barbarisasi (Barbarization), yaitu keruntuhan total, atau Dunia Benteng (Fortress World), ketika kelompok kaya hidup terlindung di dalam benteng, sedangkan mayoritas miskin hidup di luar dengan lingkungan yang rusak. Dan Transisi Besar (Great Transitions), yaitu perubahan nilai menuju keberlanjutan.
+
+Sekarang contoh soal OSN. Menurut persamaan IPAT, jumlah penduduk suatu negara naik dua kali lipat, dan konsumsi per orang juga naik dua kali lipat. Agar dampak lingkungan tetap sama, faktor teknologi harus turun berapa persen? Coba hitung dulu.
+
+P kali A menjadi dua kali dua, yaitu empat kali semula. Agar I tetap, T harus menjadi seperempat dari semula. Jadi teknologi harus turun tujuh puluh lima persen, atau empat kali lebih bersih.
+
+Sekarang dua jebakan. Jebakan pertama: tertukar deret Malthus. Penduduk tumbuh menurut deret ukur, pangan menurut deret hitung. Ukur lebih cepat daripada hitung.
+
+Jebakan kedua: menganggap kurva Kuznets berarti pertumbuhan ekonomi otomatis membersihkan lingkungan. Penurunan itu butuh teknologi dan kebijakan, dan tidak berlaku untuk semua pencemar.
+
+Ringkasannya. Malthus: penduduk deret ukur, pangan deret hitung. Boserup: tekanan penduduk mendorong inovasi pertanian. Limits to Growth memperingatkan batas pertumbuhan. IPAT: dampak sama dengan penduduk kali konsumsi kali teknologi. Kurva Kuznets berbentuk U terbalik. Skenario Global Scenario Group terdiri atas dunia konvensional, barbarisasi termasuk Dunia Benteng, dan Transisi Besar.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Dengan ini Bab 4 selesai. Ulangi soal-soalnya sampai kamu yakin, lalu lanjut ke bab berikutnya.
