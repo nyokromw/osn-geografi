@@ -5,6 +5,8 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { ArrowRight, BookOpen, Flame, Layers3, ListChecks, Lock } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { accessLabels, type AccessLevel } from '../lib/membership'
+import { getYouTubeVideoId } from '../lib/youtube'
+import { VideoChip, type LearningVideo } from './learning-video'
 
 type Materi = {
   id: number; urutan: number; nama: string; frekuensi: 'sangat_sering' | 'sering' | 'kadang' | 'pendukung'
@@ -27,6 +29,7 @@ export function MateriSection({ topikId, onUpgrade, paketView }: {
 }) {
   const [materi, setMateri] = useState<Materi[] | null>(null)
   const [modulId, setModulId] = useState<number | null>(null)
+  const [videos, setVideos] = useState<Map<number, LearningVideo[]>>(new Map())
   const [view, setView] = useState<'materi' | 'paket'>('materi')
 
   useEffect(() => {
@@ -35,10 +38,19 @@ export function MateriSection({ topikId, onUpgrade, paketView }: {
       supabase.rpc('ringkasan_materi', { p_topik: topikId }),
       // Only Platinum can read the module (RLS); for others this stays null and no module link is shown.
       supabase.from('modul_materi').select('id').eq('topik_id', topikId).eq('aktif', true).eq('akses', 'platinum').limit(1),
-    ]).then(([rows, modul]) => {
+      supabase.from('materi_pendalaman').select('id, video_ids').eq('topik_id', topikId),
+    ]).then(async ([rows, modul, links]) => {
       if (!active) return
       setMateri((rows.data ?? []) as Materi[])
       setModulId((modul.data?.[0]?.id as number | undefined) ?? null)
+      const linked = (links.data ?? []) as { id: number; video_ids: number[] }[]
+      const ids = [...new Set(linked.flatMap(l => l.video_ids))]
+      if (!ids.length) return
+      // RLS returns only videos the account may watch; unpublished ones (no YouTube link) are skipped.
+      const { data } = await supabase.from('video_pembelajaran').select('id, judul, kode, youtube_id, deskripsi').in('id', ids)
+      if (!active) return
+      const byId = new Map(((data ?? []) as LearningVideo[]).filter(v => getYouTubeVideoId(v.youtube_id)).map(v => [v.id, v]))
+      setVideos(new Map(linked.map(l => [l.id, l.video_ids.flatMap(id => byId.get(id) ?? [])])))
     })
     return () => { active = false }
   }, [topikId])
@@ -98,6 +110,12 @@ export function MateriSection({ topikId, onUpgrade, paketView }: {
                     </Link>
                   )}
                 </div>
+                {(videos.get(m.id)?.length ?? 0) > 0 && (
+                  <div className="materi-videos">
+                    <span>Video konsep</span>
+                    {videos.get(m.id)!.map(v => <VideoChip key={v.id} video={v} />)}
+                  </div>
+                )}
               </li>
             )
           })}
