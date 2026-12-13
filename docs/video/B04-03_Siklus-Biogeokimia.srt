@@ -1,0 +1,388 @@
+1
+00:00:03,000 --> 00:00:06,410
+Di banyak desa, petani punya kebiasaan turun-temurun.
+
+2
+00:00:06,570 --> 00:00:09,920
+Setelah panen padi, sawah ditanami kacang tanah atau kedelai.
+
+3
+00:00:10,130 --> 00:00:14,150
+Hasilnya, padi musim berikutnya tumbuh lebih subur, padahal pupuknya tidak
+
+4
+00:00:14,200 --> 00:00:14,940
+ditambah.
+
+5
+00:00:15,270 --> 00:00:17,460
+Rahasianya ada di bintil akar kacang-kacangan yang menangkap nitrogen dari
+
+6
+00:00:17,510 --> 00:00:17,940
+udara.
+
+7
+00:00:17,960 --> 00:00:19,780
+Kita bahas:
+
+8
+00:00:20,120 --> 00:00:22,660
+siklus biogeokimia.
+
+9
+00:00:23,620 --> 00:00:27,120
+Energi mengalir satu arah dan akhirnya hilang sebagai panas.
+
+10
+00:00:27,340 --> 00:00:28,440
+Materi berbeda.
+
+11
+00:00:28,560 --> 00:00:33,540
+Unsur seperti karbon, nitrogen, fosfor, dan sulfur terus berputar antara
+
+12
+00:00:33,590 --> 00:00:35,640
+makhluk hidup dan lingkungan tak hidup.
+
+13
+00:00:35,790 --> 00:00:40,850
+Perputaran ini disebut siklus biogeokimia (biogeochemical cycle).
+
+14
+00:00:41,310 --> 00:00:42,790
+Siklusnya dibagi dua.
+
+15
+00:00:42,950 --> 00:00:47,190
+Siklus gas, yang cadangan utamanya di atmosfer dan berputar relatif cepat,
+
+16
+00:00:47,240 --> 00:00:49,000
+seperti karbon dan nitrogen.
+
+17
+00:00:49,020 --> 00:00:52,910
+Dan siklus sedimen, yang cadangan utamanya di batuan dan berputar sangat
+
+18
+00:00:52,960 --> 00:00:54,340
+lambat, seperti fosfor.
+
+19
+00:00:54,550 --> 00:00:55,920
+Sulfur punya keduanya.
+
+20
+00:00:56,160 --> 00:00:58,100
+Mulai dari siklus karbon.
+
+21
+00:00:58,410 --> 00:01:02,190
+Tumbuhan menyerap karbon dioksida dari udara lewat fotosintesis.
+
+22
+00:01:02,320 --> 00:01:06,280
+Karbon berpindah ke hewan lewat makanan, lalu kembali ke udara lewat respirasi
+
+23
+00:01:06,330 --> 00:01:07,440
+dan penguraian.
+
+24
+00:01:07,570 --> 00:01:11,710
+Sebagian karbon tersimpan sangat lama sebagai batu bara, minyak bumi, dan
+
+25
+00:01:11,760 --> 00:01:12,660
+batu gamping.
+
+26
+00:01:12,970 --> 00:01:15,950
+Lautan juga menyerap karbon dioksida dalam jumlah besar.
+
+27
+00:01:16,370 --> 00:01:20,120
+Pembakaran bahan bakar fosil dan pembukaan hutan melepaskan karbon simpanan
+
+28
+00:01:20,170 --> 00:01:23,790
+itu ke atmosfer lebih cepat daripada yang bisa diserap kembali.
+
+29
+00:01:24,110 --> 00:01:28,240
+Sekarang siklus nitrogen, yang sering muncul dalam bentuk gambar berlabel.
+
+30
+00:01:28,440 --> 00:01:32,380
+Sekitar tujuh puluh delapan persen udara adalah gas nitrogen, tapi tumbuhan
+
+31
+00:01:32,430 --> 00:01:34,030
+tidak bisa memakainya langsung.
+
+32
+00:01:34,290 --> 00:01:36,190
+Ada lima proses yang perlu dihafal.
+
+33
+00:01:36,560 --> 00:01:40,100
+Pertama, fiksasi nitrogen (nitrogen fixation):
+
+34
+00:01:40,120 --> 00:01:44,120
+gas nitrogen diubah menjadi amonium oleh bakteri, misalnya Rhizobium di
+
+35
+00:01:44,170 --> 00:01:47,230
+bintil akar kacang-kacangan, dan sebagian kecil oleh petir.
+
+36
+00:01:47,510 --> 00:01:49,330
+Kedua, amonifikasi:
+
+37
+00:01:49,360 --> 00:01:51,700
+sisa makhluk hidup diurai menjadi amonium.
+
+38
+00:01:51,960 --> 00:01:53,930
+Ketiga, nitrifikasi:
+
+39
+00:01:53,970 --> 00:01:56,820
+bakteri mengubah amonium menjadi nitrit lalu nitrat.
+
+40
+00:01:57,270 --> 00:01:58,840
+Keempat, asimilasi:
+
+41
+00:01:59,010 --> 00:02:01,400
+tumbuhan menyerap nitrat untuk membentuk protein.
+
+42
+00:02:01,710 --> 00:02:04,880
+Kelima, denitrifikasi (denitrification):
+
+43
+00:02:04,930 --> 00:02:08,490
+bakteri di tanah yang tergenang dan miskin oksigen mengubah nitrat kembali
+
+44
+00:02:08,540 --> 00:02:10,900
+menjadi gas nitrogen yang lepas ke atmosfer.
+
+45
+00:02:11,290 --> 00:02:15,140
+Jadi kalau soal bertanya proses mana yang mengurangi nitrogen bagi tumbuhan
+
+46
+00:02:15,190 --> 00:02:18,910
+karena mengembalikannya ke udara, jawabannya denitrifikasi.
+
+47
+00:02:19,050 --> 00:02:20,750
+Lalu siklus fosfor.
+
+48
+00:02:20,930 --> 00:02:25,920
+Inilah satu-satunya siklus biogeokimia utama yang tidak punya fase gas.
+
+49
+00:02:26,180 --> 00:02:30,650
+Fosfor berasal dari pelapukan batuan, masuk ke tanah, diserap tumbuhan,
+
+50
+00:02:30,700 --> 00:02:35,020
+berpindah ke hewan, lalu terbawa ke laut dan mengendap sebagai sedimen.
+
+51
+00:02:35,440 --> 00:02:39,950
+Fosfor baru kembali ke darat setelah sedimen itu terangkat oleh tenaga tektonik,
+
+52
+00:02:40,000 --> 00:02:41,590
+dalam waktu jutaan tahun.
+
+53
+00:02:42,120 --> 00:02:46,700
+Karena tersedia sedikit, fosfor sering menjadi faktor pembatas pertumbuhan.
+
+54
+00:02:47,130 --> 00:02:51,470
+Kalau fosfat dari pupuk dan detergen berlebihan masuk ke danau, terjadilah
+
+55
+00:02:51,520 --> 00:02:55,130
+eutrofikasi yang akan kita bahas di bagian pencemaran air.
+
+56
+00:02:55,870 --> 00:02:57,640
+Terakhir, siklus sulfur.
+
+57
+00:02:58,020 --> 00:03:02,230
+Sulfur dilepas ke udara oleh letusan gunung api, dan oleh pembakaran batu
+
+58
+00:03:02,280 --> 00:03:05,030
+bara dan minyak bumi dalam bentuk sulfur dioksida.
+
+59
+00:03:05,390 --> 00:03:10,180
+Di atmosfer, sulfur dioksida dan nitrogen oksida bereaksi dengan uap air
+
+60
+00:03:10,230 --> 00:03:14,130
+membentuk asam, lalu turun sebagai hujan asam (acid rain).
+
+61
+00:03:14,650 --> 00:03:18,220
+Hujan disebut asam jika pH-nya di bawah lima koma enam.
+
+62
+00:03:18,620 --> 00:03:23,200
+Hujan asam merusak hutan, mengasamkan danau, dan melapukkan bangunan dari
+
+63
+00:03:23,250 --> 00:03:24,630
+batu kapur dan logam.
+
+64
+00:03:25,100 --> 00:03:26,880
+Sekarang contoh soal OSN.
+
+65
+00:03:27,260 --> 00:03:31,160
+Satu-satunya siklus biogeokimia yang senyawanya tidak pernah berwujud gas
+
+66
+00:03:31,210 --> 00:03:31,900
+adalah?
+
+67
+00:03:32,250 --> 00:03:36,970
+Pilihannya daur fosfor, sulfur, nitrogen, karbon, atau besi.
+
+68
+00:03:36,990 --> 00:03:38,940
+Coba jawab dulu.
+
+69
+00:03:43,340 --> 00:03:47,080
+Karbon punya fase gas, yaitu karbon dioksida dan metana.
+
+70
+00:03:47,380 --> 00:03:49,870
+Nitrogen punya gas nitrogen dan amonia.
+
+71
+00:03:50,160 --> 00:03:53,380
+Sulfur punya sulfur dioksida dan hidrogen sulfida.
+
+72
+00:03:53,760 --> 00:03:55,640
+Jawabannya daur fosfor.
+
+73
+00:03:55,940 --> 00:03:59,560
+Soal ini benar-benar keluar di OSN Kabupaten tahun dua ribu dua puluh lima.
+
+74
+00:03:59,850 --> 00:04:01,420
+Sekarang dua jebakan.
+
+75
+00:04:01,770 --> 00:04:02,800
+Jebakan pertama:
+
+76
+00:04:02,950 --> 00:04:05,640
+tertukar arah fiksasi dan denitrifikasi.
+
+77
+00:04:06,010 --> 00:04:08,690
+Fiksasi menangkap nitrogen dari udara ke tanah.
+
+78
+00:04:09,010 --> 00:04:12,090
+Denitrifikasi melepas nitrogen dari tanah ke udara.
+
+79
+00:04:12,340 --> 00:04:16,420
+Ingat saja, fiksasi itu menangkap, denitrifikasi itu melepaskan.
+
+80
+00:04:16,870 --> 00:04:17,910
+Jebakan kedua:
+
+81
+00:04:17,930 --> 00:04:20,790
+mengira hujan asam berasal dari karbon dioksida.
+
+82
+00:04:20,970 --> 00:04:32,960
+Karbon dioksida memang membuat hujan sedikit asam secara alami, tapi hujan
+
+83
+00:04:33,010 --> 00:04:45,980
+asam yang merusak terutama berasal dari sulfur dioksida dan nitrogen oksida.
+
+84
+00:04:46,000 --> 00:04:46,990
+Ringkasannya.
+
+85
+00:04:47,060 --> 00:04:54,690
+Materi berputar dalam siklus biogeokimia, berbeda dengan energi yang mengalir
+
+86
+00:04:54,740 --> 00:04:56,310
+satu arah.
+
+87
+00:04:56,330 --> 00:05:01,750
+Siklus gas meliputi karbon dan nitrogen, sedangkan fosfor adalah siklus
+
+88
+00:05:01,800 --> 00:05:03,390
+sedimen tanpa fase gas.
+
+89
+00:05:03,410 --> 00:05:11,210
+Lima proses nitrogen adalah fiksasi, amonifikasi, nitrifikasi, asimilasi,
+
+90
+00:05:11,260 --> 00:05:13,410
+dan denitrifikasi.
+
+91
+00:05:13,440 --> 00:05:21,450
+Hujan asam memiliki pH di bawah lima koma enam, terutama akibat sulfur dioksida
+
+92
+00:05:21,500 --> 00:05:23,940
+dan nitrogen oksida.
+
+93
+00:05:24,360 --> 00:05:26,320
+Latihan soalnya ada di OSNGEO.
+
+94
+00:05:26,340 --> 00:05:31,410
+id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan
+
+95
+00:05:31,460 --> 00:05:32,690
+Berkelanjutan.
+
+96
+00:05:32,800 --> 00:05:40,560
+Di video berikutnya, kita lihat bagaimana iklim membentuk bioma dunia, dan
+
+97
+00:05:40,610 --> 00:05:45,700
+kenapa hewan Bali dan Lombok bisa begitu berbeda.
+

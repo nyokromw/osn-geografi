@@ -1,0 +1,29 @@
+Di banyak desa, petani punya kebiasaan turun-temurun. Setelah panen padi, sawah ditanami kacang tanah atau kedelai. Hasilnya, padi musim berikutnya tumbuh lebih subur, padahal pupuknya tidak ditambah. Rahasianya ada di bintil akar kacang-kacangan yang menangkap nitrogen dari udara. Kita bahas: siklus biogeokimia.
+
+Energi mengalir satu arah dan akhirnya hilang sebagai panas. Materi berbeda. Unsur seperti karbon, nitrogen, fosfor, dan sulfur terus berputar antara makhluk hidup dan lingkungan tak hidup. Perputaran ini disebut siklus biogeokimia (biogeochemical cycle).
+
+Siklusnya dibagi dua. Siklus gas, yang cadangan utamanya di atmosfer dan berputar relatif cepat, seperti karbon dan nitrogen. Dan siklus sedimen, yang cadangan utamanya di batuan dan berputar sangat lambat, seperti fosfor. Sulfur punya keduanya.
+
+Mulai dari siklus karbon. Tumbuhan menyerap karbon dioksida dari udara lewat fotosintesis. Karbon berpindah ke hewan lewat makanan, lalu kembali ke udara lewat respirasi dan penguraian. Sebagian karbon tersimpan sangat lama sebagai batu bara, minyak bumi, dan batu gamping. Lautan juga menyerap karbon dioksida dalam jumlah besar. Pembakaran bahan bakar fosil dan pembukaan hutan melepaskan karbon simpanan itu ke atmosfer lebih cepat daripada yang bisa diserap kembali.
+
+Sekarang siklus nitrogen, yang sering muncul dalam bentuk gambar berlabel. Sekitar tujuh puluh delapan persen udara adalah gas nitrogen, tapi tumbuhan tidak bisa memakainya langsung. Ada lima proses yang perlu dihafal.
+
+Pertama, fiksasi nitrogen (nitrogen fixation): gas nitrogen diubah menjadi amonium oleh bakteri, misalnya Rhizobium di bintil akar kacang-kacangan, dan sebagian kecil oleh petir. Kedua, amonifikasi: sisa makhluk hidup diurai menjadi amonium. Ketiga, nitrifikasi: bakteri mengubah amonium menjadi nitrit lalu nitrat. Keempat, asimilasi: tumbuhan menyerap nitrat untuk membentuk protein. Kelima, denitrifikasi (denitrification): bakteri di tanah yang tergenang dan miskin oksigen mengubah nitrat kembali menjadi gas nitrogen yang lepas ke atmosfer.
+
+Jadi kalau soal bertanya proses mana yang mengurangi nitrogen bagi tumbuhan karena mengembalikannya ke udara, jawabannya denitrifikasi.
+
+Lalu siklus fosfor. Inilah satu-satunya siklus biogeokimia utama yang tidak punya fase gas. Fosfor berasal dari pelapukan batuan, masuk ke tanah, diserap tumbuhan, berpindah ke hewan, lalu terbawa ke laut dan mengendap sebagai sedimen. Fosfor baru kembali ke darat setelah sedimen itu terangkat oleh tenaga tektonik, dalam waktu jutaan tahun. Karena tersedia sedikit, fosfor sering menjadi faktor pembatas pertumbuhan. Kalau fosfat dari pupuk dan detergen berlebihan masuk ke danau, terjadilah eutrofikasi yang akan kita bahas di bagian pencemaran air.
+
+Terakhir, siklus sulfur. Sulfur dilepas ke udara oleh letusan gunung api, dan oleh pembakaran batu bara dan minyak bumi dalam bentuk sulfur dioksida. Di atmosfer, sulfur dioksida dan nitrogen oksida bereaksi dengan uap air membentuk asam, lalu turun sebagai hujan asam (acid rain). Hujan disebut asam jika pH-nya di bawah lima koma enam. Hujan asam merusak hutan, mengasamkan danau, dan melapukkan bangunan dari batu kapur dan logam.
+
+Sekarang contoh soal OSN. Satu-satunya siklus biogeokimia yang senyawanya tidak pernah berwujud gas adalah? Pilihannya daur fosfor, sulfur, nitrogen, karbon, atau besi. Coba jawab dulu.
+
+Karbon punya fase gas, yaitu karbon dioksida dan metana. Nitrogen punya gas nitrogen dan amonia. Sulfur punya sulfur dioksida dan hidrogen sulfida. Jawabannya daur fosfor. Soal ini benar-benar keluar di OSN Kabupaten tahun dua ribu dua puluh lima.
+
+Sekarang dua jebakan. Jebakan pertama: tertukar arah fiksasi dan denitrifikasi. Fiksasi menangkap nitrogen dari udara ke tanah. Denitrifikasi melepas nitrogen dari tanah ke udara. Ingat saja, fiksasi itu menangkap, denitrifikasi itu melepaskan.
+
+Jebakan kedua: mengira hujan asam berasal dari karbon dioksida. Karbon dioksida memang membuat hujan sedikit asam secara alami, tapi hujan asam yang merusak terutama berasal dari sulfur dioksida dan nitrogen oksida.
+
+Ringkasannya. Materi berputar dalam siklus biogeokimia, berbeda dengan energi yang mengalir satu arah. Siklus gas meliputi karbon dan nitrogen, sedangkan fosfor adalah siklus sedimen tanpa fase gas. Lima proses nitrogen adalah fiksasi, amonifikasi, nitrifikasi, asimilasi, dan denitrifikasi. Hujan asam memiliki pH di bawah lima koma enam, terutama akibat sulfur dioksida dan nitrogen oksida.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Di video berikutnya, kita lihat bagaimana iklim membentuk bioma dunia, dan kenapa hewan Bali dan Lombok bisa begitu berbeda.
