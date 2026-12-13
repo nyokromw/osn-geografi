@@ -1,13 +1,49 @@
-SHORT "EFEK CORIOLIS" — narasi ±42 detik
-Voice: Finn - Expressive & Ads Indonesian · model Eleven v4 (atau suara edukasi lain, bebas)
-Upload mp3-nya ke sini, visual akan dipaskan ke VO.
+SHORT "EFEK CORIOLIS: KENAPA BISA TERJADI?" — narasi ±2 menit (±290 kata)
+Voice: Finn - Expressive & Ads Indonesian · Eleven v4. Upload mp3-nya ke sini.
 
-Kenapa siklon di belahan bumi utara berputar berlawanan arah jarum jam...
-tapi di selatan malah searah jarum jam?
-Jawabannya: efek Coriolis.
-Bumi berputar ke timur. Di khatulistiwa, kecepatannya sekitar seribu enam ratus tujuh puluh kilometer per jam. Di kutub, hampir nol.
-Jadi udara yang bergerak dari khatulistiwa ke utara masih membawa kecepatan ke timur yang lebih besar... dan lintasannya berbelok.
-Di belahan bumi utara, belok ke kanan. Di belahan bumi selatan, belok ke kiri.
-Itulah kenapa angin pasat datang dari timur laut dan tenggara.
-Dan di khatulistiwa, efek Coriolis hampir nol. Makanya siklon tropis jarang terbentuk di dekat ekuator, termasuk di sebagian besar wilayah Indonesia.
-Materi ini sering keluar di OSN. Latihan soalnya di osngeo titik id.
+[HOOK]
+Siklon di belahan bumi utara selalu berputar berlawanan arah jarum jam. Tapi di selatan, kebalikannya: searah jarum jam.
+Kok bisa? Siapa yang muter?
+Jawabannya bukan angin, bukan laut... tapi Bumi itu sendiri.
+
+[1. KOMIDI PUTAR]
+Bayangin kamu naik komidi putar, lalu lempar bola lurus ke teman di seberang.
+Dari luar, bolanya terbang lurus. Tapi selama bola melayang, komidi putarnya ikut berputar... jadi temanmu sudah bergeser.
+Buat kamu yang di atas, bolanya kelihatan berbelok.
+Nah, kita semua sedang naik komidi putar raksasa: Bumi.
+
+[2. BEDA KECEPATAN]
+Bumi berputar ke timur, satu putaran sehari.
+Tapi kecepatannya beda-beda. Di khatulistiwa, tanah bergerak sekitar seribu enam ratus tujuh puluh kilometer per jam. Di lintang enam puluh, cuma setengahnya. Di kutub, hampir nol.
+Sekarang, udara bergerak dari khatulistiwa ke utara. Ia masih membawa kecepatan ke timur yang besar... padahal tanah di bawahnya makin lambat.
+Akibatnya udara itu "mendahului" ke timur. Lintasannya berbelok ke kanan.
+Sebaliknya, udara yang bergerak ke selatan, menuju khatulistiwa, kalah cepat dari tanah di bawahnya. Ia tertinggal ke barat... dan itu juga ke kanan.
+Jadi di belahan bumi utara, semua yang bergerak dibelokkan ke kanan. Di belahan bumi selatan, ke kiri.
+
+[3. KENAPA NOL DI KHATULISTIWA]
+Kekuatannya juga beda.
+Di kutub, tanah di bawah kakimu berputar seperti piringan, satu putaran sehari. Efeknya paling kuat.
+Di khatulistiwa, tanahnya tidak berputar di tempat. Efek Coriolis-nya nol.
+Rumusnya: f sama dengan dua omega sinus lintang.
+
+[4. JAWABAN HOOK]
+Sekarang kita jawab pertanyaan tadi.
+Di pusat tekanan rendah, udara mengalir masuk dari segala arah. Di utara, semuanya dibelokkan ke kanan... dan jadilah putaran berlawanan arah jarum jam. Di selatan, dibelokkan ke kiri, jadi searah jarum jam.
+Ini juga yang bikin angin pasat datang dari timur laut dan tenggara.
+
+[5. INDONESIA]
+Karena butuh Coriolis untuk mulai berputar, siklon tropis hampir nggak pernah lahir di dekat ekuator.
+Pengecualian langka: Siklon Vamei tahun dua ribu satu, lahir cuma satu setengah derajat dari ekuator.
+Makanya sebagian besar Indonesia relatif aman dari siklon. Yang sering kita rasakan justru ekornya, seperti Seroja di NTT tahun dua ribu dua puluh satu.
+
+[6. MITOS + TIPS OSN]
+Oh iya, air wastafel berputar karena Coriolis? Mitos. Terlalu kecil, kalah sama bentuk wastafelnya.
+Buat OSN, ingat tiga hal: utara kanan, selatan kiri. Nol di ekuator, maksimum di kutub. Dan Coriolis cuma mengubah arah, bukan kecepatan.
+Latihan soalnya di osngeo titik id.
+
+---
+Cek fakta:
+- Kecepatan rotasi permukaan = 1.670 km/jam x cos(lintang): 60° = 835 km/jam, kutub = 0.
+- Parameter Coriolis f = 2Ω sin φ, Ω = 7,29 x 10^-5 rad/s.
+- Siklon Vamei: terbentuk 27 Des 2001 di Laut Cina Selatan sekitar 1,5° LU (siklon tropis terdekat ke ekuator yang tercatat).
+- Seroja: April 2021, NTT terdampak parah; siklon terbentuk di selatan Indonesia.
