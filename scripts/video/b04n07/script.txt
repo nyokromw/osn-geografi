@@ -1,0 +1,27 @@
+Di Danau Maninjau, Sumatra Barat, berkali-kali terjadi peristiwa yang sama. Dalam satu malam, ratusan ton ikan di keramba mati mengambang. Air danau tidak beracun, tidak ada limbah pabrik. Ikan-ikan itu mati karena kehabisan oksigen. Bagaimana bisa? Kita bahas: pencemaran air, ppm, BOD, DO, dan eutrofikasi.
+
+Pencemaran adalah masuknya zat, makhluk hidup, atau energi ke lingkungan oleh kegiatan manusia sampai melampaui baku mutu. Sumbernya dibedakan dua. Sumber titik (point source), seperti pipa buangan pabrik, yang mudah dipantau. Dan sumber tersebar (non-point source), seperti limpasan pupuk dari sawah dan limpasan jalan kota, yang jauh lebih sulit dikendalikan.
+
+Untuk mengukur kadar pencemar, OSN sering memakai satuan ppm, singkatan dari part per million, artinya satu bagian per sejuta bagian. Untuk air, satu ppm kurang lebih sama dengan satu miligram per liter. Untuk tanah atau sedimen, satu ppm sama dengan satu miligram per kilogram. Jadi kadar kadmium dua ratus ppm berarti dua ratus miligram kadmium dalam setiap liter air atau kilogram sedimen. Itu jauh di atas baku mutu, sehingga tergolong tercemar berat.
+
+Sekarang dua parameter kunci. DO atau oksigen terlarut (dissolved oxygen) adalah kadar oksigen di dalam air. Makin tinggi DO, makin sehat airnya. Di bawah sekitar empat miligram per liter, banyak ikan mulai kesulitan hidup.
+
+BOD (biochemical oxygen demand) adalah jumlah oksigen yang dibutuhkan mikroorganisme untuk menguraikan bahan organik dalam air selama lima hari. Makin banyak limbah organik, makin tinggi BOD, dan makin banyak oksigen yang dihabiskan. Jadi BOD dan DO bergerak berlawanan arah: BOD naik, DO turun.
+
+Ada juga COD (chemical oxygen demand), yaitu oksigen untuk mengoksidasi seluruh bahan organik secara kimia, termasuk yang sulit terurai. Karena itu nilai COD selalu lebih besar atau sama dengan BOD.
+
+Sekarang eutrofikasi (eutrophication), yang menjelaskan kasus Maninjau. Urutannya perlu dihafal. Pertama, hara berlebih, terutama nitrogen dan fosfor dari pupuk, deterjen, limbah rumah tangga, dan sisa pakan ikan, masuk ke perairan. Kedua, alga dan eceng gondok tumbuh meledak, disebut ledakan alga (algal bloom). Ketiga, alga mati dalam jumlah besar. Keempat, bakteri menguraikan alga yang mati dan menghabiskan oksigen. Kelima, oksigen terlarut anjlok, dan ikan mati massal. Di Danau Toba, Danau Maninjau, dan Waduk Cirata, sumber haranya terutama keramba jaring apung yang terlalu padat. Di laut, wilayah yang hampir tanpa oksigen disebut zona mati (dead zone).
+
+Warna dan kualitas air sungai juga mencerminkan daerah alirannya. Di Amazon ada tiga tipe sungai. Sungai air hitam, seperti Rio Negro, gelap seperti teh karena asam humat dari hutan rawa, asam dan miskin hara. Sungai air putih, seperti Solimões, cokelat keruh karena membawa sedimen dari Pegunungan Andes dan kaya hara. Sungai air jernih, seperti Tapajós, berasal dari perisai benua tua yang sudah sangat lapuk, sehingga sedimennya sedikit.
+
+Sekarang contoh soal OSN. Data tiga titik pantau sebuah sungai. Di hulu, DO tujuh koma lima dan BOD dua. Setelah permukiman, DO empat dan BOD dua belas. Setelah pabrik tahu, DO satu koma lima dan BOD empat puluh lima, semuanya dalam miligram per liter. Pernyataan mana yang benar? Coba pikirkan dulu.
+
+Dari hulu ke hilir, BOD naik dan DO turun. Limbah permukiman dan pabrik tahu kaya bahan organik, jadi mikroorganisme menghabiskan oksigen untuk menguraikannya. Pencemaran terberat ada di titik setelah pabrik tahu. Kalau tidak ada pencemar baru, DO akan pulih perlahan ke hilir lewat pemurnian alami (self-purification).
+
+Sekarang dua jebakan. Jebakan pertama: membalik arah hubungan, misalnya berpikir DO tinggi berarti BOD tinggi. Justru sebaliknya. BOD tinggi berarti banyak limbah organik, dan oksigennya terkuras.
+
+Jebakan kedua: menyamakan ppm dengan persen. Satu persen adalah satu per seratus, sedangkan satu ppm adalah satu per sejuta. Jadi satu persen sama dengan sepuluh ribu ppm.
+
+Ringkasannya. Satu ppm sama dengan satu miligram per liter untuk air, atau satu miligram per kilogram untuk tanah. DO tinggi menandakan air sehat, sedangkan BOD dan COD tinggi menandakan pencemaran bahan organik, dan COD selalu lebih besar atau sama dengan BOD. Eutrofikasi berurutan: hara berlebih, ledakan alga, alga mati, oksigen terkuras, ikan mati. Di Amazon ada sungai air hitam, air putih, dan air jernih.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Di video berikutnya, kita naik ke udara: pencemar udara, ISPU, dan kenapa asap bisa terperangkap di atas kota.

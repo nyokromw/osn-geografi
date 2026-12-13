@@ -1,0 +1,364 @@
+1
+00:00:03,000 --> 00:00:08,830
+Di Danau Maninjau, Sumatra Barat, berkali-kali terjadi peristiwa yang sama.
+
+2
+00:00:09,220 --> 00:00:13,280
+Dalam satu malam, ratusan ton ikan di keramba mati mengambang.
+
+3
+00:00:13,800 --> 00:00:17,430
+Air danau tidak beracun, tidak ada limbah pabrik.
+
+4
+00:00:17,480 --> 00:00:21,190
+Ikan-ikan itu mati karena kehabisan oksigen.
+
+5
+00:00:21,550 --> 00:00:23,190
+Bagaimana bisa?
+
+6
+00:00:23,240 --> 00:00:24,480
+Kita bahas:
+
+7
+00:00:24,500 --> 00:00:26,380
+pencemaran air, ppm, BOD, DO, dan eutrofikasi.
+
+8
+00:00:27,170 --> 00:00:31,270
+Pencemaran adalah masuknya zat, makhluk hidup, atau energi ke lingkungan
+
+9
+00:00:31,320 --> 00:00:34,570
+oleh kegiatan manusia sampai melampaui baku mutu.
+
+10
+00:00:34,960 --> 00:00:36,420
+Sumbernya dibedakan dua.
+
+11
+00:00:36,590 --> 00:00:41,670
+Sumber titik (point source), seperti pipa buangan pabrik, yang mudah dipantau.
+
+12
+00:00:41,690 --> 00:00:46,950
+Dan sumber tersebar (non-point source), seperti limpasan pupuk dari sawah
+
+13
+00:00:47,000 --> 00:00:50,440
+dan limpasan jalan kota, yang jauh lebih sulit dikendalikan.
+
+14
+00:00:51,020 --> 00:00:55,130
+Untuk mengukur kadar pencemar, OSN sering memakai satuan ppm, singkatan
+
+15
+00:00:55,180 --> 00:00:59,690
+dari part per million, artinya satu bagian per sejuta bagian.
+
+16
+00:01:00,090 --> 00:01:04,050
+Untuk air, satu ppm kurang lebih sama dengan satu miligram per liter.
+
+17
+00:01:04,160 --> 00:01:08,420
+Untuk tanah atau sedimen, satu ppm sama dengan satu miligram per kilogram.
+
+18
+00:01:08,700 --> 00:01:12,990
+Jadi kadar kadmium dua ratus ppm berarti dua ratus miligram kadmium dalam
+
+19
+00:01:13,040 --> 00:01:15,860
+setiap liter air atau kilogram sedimen.
+
+20
+00:01:15,960 --> 00:01:19,570
+Itu jauh di atas baku mutu, sehingga tergolong tercemar berat.
+
+21
+00:01:20,230 --> 00:01:21,950
+Sekarang dua parameter kunci.
+
+22
+00:01:22,350 --> 00:01:26,940
+DO atau oksigen terlarut (dissolved oxygen) adalah kadar oksigen di dalam
+
+23
+00:01:26,990 --> 00:01:27,600
+air.
+
+24
+00:01:27,930 --> 00:01:30,360
+Makin tinggi DO, makin sehat airnya.
+
+25
+00:01:30,670 --> 00:01:34,420
+Di bawah sekitar empat miligram per liter, banyak ikan mulai kesulitan hidup.
+
+26
+00:01:35,140 --> 00:01:39,650
+BOD (biochemical oxygen demand) adalah jumlah oksigen yang dibutuhkan mikroorganisme
+
+27
+00:01:39,700 --> 00:01:43,560
+untuk menguraikan bahan organik dalam air selama lima hari.
+
+28
+00:01:43,810 --> 00:01:47,840
+Makin banyak limbah organik, makin tinggi BOD, dan makin banyak oksigen
+
+29
+00:01:47,890 --> 00:01:49,070
+yang dihabiskan.
+
+30
+00:01:49,370 --> 00:01:52,100
+Jadi BOD dan DO bergerak berlawanan arah:
+
+31
+00:01:52,120 --> 00:01:53,890
+BOD naik, DO turun.
+
+32
+00:01:54,340 --> 00:01:58,450
+Ada juga COD (chemical oxygen demand), yaitu oksigen untuk mengoksidasi
+
+33
+00:01:58,500 --> 00:02:03,460
+seluruh bahan organik secara kimia, termasuk yang sulit terurai.
+
+34
+00:02:03,520 --> 00:02:08,260
+Karena itu nilai COD selalu lebih besar atau sama dengan BOD.
+
+35
+00:02:08,610 --> 00:02:13,650
+Sekarang eutrofikasi (eutrophication), yang menjelaskan kasus Maninjau.
+
+36
+00:02:13,780 --> 00:02:15,170
+Urutannya perlu dihafal.
+
+37
+00:02:15,480 --> 00:02:20,070
+Pertama, hara berlebih, terutama nitrogen dan fosfor dari pupuk, deterjen,
+
+38
+00:02:20,120 --> 00:02:24,080
+limbah rumah tangga, dan sisa pakan ikan, masuk ke perairan.
+
+39
+00:02:24,420 --> 00:02:29,430
+Kedua, alga dan eceng gondok tumbuh meledak, disebut ledakan alga (algal
+
+40
+00:02:29,480 --> 00:02:30,060
+bloom).
+
+41
+00:02:30,340 --> 00:02:32,950
+Ketiga, alga mati dalam jumlah besar.
+
+42
+00:02:33,310 --> 00:02:37,640
+Keempat, bakteri menguraikan alga yang mati dan menghabiskan oksigen.
+
+43
+00:02:38,030 --> 00:02:41,990
+Kelima, oksigen terlarut anjlok, dan ikan mati massal.
+
+44
+00:02:42,360 --> 00:02:46,840
+Di Danau Toba, Danau Maninjau, dan Waduk Cirata, sumber haranya terutama
+
+45
+00:02:46,890 --> 00:02:49,240
+keramba jaring apung yang terlalu padat.
+
+46
+00:02:49,570 --> 00:02:54,110
+Di laut, wilayah yang hampir tanpa oksigen disebut zona mati (dead zone).
+
+47
+00:02:54,760 --> 00:02:59,100
+Warna dan kualitas air sungai juga mencerminkan daerah alirannya.
+
+48
+00:02:59,270 --> 00:03:01,150
+Di Amazon ada tiga tipe sungai.
+
+49
+00:03:01,260 --> 00:03:05,630
+Sungai air hitam, seperti Rio Negro, gelap seperti teh karena asam humat
+
+50
+00:03:05,680 --> 00:03:08,070
+dari hutan rawa, asam dan miskin hara.
+
+51
+00:03:08,250 --> 00:03:12,580
+Sungai air putih, seperti Solimões, cokelat keruh karena membawa sedimen
+
+52
+00:03:12,630 --> 00:03:14,760
+dari Pegunungan Andes dan kaya hara.
+
+53
+00:03:14,960 --> 00:03:19,280
+Sungai air jernih, seperti Tapajós, berasal dari perisai benua tua yang
+
+54
+00:03:19,330 --> 00:03:21,960
+sudah sangat lapuk, sehingga sedimennya sedikit.
+
+55
+00:03:22,240 --> 00:03:24,540
+Sekarang contoh soal OSN.
+
+56
+00:03:24,980 --> 00:03:28,350
+Data tiga titik pantau sebuah sungai.
+
+57
+00:03:28,370 --> 00:03:30,860
+Di hulu, DO tujuh koma lima dan BOD dua.
+
+58
+00:03:31,020 --> 00:03:34,340
+Setelah permukiman, DO empat dan BOD dua belas.
+
+59
+00:03:34,490 --> 00:03:39,040
+Setelah pabrik tahu, DO satu koma lima dan BOD empat puluh lima, semuanya
+
+60
+00:03:39,090 --> 00:03:40,470
+dalam miligram per liter.
+
+61
+00:03:40,780 --> 00:03:42,240
+Pernyataan mana yang benar?
+
+62
+00:03:42,420 --> 00:03:43,810
+Coba pikirkan dulu.
+
+63
+00:03:48,330 --> 00:03:51,630
+Dari hulu ke hilir, BOD naik dan DO turun.
+
+64
+00:03:51,850 --> 00:03:56,110
+Limbah permukiman dan pabrik tahu kaya bahan organik, jadi mikroorganisme
+
+65
+00:03:56,160 --> 00:03:58,590
+menghabiskan oksigen untuk menguraikannya.
+
+66
+00:03:58,790 --> 00:04:01,540
+Pencemaran terberat ada di titik setelah pabrik tahu.
+
+67
+00:04:01,730 --> 00:04:06,230
+Kalau tidak ada pencemar baru, DO akan pulih perlahan ke hilir lewat pemurnian
+
+68
+00:04:06,280 --> 00:04:08,100
+alami (self-purification).
+
+69
+00:04:08,480 --> 00:04:10,110
+Sekarang dua jebakan.
+
+70
+00:04:10,450 --> 00:04:11,540
+Jebakan pertama:
+
+71
+00:04:11,560 --> 00:04:15,920
+membalik arah hubungan, misalnya berpikir DO tinggi berarti BOD tinggi.
+
+72
+00:04:16,190 --> 00:04:17,090
+Justru sebaliknya.
+
+73
+00:04:17,350 --> 00:04:19,900
+BOD tinggi berarti banyak limbah organik, dan oksigennya terkuras.
+
+74
+00:04:19,920 --> 00:04:21,380
+Jebakan kedua:
+
+75
+00:04:21,800 --> 00:04:24,790
+menyamakan ppm dengan persen.
+
+76
+00:04:25,280 --> 00:04:29,780
+Satu persen adalah satu per seratus, sedangkan satu ppm adalah satu per
+
+77
+00:04:29,830 --> 00:04:30,560
+sejuta.
+
+78
+00:04:30,580 --> 00:04:33,560
+Jadi satu persen sama dengan sepuluh ribu ppm.
+
+79
+00:04:34,210 --> 00:04:34,950
+Ringkasannya.
+
+80
+00:04:35,190 --> 00:04:39,620
+Satu ppm sama dengan satu miligram per liter untuk air, atau satu miligram
+
+81
+00:04:39,670 --> 00:04:40,950
+per kilogram untuk tanah.
+
+82
+00:04:41,380 --> 00:04:45,690
+DO tinggi menandakan air sehat, sedangkan BOD dan COD tinggi menandakan
+
+83
+00:04:45,740 --> 00:04:50,690
+pencemaran bahan organik, dan COD selalu lebih besar atau sama dengan BOD.
+
+84
+00:04:51,140 --> 00:04:52,590
+Eutrofikasi berurutan:
+
+85
+00:04:52,770 --> 00:04:57,210
+hara berlebih, ledakan alga, alga mati, oksigen terkuras, ikan mati.
+
+86
+00:04:57,250 --> 00:05:00,350
+Di Amazon ada sungai air hitam, air putih, dan air jernih.
+
+87
+00:05:00,370 --> 00:05:02,120
+Latihan soalnya ada di OSNGEO.
+
+88
+00:05:02,570 --> 00:05:06,010
+id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan
+
+89
+00:05:06,060 --> 00:05:06,610
+Berkelanjutan.
+
+90
+00:05:06,630 --> 00:05:09,690
+Di video berikutnya, kita naik ke udara:
+
+91
+00:05:10,140 --> 00:05:14,250
+pencemar udara, ISPU, dan kenapa asap bisa terperangkap di atas kota.
+

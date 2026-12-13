@@ -88,6 +88,18 @@ CFG = {
  "b04n08": dict(code="B04-08", acc="#4A6A8A", dark="#121C26", t=["PENCEMARAN", "UDARA & ISPU"],
    pts=["PM2,5, SO₂, NOₓ, CO, ozon", "ISPU & parameter kritis", "Inversi suhu di cekungan", "Smog klasik vs fotokimia"],
    line="Kenapa asap bisa terperangkap?", img=(0, 1, 2)),
+ "b04n09": dict(code="B04-09", acc="#7A3E8A", dark="#1E0E24", t=["BIOMAGNIFIKASI", "& REMEDIASI"],
+   pts=["Bioakumulasi vs biomagnifikasi", "DDT: 0,04 → 25 ppm", "Plume air tanah & limbah B3", "Bio- vs fitoremediasi"],
+   line="Racun encer jadi pekat di puncak rantai", img=(0, 1, 2)),
+ "b04n10": dict(code="B04-10", acc="#0F7A8A", dark="#06222A", t=["PLASTIK LAUT", "& PESISIR"],
+   pts=["Gyre subtropis & transpor Ekman", "Mikroplastik < 5 mm", "Mangrove & karbon biru", "Pemutihan karang"],
+   line="6 kg plastik di perut paus Wakatobi", img=(0, 1, 2)),
+ "b04n11": dict(code="B04-11", acc="#2E5E9A", dark="#0C1A2C", t=["PERUBAHAN", "GLOBAL"],
+   pts=["Kurva Keeling Mauna Loa", "Ozon & Protokol Montreal", "UNFCCC, Kyoto, Paris", "Ramsar, CITES, Basel, AMDAL"],
+   line="Kenapa grafik CO₂ bergerigi?", img=(0, 1, 2)),
+ "b04n12": dict(code="B04-12", acc="#7A5A1E", dark="#221808", t=["PENDUDUK &", "LINGKUNGAN"],
+   pts=["Malthus vs Boserup", "Limits to Growth", "IPAT & kurva Kuznets", "Skenario Global Scenario Group"],
+   line="Malthus atau Boserup, siapa benar?", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():
