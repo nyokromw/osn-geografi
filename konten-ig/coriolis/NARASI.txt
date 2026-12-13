@@ -2,9 +2,9 @@ SHORT "EFEK CORIOLIS: KENAPA BISA TERJADI?" — narasi ±2 menit (±290 kata)
 Voice: Finn - Expressive & Ads Indonesian · Eleven v4. Upload mp3-nya ke sini.
 
 [HOOK]
-Siklon di belahan bumi utara selalu berputar berlawanan arah jarum jam. Tapi di selatan, kebalikannya: searah jarum jam.
-Kok bisa? Siapa yang muter?
-Jawabannya bukan angin, bukan laut... tapi Bumi itu sendiri.
+[curious] Masih bingung memahami efek Coriolis? [excited] Yok, tonton video ini sampai habis!
+[thoughtful] Siklon di belahan bumi utara selalu berputar berlawanan arah jarum jam. Tapi di selatan... [surprised] kebalikannya!
+Kok bisa? Jawabannya bukan angin, bukan laut... [dramatic] tapi Bumi itu sendiri.
 
 [1. KOMIDI PUTAR]
 Bayangin kamu naik komidi putar, lalu lempar bola lurus ke teman di seberang.
