@@ -1,0 +1,408 @@
+1
+00:00:03,000 --> 00:00:07,560
+Desember tahun seribu sembilan ratus lima puluh dua, kota London tertutup
+
+2
+00:00:07,610 --> 00:00:10,070
+kabut kuning pekat selama lima hari.
+
+3
+00:00:10,090 --> 00:00:12,240
+Bus harus dipandu orang yang berjalan membawa obor, dan ribuan orang meninggal
+
+4
+00:00:12,290 --> 00:00:13,380
+karena gangguan pernapasan.
+
+5
+00:00:13,710 --> 00:00:16,490
+Asap batu bara kota itu sebenarnya sudah ada setiap hari.
+
+6
+00:00:16,640 --> 00:00:19,440
+Kenapa saat itu tiba-tiba menjadi mematikan?
+
+7
+00:00:19,840 --> 00:00:20,340
+Kita bahas:
+
+8
+00:00:20,430 --> 00:00:23,230
+pencemaran udara dan ISPU.
+
+9
+00:00:23,400 --> 00:00:25,500
+Mulai dari pencemar udara utama.
+
+10
+00:00:26,030 --> 00:00:33,150
+Partikel halus PM dua koma lima dan PM sepuluh berasal dari kendaraan, pembangkit
+
+11
+00:00:33,200 --> 00:00:35,810
+listrik, industri, dan kebakaran.
+
+12
+00:00:35,830 --> 00:00:41,040
+PM dua koma lima paling berbahaya karena ukurannya sangat kecil, sehingga
+
+13
+00:00:41,090 --> 00:00:43,600
+masuk jauh ke paru-paru bahkan ke aliran darah.
+
+14
+00:00:44,010 --> 00:00:47,980
+Sulfur dioksida berasal dari pembakaran batu bara dan gunung api, dan menyebabkan
+
+15
+00:00:48,030 --> 00:00:48,880
+hujan asam.
+
+16
+00:00:49,250 --> 00:00:51,820
+Nitrogen oksida terutama dari kendaraan bermotor.
+
+17
+00:00:52,210 --> 00:00:56,050
+Karbon monoksida dari pembakaran tidak sempurna, dan berbahaya karena mengikat
+
+18
+00:00:56,100 --> 00:00:58,570
+hemoglobin sehingga darah kekurangan oksigen.
+
+19
+00:00:59,080 --> 00:00:59,940
+Lalu ozon.
+
+20
+00:01:00,330 --> 00:01:05,270
+Ozon di stratosfer itu baik, karena melindungi bumi dari radiasi ultraviolet.
+
+21
+00:01:05,770 --> 00:01:10,240
+Tapi ozon di permukaan adalah pencemar, yang terbentuk dari nitrogen oksida
+
+22
+00:01:10,290 --> 00:01:15,070
+dan hidrokarbon di bawah sinar matahari, dan mengiritasi mata serta paru-paru.
+
+23
+00:01:15,640 --> 00:01:20,800
+Di Indonesia, kualitas udara dilaporkan dengan ISPU, singkatan dari Indeks
+
+24
+00:01:20,850 --> 00:01:23,760
+Standar Pencemar Udara (air quality index).
+
+25
+00:01:24,220 --> 00:01:29,670
+ISPU adalah angka tanpa satuan, dihitung dari beberapa parameter, yaitu
+
+26
+00:01:29,720 --> 00:01:34,730
+PM dua koma lima, PM sepuluh, sulfur dioksida, nitrogen dioksida, karbon
+
+27
+00:01:34,780 --> 00:01:37,340
+monoksida, ozon, dan hidrokarbon.
+
+28
+00:01:37,840 --> 00:01:40,220
+Setiap parameter dihitung indeksnya sendiri.
+
+29
+00:01:40,390 --> 00:01:44,940
+Lalu nilai ISPU diambil dari indeks yang paling tinggi, yang disebut parameter
+
+30
+00:01:44,990 --> 00:01:45,550
+kritis.
+
+31
+00:01:46,020 --> 00:01:47,120
+Kategorinya ada lima.
+
+32
+00:01:47,500 --> 00:01:49,190
+Nol sampai lima puluh baik.
+
+33
+00:01:49,520 --> 00:01:51,690
+Lima puluh satu sampai seratus sedang.
+
+34
+00:01:52,030 --> 00:01:54,260
+Seratus satu sampai dua ratus tidak sehat.
+
+35
+00:01:54,630 --> 00:01:57,440
+Dua ratus satu sampai tiga ratus sangat tidak sehat.
+
+36
+00:01:57,700 --> 00:01:59,620
+Di atas tiga ratus berbahaya.
+
+37
+00:02:00,280 --> 00:02:04,510
+Konsentrasi pencemar tidak hanya bergantung pada jumlah asap yang dibuang,
+
+38
+00:02:04,560 --> 00:02:06,160
+tapi juga pada cuaca.
+
+39
+00:02:06,610 --> 00:02:11,370
+Biasanya suhu udara turun makin ke atas, sehingga udara hangat di permukaan
+
+40
+00:02:11,420 --> 00:02:13,380
+bisa naik dan membawa asap pergi.
+
+41
+00:02:13,890 --> 00:02:17,430
+Tapi kadang terjadi inversi suhu (temperature inversion):
+
+42
+00:02:17,760 --> 00:02:22,000
+lapisan udara hangat berada di atas udara dingin di permukaan, seperti tutup
+
+43
+00:02:22,050 --> 00:02:22,550
+panci.
+
+44
+00:02:23,150 --> 00:02:25,890
+Asap tidak bisa naik dan terperangkap di dekat tanah.
+
+45
+00:02:26,440 --> 00:02:29,990
+Inversi sering terjadi pada pagi hari yang cerah dan tenang, dan di kota
+
+46
+00:02:30,040 --> 00:02:31,950
+yang terletak di cekungan atau lembah.
+
+47
+00:02:32,490 --> 00:02:34,100
+Inilah yang terjadi di London.
+
+48
+00:02:34,390 --> 00:02:38,330
+Asap batu bara bercampur kabut dan terperangkap di bawah lapisan inversi,
+
+49
+00:02:38,380 --> 00:02:39,940
+membentuk smog klasik.
+
+50
+00:02:40,410 --> 00:02:43,610
+Berbeda dengan smog fotokimia (photochemical smog), yang terbentuk dari
+
+51
+00:02:43,660 --> 00:02:48,960
+nitrogen oksida dan hidrokarbon kendaraan yang bereaksi di bawah sinar matahari
+
+52
+00:02:49,010 --> 00:02:50,790
+terik, seperti di Los Angeles.
+
+53
+00:02:51,180 --> 00:02:53,450
+Smog klasik butuh asap dan kabut.
+
+54
+00:02:53,620 --> 00:02:56,540
+Smog fotokimia butuh kendaraan dan matahari.
+
+55
+00:02:56,990 --> 00:02:58,540
+Faktor lain juga berpengaruh.
+
+56
+00:02:58,780 --> 00:03:01,280
+Angin lemah membuat pencemar tidak tersebar.
+
+57
+00:03:01,570 --> 00:03:05,670
+Hujan mencuci pencemar dari udara, sehingga udara Jakarta umumnya lebih
+
+58
+00:03:05,720 --> 00:03:07,270
+buruk pada musim kemarau.
+
+59
+00:03:07,440 --> 00:03:11,120
+Dan arah angin bisa membawa pencemar melintasi batas negara, seperti kabut
+
+60
+00:03:11,170 --> 00:03:14,560
+asap kebakaran hutan dan lahan dari Sumatra dan Kalimantan yang terbawa
+
+61
+00:03:14,610 --> 00:03:16,520
+sampai Singapura dan Malaysia.
+
+62
+00:03:16,900 --> 00:03:20,910
+Masalah ini diatur dalam ASEAN Agreement on Transboundary Haze Pollution.
+
+63
+00:03:21,950 --> 00:03:23,550
+Sekarang contoh soal OSN.
+
+64
+00:03:24,730 --> 00:03:28,710
+Di sebuah stasiun pemantau, indeks per parameter hari ini adalah PM dua
+
+65
+00:03:28,760 --> 00:03:32,770
+koma lima seratus empat puluh dua, PM sepuluh delapan puluh delapan, sulfur
+
+66
+00:03:32,820 --> 00:03:37,330
+dioksida tiga puluh lima, nitrogen dioksida lima puluh dua, karbon monoksida
+
+67
+00:03:37,380 --> 00:03:39,640
+dua puluh, dan ozon enam puluh satu.
+
+68
+00:03:39,810 --> 00:03:41,960
+Berapa nilai ISPU dan apa kategorinya?
+
+69
+00:03:42,220 --> 00:03:43,120
+Coba jawab dulu.
+
+70
+00:03:48,000 --> 00:03:52,140
+ISPU diambil dari indeks tertinggi, yaitu seratus empat puluh dua dari PM
+
+71
+00:03:52,190 --> 00:03:53,240
+dua koma lima.
+
+72
+00:03:53,410 --> 00:03:54,960
+Itulah parameter kritisnya.
+
+73
+00:03:55,210 --> 00:03:58,910
+Seratus empat puluh dua berada di rentang seratus satu sampai dua ratus,
+
+74
+00:03:58,960 --> 00:04:00,690
+jadi kategorinya tidak sehat.
+
+75
+00:04:00,970 --> 00:04:04,620
+Anak-anak, lansia, dan penderita asma sebaiknya mengurangi aktivitas di
+
+76
+00:04:04,670 --> 00:04:05,600
+luar ruangan.
+
+77
+00:04:06,190 --> 00:04:07,390
+Sekarang dua jebakan.
+
+78
+00:04:07,820 --> 00:04:08,720
+Jebakan pertama:
+
+79
+00:04:08,970 --> 00:04:12,160
+menghitung ISPU sebagai rata-rata semua parameter.
+
+80
+00:04:12,180 --> 00:04:16,380
+Kalau dirata-rata, hasilnya sekitar enam puluh enam dan masuk kategori sedang,
+
+81
+00:04:16,430 --> 00:04:18,100
+padahal udaranya tidak sehat.
+
+82
+00:04:18,240 --> 00:04:20,440
+ISPU selalu memakai nilai tertinggi.
+
+83
+00:04:21,230 --> 00:04:22,150
+Jebakan kedua:
+
+84
+00:04:22,230 --> 00:04:25,480
+tertukar antara ozon stratosfer dan ozon permukaan.
+
+85
+00:04:25,980 --> 00:04:30,190
+Ozon stratosfer melindungi kita dari ultraviolet, sedangkan ozon permukaan
+
+86
+00:04:30,240 --> 00:04:31,440
+adalah pencemar.
+
+87
+00:04:31,600 --> 00:04:34,640
+Zatnya sama, tapi lokasinya menentukan baik atau buruknya.
+
+88
+00:04:35,610 --> 00:04:36,420
+Ringkasannya.
+
+89
+00:04:36,560 --> 00:04:41,250
+Pencemar udara utama adalah PM dua koma lima, PM sepuluh, sulfur dioksida,
+
+90
+00:04:41,300 --> 00:04:45,810
+nitrogen oksida, karbon monoksida, dan ozon permukaan, dengan PM dua koma
+
+91
+00:04:45,860 --> 00:04:47,100
+lima paling berbahaya.
+
+92
+00:04:47,430 --> 00:04:51,340
+ISPU ditentukan oleh parameter kritis dengan indeks tertinggi, dan di atas
+
+93
+00:04:51,390 --> 00:04:52,940
+seratus berarti tidak sehat.
+
+94
+00:04:53,320 --> 00:04:56,290
+Inversi suhu memerangkap pencemar di dekat permukaan.
+
+95
+00:04:56,600 --> 00:05:00,280
+Smog klasik berasal dari asap batu bara dan kabut, sedangkan smog fotokimia
+
+96
+00:05:00,330 --> 00:05:02,880
+dari emisi kendaraan dan sinar matahari.
+
+97
+00:05:03,480 --> 00:05:05,790
+Latihan soalnya ada di OSNGEO.
+
+98
+00:05:05,810 --> 00:05:09,210
+id, menu Soal Pendalaman Materi, Bab 4 Geografi Lingkungan dan Pembangunan
+
+99
+00:05:09,260 --> 00:05:10,130
+Berkelanjutan.
+
+100
+00:05:10,150 --> 00:05:15,360
+Di video berikutnya, kita lihat bagaimana racun bisa makin pekat di setiap
+
+101
+00:05:15,410 --> 00:05:19,880
+tingkat rantai makanan, dan cara tumbuhan dipakai untuk membersihkan tanah
+
+102
+00:05:19,930 --> 00:05:20,870
+yang tercemar.
+
