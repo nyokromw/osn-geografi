@@ -75,6 +75,21 @@ function usePlayer() {
   return { dialog, titleId, playing, open, close: () => setPlaying(false) }
 }
 
+/** Compact "play" button that opens the same player dialog, for linking a video from elsewhere. */
+export function VideoChip({ video }: { video: LearningVideo }) {
+  const player = usePlayer()
+  const id = getYouTubeVideoId(video.youtube_id)
+  if (!id) return null
+  return (
+    <>
+      <button type="button" className="video-chip" aria-haspopup="dialog" onClick={player.open}>
+        <Play size={13} fill="currentColor" aria-hidden="true" /> {cleanTitle(video.judul)}
+      </button>
+      <VideoPlayer video={video} id={id} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
+    </>
+  )
+}
+
 export function LearningVideoCard({ video, lookup }: { video: LearningVideo; lookup?: Map<string, LearningVideo> }) {
   const player = usePlayer()
   const id = getYouTubeVideoId(video.youtube_id)

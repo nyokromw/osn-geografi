@@ -508,3 +508,8 @@
 .materi-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: .35rem; }
 .materi-actions .atlas-button { min-height: 2.4rem; }
 .materi-extra { display: block; margin-top: .1rem; font-weight: 600; color: var(--color-gray-500); }
+.materi-videos { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; padding-top: .55rem; margin-top: .2rem; border-top: 1px dashed var(--color-gray-200); }
+.materi-videos > span { width: 100%; font-size: .7rem; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; color: var(--color-gray-500); }
+.video-chip { display: inline-flex; align-items: center; gap: .3rem; max-width: 100%; padding: .35rem .65rem; border-radius: 999px; font-size: .78rem; font-weight: 700; text-align: left; background: #eef2ef; color: var(--color-forest-800); }
+.video-chip:hover { background: #e1e9e4; }
+.video-chip svg { flex: none; }
