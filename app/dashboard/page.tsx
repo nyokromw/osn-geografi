@@ -16,6 +16,7 @@ import { VideoLibrary, isComingSoon, type LearningVideo } from './learning-video
 import { ClassroomPanel } from './classroom'
 import { accuracy, activityByDay, ActivityHeatmap, DashboardHero, KpiCard, MeterBar, QuickLink, studyStreak } from './overview'
 import { DrillCard, FirstSteps, Reminders, WhatsAppGroups } from './engagement'
+import { MateriSection } from './materi-list'
 import { LockedSummary, MembershipStatus, upgradePlans } from './membership-status'
 import { MobileNav } from './mobile-nav'
 import './dashboard.css'
@@ -523,6 +524,7 @@ export default function DashboardPage() {
                   <span className="font-bold text-gray-800">{selectedTopik.nama}</span>
                 </nav>
 
+                <MateriSection key={selectedTopik.id} topikId={selectedTopik.id} onUpgrade={openUpgrade} paketView={
                 <div className="learn-grid">
                   {paketPendalaman.filter(p => p.topik_id === selectedTopik.id).map(p => {
                     const access = requiredAccess(p)
@@ -565,6 +567,7 @@ export default function DashboardPage() {
                     <div className="learn-empty col-span-full">Belum ada paket latihan untuk topik ini.</div>
                   )}
                 </div>
+                } />
               </div>
             )}
           </div>
