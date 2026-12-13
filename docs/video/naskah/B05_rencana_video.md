@@ -2,7 +2,7 @@
 
 Sumber: Modul 05 (Edisi Lengkap, OSNGEO.id), subbab B1–B16, rumus Bab C, dan pola soal Bab D.
 Prinsip: satu konsep utama per video, urut dari fondasi ke penerapan, ramah pemula. Durasi 5–6 menit, format sama dengan Bab 4 (hook, materi, contoh soal OSN, dua jebakan, ringkasan).
-Status: draf, menunggu persetujuan. Menggantikan rencana lama B05-V00..V05.
+Status: disetujui dan sudah masuk database (video_pembelajaran B05-01..41). Akses: khusus Platinum. Menggantikan rencana lama B05-V00..V05.
 
 | Kode | Judul | Subbab modul | Catatan |
 |---|---|---|---|
