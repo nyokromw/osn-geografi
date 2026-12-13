@@ -97,9 +97,16 @@ function KepalaPembaca() {
   )
 }
 
+// ?halaman=N opens the module at that page (used by "Baca di modul" links from practice by materi).
+function halamanAwal(jumlah: number) {
+  if (typeof window === 'undefined') return 1
+  const n = Number(new URLSearchParams(window.location.search).get('halaman'))
+  return Number.isInteger(n) && n >= 1 && n <= jumlah ? n : 1
+}
+
 function Pembaca({ modul }: { modul: Modul }) {
-  const [halaman, setHalaman] = useState(1)
-  const [nomor, setNomor] = useState('1')
+  const [halaman, setHalaman] = useState(() => halamanAwal(modul.jumlah_halaman))
+  const [nomor, setNomor] = useState(() => String(halamanAwal(modul.jumlah_halaman)))
   const [zoom, setZoom] = useState(100)
   const [layarPenuh, setLayarPenuh] = useState(false)
   const [percobaan, setPercobaan] = useState(0)
