@@ -638,3 +638,69 @@ button:not(:disabled) { cursor: pointer; }
 .first-next h2 { font-size: 1.1rem; font-weight: 800; color: var(--color-forest-800); }
 .first-next p:not(.first-steps-eyebrow) { margin-top: .2rem; font-size: .85rem; color: var(--color-gray-600, #555); }
 @media (max-width: 30rem) { .first-next > svg { display: none; } }
+
+/* ---- Study player (custom YouTube controls) ---- */
+.sp { position: relative; width: 100%; background: #000; color: #fff; outline: none; -webkit-tap-highlight-color: transparent; }
+.sp-screen { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #000; container-type: size; }
+/* Video box keeps 16:9 inside whatever screen it is given (also in fullscreen). */
+.sp-box { position: absolute; left: 50%; top: 50%; width: min(100cqw, 177.78cqh); aspect-ratio: 16 / 9; transform: translate(-50%, -50%); overflow: hidden; }
+.sp-host, .sp-host > div { position: absolute; inset: 0; }
+/* The iframe is three times as tall as the box: YouTube centres the video in it, so its
+   title bar (top) and "more videos"/logo (bottom) fall outside the visible box. */
+.sp-host iframe { position: absolute; left: 0; top: -100%; width: 100%; height: 300%; border: 0; pointer-events: none; }
+.sp[data-phase="tap-video"] .sp-host iframe { pointer-events: auto; }
+.sp-fallback { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+.sp-tap { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; background: transparent; cursor: pointer; }
+.sp-cover { position: absolute; inset: 0; z-index: 3; display: grid; width: 100%; place-items: center; background: #000; cursor: pointer; }
+.sp-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .9; }
+.sp-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #0000 40%, #0008); }
+.sp-big {
+  position: relative; z-index: 1; display: grid; width: 4.25rem; height: 4.25rem; place-items: center; padding-left: .2rem;
+  border-radius: 50%; background: var(--color-clay-600, #b85c38); color: #fff; box-shadow: 0 0 0 8px #fff3, 0 10px 30px #0006;
+}
+.sp-cover:disabled { cursor: progress; }
+.sp-cover:disabled .sp-big { padding: 0; background: #0006; }
+.sp-spin { width: 1.75rem; height: 1.75rem; border-radius: 50%; border: 3px solid #fff5; border-top-color: #fff; animation: sp-spin .8s linear infinite; }
+@keyframes sp-spin { to { transform: rotate(360deg); } }
+.sp-hint { position: absolute; left: 50%; bottom: .75rem; z-index: 3; margin: 0; padding: .35rem .75rem; transform: translateX(-50%);
+  border-radius: 999px; background: #000b; font-size: .8rem; white-space: nowrap; pointer-events: none; }
+
+.sp-end { position: absolute; inset: 0; z-index: 3; display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; justify-content: center; background: #0f1f18f2; }
+.sp-replay { display: inline-flex; gap: .45rem; align-items: center; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 999px;
+  background: #fff7e7; color: #1b322b; font-weight: 700; }
+.sp-replay--ghost { background: transparent; color: #fff7e7; box-shadow: inset 0 0 0 1px #fff7e780; }
+
+.sp-ui { position: absolute; inset: 0; z-index: 2; pointer-events: none; transition: opacity .25s ease;
+  background: linear-gradient(180deg, #0000 55%, #000a); }
+.sp[data-controls="off"] .sp-ui { opacity: 0; }
+.sp[data-controls="off"] { cursor: none; }
+.sp-ui button, .sp-ui input { pointer-events: auto; }
+.sp-center { position: absolute; left: 50%; top: 50%; display: flex; gap: clamp(1.25rem, 8cqw, 3rem); align-items: center; transform: translate(-50%, -55%); }
+.sp-round { position: relative; display: grid; width: 2.9rem; height: 2.9rem; place-items: center; border-radius: 50%; background: #0007; color: #fff; }
+.sp-round span { position: absolute; font-size: .55rem; font-weight: 800; top: 54%; left: 50%; transform: translate(-50%, -50%); }
+.sp-round--main { width: 3.75rem; height: 3.75rem; background: #000a; }
+.sp-bar { position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: .5rem; align-items: center; padding: .35rem .6rem .45rem; }
+.sp-time { flex: none; font-size: .72rem; font-variant-numeric: tabular-nums; text-shadow: 0 1px 2px #000; }
+.sp-seek { flex: 1; min-width: 0; height: 1.75rem; margin: 0; background: transparent; appearance: none; -webkit-appearance: none; cursor: pointer; }
+.sp-seek::-webkit-slider-runnable-track { height: 4px; border-radius: 4px;
+  background: linear-gradient(90deg, var(--color-clay-600, #b85c38) var(--sp-progress, 0%), #fff5 var(--sp-progress, 0%)); }
+.sp-seek::-moz-range-track { height: 4px; border-radius: 4px; background: #fff5; }
+.sp-seek::-moz-range-progress { height: 4px; border-radius: 4px; background: var(--color-clay-600, #b85c38); }
+.sp-seek::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; margin-top: -5px; border-radius: 50%; background: #fff; }
+.sp-seek::-moz-range-thumb { width: 14px; height: 14px; border: 0; border-radius: 50%; background: #fff; }
+.sp-chip { flex: none; min-width: 2.6rem; height: 1.9rem; padding: 0 .45rem; border-radius: 999px; background: #fff2; font-size: .75rem; font-weight: 800; }
+.sp-icon { flex: none; display: grid; width: 2.25rem; height: 2.25rem; place-items: center; border-radius: 50%; }
+.sp-ui button:focus-visible, .sp-cover:focus-visible, .sp-replay:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+/* Fullscreen (native or in-page). */
+.sp--full { position: fixed; inset: 0; z-index: 2147483000; width: 100vw; height: 100vh; height: 100dvh; }
+.sp--full .sp-screen { position: absolute; left: 0; top: 0; width: 100%; height: 100%; aspect-ratio: auto; }
+.sp--full .sp-bar { padding: .5rem max(1rem, env(safe-area-inset-right)) max(.75rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left)); }
+.sp--full .sp-round { width: 3.4rem; height: 3.4rem; }
+.sp--full .sp-round--main { width: 4.4rem; height: 4.4rem; }
+/* Phone still upright (no orientation lock, e.g. iPhone): draw the player sideways. */
+@media (orientation: portrait) {
+  .sp--full .sp-screen { left: 50%; top: 50%; width: 100vh; width: 100dvh; height: 100vw; height: 100dvw;
+    transform: translate(-50%, -50%) rotate(90deg); }
+}

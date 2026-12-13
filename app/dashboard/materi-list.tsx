@@ -30,7 +30,14 @@ export function MateriSection({ topikId, onUpgrade, paketView }: {
   const [materi, setMateri] = useState<Materi[] | null>(null)
   const [modulId, setModulId] = useState<number | null>(null)
   const [videos, setVideos] = useState<Map<number, LearningVideo[]>>(new Map())
-  const [view, setView] = useState<'materi' | 'paket'>('materi')
+  // Remember the chosen view, so coming back from a practice keeps "Per paket" open.
+  const [view, setViewState] = useState<'materi' | 'paket'>(() => {
+    try { return sessionStorage.getItem('pendalaman-view') === 'paket' ? 'paket' : 'materi' } catch { return 'materi' }
+  })
+  const setView = (next: 'materi' | 'paket') => {
+    setViewState(next)
+    try { sessionStorage.setItem('pendalaman-view', next) } catch { /* storage unavailable */ }
+  }
 
   useEffect(() => {
     let active = true

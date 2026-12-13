@@ -108,13 +108,14 @@ const [jawaban, setJawaban] = useState<Record<number, string>>(() => {
   if (loading) return <PageLoading>Memuat soal…</PageLoading>
 
   const title = paket?.nama || 'Latihan'
+  const back = paket?.topik_id ? `/dashboard?tab=pendalaman&bab=${paket.topik_id}` : '/dashboard?tab=pendalaman'
   if (submitted && hasil) return (
     <ExamResults mode="Latihan" title={title} score={hasil} questions={soalList} answers={jawaban}
-      offer={<UpgradeOffer access={access} mode="Latihan" />} />
+      offer={<UpgradeOffer access={access} mode="Latihan" />} backHref={back} backLabel="Kembali ke daftar latihan" />
   )
 
   return (
-    <ExamScreen mode="Latihan" title={title} topic={paket?.topik_materi?.nama} questions={soalList} answers={jawaban}
+    <ExamScreen mode="Latihan" title={title} backHref={back} topic={paket?.topik_materi?.nama} questions={soalList} answers={jawaban}
       index={currentIndex} onNavigate={setCurrentIndex} onFinish={handleSubmit}
       checked={checked} conceptHref={conceptHref}
       onCheck={id => setChecked(previous => {

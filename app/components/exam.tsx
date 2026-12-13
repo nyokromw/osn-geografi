@@ -50,7 +50,7 @@ function ExamDialog({ title, close, children, large = false }: {
   )
 }
 
-export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, index, onNavigate, onAnswer, onFinish, onSaveExit, saveState, checked, onCheck, conceptHref }: {
+export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, index, onNavigate, onAnswer, onFinish, onSaveExit, saveState, checked, onCheck, conceptHref, backHref = '/dashboard' }: {
   mode: ExamMode
   title: string
   topic?: string
@@ -70,6 +70,8 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
   onCheck?: (questionId: number) => void
   /** Practice mode: where the chapter's concept videos are, if any are live. */
   conceptHref?: string
+  /** Where "Keluar" leads, e.g. back to the chapter's practice list. */
+  backHref?: string
 }) {
   const [zoom, setZoom] = useState(false)
   const [leaving, setLeaving] = useState(false)
@@ -107,7 +109,7 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
         <section className="atlas-card max-w-xl p-6">
           <h1 className="atlas-title">Soal belum tersedia</h1>
           <p className="mt-2 text-gray-500">Pilih paket lain untuk melanjutkan latihan.</p>
-          <Link href="/dashboard" className="atlas-button atlas-button--primary mt-5">Kembali ke dashboard</Link>
+          <Link href={backHref} className="atlas-button atlas-button--primary mt-5">Kembali</Link>
         </section>
       </main>
     </>
@@ -135,7 +137,7 @@ export function ExamScreen({ mode, title, topic, timeLeft, questions, answers, i
               <Save size={16} aria-hidden="true" /> {leaving ? 'Menyimpan…' : <><span className="atlas-exam-long">Simpan & keluar</span><span className="atlas-exam-short">Simpan</span></>}
             </button>
           ) : (
-            <Link href="/dashboard" className="atlas-link inline-flex items-center gap-1.5 whitespace-nowrap text-sm">
+            <Link href={backHref} className="atlas-link inline-flex items-center gap-1.5 whitespace-nowrap text-sm">
               <ArrowLeft size={17} aria-hidden="true" /> Keluar
             </Link>
           )}
@@ -369,8 +371,10 @@ function TopicBreakdown({ questions, answers, topics }: { questions: Question[];
   )
 }
 
-export function ExamResults({ mode, title, score, questions, answers, offer, topics }: {
+export function ExamResults({ mode, title, score, questions, answers, offer, topics, backHref, backLabel }: {
   mode: ExamMode; title: string; score: ExamScore; questions: Question[]; answers: Answers; offer?: ReactNode; topics?: Record<number, string>
+  /** Practice: return to the chapter's practice list instead of the dashboard home. */
+  backHref?: string; backLabel?: string
 }) {
   // The exam screen is usually scrolled to the question list when it is submitted; start the result at the score.
   useEffect(() => { window.scrollTo({ top: 0, behavior: 'auto' }) }, [])
@@ -445,8 +449,8 @@ export function ExamResults({ mode, title, score, questions, answers, offer, top
               Tampilkan {Math.min(PAGE, items.length - shown)} soal berikutnya <span className="text-gray-500">({items.length - shown} tersisa)</span>
             </button>}
           </section>
-          <Link href="/dashboard" className="atlas-button atlas-button--primary mt-6">
-            <ArrowLeft size={17} aria-hidden="true" /> Kembali ke dashboard
+          <Link href={backHref ?? '/dashboard'} className="atlas-button atlas-button--primary mt-6">
+            <ArrowLeft size={17} aria-hidden="true" /> {backLabel ?? 'Kembali ke dashboard'}
           </Link>
         </section>
       </main>

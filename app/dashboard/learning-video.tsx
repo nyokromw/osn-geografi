@@ -4,6 +4,7 @@ import { useId, useRef, useState } from 'react'
 import { ChevronDown, Clock3, ExternalLink, Play, Sparkles, X } from 'lucide-react'
 import { accessLabels, requiredAccess } from '../lib/membership'
 import { getYouTubeVideoId } from '../lib/youtube'
+import { StudyPlayer } from '../components/study-player'
 
 export type LearningVideo = {
   id: number
@@ -44,13 +45,8 @@ function VideoPlayer({ video, id, dialog, titleId, playing, onClose }: {
           <button type="submit" className="atlas-button" aria-label="Tutup pemutar video"><X size={18} aria-hidden="true" /></button>
         </form>
       </div>
-      <div className="relative aspect-video min-h-[200px] bg-black">
-        {playing && (
-          <iframe className="absolute inset-0 size-full border-0"
-            src={'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0'}
-            title={'Video YouTube — ' + video.judul} referrerPolicy="strict-origin-when-cross-origin"
-            allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
-        )}
+      <div className="bg-black">
+        {playing && <StudyPlayer videoId={id} title={video.judul} thumbnail={'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'} />}
       </div>
       {video.deskripsi && <p className="px-4 pt-3 text-sm text-[#fff7e7]/80">{video.deskripsi}</p>}
       <div className="flex justify-end px-4 py-3">
