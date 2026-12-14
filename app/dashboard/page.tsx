@@ -1,25 +1,34 @@
 'use client'
 
 import Link from 'next/link'
+import dynamic from 'next/dynamic'
+import { useRouter } from 'next/navigation'
 import { useEffect, useState, type ReactNode } from 'react'
 import type { User } from '@supabase/supabase-js'
 import { ArrowRight, BookOpen, CheckCircle2, CircleDashed, ClipboardList, Clock, FileText, LayoutDashboard, Layers3, Lock, LogOut, Megaphone, MessageCircle, Orbit, ShieldCheck, Ticket, Trophy, UserRound, Users, Video } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
-import { MembershipPlans } from '../components/membership-plans'
-import { PaymentHistory } from '../components/payment-history'
 import { accessLabels, activeAccess, adminWhatsApp, bisaAkses, membershipExpiry, requiredAccess, rupiah, type AccessLevel, type MembershipPlan } from '../lib/membership'
 import { supabase } from '../lib/supabase'
 import { tryoutLevel, tryoutLevelLabels, tryoutLevelOptions, type TryoutLevelFilter } from '../lib/tryout-levels'
 import { groupTryoutPackages, predictionYear, tryoutCategories, tryoutCategory, tryoutCategoryLabels, type TryoutCategoryFilter } from '../lib/tryout-catalog'
 import { LearningProgress, type StudyResult } from './learning-progress'
-import { VideoLibrary, isComingSoon, type LearningVideo } from './learning-video'
-import { ClassroomPanel } from './classroom'
+import type { LearningVideo } from './learning-video'
+import { hasVideo } from '../lib/video-source'
 import { accuracy, activityByDay, ActivityHeatmap, DashboardHero, KpiCard, MeterBar, QuickLink, studyStreak } from './overview'
 import { DrillCard, FirstSteps, Reminders, WhatsAppGroups } from './engagement'
-import { MateriSection } from './materi-list'
 import { LockedSummary, MembershipStatus, upgradePlans } from './membership-status'
 import { MobileNav } from './mobile-nav'
 import './dashboard.css'
+
+function LoadingSection() {
+  return <p className="atlas-card p-5 text-sm text-gray-500" role="status">Memuat…</p>
+}
+
+const VideoLibrary = dynamic(() => import('./learning-video').then(module => module.VideoLibrary), { loading: LoadingSection })
+const ClassroomPanel = dynamic(() => import('./classroom').then(module => module.ClassroomPanel), { loading: LoadingSection })
+const MembershipPlans = dynamic(() => import('../components/membership-plans').then(module => module.MembershipPlans), { loading: LoadingSection })
+const PaymentHistory = dynamic(() => import('../components/payment-history').then(module => module.PaymentHistory), { loading: LoadingSection })
+const MateriSection = dynamic(() => import('./materi-list').then(module => module.MateriSection), { loading: LoadingSection })
 
 const menu = [
   { key: 'dashboard', label: 'Dashboard', Icon: LayoutDashboard },
@@ -57,7 +66,7 @@ function QuestionAccessBadge({ access, label }: { access: AccessLevel; label?: s
   return <span className="access-badge" data-access={access}>{label ?? questionAccessLabels[access]}</span>
 }
 
-type PracticeRow = { paket_id: number | null; created_at: string | null; poin_benar: number | null; poin_salah: number | null; poin_kosong: number | null; total_soal: number | null; total_poin: number | null }
+type PracticeRow = StudyResult & { paket_id: number | null }
 
 function bestAccuracy(rows: PracticeRow[]) {
   const values = rows.flatMap(row => { const value = accuracy(row); return value === null ? [] : [value] })
@@ -87,9 +96,14 @@ function SectionHead({ eyebrow, title, detail, children }: { eyebrow: string; ti
 }
 
 export default function DashboardPage() {
+  const router = useRouter()
   const [user, setUser] = useState<User | null>(null)
   const [profile, setProfile] = useState<Profile | null>(null)
   const [loading, setLoading] = useState(true)
+  const [accountError, setAccountError] = useState(false)
+  const [overviewLoading, setOverviewLoading] = useState(true)
+  const [catalogLoading, setCatalogLoading] = useState(true)
+  const [catalogError, setCatalogError] = useState(false)
   const [activeTab, setActiveTab] = useState<Tab>('dashboard')
   const [tryoutFilter, setTryoutFilter] = useState<TryoutLevelFilter>('semua')
   const [categoryFilter, setCategoryFilter] = useState<TryoutCategoryFilter>('semua')
@@ -104,10 +118,12 @@ export default function DashboardPage() {
   const [paketTO, setPaketTO] = useState<TryoutPackage[]>([])
   const [topikList, setTopikList] = useState<any[]>([])
   const [paketPendalaman, setPaketPendalaman] = useState<any[]>([])
-  const [videoList, setVideoList] = useState<LearningVideo[]>([])
+  const [videoList, setVideoList] = useState<LearningVideo[] | null>(null)
+  const [videoError, setVideoError] = useState(false)
   const [modulList, setModulList] = useState<any[]>([])
   const [modulCatalog, setModulCatalog] = useState<{ id: number; akses?: string | null; is_premium?: boolean | null }[]>([])
-  const [pengumumanList, setPengumumanList] = useState<any[]>([])
+  const [pengumumanList, setPengumumanList] = useState<any[] | null>(null)
+  const [pengumumanError, setPengumumanError] = useState(false)
   const [membershipList, setMembershipList] = useState<MembershipPlan[]>([])
   const [upgradePlanId, setUpgradePlanId] = useState<number | null>(null)
   const [selectedTopik, setSelectedTopik] = useState<any>(null)
@@ -117,14 +133,13 @@ export default function DashboardPage() {
   useEffect(() => {
     let active = true
     const init = async () => {
-      const { data: { user } } = await supabase.auth.getUser()
+      const { data: { user }, error } = await supabase.auth.getUser()
       if (!active) return
-      if (!user) { window.location.href = '/login'; return }
-      setUser(user)
+      if (error && error.name !== 'AuthSessionMissingError') throw error
+      if (!user) { router.replace('/login'); return }
 
       const params = new URLSearchParams(window.location.search)
       const tab = params.get('tab')
-      let openBab = 0
       if (params.get('akses') === 'ditolak') {
         setAccessDenied(true)
         setActiveTab('paket')
@@ -134,64 +149,120 @@ export default function DashboardPage() {
         if (params.get('tersimpan')) setSavedNotice(true)
         const bab = Number(params.get('bab'))
         if (tab === 'video' && Number.isSafeInteger(bab) && bab > 0) setVideoBab(bab)
-        if (tab === 'pendalaman' && Number.isSafeInteger(bab) && bab > 0) openBab = bab
+        if (tab === 'pendalaman' && Number.isSafeInteger(bab) && bab > 0) setSelectedTopik({ id: bab })
         window.history.replaceState({}, '', '/dashboard')
       }
 
-      const [account, tryouts, practices, pt, tp, pp, v, m, pg, mb, allPractices, teaching, progress] = await Promise.all([
-        supabase.from('profiles').select('nama, status, status_expired, role, username').eq('id', user.id).single(),
+      const account = await supabase.from('profiles').select('nama, status, status_expired, role, username').eq('id', user.id).single()
+      if (account.error) throw account.error
+      if (!active) return
+      setUser(user)
+      setProfile(account.data)
+      setLoading(false)
+    }
+    void init().catch(() => {
+      if (active) { setAccountError(true); setLoading(false) }
+    })
+    return () => { active = false }
+  }, [router])
+
+  useEffect(() => {
+    if (!user) return
+    let active = true
+    // Charts can render as soon as the student's results arrive, independently of the catalog.
+    void Promise.all([
         supabase.from('hasil_to').select(resultColumns + ', paket_to(nama)')
           .eq('user_id', user.id).order('created_at', { ascending: true, nullsFirst: true }).order('id')
           .overrideTypes<StudyResult[], { merge: false }>(),
         supabase.from('hasil_pendalaman').select(resultColumns + ', paket_pendalaman(nama)')
           .eq('user_id', user.id).order('created_at', { ascending: false, nullsFirst: false }).order('id', { ascending: false })
-          .limit(12).overrideTypes<StudyResult[], { merge: false }>(),
-        supabase.from('paket_to').select('*').eq('status', 'aktif').order('urutan'),
-        supabase.from('topik_materi').select('*').order('urutan'),
-        supabase.from('paket_pendalaman').select('*, topik_materi(nama)').eq('status', 'aktif').order('id'),
-        supabase.from('video_pembelajaran').select('*, topik_materi(nama)').order('urutan'),
-        supabase.from('modul_materi').select('*, topik_materi(nama)').order('id'),
-        supabase.from('pengumuman').select('*').eq('aktif', true).order('created_at', { ascending: false }),
+          .overrideTypes<PracticeRow[], { merge: false }>(),
+    ]).then(([tryouts, practices]) => {
+      if (!active) return
+      setRiwayat(tryouts.data ?? [])
+      setPracticeResults((practices.data ?? []).slice(0, 12).reverse())
+      setPracticeAll(practices.data ?? [])
+      setLoadErrors({ tryout: !!tryouts.error, latihan: !!practices.error })
+    }).catch(() => {
+      if (active) setLoadErrors({ tryout: true, latihan: true })
+    }).finally(() => { if (active) setOverviewLoading(false) })
+    return () => { active = false }
+  }, [user])
+
+  useEffect(() => {
+    if (!user || !profile) return
+    let active = true
+    void Promise.all([
+        supabase.from('paket_to').select('id, nama, jenis, kategori, tahun, durasi_menit, deskripsi, akses, is_premium').eq('status', 'aktif').order('urutan'),
+        supabase.from('topik_materi').select('id, nama, urutan').order('urutan'),
+        supabase.from('paket_pendalaman').select('id, topik_id, nama, deskripsi, durasi_menit, akses, is_premium, topik_materi(nama)').eq('status', 'aktif').order('id'),
+        supabase.from('modul_materi').select('id, judul, file_url, deskripsi, akses, is_premium, aktif, jumlah_halaman, topik_materi(nama)').order('id'),
         supabase.from('paket_membership').select('*').eq('aktif', true).order('harga'),
-        supabase.from('hasil_pendalaman').select('paket_id, created_at, poin_benar, poin_salah, poin_kosong, total_soal, total_poin')
-          .eq('user_id', user.id).overrideTypes<PracticeRow[], { merge: false }>(),
         supabase.from('kelas').select('id', { count: 'exact', head: true }).eq('guru_id', user.id),
         supabase.from('progres_tryout').select('paket_id, jawaban, sisa_detik').eq('user_id', user.id),
-      ])
+    ]).then(([pt, tp, pp, m, mb, teaching, progress]) => {
       if (!active) return
-
-      setProfile(account.data)
+      setCatalogError([pt, tp, pp, m, mb, teaching, progress].some(result => !!result.error))
       setIsGuru((teaching.count ?? 0) > 0)
-      setRiwayat(tryouts.data ?? [])
-      setPracticeResults((practices.data ?? []).slice().reverse())
-      setPracticeAll(allPractices.data ?? [])
       setSavedTryouts(new Map((progress.data ?? []).filter(row => row.sisa_detik > 0)
         .map(row => [row.paket_id as number, { answered: Object.keys(row.jawaban ?? {}).length, sisa: row.sisa_detik as number }])))
-      setLoadErrors({ tryout: !!tryouts.error, latihan: !!practices.error })
-      setPaketTO(pt.data ?? [])
+      setPaketTO((pt.data ?? []) as TryoutPackage[])
       setTopikList(tp.data ?? [])
-      if (openBab) setSelectedTopik((tp.data ?? []).find(t => t.id === openBab) ?? null)
+      setSelectedTopik((current: { id: number } | null) => current ? (tp.data ?? []).find(t => t.id === current.id) ?? null : null)
       setPaketPendalaman(pp.data ?? [])
-      const access = account.data?.role === 'admin' ? 'platinum' : activeAccess(account.data)
-      setVideoList((v.data ?? []).filter(item => isComingSoon(item) || (item.aktif !== false && bisaAkses(access, requiredAccess(item, true)))))
+      const access = profile.role === 'admin' ? 'platinum' : activeAccess(profile)
       setModulCatalog((m.data ?? []).filter(item => item.aktif !== false))
       setModulList((m.data ?? []).filter(item => item.aktif !== false && bisaAkses(access, requiredAccess(item, true))))
-      setPengumumanList(pg.data ?? [])
       setMembershipList(mb.data ?? [])
-      setLoading(false)
-    }
-    void init()
+    }).catch(() => {
+      if (active) setCatalogError(true)
+    }).finally(() => { if (active) setCatalogLoading(false) })
     return () => { active = false }
-  }, [])
+  }, [user, profile])
+
+  useEffect(() => {
+    if (activeTab !== 'video' || !profile || videoList !== null) return
+    let active = true
+    setVideoError(false)
+    void supabase.from('video_pembelajaran').select('*, topik_materi(nama)').order('urutan')
+      .then(({ data, error }) => {
+        if (!active) return
+        const access = profile.role === 'admin' ? 'platinum' : activeAccess(profile)
+        setVideoError(!!error)
+        setVideoList((data ?? []).filter(item => !hasVideo(item.youtube_id) || (item.aktif !== false && bisaAkses(access, requiredAccess(item, true)))))
+      }, () => {
+        if (active) { setVideoError(true); setVideoList([]) }
+      })
+    return () => { active = false }
+  }, [activeTab, profile, videoList])
+
+  useEffect(() => {
+    if (activeTab !== 'pengumuman' || !user || pengumumanList !== null) return
+    let active = true
+    setPengumumanError(false)
+    void supabase.from('pengumuman').select('*').eq('aktif', true).order('created_at', { ascending: false })
+      .then(({ data, error }) => {
+        if (!active) return
+        setPengumumanError(!!error)
+        setPengumumanList(data ?? [])
+      }, () => {
+        if (active) { setPengumumanError(true); setPengumumanList([]) }
+      })
+    return () => { active = false }
+  }, [activeTab, user, pengumumanList])
 
   useEffect(() => {
     if (activeTab !== 'paket' || upgradePlanId === null) return
     const plan = document.getElementById(`membership-plan-${upgradePlanId}`)
     plan?.scrollIntoView({ block: 'start' })
     plan?.focus({ preventScroll: true })
-  }, [activeTab, upgradePlanId])
+  }, [activeTab, upgradePlanId, catalogLoading])
 
   if (loading) return <PageLoading>Memuat dashboard…</PageLoading>
+  if (accountError) return <main className="atlas-container atlas-work-content">
+    <Notice error>Akun gagal dimuat. Periksa koneksi, lalu coba lagi.</Notice>
+    <button type="button" className="atlas-button mt-4" onClick={() => window.location.reload()}>Coba lagi</button>
+  </main>
 
   const nama = profile?.nama || user?.user_metadata?.nama || 'Siswa'
   const namaDepan = String(nama).trim().split(/\s+/)[0] || 'Siswa'
@@ -219,7 +290,7 @@ export default function DashboardPage() {
     tryoutByPackage.set(row.paket_id, [...(tryoutByPackage.get(row.paket_id) ?? []), row])
   }
 
-  const liveVideos = videoList.filter(video => !isComingSoon(video)).length
+  const liveVideos = videoList?.filter(video => hasVideo(video.youtube_id)).length
 
   const navTo = (tab: Tab) => {
     setActiveTab(tab)
@@ -255,7 +326,7 @@ export default function DashboardPage() {
           <MessageCircle size={16} aria-hidden="true" /><span className="hidden sm:inline">Bantuan</span>
         </a>
         <button type="button" className="atlas-button" aria-label="Keluar akun" title="Keluar akun"
-          onClick={async () => { await supabase.auth.signOut(); window.location.href = '/login' }}>
+          onClick={async () => { await supabase.auth.signOut(); router.replace('/login') }}>
           <LogOut size={16} aria-hidden="true" /><span className="hidden sm:inline">Keluar</span>
         </button>
       </WorkspaceHeader>
@@ -271,6 +342,8 @@ export default function DashboardPage() {
       </div>
 
       <main className="atlas-container atlas-work-content">
+        {catalogError && <div className="mb-4"><Notice error>Sebagian daftar belajar gagal dimuat. <button type="button" className="atlas-link" onClick={() => window.location.reload()}>Coba lagi</button></Notice></div>}
+        {catalogLoading && activeTab !== 'dashboard' && activeTab !== 'pengumuman' && <LoadingSection />}
         {accessDenied && (
           <div className="mb-4"><Notice error>Konten ini memerlukan paket berbayar. Pilih tingkat akses yang sesuai.</Notice></div>
         )}
@@ -280,7 +353,7 @@ export default function DashboardPage() {
         )}
 
         {/* ── KELAS SAYA (guru) ─────────────────────────────────── */}
-        {activeTab === 'kelas' && isGuru && user && (
+        {activeTab === 'kelas' && !catalogLoading && isGuru && user && (
           <div>
             <SectionHead eyebrow="Paket Kelas" title="Kelas saya" detail="Login siswa, nilai tryout, dan topik yang masih lemah." />
             <ClassroomPanel userId={user.id} />
@@ -290,7 +363,7 @@ export default function DashboardPage() {
         {/* ── DASHBOARD ─────────────────────────────────────────── */}
         {activeTab === 'dashboard' && (
           <div className="space-y-6">
-            {!isGuru && <FirstSteps tryoutDone={riwayat.length > 0}
+            {!catalogLoading && !overviewLoading && !isGuru && <FirstSteps tryoutDone={riwayat.length > 0}
               freeTryout={paketTO.find(p => requiredAccess(p) === 'gratis' && (p.kategori ?? 'latihan') !== 'prediksi') ?? null} />}
 
             <DashboardHero name={namaDepan} access={statusAkun} accessLabel={accessLabels[statusAkun]} expiry={expiry} streak={streak}>
@@ -302,9 +375,9 @@ export default function DashboardPage() {
               </button>
             </DashboardHero>
 
-            <MembershipStatus access={statusAkun} isAdmin={profile?.role === 'admin'} expiry={profile?.status_expired ?? null}
+            {!catalogLoading && !overviewLoading && <MembershipStatus access={statusAkun} isAdmin={profile?.role === 'admin'} expiry={profile?.status_expired ?? null}
               plans={membershipList} tryouts={paketTO} practices={paketPendalaman} modules={modulCatalog}
-              doneTryouts={new Set(tryoutByPackage.keys())} onCompare={() => navTo('paket')} />
+              doneTryouts={new Set(tryoutByPackage.keys())} onCompare={() => navTo('paket')} />}
 
             {user && <Reminders userId={user.id} savedCount={savedTryouts.size}
               onTryout={() => navTo('tryout')} />}
@@ -314,6 +387,7 @@ export default function DashboardPage() {
               <WhatsAppGroups />
             </div>
 
+            {overviewLoading ? <LoadingSection /> : <>
             <dl className="dash-kpis">
               <KpiCard label="Sesi selesai" value={loadErrors.tryout ? null : totalSessions}
                 hint={`${riwayat.length} tryout · ${practiceAll.length} soal pendalaman materi`} />
@@ -366,19 +440,20 @@ export default function DashboardPage() {
                 <section className="atlas-card dash-panel" aria-labelledby="lanjut-title">
                   <h3 id="lanjut-title" className="font-bold">Lanjut belajar</h3>
                   <div className="mt-3 grid gap-2">
-                    <QuickLink icon={<ClipboardList size={18} />} label="Tryout" detail={paketTO.length + ' paket'} onClick={() => navTo('tryout')} />
-                    <QuickLink icon={<Layers3 size={18} />} label="Pendalaman materi" detail={topikList.length + ' topik'} onClick={() => navTo('pendalaman')} />
-                    <QuickLink icon={<BookOpen size={18} />} label="Video pembelajaran" detail={liveVideos + ' video tayang'} onClick={() => navTo('video')} />
-                    <QuickLink icon={<FileText size={18} />} label="Modul" detail={modulList.length + ' modul'} onClick={() => navTo('modul')} />
+                    <QuickLink icon={<ClipboardList size={18} />} label="Tryout" detail={catalogLoading ? 'Memuat paket…' : paketTO.length + ' paket'} onClick={() => navTo('tryout')} />
+                    <QuickLink icon={<Layers3 size={18} />} label="Pendalaman materi" detail={catalogLoading ? 'Memuat topik…' : topikList.length + ' topik'} onClick={() => navTo('pendalaman')} />
+                    <QuickLink icon={<BookOpen size={18} />} label="Video pembelajaran" detail={liveVideos === undefined ? 'Konsep per bab' : liveVideos + ' video tayang'} onClick={() => navTo('video')} />
+                    <QuickLink icon={<FileText size={18} />} label="Modul" detail={catalogLoading ? 'Memuat modul…' : modulList.length + ' modul'} onClick={() => navTo('modul')} />
                   </div>
                 </section>
               </div>
             </div>
+            </>}
           </div>
         )}
 
         {/* ── TRYOUT ───────────────────────────────────────────── */}
-        {activeTab === 'tryout' && (
+        {activeTab === 'tryout' && !catalogLoading && (
           <div>
             <SectionHead eyebrow="Ujian simulasi" title="Paket tryout" detail="Pilih paket tryout OSN Geografi. Tidak sempat selesai? Simpan dan lanjutkan kapan saja, dari perangkat mana pun." />
             <LockedSummary access={learningAccess} items={paketTO} noun="paket tryout" plans={membershipList} onCompare={() => navTo('paket')} />
@@ -487,7 +562,7 @@ export default function DashboardPage() {
         )}
 
         {/* ── SOAL PENDALAMAN MATERI ─────────────────────────────────── */}
-        {activeTab === 'pendalaman' && (
+        {activeTab === 'pendalaman' && !catalogLoading && (
           <div>
             <SectionHead eyebrow="Latihan per topik" title="Soal Pendalaman Materi"
               detail={selectedTopik ? undefined : 'Pilih topik, kerjakan paketnya, dan lihat kemajuanmu per topik.'} />
@@ -554,9 +629,9 @@ export default function DashboardPage() {
                                 <Lock size={15} aria-hidden="true" /> Buka dengan {accessLabels[access]}{priceFrom(access)}
                               </button>
                             ) : (
-                              <a href={`/pendalaman/${p.id}`} className="atlas-button atlas-button--primary w-full">
+                              <Link href={`/pendalaman/${p.id}`} prefetch={false} className="atlas-button atlas-button--primary w-full">
                                 {rows.length ? 'Latihan lagi' : 'Mulai latihan'} <ArrowRight size={15} aria-hidden="true" />
-                              </a>
+                              </Link>
                             )}
                           </div>
                         </div>
@@ -574,16 +649,18 @@ export default function DashboardPage() {
         )}
 
         {/* ── VIDEO PEMBELAJARAN ────────────────────────────────── */}
-        {activeTab === 'video' && (
+        {activeTab === 'video' && !catalogLoading && (
           <div>
             <SectionHead eyebrow="Belajar konsep" title="Video pembelajaran"
               detail={'Penjelasan konsep 2–3 menit per bab, ditutup materi yang paling sering muncul di OSN.'} />
-            <VideoLibrary key={videoBab ?? 'semua'} videos={videoList} topics={topikList} initialBab={videoBab} />
+            {videoList === null ? <LoadingSection /> : videoError ? (
+              <Notice error>Video gagal dimuat. <button type="button" className="atlas-link" onClick={() => setVideoList(null)}>Coba lagi</button></Notice>
+            ) : <VideoLibrary key={videoBab ?? 'semua'} videos={videoList} topics={topikList} initialBab={videoBab} />}
           </div>
         )}
 
         {/* ── MODUL / PDF ───────────────────────────────────────── */}
-        {activeTab === 'modul' && (
+        {activeTab === 'modul' && !catalogLoading && (
           <div>
             <SectionHead eyebrow="Bacaan mendalam" title="Modul belajar" detail={modulList.length + ' modul tersedia untuk aksesmu.'} />
             <div className="learn-grid">
@@ -638,7 +715,9 @@ export default function DashboardPage() {
         {activeTab === 'pengumuman' && (
           <div>
             <SectionHead eyebrow="Kabar terbaru" title="Pengumuman" detail="Informasi terbaru dari OSNGEO.id." />
-            <div className="grid gap-3">
+            {pengumumanList === null ? <LoadingSection /> : pengumumanError ? (
+              <Notice error>Pengumuman gagal dimuat. <button type="button" className="atlas-link" onClick={() => setPengumumanList(null)}>Coba lagi</button></Notice>
+            ) : <div className="grid gap-3">
               {pengumumanList.map(p => {
                 const date = new Date(p.created_at)
                 return (
@@ -656,12 +735,12 @@ export default function DashboardPage() {
                 )
               })}
               {pengumumanList.length === 0 && <div className="learn-empty">Belum ada pengumuman.</div>}
-            </div>
+            </div>}
           </div>
         )}
 
         {/* ── PAKET & UPGRADE ───────────────────────────────────── */}
-        {activeTab === 'paket' && (
+        {activeTab === 'paket' && !catalogLoading && (
           <div>
             <SectionHead eyebrow="Keanggotaan" title="Paket dan akses"
               detail={`Akses saat ini ${accessLabels[statusAkun]}${expiry ? ` hingga ${expiry}` : ''}.`} />

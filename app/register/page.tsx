@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useSearchParams } from 'next/navigation'
+import { useRouter, useSearchParams } from 'next/navigation'
 import { Suspense, useEffect, useState, type FormEvent } from 'react'
 import { AuthShell, Notice, PageLoading } from '../components/atlas'
 import { supabase } from '../lib/supabase'
@@ -14,6 +14,7 @@ function normalizePhone(value: string) {
 }
 
 function RegisterForm() {
+  const router = useRouter()
   const searchParams = useSearchParams()
   const next = safePaymentReturn(searchParams.get('next'))
   const checkout = next.startsWith('/pembayaran?')
@@ -33,13 +34,13 @@ function RegisterForm() {
       try {
         const { data: { user }, error } = await supabase.auth.getUser()
         if (!active) return
-        if (user && !error) { window.location.replace(next); return }
+        if (user && !error) { router.replace(next); return }
       } catch { /* Guests can still register if the session check is unavailable. */ }
       if (active) setCheckingSession(false)
     }
     void checkSession()
     return () => { active = false }
-  }, [next])
+  }, [next, router])
 
   const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
@@ -61,7 +62,7 @@ function RegisterForm() {
         },
       })
       if (error) setPesan('Gagal mendaftar. ' + error.message)
-      else if (data.session) window.location.replace(next)
+      else if (data.session) router.replace(next)
       else setSukses(true)
     } catch {
       setPesan('Terjadi gangguan koneksi. Coba lagi.')

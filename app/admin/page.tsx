@@ -1,8 +1,9 @@
 'use client'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import { BarChart3, BellRing, ClipboardList, FileText, Images, LayoutDashboard, Layers3, LogOut, Megaphone, Menu, MessageCircle, Receipt, ShieldCheck, Ticket, UserRound, Users, Video, X } from 'lucide-react'
-import { Brand, PageLoading } from '../components/atlas'
+import { Brand, Notice, PageLoading } from '../components/atlas'
 import { accessLabels, membershipExpiry, membershipFeatures, requiredAccess, rupiah, type MembershipPlan } from '../lib/membership'
 import { supabase } from '../lib/supabase'
 import { hasVideo, parseVideoSource, storedVideoSource } from '../lib/video-source'
@@ -34,7 +35,10 @@ const accessBadge = {
 }
 
 export default function AdminPage() {
+  const router = useRouter()
   const [loading, setLoading] = useState(true)
+  const [dataLoading, setDataLoading] = useState(true)
+  const [loadError, setLoadError] = useState(false)
   const [view, setView] = useState<View>('dashboard')
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
@@ -88,13 +92,14 @@ const [savingUser, setSavingUser] = useState(false)
   useEffect(() => {
     const init = async () => {
       const { data: { user } } = await supabase.auth.getUser()
-      if (!user) { window.location.href = '/login'; return }
+      if (!user) { router.replace('/login'); return }
       const { data: profile } = await supabase.from('profiles').select('role').eq('id', user.id).single()
-      if (profile?.role !== 'admin') { window.location.href = '/dashboard'; return }
-      await loadAll()
+      if (profile?.role !== 'admin') { router.replace('/dashboard'); return }
       setLoading(false)
+      await loadAll()
+      setDataLoading(false)
     }
-    init()
+    void init().catch(() => { setLoadError(true); setLoading(false) })
   }, [])
 
   useEffect(() => {
@@ -110,16 +115,28 @@ const [savingUser, setSavingUser] = useState(false)
       { data: pp }, { data: v }, { data: m }, { data: mb },
       { data: tr, count: totalTransaksi }, { data: pg }, { data: bn }
     ] = await Promise.all([
-      loadStudentOverview(),
+      loadStudentOverview().then(overview => {
+        setStats(current => ({ ...current, ...overview }))
+        return overview
+      }),
       supabase.from('hasil_to').select('*, profiles(nama), paket_to(nama)', { count: 'exact' })
-        .order('created_at', { ascending: false }).limit(50),
+        .order('created_at', { ascending: false }).limit(50).then(result => {
+          setHasil(result.data ?? [])
+          const rows = result.data ?? []
+          const rataRata = rows.length ? Math.round(rows.reduce((total, row) => total + row.total_poin, 0) / rows.length) : null
+          setStats(current => ({ ...current, totalTO: result.count, rataRata }))
+          return result
+        }),
       supabase.from('paket_to').select('*').order('urutan'),
       supabase.from('topik_materi').select('*').order('urutan'),
       supabase.from('paket_pendalaman').select('*, topik_materi(nama)').order('id'),
       supabase.from('video_pembelajaran').select('*, topik_materi(nama)').order('urutan'),
-      supabase.from('modul_materi').select('*, topik_materi(nama)').order('id'),
+      supabase.from('modul_materi').select('id, topik_id, judul, file_url, deskripsi, is_premium, urutan, aktif, akses, folder_halaman, jumlah_halaman, topik_materi(nama)').order('id'),
       supabase.from('paket_membership').select('*').order('id'),
-      supabase.from('transaksi').select('*, profiles(nama), paket_membership(nama)', { count: 'exact' }).order('created_at', { ascending: false }),
+      supabase.from('transaksi').select('*, profiles(nama), paket_membership(nama)', { count: 'exact' }).order('created_at', { ascending: false }).then(result => {
+        setStats(current => ({ ...current, totalTransaksi: result.count }))
+        return result
+      }),
       supabase.from('pengumuman').select('*').order('created_at', { ascending: false }),
       supabase.from('banner').select('*').order('id'),
     ])
@@ -288,6 +305,10 @@ const handleResetPassword = async (email: string) => {
   }
 
   if (loading) return <PageLoading>Memuat panel admin…</PageLoading>
+  if (loadError) return <main className="atlas-container atlas-work-content">
+    <Notice error>Panel admin gagal dimuat. Periksa koneksi, lalu coba lagi.</Notice>
+    <button type="button" className="atlas-button mt-4" onClick={() => window.location.reload()}>Coba lagi</button>
+  </main>
 
   const menuGroups = [
     { group: 'Manajemen', items: [
@@ -396,7 +417,7 @@ const handleResetPassword = async (email: string) => {
           </Link>
         </nav>
         <div className="border-t border-gray-200 p-3">
-          <button type="button" onClick={async () => { await supabase.auth.signOut(); window.location.href = '/login' }}
+          <button type="button" onClick={async () => { await supabase.auth.signOut(); router.replace('/login') }}
             className="atlas-button w-full justify-start">
             <LogOut size={17} aria-hidden="true" /> Keluar akun
           </button>
@@ -423,6 +444,7 @@ const handleResetPassword = async (email: string) => {
         </header>
 
         <main className="atlas-admin-content atlas-work-content">
+          {dataLoading && view !== 'dashboard' ? <p role="status" className="text-sm text-gray-500">Memuat data…</p> : <>
           {/* ── DASHBOARD ─────────────────────────────────────────── */}
           {view === 'dashboard' && (
             <div>
@@ -1715,6 +1737,7 @@ const handleResetPassword = async (email: string) => {
     </div>
   </div>
 )}
+          </>}
         </main>
 
         <footer className="text-center text-xs text-gray-400 py-4 border-t border-gray-100">
