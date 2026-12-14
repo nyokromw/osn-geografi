@@ -1,0 +1,23 @@
+Tahun seribu sembilan ratus tiga puluh enam, seismolog Denmark bernama Inge Lehmann memeriksa rekaman gempa besar di Selandia Baru. Ia melihat gelombang yang seharusnya tidak muncul, muncul di tempat yang seharusnya sunyi. Dari keanehan kecil itu, ia menyimpulkan bahwa Bumi punya inti dalam yang padat. Ia tidak pernah mengebor, ia hanya membaca getaran. Kita bahas: gelombang seismik, zona bayangan, dan isostasi.
+
+Saat gempa terjadi, energinya merambat sebagai gelombang seismik (seismic waves). Ada tiga jenis. Gelombang P, atau gelombang primer, adalah gelombang longitudinal: partikel bergetar maju mundur searah rambatan, seperti pegas yang ditekan. Gelombang P paling cepat dan bisa merambat melalui zat padat, cair, maupun gas. Gelombang S, atau gelombang sekunder, adalah gelombang transversal: partikel bergetar tegak lurus arah rambatan, seperti tali yang digoyang. Gelombang S lebih lambat, dan tidak bisa merambat melalui zat cair, karena zat cair tidak punya kekakuan untuk menahan gerak geser. Gelombang permukaan, yaitu gelombang Love dan Rayleigh, paling lambat, tapi paling merusak bangunan.
+
+Sekarang bayangkan sebuah gempa besar, lalu seismograf di seluruh dunia mencatatnya. Seismograf yang berjarak lebih dari sekitar seratus empat derajat dari episentrum sama sekali tidak mencatat gelombang S. Wilayah ini disebut zona bayangan gelombang S (S-wave shadow zone). Satu-satunya penjelasan: di tengah Bumi ada lapisan cair yang menghentikan gelombang S. Itulah bukti bahwa inti luar berwujud cair.
+
+Gelombang P juga punya zona bayangan, kira-kira antara seratus empat dan seratus empat puluh derajat. Penyebabnya berbeda. Gelombang P bisa masuk inti, tapi dibelokkan, atau dibiaskan, saat melewati batas mantel dan inti, sehingga ada wilayah yang terlewati. Lalu Lehmann menemukan gelombang P lemah yang muncul di dalam zona bayangan itu, dengan waktu tiba yang lebih cepat. Gelombang itu dipantulkan dan dibiaskan oleh lapisan yang lebih padat di tengah. Dari sinilah diketahui adanya inti dalam yang padat.
+
+Kecepatan gelombang juga menandai batas kerak dan mantel. Di Moho, kecepatan gelombang seismik melonjak tiba-tiba, karena batuan mantel lebih rapat daripada batuan kerak.
+
+Sekarang konsep kedua: isostasi (isostasy). Isostasi adalah keseimbangan gravitasi antara litosfer dan astenosfer. Bayangkan balok kayu yang mengapung di air. Balok yang lebih tebal menonjol lebih tinggi, tapi juga tenggelam lebih dalam. Begitu pula pegunungan: bagian yang tinggi punya akar kerak yang menjorok jauh ke bawah. Kalau bebannya berkurang, kerak naik. Contohnya Skandinavia dan Kanada. Pada zaman es, keduanya tertekan lapisan es setebal beberapa kilometer. Setelah es mencair, kerak di sana terangkat kembali, dan sampai sekarang masih naik sekitar satu sentimeter per tahun. Ini disebut pengangkatan isostatik pascaglasial. Sebaliknya, sedimen tebal yang menumpuk di delta besar membuat kerak di bawahnya turun perlahan.
+
+Sekarang contoh soal OSN. Sebuah gempa kuat tercatat di banyak stasiun. Stasiun yang berjarak seratus lima puluh derajat dari episentrum mencatat gelombang P tetapi tidak mencatat gelombang S. Kesimpulan yang paling tepat adalah? Pilihannya inti dalam berwujud cair, gelombang S terlalu lemah untuk menempuh jarak jauh, inti luar berwujud cair, kerak samudra lebih tebal dari kerak benua, atau astenosfer bersifat kaku. Coba jawab dulu.
+
+Jawabannya inti luar berwujud cair. Gelombang S tidak bisa merambat melalui zat cair, sehingga terhalang oleh inti luar dan membentuk zona bayangan. Gelombang P tetap tercatat karena bisa merambat melalui zat cair.
+
+Sekarang dua jebakan. Jebakan pertama: menganggap zona bayangan gelombang S terjadi karena jaraknya terlalu jauh atau gelombangnya melemah. Penyebabnya adalah sifat gelombang S yang tidak bisa melewati zat cair.
+
+Jebakan kedua: menganggap kerak turun setelah es mencair. Justru sebaliknya. Beban berkurang, maka kerak terangkat kembali.
+
+Ringkasannya. Gelombang P longitudinal, paling cepat, dan lewat semua wujud zat. Gelombang S transversal dan tidak lewat zat cair. Gelombang permukaan paling lambat tetapi paling merusak. Zona bayangan gelombang S membuktikan inti luar cair, dan temuan Lehmann membuktikan inti dalam padat. Isostasi menjelaskan akar pegunungan dan pengangkatan Skandinavia setelah zaman es.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita lihat bagaimana sebuah gagasan yang dulu ditertawakan berubah menjadi teori besar: apungan benua dan pemekaran dasar samudra.
