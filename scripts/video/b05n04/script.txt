@@ -1,0 +1,23 @@
+Tahun seribu sembilan ratus dua belas, Alfred Wegener, ahli meteorologi dari Jerman, mengatakan bahwa benua-benua bergerak. Banyak ahli geologi menertawakannya. Wegener meninggal tahun seribu sembilan ratus tiga puluh dalam ekspedisi di Greenland, sebelum gagasannya diterima. Tiga puluh tahun kemudian, dasar samudra membuktikan bahwa ia benar. Kita bahas: apungan benua dan pemekaran dasar samudra.
+
+Menurut teori apungan benua (continental drift), semua benua pernah menyatu dalam satu superbenua bernama Pangea, sekitar tiga ratus sampai dua ratus juta tahun lalu. Pangea dikelilingi samudra raksasa bernama Panthalassa. Pangea lalu pecah menjadi Laurasia di utara dan Gondwana di selatan, kemudian menjadi benua-benua yang kita kenal sekarang.
+
+Wegener mengajukan empat kelompok bukti. Pertama, garis pantai Amerika Selatan dan Afrika cocok seperti potongan teka-teki, terutama bila dicocokkan pada tepi paparan benuanya. Kedua, fosil yang sama ditemukan di benua yang kini terpisah samudra. Mesosaurus, reptil air tawar, ditemukan di Brasil dan Afrika Selatan. Hewan air tawar tidak mungkin menyeberangi samudra. Tumbuhan Glossopteris ditemukan di Amerika Selatan, Afrika, India, Australia, dan Antarktika, yang dulu menyatu sebagai Gondwana. Ketiga, batuan dan pegunungan yang bersambung, misalnya Pegunungan Appalachia di Amerika Utara yang menyambung dengan pegunungan di Skotlandia dan Skandinavia. Keempat, jejak iklim purba: goresan gletser di India dan Afrika bagian selatan yang kini tropis, serta endapan batu bara di Antarktika yang kini membeku.
+
+Lalu kenapa ditolak? Wegener tidak bisa menjelaskan gaya apa yang mampu menggeser benua. Ia menduga gaya sentrifugal rotasi Bumi dan pasang surut, padahal keduanya terlalu lemah.
+
+Jawabannya datang dari dasar laut. Pada tahun seribu sembilan ratus enam puluhan, Harry Hess dan Robert Dietz mengusulkan pemekaran dasar samudra (sea-floor spreading). Di punggung tengah samudra (mid-ocean ridge), magma dari mantel naik, membeku, dan membentuk kerak samudra baru. Kerak baru ini terus terdorong menjauh ke kedua sisi.
+
+Buktinya yang paling kuat adalah pita magnetik. Basalt mengandung mineral magnetit yang merekam arah medan magnet Bumi saat membeku. Medan magnet Bumi berbalik arah secara berkala, dari polaritas normal ke terbalik. Akibatnya, dasar samudra tersusun atas pita-pita magnetik yang simetris di kiri dan kanan punggung. Pola ini diungkap Vine dan Matthews tahun seribu sembilan ratus enam puluh tiga. Bukti lainnya: umur batuan dasar samudra paling muda di punggung dan makin tua menjauhinya, sedimen dasar laut makin tebal menjauhi punggung, dan aliran panas paling tinggi di punggung. Tidak ada kerak samudra yang lebih tua dari sekitar dua ratus juta tahun, karena kerak samudra tua didaur ulang di zona subduksi.
+
+Sekarang contoh soal OSN. Basalt berumur tiga juta tahun ditemukan sembilan puluh kilometer di timur punggung tengah samudra, dan basalt berumur sama ditemukan sembilan puluh kilometer di baratnya. Berapa laju gerak satu lempeng, dan berapa laju pemekaran totalnya? Coba hitung dulu.
+
+Laju sama dengan jarak dibagi umur. Sembilan puluh kilometer sama dengan sembilan juta sentimeter. Sembilan juta sentimeter dibagi tiga juta tahun sama dengan tiga sentimeter per tahun. Itu laju satu lempeng. Karena kedua lempeng saling menjauh, laju pemekaran totalnya dua kali lipat, yaitu enam sentimeter per tahun.
+
+Sekarang dua jebakan. Jebakan pertama: tertukar laju satu lempeng dan laju pemekaran total. Baca soalnya baik-baik. Laju pemekaran total adalah jumlah kedua sisi.
+
+Jebakan kedua: menganggap pita magnetik terbentuk karena benua berpindah melewati kutub. Pita magnetik terbentuk karena medan magnet Bumi berbalik arah, sementara kerak baru terus terbentuk di punggung.
+
+Ringkasannya. Wegener mengusulkan Pangea yang pecah menjadi Laurasia dan Gondwana, dengan bukti pantai, fosil Mesosaurus dan Glossopteris, batuan, dan glasiasi purba, tetapi tidak bisa menjelaskan gaya penggeraknya. Hess dan Dietz mengusulkan pemekaran dasar samudra, dibuktikan oleh pita magnetik simetris dan umur kerak yang makin tua menjauhi punggung. Laju sama dengan jarak dibagi umur, dan laju pemekaran total adalah dua kali laju satu sisi.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita jawab pertanyaan yang dulu gagal dijawab Wegener: sebenarnya apa yang menggerakkan lempeng?

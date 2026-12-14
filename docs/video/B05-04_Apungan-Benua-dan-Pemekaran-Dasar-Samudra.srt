@@ -1,0 +1,348 @@
+1
+00:00:03,000 --> 00:00:09,060
+Tahun seribu sembilan ratus dua belas, Alfred Wegener, ahli meteorologi
+
+2
+00:00:09,110 --> 00:00:12,150
+dari Jerman, mengatakan bahwa benua-benua bergerak.
+
+3
+00:00:12,610 --> 00:00:15,020
+Banyak ahli geologi menertawakannya.
+
+4
+00:00:15,120 --> 00:00:18,630
+Wegener meninggal tahun seribu sembilan ratus tiga puluh dalam ekspedisi
+
+5
+00:00:18,680 --> 00:00:20,980
+di Greenland, sebelum gagasannya diterima.
+
+6
+00:00:21,590 --> 00:00:26,550
+Tiga puluh tahun kemudian, dasar samudra membuktikan bahwa ia benar.
+
+7
+00:00:26,900 --> 00:00:27,690
+Kita bahas:
+
+8
+00:00:27,710 --> 00:00:30,560
+apungan benua dan pemekaran dasar samudra.
+
+9
+00:00:31,760 --> 00:00:36,610
+Menurut teori apungan benua (continental drift), semua benua pernah menyatu
+
+10
+00:00:36,660 --> 00:00:41,740
+dalam satu superbenua bernama Pangea, sekitar tiga ratus sampai dua ratus
+
+11
+00:00:41,790 --> 00:00:42,870
+juta tahun lalu.
+
+12
+00:00:43,170 --> 00:00:46,560
+Pangea dikelilingi samudra raksasa bernama Panthalassa.
+
+13
+00:00:46,790 --> 00:00:51,220
+Pangea lalu pecah menjadi Laurasia di utara dan Gondwana di selatan, kemudian
+
+14
+00:00:51,270 --> 00:00:53,740
+menjadi benua-benua yang kita kenal sekarang.
+
+15
+00:00:54,380 --> 00:00:56,390
+Wegener mengajukan empat kelompok bukti.
+
+16
+00:00:56,720 --> 00:01:00,980
+Pertama, garis pantai Amerika Selatan dan Afrika cocok seperti potongan
+
+17
+00:01:01,030 --> 00:01:04,560
+teka-teki, terutama bila dicocokkan pada tepi paparan benuanya.
+
+18
+00:01:04,850 --> 00:01:09,150
+Kedua, fosil yang sama ditemukan di benua yang kini terpisah samudra.
+
+19
+00:01:09,430 --> 00:01:13,820
+Mesosaurus, reptil air tawar, ditemukan di Brasil dan Afrika Selatan.
+
+20
+00:01:13,900 --> 00:01:16,340
+Hewan air tawar tidak mungkin menyeberangi samudra.
+
+21
+00:01:16,840 --> 00:01:23,200
+Tumbuhan Glossopteris ditemukan di Amerika Selatan, Afrika, India, Australia,
+
+22
+00:01:23,250 --> 00:01:25,900
+dan Antarktika, yang dulu menyatu sebagai Gondwana.
+
+23
+00:01:26,170 --> 00:01:30,630
+Ketiga, batuan dan pegunungan yang bersambung, misalnya Pegunungan Appalachia
+
+24
+00:01:30,680 --> 00:01:34,730
+di Amerika Utara yang menyambung dengan pegunungan di Skotlandia dan Skandinavia.
+
+25
+00:01:35,450 --> 00:01:37,610
+Keempat, jejak iklim purba:
+
+26
+00:01:37,770 --> 00:01:42,080
+goresan gletser di India dan Afrika bagian selatan yang kini tropis, serta
+
+27
+00:01:42,130 --> 00:01:45,280
+endapan batu bara di Antarktika yang kini membeku.
+
+28
+00:01:46,160 --> 00:01:47,670
+Lalu kenapa ditolak?
+
+29
+00:01:47,820 --> 00:01:51,730
+Wegener tidak bisa menjelaskan gaya apa yang mampu menggeser benua.
+
+30
+00:01:52,020 --> 00:01:56,300
+Ia menduga gaya sentrifugal rotasi Bumi dan pasang surut, padahal keduanya
+
+31
+00:01:56,350 --> 00:01:57,430
+terlalu lemah.
+
+32
+00:01:57,750 --> 00:01:59,660
+Jawabannya datang dari dasar laut.
+
+33
+00:01:59,930 --> 00:02:03,240
+Pada tahun seribu sembilan ratus enam puluhan, Harry Hess dan Robert Dietz
+
+34
+00:02:03,290 --> 00:02:07,220
+mengusulkan pemekaran dasar samudra (sea-floor spreading).
+
+35
+00:02:07,480 --> 00:02:13,250
+Di punggung tengah samudra (mid-ocean ridge), magma dari mantel naik, membeku,
+
+36
+00:02:13,300 --> 00:02:15,150
+dan membentuk kerak samudra baru.
+
+37
+00:02:15,620 --> 00:02:18,970
+Kerak baru ini terus terdorong menjauh ke kedua sisi.
+
+38
+00:02:19,400 --> 00:02:22,410
+Buktinya yang paling kuat adalah pita magnetik.
+
+39
+00:02:22,630 --> 00:02:26,640
+Basalt mengandung mineral magnetit yang merekam arah medan magnet Bumi saat
+
+40
+00:02:26,690 --> 00:02:27,430
+membeku.
+
+41
+00:02:27,830 --> 00:02:32,060
+Medan magnet Bumi berbalik arah secara berkala, dari polaritas normal ke
+
+42
+00:02:32,110 --> 00:02:32,870
+terbalik.
+
+43
+00:02:33,240 --> 00:02:37,680
+Akibatnya, dasar samudra tersusun atas pita-pita magnetik yang simetris
+
+44
+00:02:37,730 --> 00:02:39,380
+di kiri dan kanan punggung.
+
+45
+00:02:39,680 --> 00:02:43,320
+Pola ini diungkap Vine dan Matthews tahun seribu sembilan ratus enam puluh
+
+46
+00:02:43,370 --> 00:02:43,900
+tiga.
+
+47
+00:02:44,190 --> 00:02:45,370
+Bukti lainnya:
+
+48
+00:02:45,400 --> 00:02:49,890
+umur batuan dasar samudra paling muda di punggung dan makin tua menjauhinya,
+
+49
+00:02:49,940 --> 00:02:54,200
+sedimen dasar laut makin tebal menjauhi punggung, dan aliran panas paling
+
+50
+00:02:54,250 --> 00:02:55,290
+tinggi di punggung.
+
+51
+00:02:55,550 --> 00:02:59,530
+Tidak ada kerak samudra yang lebih tua dari sekitar dua ratus juta tahun,
+
+52
+00:02:59,580 --> 00:03:02,950
+karena kerak samudra tua didaur ulang di zona subduksi.
+
+53
+00:03:03,210 --> 00:03:05,030
+Sekarang contoh soal OSN.
+
+54
+00:03:05,370 --> 00:03:09,590
+Basalt berumur tiga juta tahun ditemukan sembilan puluh kilometer di timur
+
+55
+00:03:09,640 --> 00:03:13,140
+punggung tengah samudra, dan basalt berumur sama ditemukan sembilan puluh
+
+56
+00:03:13,190 --> 00:03:14,590
+kilometer di baratnya.
+
+57
+00:03:14,920 --> 00:03:18,950
+Berapa laju gerak satu lempeng, dan berapa laju pemekaran totalnya?
+
+58
+00:03:19,210 --> 00:03:20,080
+Coba hitung dulu.
+
+59
+00:03:24,550 --> 00:03:27,050
+Laju sama dengan jarak dibagi umur.
+
+60
+00:03:27,320 --> 00:03:30,680
+Sembilan puluh kilometer sama dengan sembilan juta sentimeter.
+
+61
+00:03:30,950 --> 00:03:35,330
+Sembilan juta sentimeter dibagi tiga juta tahun sama dengan tiga sentimeter
+
+62
+00:03:35,380 --> 00:03:36,110
+per tahun.
+
+63
+00:03:36,340 --> 00:03:37,780
+Itu laju satu lempeng.
+
+64
+00:03:38,200 --> 00:03:42,370
+Karena kedua lempeng saling menjauh, laju pemekaran totalnya dua kali lipat,
+
+65
+00:03:42,420 --> 00:03:44,470
+yaitu enam sentimeter per tahun.
+
+66
+00:03:44,890 --> 00:03:46,300
+Sekarang dua jebakan.
+
+67
+00:03:46,420 --> 00:03:47,380
+Jebakan pertama:
+
+68
+00:03:47,430 --> 00:03:50,600
+tertukar laju satu lempeng dan laju pemekaran total.
+
+69
+00:03:50,660 --> 00:03:52,270
+Baca soalnya baik-baik.
+
+70
+00:03:52,450 --> 00:03:55,390
+Laju pemekaran total adalah jumlah kedua sisi.
+
+71
+00:03:55,840 --> 00:03:56,820
+Jebakan kedua:
+
+72
+00:03:56,910 --> 00:04:00,900
+menganggap pita magnetik terbentuk karena benua berpindah melewati kutub.
+
+73
+00:04:01,300 --> 00:04:05,380
+Pita magnetik terbentuk karena medan magnet Bumi berbalik arah, sementara
+
+74
+00:04:05,430 --> 00:04:07,370
+kerak baru terus terbentuk di punggung.
+
+75
+00:04:07,770 --> 00:04:08,660
+Ringkasannya.
+
+76
+00:04:09,030 --> 00:04:13,530
+Wegener mengusulkan Pangea yang pecah menjadi Laurasia dan Gondwana, dengan
+
+77
+00:04:13,580 --> 00:04:17,280
+bukti pantai, fosil Mesosaurus dan Glossopteris, batuan, dan glasiasi purba,
+
+78
+00:04:17,330 --> 00:04:19,540
+tetapi tidak bisa menjelaskan gaya penggeraknya.
+
+79
+00:04:19,640 --> 00:04:23,430
+Hess dan Dietz mengusulkan pemekaran dasar samudra, dibuktikan oleh pita
+
+80
+00:04:23,480 --> 00:04:25,970
+magnetik simetris dan umur kerak yang makin tua menjauhi punggung.
+
+81
+00:04:26,100 --> 00:04:29,810
+Laju sama dengan jarak dibagi umur, dan laju pemekaran total adalah dua
+
+82
+00:04:29,860 --> 00:04:31,230
+kali laju satu sisi.
+
+83
+00:04:31,650 --> 00:04:34,240
+Latihan soalnya ada di OSNGEO.
+
+84
+00:04:34,270 --> 00:04:40,710
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+85
+00:04:40,760 --> 00:04:41,710
+Lahan.
+
+86
+00:04:41,770 --> 00:04:45,940
+Di video berikutnya, kita jawab pertanyaan yang dulu gagal dijawab Wegener:
+
+87
+00:04:45,960 --> 00:04:48,690
+sebenarnya apa yang menggerakkan lempeng?
+
