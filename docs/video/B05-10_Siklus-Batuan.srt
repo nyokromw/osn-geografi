@@ -1,0 +1,352 @@
+1
+00:00:03,000 --> 00:00:07,610
+Batu yang kamu pungut di sungai mungkin dulu adalah lava yang menyala.
+
+2
+00:00:07,920 --> 00:00:12,400
+Jutaan tahun lagi, butirannya bisa menjadi pasir di dasar laut, lalu menjadi
+
+3
+00:00:12,450 --> 00:00:15,290
+batu baru, lalu terlipat di dalam pegunungan.
+
+4
+00:00:15,390 --> 00:00:17,320
+Batuan tidak abadi.
+
+5
+00:00:17,440 --> 00:00:19,900
+Ia terus berubah wujud, sangat pelan.
+
+6
+00:00:20,130 --> 00:00:20,910
+Kita bahas:
+
+7
+00:00:20,930 --> 00:00:22,370
+siklus batuan.
+
+8
+00:00:23,310 --> 00:00:26,640
+Batuan dikelompokkan menjadi tiga berdasarkan cara terbentuknya.
+
+9
+00:00:26,910 --> 00:00:31,090
+Batuan beku (igneous rock) terbentuk dari magma atau lava yang membeku.
+
+10
+00:00:31,490 --> 00:00:35,280
+Batuan sedimen (sedimentary rock) terbentuk dari endapan material hasil
+
+11
+00:00:35,330 --> 00:00:38,920
+pelapukan dan erosi, atau dari endapan kimia dan sisa organisme.
+
+12
+00:00:39,360 --> 00:00:43,290
+Batuan metamorf (metamorphic rock) terbentuk dari batuan lain yang berubah
+
+13
+00:00:43,340 --> 00:00:46,140
+karena panas dan tekanan tinggi tanpa melebur.
+
+14
+00:00:46,610 --> 00:00:50,950
+Siklus batuan (rock cycle) menggambarkan bagaimana ketiganya saling berubah.
+
+15
+00:00:51,240 --> 00:00:52,690
+Kita ikuti satu perjalanan.
+
+16
+00:00:53,400 --> 00:00:57,130
+Magma di dalam Bumi mendingin dan membeku menjadi batuan beku.
+
+17
+00:00:57,440 --> 00:00:59,350
+Proses ini disebut kristalisasi.
+
+18
+00:00:59,700 --> 00:01:02,860
+Lalu tenaga endogen mengangkat batuan itu ke permukaan.
+
+19
+00:01:03,300 --> 00:01:07,170
+Di permukaan, batuan mengalami pelapukan dan erosi, sehingga hancur menjadi
+
+20
+00:01:07,220 --> 00:01:08,280
+butiran sedimen.
+
+21
+00:01:08,760 --> 00:01:12,710
+Sedimen diangkut oleh air, angin, atau es, lalu diendapkan, misalnya di
+
+22
+00:01:12,760 --> 00:01:13,630
+dasar laut.
+
+23
+00:01:14,130 --> 00:01:17,460
+Lapisan sedimen yang terus bertambah menekan lapisan di bawahnya.
+
+24
+00:01:17,730 --> 00:01:21,120
+Butirannya dipadatkan, lalu direkatkan oleh mineral yang mengendap dari
+
+25
+00:01:21,170 --> 00:01:22,520
+air di sela-selanya.
+
+26
+00:01:23,250 --> 00:01:27,700
+Pemadatan dan penyemenan ini disebut litifikasi (lithification), atau pembatuan.
+
+27
+00:01:27,900 --> 00:01:30,410
+Hasilnya adalah batuan sedimen.
+
+28
+00:01:31,030 --> 00:01:35,760
+Kalau batuan sedimen itu kemudian terkubur dalam, atau terjepit di zona
+
+29
+00:01:35,810 --> 00:01:38,510
+tumbukan lempeng, ia terkena panas dan tekanan tinggi.
+
+30
+00:01:38,820 --> 00:01:43,730
+Mineralnya berubah dan teksturnya tersusun ulang, tetapi batuannya tidak
+
+31
+00:01:43,780 --> 00:01:44,510
+melebur.
+
+32
+00:01:44,990 --> 00:01:49,590
+Ini disebut metamorfisme (metamorphism), dan hasilnya adalah batuan metamorf.
+
+33
+00:01:50,050 --> 00:01:55,590
+Kalau panasnya terus naik sampai batuan melebur, terbentuk magma kembali,
+
+34
+00:01:55,640 --> 00:01:56,470
+dan siklus pun berputar lagi.
+
+35
+00:01:57,150 --> 00:02:00,420
+Yang penting diingat, siklus ini tidak harus berurutan.
+
+36
+00:02:00,610 --> 00:02:02,390
+Ada banyak jalan pintas.
+
+37
+00:02:02,610 --> 00:02:06,440
+Batuan beku bisa langsung menjadi batuan metamorf tanpa menjadi sedimen
+
+38
+00:02:06,490 --> 00:02:07,040
+dulu.
+
+39
+00:02:07,290 --> 00:02:10,880
+Batuan metamorf yang terangkat bisa langsung lapuk menjadi sedimen.
+
+40
+00:02:11,260 --> 00:02:14,240
+Batuan sedimen bisa lapuk lagi menjadi sedimen baru.
+
+41
+00:02:14,490 --> 00:02:18,160
+Semua jenis batuan bisa berubah menjadi jenis lainnya.
+
+42
+00:02:18,650 --> 00:02:21,190
+Lalu apa yang menggerakkan siklus ini?
+
+43
+00:02:21,720 --> 00:02:23,310
+Ada dua sumber energi.
+
+44
+00:02:23,550 --> 00:02:28,760
+Energi dari dalam Bumi, berupa panas dan gerak lempeng, menggerakkan peleburan,
+
+45
+00:02:28,810 --> 00:02:30,790
+metamorfisme, dan pengangkatan.
+
+46
+00:02:31,190 --> 00:02:36,680
+Energi matahari menggerakkan iklim, air, dan angin, yang melapukkan, mengikis,
+
+47
+00:02:36,730 --> 00:02:38,470
+dan mengangkut batuan.
+
+48
+00:02:38,800 --> 00:02:43,430
+Siklus batuan adalah tempat bertemunya tenaga endogen dan tenaga eksogen.
+
+49
+00:02:43,970 --> 00:02:46,310
+Tektonik lempeng juga terlihat di sini.
+
+50
+00:02:46,570 --> 00:02:50,560
+Di zona subduksi, batuan melebur dan menjadi magma busur gunung api.
+
+51
+00:02:50,860 --> 00:02:54,500
+Di zona tumbukan, batuan terjepit dan termetamorfkan.
+
+52
+00:02:54,860 --> 00:02:58,490
+Pengangkatan pegunungan menyingkapkan batuan ke permukaan sehingga bisa
+
+53
+00:02:58,540 --> 00:02:59,380
+dilapukkan.
+
+54
+00:02:59,780 --> 00:03:02,310
+Sekarang contoh soal OSN.
+
+55
+00:03:02,440 --> 00:03:06,700
+Sebuah granit tersingkap di permukaan, lalu lapuk dan tererosi.
+
+56
+00:03:07,200 --> 00:03:12,320
+Butiran kuarsanya terendap di pantai, dipadatkan dan disemen menjadi batupasir
+
+57
+00:03:12,370 --> 00:03:16,610
+kuarsa, lalu terkubur dalam dan terkena panas serta tekanan tinggi tanpa
+
+58
+00:03:16,660 --> 00:03:17,420
+melebur.
+
+59
+00:03:17,870 --> 00:03:19,880
+Batuan yang terbentuk paling akhir adalah?
+
+60
+00:03:20,410 --> 00:03:26,260
+Pilihannya marmer, basalt, kuarsit, batu sabak, atau granit kembali.
+
+61
+00:03:26,760 --> 00:03:27,720
+Coba jawab dulu.
+
+62
+00:03:32,710 --> 00:03:34,040
+Jawabannya kuarsit.
+
+63
+00:03:34,510 --> 00:03:38,130
+Kuarsit adalah batuan metamorf dari batupasir kuarsa.
+
+64
+00:03:38,380 --> 00:03:44,020
+Urutan prosesnya adalah pelapukan, erosi, pengendapan, litifikasi, lalu
+
+65
+00:03:44,070 --> 00:03:45,200
+metamorfisme.
+
+66
+00:03:45,600 --> 00:03:49,710
+Marmer berasal dari batu gamping, batu sabak dari batu lempung, dan granit
+
+67
+00:03:49,760 --> 00:03:53,480
+kembali hanya terbentuk kalau batuannya melebur dulu.
+
+68
+00:03:54,190 --> 00:03:55,670
+Sekarang dua jebakan.
+
+69
+00:03:56,160 --> 00:03:57,100
+Jebakan pertama:
+
+70
+00:03:57,250 --> 00:03:59,980
+menganggap metamorfisme berarti batuan melebur.
+
+71
+00:04:00,030 --> 00:04:04,220
+Kalau batuan melebur, hasilnya magma, bukan batuan metamorf.
+
+72
+00:04:04,330 --> 00:04:06,960
+Metamorfisme terjadi dalam keadaan padat.
+
+73
+00:04:07,560 --> 00:04:08,510
+Jebakan kedua:
+
+74
+00:04:08,570 --> 00:04:13,300
+menganggap siklus batuan harus berurutan dari beku, ke sedimen, ke metamorf.
+
+75
+00:04:13,410 --> 00:04:17,800
+Setiap jenis batuan bisa berubah menjadi jenis lainnya lewat jalan pintas.
+
+76
+00:04:18,590 --> 00:04:19,370
+Ringkasannya.
+
+77
+00:04:19,640 --> 00:04:23,940
+Batuan beku terbentuk dari magma yang membeku, batuan sedimen dari endapan
+
+78
+00:04:23,990 --> 00:04:27,980
+yang mengalami litifikasi, dan batuan metamorf dari batuan yang terkena
+
+79
+00:04:28,030 --> 00:04:29,950
+panas dan tekanan tanpa melebur.
+
+80
+00:04:30,310 --> 00:04:36,070
+Siklus batuan menghubungkan ketiganya lewat kristalisasi, pelapukan, erosi,
+
+81
+00:04:36,120 --> 00:04:40,460
+pengendapan, litifikasi, metamorfisme, dan peleburan, tanpa harus berurutan.
+
+82
+00:04:40,700 --> 00:04:44,220
+Penggeraknya adalah energi dari dalam Bumi dan energi matahari.
+
+83
+00:04:44,830 --> 00:04:47,330
+Latihan soalnya ada di OSNGEO.
+
+84
+00:04:47,440 --> 00:04:52,200
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+85
+00:04:52,250 --> 00:04:52,830
+Lahan.
+
+86
+00:04:53,140 --> 00:04:56,820
+Di video berikutnya, kita mulai mengenali batuan satu per satu, dimulai
+
+87
+00:04:56,870 --> 00:04:57,850
+dari batuan beku:
+
+88
+00:04:58,200 --> 00:05:01,990
+kenapa ada yang berkristal kasar dan ada yang halus seperti kaca.
+
