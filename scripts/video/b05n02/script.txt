@@ -1,0 +1,25 @@
+Lubang bor terdalam yang pernah dibuat manusia adalah Kola Superdeep di Rusia, dalamnya sekitar dua belas kilometer. Kedengarannya dalam, tapi jari-jari Bumi sekitar enam ribu tiga ratus tujuh puluh satu kilometer. Lubang itu bahkan belum menembus seperlima persen perjalanan ke pusat Bumi. Kita tidak pernah melihat isi Bumi secara langsung, tapi kita tahu isinya berlapis. Kita bahas: lapisan Bumi, serta litosfer dan astenosfer.
+
+Lapisan Bumi bisa dibagi dengan dua cara: berdasarkan komposisi kimia, dan berdasarkan sifat fisik atau sifat mekanisnya. Dua pembagian ini sering tertukar, jadi kita bahas satu per satu.
+
+Berdasarkan komposisi, lapisan paling luar adalah kerak (crust). Ada dua jenis kerak. Kerak benua tebalnya dua puluh lima sampai tujuh puluh kilometer, kaya silika dan aluminium sehingga disebut sial, batuannya granitik, densitasnya rendah, sekitar dua koma tujuh gram per sentimeter kubik, dan umurnya bisa lebih dari empat miliar tahun. Kerak samudra jauh lebih tipis, lima sampai sepuluh kilometer, batuannya basaltik dan kaya magnesium sehingga disebut sima, densitasnya lebih tinggi, sekitar tiga gram per sentimeter kubik, dan umurnya paling tua hanya sekitar dua ratus juta tahun.
+
+Di bawah kerak ada mantel (mantle), sampai kedalaman sekitar dua ribu sembilan ratus kilometer. Mantel tersusun atas batuan peridotit yang kaya besi dan magnesium, dan bergerak sangat lambat melalui konveksi. Di bawahnya ada inti luar (outer core), dari dua ribu sembilan ratus sampai lima ribu seratus lima puluh kilometer. Inti luar berupa besi dan nikel cair, dan aliran cairannya menghasilkan medan magnet Bumi. Ini disebut efek dinamo. Paling dalam adalah inti dalam (inner core), yang padat walaupun suhunya sekitar lima sampai enam ribu derajat Celsius. Inti dalam padat bukan karena dingin, tapi karena tekanannya sangat tinggi.
+
+Batas antarlapisan diberi nama. Diskontinuitas Mohorovičić, atau Moho, memisahkan kerak dan mantel. Diskontinuitas Gutenberg memisahkan mantel dan inti luar. Diskontinuitas Lehmann memisahkan inti luar dan inti dalam.
+
+Sekarang pembagian berdasarkan sifat fisik. Litosfer (lithosphere) adalah lapisan paling luar yang kaku, tebalnya sampai sekitar seratus kilometer. Litosfer terdiri atas kerak ditambah bagian paling atas mantel. Litosfer inilah yang terpecah menjadi lempeng-lempeng. Di bawahnya ada astenosfer (asthenosphere), kira-kira dari seratus sampai tiga ratus lima puluh kilometer. Astenosfer adalah bagian mantel atas yang panas dan bersifat plastis, bisa mengalir sangat pelan seperti aspal panas. Lempeng litosfer bergerak di atas astenosfer.
+
+Panas di dalam Bumi juga bisa diukur. Di kerak, suhu naik rata-rata dua puluh lima sampai tiga puluh derajat Celsius setiap satu kilometer ke bawah. Ini disebut gradien panas bumi (geothermal gradient), dan inilah yang dimanfaatkan pembangkit listrik tenaga panas bumi.
+
+Sekarang contoh soal OSN. Di suatu daerah, suhu rata-rata permukaan dua puluh tujuh derajat Celsius, dan gradien panas bumi tiga puluh derajat Celsius per kilometer. Berapa suhu batuan pada kedalaman empat kilometer? Pilihannya seratus dua puluh, seratus empat puluh tujuh, seratus lima puluh tujuh, seratus tujuh puluh tujuh, atau dua ratus tujuh derajat Celsius. Coba hitung dulu.
+
+Kenaikan suhunya empat kali tiga puluh, yaitu seratus dua puluh derajat. Ditambah suhu permukaan dua puluh tujuh derajat, hasilnya seratus empat puluh tujuh derajat Celsius. Jangan lupa menambahkan suhu permukaan.
+
+Sekarang dua jebakan. Jebakan pertama: menyamakan litosfer dengan kerak. Litosfer adalah kerak ditambah mantel paling atas. Pembagiannya berdasarkan sifat kaku, bukan komposisi.
+
+Jebakan kedua: menganggap inti dalam padat karena suhunya lebih rendah. Inti dalam justru sangat panas. Ia padat karena tekanan yang sangat tinggi menahan atom-atomnya tetap rapat.
+
+Ringkasannya. Berdasarkan komposisi, Bumi terdiri atas kerak, mantel, inti luar cair, dan inti dalam padat, dengan batas Moho, Gutenberg, dan Lehmann. Kerak benua tebal, ringan, dan tua, sedangkan kerak samudra tipis, rapat, dan muda. Berdasarkan sifat fisik, litosfer yang kaku bergerak di atas astenosfer yang plastis. Gradien panas bumi sekitar dua puluh lima sampai tiga puluh derajat per kilometer.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita jawab pertanyaan penting: kalau tidak pernah melihatnya, bagaimana kita tahu inti luar Bumi itu cair?
