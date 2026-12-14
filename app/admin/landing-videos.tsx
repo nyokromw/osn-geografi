@@ -2,8 +2,10 @@
 
 import { useEffect, useState, type FormEvent } from 'react'
 import { supabase } from '../lib/supabase'
-import { getYouTubeVideoId } from '../lib/youtube'
-import { landingThumbnail, landingVideoSlots, thumbnailPattern, type LandingVideo } from '../lib/landing-videos'
+import { parseVideoSource, storedVideoSource, videoProviderName, videoThumbnail, videoWatchUrl } from '../lib/video-source'
+import { landingVideoSlots, thumbnailPattern, type LandingVideo } from '../lib/landing-videos'
+
+const toStored = (value: string) => { const source = parseVideoSource(value); return source ? storedVideoSource(source) : null }
 
 const blank: LandingVideo[] = landingVideoSlots.map(posisi => ({ posisi, judul: '', youtube_id: '', thumbnail_url: '' }))
 
@@ -30,12 +32,12 @@ export function LandingVideoSettings() {
     const updated = slots.map(slot => ({
       posisi: slot.posisi,
       judul: slot.judul.trim(),
-      youtube_id: getYouTubeVideoId(slot.youtube_id),
+      youtube_id: toStored(slot.youtube_id),
       thumbnail_url: slot.thumbnail_url?.trim() || null,
     }))
     const invalid = updated.find(slot => !slot.judul || !slot.youtube_id)
     if (invalid) {
-      setMessage({ error: true, text: 'Periksa judul dan tautan YouTube pada Video ' + invalid.posisi + '.' })
+      setMessage({ error: true, text: 'Periksa judul dan tautan YouTube/Google Drive pada Video ' + invalid.posisi + '.' })
       return
     }
     const badThumb = updated.find(slot => slot.thumbnail_url && !thumbnailPattern.test(slot.thumbnail_url))
@@ -62,22 +64,22 @@ export function LandingVideoSettings() {
   return (
     <section className="max-w-3xl">
       <h2 className="text-xl font-black">Video beranda</h2>
-      <p className="mt-1 text-sm text-gray-600">Pilih tiga video YouTube untuk karusel di halaman publik. Urutan mengikuti nomor slot. Pratinjau muncul otomatis setelah tautan ditempel.</p>
+      <p className="mt-1 text-sm text-gray-600">Pilih tiga video (YouTube atau Google Drive) untuk karusel di halaman publik. Urutan mengikuti nomor slot. Pratinjau muncul otomatis setelah tautan ditempel.</p>
       <a href="/" target="_blank" rel="noreferrer" className="atlas-link mt-2 inline-block text-sm">Lihat beranda ↗</a>
       {loading ? <p className="mt-4 text-sm text-gray-600">Memuat pengaturan…</p> : loadError ? (
         <p className="atlas-notice mt-4" data-error="true" role="alert">Pengaturan belum dapat dimuat. Muat ulang halaman untuk mencoba lagi.</p>
       ) : (
         <form className="mt-5 grid gap-4" onSubmit={save}>
           {slots.map(slot => {
-            const previewId = getYouTubeVideoId(slot.youtube_id)
+            const preview = parseVideoSource(slot.youtube_id)
             return (
               <fieldset key={slot.posisi} className="atlas-card grid gap-4 px-4 pb-4 sm:grid-cols-[11rem_minmax(0,1fr)]">
                 <legend className="px-1 text-sm font-bold">Video {slot.posisi}{slot.posisi === 1 ? ' · tampil pertama' : ''}</legend>
                 <div className="relative aspect-video overflow-hidden rounded-lg bg-forest-800 text-[#fff7e7]">
-                  {previewId ? (
-                    <a href={'https://www.youtube.com/watch?v=' + previewId} target="_blank" rel="noreferrer" title="Buka di YouTube">
+                  {preview ? (
+                    <a href={videoWatchUrl(preview)} target="_blank" rel="noreferrer" title={'Buka di ' + videoProviderName(preview)}>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={slot.thumbnail_url?.trim() ? landingThumbnail(slot, previewId) : 'https://img.youtube.com/vi/' + previewId + '/mqdefault.jpg'} alt={'Pratinjau ' + (slot.judul || 'video ' + slot.posisi)}
+                      <img src={slot.thumbnail_url?.trim() || videoThumbnail(preview, 'md')} alt={'Pratinjau ' + (slot.judul || 'video ' + slot.posisi)}
                         className="absolute inset-0 size-full object-cover" />
                     </a>
                   ) : (
@@ -91,12 +93,12 @@ export function LandingVideoSettings() {
                     <input className="atlas-field" value={slot.judul} maxLength={90} required disabled={saving}
                       onChange={event => change(slot.posisi, 'judul', event.target.value)} />
                   </label>
-                  <label className="grid gap-1 text-sm font-semibold">Tautan atau ID YouTube
+                  <label className="grid gap-1 text-sm font-semibold">Tautan YouTube atau Google Drive
                     <input className="atlas-field" value={slot.youtube_id} required disabled={saving}
-                      placeholder="https://www.youtube.com/watch?v=…"
+                      placeholder="Link YouTube atau https://drive.google.com/file/d/…"
                       onChange={event => change(slot.posisi, 'youtube_id', event.target.value)} />
                   </label>
-                  <label className="grid gap-1 text-sm font-semibold">Thumbnail kustom <span className="font-normal text-gray-500">(opsional, kosongkan untuk memakai thumbnail YouTube)</span>
+                  <label className="grid gap-1 text-sm font-semibold">Thumbnail kustom <span className="font-normal text-gray-500">(opsional; kosongkan untuk thumbnail otomatis. Untuk video Drive sebaiknya diisi)</span>
                     <input className="atlas-field" value={slot.thumbnail_url ?? ''} disabled={saving}
                       placeholder="https://… atau /brand/promo-thumbnail.jpg"
                       onChange={event => change(slot.posisi, 'thumbnail_url', event.target.value)} />

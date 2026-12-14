@@ -704,3 +704,8 @@ button:not(:disabled) { cursor: pointer; }
   .sp--full .sp-screen { left: 50%; top: 50%; width: 100vh; width: 100dvh; height: 100vw; height: 100dvw;
     transform: translate(-50%, -50%) rotate(90deg); }
 }
+
+/* Google Drive videos play in Drive's own player; thumbnails fall back when the file is not public. */
+.drive-player { position: relative; aspect-ratio: 16 / 9; min-height: 200px; background: #000; }
+.drive-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-thumb-fallback { display: grid; place-items: center; width: 100%; height: 100%; aspect-ratio: 16 / 9; background: #1d4138; color: rgb(255 254 250 / 0.7); }

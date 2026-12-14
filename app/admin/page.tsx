@@ -5,7 +5,7 @@ import { BarChart3, BellRing, ClipboardList, FileText, Images, LayoutDashboard, 
 import { Brand, PageLoading } from '../components/atlas'
 import { accessLabels, membershipExpiry, membershipFeatures, requiredAccess, rupiah, type MembershipPlan } from '../lib/membership'
 import { supabase } from '../lib/supabase'
-import { getYouTubeVideoId } from '../lib/youtube'
+import { hasVideo, parseVideoSource, storedVideoSource } from '../lib/video-source'
 import { tryoutLevel, tryoutLevelLabels, tryoutLevelOptions, type TryoutLevelFilter } from '../lib/tryout-levels'
 import { predictionYear, tryoutCategories, tryoutCategory, tryoutCategoryLabel, tryoutCategoryLabels, type TryoutCategoryFilter } from '../lib/tryout-catalog'
 import { LandingVideoSettings } from './landing-videos'
@@ -1217,10 +1217,10 @@ const handleResetPassword = async (email: string) => {
               {showForm && (
                 <div className="bg-white border border-gray-200 rounded-xl p-5 mb-5">
                   <h3 className="font-bold text-gray-800 mb-1">{editData ? `Edit video ${editData.kode ?? ''}` : 'Tambah Video'}</h3>
-                  <p className="mb-4 text-xs text-gray-500">Kosongkan tautan YouTube agar video tampil sebagai &ldquo;Segera tayang&rdquo; di halaman siswa. Begitu tautan diisi, video langsung bisa ditonton.</p>
+                  <p className="mb-4 text-xs text-gray-500">Tautan bisa dari YouTube atau Google Drive (file Drive harus dibagikan &ldquo;Siapa saja yang memiliki link&rdquo;). Kosongkan tautan agar video tampil sebagai &ldquo;Segera tayang&rdquo; di halaman siswa. Begitu tautan diisi, video langsung bisa ditonton.</p>
                   <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 mb-3">
                     <label className="grid gap-1 text-xs font-semibold text-gray-600">Judul video{inp('Judul video', 'judul')}</label>
-                    <label className="grid gap-1 text-xs font-semibold text-gray-600">Tautan atau ID YouTube{inp('https://youtu.be/…', 'youtube_id')}</label>
+                    <label className="grid gap-1 text-xs font-semibold text-gray-600">Tautan YouTube atau Google Drive{inp('https://youtu.be/… atau https://drive.google.com/file/d/…', 'youtube_id')}</label>
                     <label className="grid gap-1 text-xs font-semibold text-gray-600">Topik / bab{sel('topik_id', topikList.map(t => ({ value: t.id, label: t.nama })), 'Pilih topik (opsional)')}</label>
                     <label className="grid gap-1 text-xs font-semibold text-gray-600">Tipe akses{sel('akses', mediaAccessOptions, 'Gratis')}</label>
                     <label className="grid gap-1 text-xs font-semibold text-gray-600">Kode video{inp('mis. B01-V01', 'kode')}</label>
@@ -1232,10 +1232,11 @@ const handleResetPassword = async (email: string) => {
                   </div>
                   <FormBtns onSave={() => {
                     const raw = typeof formData.youtube_id === 'string' ? formData.youtube_id.trim() : ''
-                    const youtubeId = raw ? getYouTubeVideoId(raw) : null
+                    const source = raw ? parseVideoSource(raw) : null
+                    const youtubeId = source ? storedVideoSource(source) : null
                     const title = typeof formData.judul === 'string' ? formData.judul.trim() : ''
                     if (!title) { alert('Judul video wajib diisi.'); return }
-                    if (raw && !youtubeId) { alert('Tautan atau ID YouTube tidak valid. Kosongkan bila video belum tayang.'); return }
+                    if (raw && !youtubeId) { alert('Tautan YouTube atau Google Drive tidak valid. Kosongkan bila video belum tayang.'); return }
 
                     void handleSave('video_pembelajaran', {
                       judul: title,
@@ -1256,8 +1257,8 @@ const handleResetPassword = async (email: string) => {
                 </div>
               )}
               <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
-                <span className="rounded-full bg-forest-100 px-3 py-1 font-semibold text-forest-700">{videoList.filter(v => getYouTubeVideoId(v.youtube_id)).length} tayang</span>
-                <span className="rounded-full bg-amber-100 px-3 py-1 font-semibold text-amber-900">{videoList.filter(v => !getYouTubeVideoId(v.youtube_id)).length} segera tayang</span>
+                <span className="rounded-full bg-forest-100 px-3 py-1 font-semibold text-forest-700">{videoList.filter(v => hasVideo(v.youtube_id)).length} tayang</span>
+                <span className="rounded-full bg-amber-100 px-3 py-1 font-semibold text-amber-900">{videoList.filter(v => !hasVideo(v.youtube_id)).length} segera tayang</span>
                 <label className="ml-auto inline-flex items-center gap-2 text-gray-600">
                   <input type="checkbox" checked={videoPendingOnly} onChange={e => setVideoPendingOnly(e.target.checked)} /> Tampilkan yang belum ada tautan saja
                 </label>
@@ -1270,8 +1271,8 @@ const handleResetPassword = async (email: string) => {
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-gray-50">
-                    {videoList.filter(v => !videoPendingOnly || !getYouTubeVideoId(v.youtube_id)).map(v => {
-                      const live = !!getYouTubeVideoId(v.youtube_id)
+                    {videoList.filter(v => !videoPendingOnly || !hasVideo(v.youtube_id)).map(v => {
+                      const live = !!hasVideo(v.youtube_id)
                       return (
                         <tr key={v.id} className="hover:bg-gray-50">
                           <td className="px-5 py-3 text-gray-500 text-xs font-mono whitespace-nowrap">{v.kode || '—'}</td>

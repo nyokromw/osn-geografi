@@ -5,7 +5,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { ArrowRight, BookOpen, Flame, Layers3, ListChecks, Lock } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { accessLabels, type AccessLevel } from '../lib/membership'
-import { getYouTubeVideoId } from '../lib/youtube'
+import { hasVideo } from '../lib/video-source'
 import { VideoChip, type LearningVideo } from './learning-video'
 
 type Materi = {
@@ -53,10 +53,10 @@ export function MateriSection({ topikId, onUpgrade, paketView }: {
       const linked = (links.data ?? []) as { id: number; video_ids: number[] }[]
       const ids = [...new Set(linked.flatMap(l => l.video_ids))]
       if (!ids.length) return
-      // RLS returns only videos the account may watch; unpublished ones (no YouTube link) are skipped.
+      // RLS returns only videos the account may watch; unpublished ones (no video link) are skipped.
       const { data } = await supabase.from('video_pembelajaran').select('id, judul, kode, youtube_id, deskripsi').in('id', ids)
       if (!active) return
-      const byId = new Map(((data ?? []) as LearningVideo[]).filter(v => getYouTubeVideoId(v.youtube_id)).map(v => [v.id, v]))
+      const byId = new Map(((data ?? []) as LearningVideo[]).filter(v => hasVideo(v.youtube_id)).map(v => [v.id, v]))
       setVideos(new Map(linked.map(l => [l.id, l.video_ids.flatMap(id => byId.get(id) ?? [])])))
     })
     return () => { active = false }

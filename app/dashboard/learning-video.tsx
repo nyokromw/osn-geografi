@@ -3,8 +3,8 @@
 import { useId, useRef, useState } from 'react'
 import { ChevronDown, Clock3, ExternalLink, Play, Sparkles, X } from 'lucide-react'
 import { accessLabels, requiredAccess } from '../lib/membership'
-import { getYouTubeVideoId } from '../lib/youtube'
-import { StudyPlayer } from '../components/study-player'
+import { parseVideoSource, videoProviderName, videoWatchUrl, type VideoSource } from '../lib/video-source'
+import { VideoEmbed, VideoThumb } from '../components/video-embed'
 
 export type LearningVideo = {
   id: number
@@ -25,16 +25,16 @@ export type LearningVideo = {
 
 type Topic = { id: number; nama: string; urutan?: number | null }
 
-/** A video row is "coming soon" while it has no valid YouTube link yet. */
-export const isComingSoon = (video: LearningVideo) => !getYouTubeVideoId(video.youtube_id)
+/** A video row is "coming soon" while it has no valid YouTube or Google Drive link yet. */
+export const isComingSoon = (video: LearningVideo) => !parseVideoSource(video.youtube_id)
 
 const isConcept = (video: LearningVideo) => /-V00$/.test(video.kode ?? '') || /^konsep dasar/i.test(video.judul)
 const seqNo = (video: LearningVideo) => { const m = /^B\d{2}-(\d{2})$/.exec(video.kode ?? ''); return m ? Number(m[1]) : null }
 const codeNo = (kode: string) => { const m = /^B\d{2}-(\d{2})$/.exec(kode); return m ? Number(m[1]) : null }
 const cleanTitle = (judul: string) => judul.replace(/^konsep dasar:\s*/i, '')
 
-function VideoPlayer({ video, id, dialog, titleId, playing, onClose }: {
-  video: LearningVideo; id: string; dialog: React.RefObject<HTMLDialogElement | null>; titleId: string; playing: boolean; onClose: () => void
+function VideoPlayer({ video, source, dialog, titleId, playing, onClose }: {
+  video: LearningVideo; source: VideoSource; dialog: React.RefObject<HTMLDialogElement | null>; titleId: string; playing: boolean; onClose: () => void
 }) {
   return (
     <dialog ref={dialog} aria-labelledby={titleId} onClose={onClose}
@@ -46,13 +46,13 @@ function VideoPlayer({ video, id, dialog, titleId, playing, onClose }: {
         </form>
       </div>
       <div className="bg-black">
-        {playing && <StudyPlayer videoId={id} title={video.judul} thumbnail={'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'} />}
+        {playing && <VideoEmbed source={source} title={video.judul} />}
       </div>
       {video.deskripsi && <p className="px-4 pt-3 text-sm text-[#fff7e7]/80">{video.deskripsi}</p>}
       <div className="flex justify-end px-4 py-3">
-        <a href={'https://www.youtube.com/watch?v=' + id} target="_blank" rel="noreferrer"
+        <a href={videoWatchUrl(source)} target="_blank" rel="noreferrer"
           className="inline-flex items-center gap-1.5 text-sm font-semibold hover:underline">
-          Buka di YouTube <ExternalLink size={14} aria-hidden="true" />
+          Buka di {videoProviderName(source)} <ExternalLink size={14} aria-hidden="true" />
         </a>
       </div>
     </dialog>
@@ -74,21 +74,21 @@ function usePlayer() {
 /** Compact "play" button that opens the same player dialog, for linking a video from elsewhere. */
 export function VideoChip({ video }: { video: LearningVideo }) {
   const player = usePlayer()
-  const id = getYouTubeVideoId(video.youtube_id)
-  if (!id) return null
+  const source = parseVideoSource(video.youtube_id)
+  if (!source) return null
   return (
     <>
       <button type="button" className="video-chip" aria-haspopup="dialog" onClick={player.open}>
         <Play size={13} fill="currentColor" aria-hidden="true" /> {cleanTitle(video.judul)}
       </button>
-      <VideoPlayer video={video} id={id} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
+      <VideoPlayer video={video} source={source} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
     </>
   )
 }
 
 export function LearningVideoCard({ video, lookup }: { video: LearningVideo; lookup?: Map<string, LearningVideo> }) {
   const player = usePlayer()
-  const id = getYouTubeVideoId(video.youtube_id)
+  const source = parseVideoSource(video.youtube_id)
   const access = requiredAccess(video, true)
   const concept = isConcept(video)
   const no = seqNo(video)
@@ -108,7 +108,7 @@ export function LearningVideoCard({ video, lookup }: { video: LearningVideo; loo
     </>
   )
 
-  if (!id) {
+  if (!source) {
     return (
       <article className="learn-card video-soon" aria-label={video.judul + ' — segera tayang'}>
         <div className="video-thumb video-soon-thumb" aria-hidden="true">
@@ -128,9 +128,7 @@ export function LearningVideoCard({ video, lookup }: { video: LearningVideo; loo
   return (
     <article className="learn-card">
       <button type="button" className="video-thumb" aria-label={'Putar ' + video.judul} aria-haspopup="dialog" onClick={player.open}>
-        {/* The thumbnail is loaded directly from YouTube. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={'https://img.youtube.com/vi/' + id + '/hqdefault.jpg'} alt="" loading="lazy" />
+        <VideoThumb source={source} alt="" loading="lazy" />
         <span className="video-thumb-play"><Play size={22} fill="currentColor" aria-hidden="true" /></span>
         {video.kode
           ? <span className="video-thumb-topic">{video.kode}</span>
@@ -145,20 +143,19 @@ export function LearningVideoCard({ video, lookup }: { video: LearningVideo; loo
           </button>
         </div>
       </div>
-      <VideoPlayer video={video} id={id} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
+      <VideoPlayer video={video} source={source} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
     </article>
   )
 }
 
 function Spotlight({ video }: { video: LearningVideo }) {
   const player = usePlayer()
-  const id = getYouTubeVideoId(video.youtube_id)
-  if (!id) return null
+  const source = parseVideoSource(video.youtube_id)
+  if (!source) return null
   return (
     <section className="video-spotlight" aria-label="Video terbaru">
       <button type="button" className="video-spotlight-thumb" onClick={player.open} aria-haspopup="dialog" aria-label={'Putar ' + video.judul}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={'https://img.youtube.com/vi/' + id + '/hqdefault.jpg'} alt="" />
+        <VideoThumb source={source} alt="" />
         <span className="video-thumb-play"><Play size={26} fill="currentColor" aria-hidden="true" /></span>
       </button>
       <div className="video-spotlight-body">
@@ -169,7 +166,7 @@ function Spotlight({ video }: { video: LearningVideo }) {
           <Play size={16} fill="currentColor" aria-hidden="true" /> Tonton sekarang
         </button>
       </div>
-      <VideoPlayer video={video} id={id} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
+      <VideoPlayer video={video} source={source} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
     </section>
   )
 }
