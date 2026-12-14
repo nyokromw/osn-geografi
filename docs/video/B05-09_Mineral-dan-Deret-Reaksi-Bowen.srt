@@ -1,0 +1,352 @@
+1
+00:00:03,000 --> 00:00:05,990
+Di banyak pantai, pasirnya berwarna putih kekuningan.
+
+2
+00:00:06,500 --> 00:00:09,360
+Kalau diperiksa dengan kaca pembesar, sebagian besar butirnya adalah satu
+
+3
+00:00:09,410 --> 00:00:11,040
+mineral yang sama, yaitu kuarsa.
+
+4
+00:00:11,280 --> 00:00:16,040
+Padahal batuan asalnya bisa berupa campuran banyak mineral.
+
+5
+00:00:16,060 --> 00:00:17,140
+Ke mana mineral-mineral lainnya?
+
+6
+00:00:17,550 --> 00:00:23,330
+Jawabannya ada pada urutan mineral itu membeku dari magma.
+
+7
+00:00:23,510 --> 00:00:24,400
+Kita bahas:
+
+8
+00:00:24,440 --> 00:00:27,230
+mineral dan deret reaksi Bowen.
+
+9
+00:00:27,710 --> 00:00:33,700
+Mineral adalah zat padat anorganik yang terbentuk secara alami, memiliki
+
+10
+00:00:33,750 --> 00:00:39,150
+komposisi kimia tertentu, dan memiliki struktur kristal yang teratur.
+
+11
+00:00:39,400 --> 00:00:41,850
+Keempat syarat ini harus terpenuhi semua.
+
+12
+00:00:42,310 --> 00:00:45,550
+Batuan adalah kumpulan satu atau lebih mineral.
+
+13
+00:00:45,820 --> 00:00:50,580
+Jadi mineral adalah bahan penyusun, sedangkan batuan adalah campurannya.
+
+14
+00:00:51,060 --> 00:00:54,970
+Lebih dari sembilan puluh persen kerak Bumi tersusun atas mineral silikat,
+
+15
+00:00:55,020 --> 00:00:57,320
+yaitu gabungan silikon dan oksigen.
+
+16
+00:00:57,420 --> 00:01:02,910
+Contohnya kuarsa, feldspar, mika, amfibol, piroksen, dan olivin.
+
+17
+00:01:03,210 --> 00:01:07,750
+Kelompok lainnya adalah karbonat seperti kalsit dan dolomit, oksida seperti
+
+18
+00:01:07,800 --> 00:01:12,810
+hematit dan magnetit, sulfida seperti pirit dan galena, serta sulfat seperti
+
+19
+00:01:12,860 --> 00:01:13,470
+gipsum.
+
+20
+00:01:14,050 --> 00:01:18,490
+Untuk mengenali mineral, ahli geologi memakai sifat fisiknya:
+
+21
+00:01:18,560 --> 00:01:23,140
+warna, cerat atau warna serbuknya, kilap, belahan dan pecahan, berat jenis,
+
+22
+00:01:23,190 --> 00:01:24,360
+dan kekerasan.
+
+23
+00:01:24,820 --> 00:01:29,210
+Kekerasan diukur dengan skala Mohs, dari satu sampai sepuluh:
+
+24
+00:01:29,260 --> 00:01:35,670
+talk, gipsum, kalsit, fluorit, apatit, ortoklas, kuarsa, topaz, korundum,
+
+25
+00:01:35,720 --> 00:01:36,850
+dan intan.
+
+26
+00:01:37,240 --> 00:01:41,320
+Sebagai pembanding, kuku jari kekerasannya sekitar dua koma lima, koin tembaga
+
+27
+00:01:41,370 --> 00:01:44,610
+sekitar tiga koma lima, dan kaca sekitar lima koma lima.
+
+28
+00:01:44,890 --> 00:01:49,330
+Jadi mineral yang bisa digores kuku adalah talk dan gipsum, sedangkan kuarsa
+
+29
+00:01:49,380 --> 00:01:50,710
+bisa menggores kaca.
+
+30
+00:01:51,190 --> 00:01:54,790
+Sekarang deret reaksi Bowen (Bowen's reaction series).
+
+31
+00:01:55,190 --> 00:01:59,350
+Saat magma mendingin, mineral tidak membeku bersamaan, tapi berurutan.
+
+32
+00:01:59,790 --> 00:02:03,730
+Pada suhu tinggi, sekitar seribu dua ratus derajat Celsius, terbentuk mineral
+
+33
+00:02:03,780 --> 00:02:06,870
+mafik yang kaya besi dan magnesium, dan warnanya gelap.
+
+34
+00:02:07,330 --> 00:02:11,690
+Urutannya olivin, piroksen, amfibol, lalu biotit.
+
+35
+00:02:12,220 --> 00:02:16,100
+Pada setiap tahap terbentuk mineral yang berbeda, sehingga cabang ini disebut
+
+36
+00:02:16,150 --> 00:02:17,420
+seri tidak kontinu.
+
+37
+00:02:17,730 --> 00:02:22,520
+Bersamaan dengan itu, mineral plagioklas berubah komposisi secara bertahap,
+
+38
+00:02:22,570 --> 00:02:25,300
+dari kaya kalsium menjadi kaya natrium.
+
+39
+00:02:25,450 --> 00:02:27,560
+Cabang ini disebut seri kontinu.
+
+40
+00:02:27,960 --> 00:02:31,990
+Pada suhu paling rendah, sekitar tujuh ratus derajat, terbentuk mineral
+
+41
+00:02:32,040 --> 00:02:33,800
+felsik yang berwarna terang:
+
+42
+00:02:34,040 --> 00:02:37,470
+K-feldspar, muskovit, dan terakhir kuarsa.
+
+43
+00:02:37,760 --> 00:02:41,830
+Bagian yang paling sering diuji adalah hubungan deret Bowen dengan pelapukan,
+
+44
+00:02:41,880 --> 00:02:43,460
+yang disebut prinsip Goldich.
+
+45
+00:02:43,670 --> 00:02:48,060
+Mineral yang membeku pada suhu paling tinggi paling tidak stabil di permukaan
+
+46
+00:02:48,110 --> 00:02:52,410
+Bumi, karena kondisi permukaan sangat jauh dari kondisi saat ia terbentuk.
+
+47
+00:02:52,580 --> 00:02:54,480
+Olivin paling mudah lapuk.
+
+48
+00:02:54,620 --> 00:02:57,550
+Kuarsa yang membeku terakhir paling tahan lapuk.
+
+49
+00:02:57,810 --> 00:03:02,640
+Itulah sebabnya pasir sungai dan pasir pantai umumnya didominasi kuarsa,
+
+50
+00:03:02,690 --> 00:03:06,730
+dan batuan kaya kuarsa membentuk punggungan yang tahan erosi.
+
+51
+00:03:07,400 --> 00:03:09,370
+Sekarang contoh soal OSN.
+
+52
+00:03:09,560 --> 00:03:14,560
+Pasir di banyak pantai didominasi butiran kuarsa, walaupun batuan asalnya
+
+53
+00:03:14,610 --> 00:03:17,000
+mengandung olivin, piroksen, dan feldspar.
+
+54
+00:03:17,290 --> 00:03:19,100
+Penjelasan yang paling tepat adalah?
+
+55
+00:03:19,520 --> 00:03:23,770
+Pilihannya kuarsa terbentuk pada suhu paling tinggi sehingga paling keras,
+
+56
+00:03:23,820 --> 00:03:27,830
+kuarsa membeku paling akhir dalam deret Bowen sehingga paling stabil dan
+
+57
+00:03:27,880 --> 00:03:32,530
+tahan lapuk, olivin terbawa angin ke laut lepas, kuarsa terbentuk dari cangkang
+
+58
+00:03:32,580 --> 00:03:36,450
+organisme laut, atau feldspar berubah menjadi kuarsa di pantai.
+
+59
+00:03:36,790 --> 00:03:37,780
+Coba jawab dulu.
+
+60
+00:03:37,800 --> 00:03:46,480
+Jawabannya kuarsa membeku paling akhir dalam deret Bowen sehingga paling
+
+61
+00:03:46,530 --> 00:03:47,830
+stabil dan tahan lapuk.
+
+62
+00:03:47,850 --> 00:03:52,060
+Olivin dan piroksen lapuk lebih dulu, dan feldspar lapuk menjadi lempung
+
+63
+00:03:52,110 --> 00:03:53,180
+yang terbawa air.
+
+64
+00:03:53,200 --> 00:03:56,580
+Yang tersisa sebagai butiran pasir adalah kuarsa.
+
+65
+00:03:56,600 --> 00:03:58,380
+Sekarang dua jebakan.
+
+66
+00:03:58,400 --> 00:03:59,480
+Jebakan pertama:
+
+67
+00:03:59,500 --> 00:04:02,380
+menganggap kuarsa terbentuk pada suhu paling tinggi.
+
+68
+00:04:02,400 --> 00:04:03,680
+Kebalikannya.
+
+69
+00:04:03,700 --> 00:04:08,100
+Olivin terbentuk paling awal pada suhu tertinggi, kuarsa paling akhir pada
+
+70
+00:04:08,150 --> 00:04:09,110
+suhu terendah.
+
+71
+00:04:09,490 --> 00:04:10,350
+Jebakan kedua:
+
+72
+00:04:10,370 --> 00:04:13,870
+menganggap warna adalah ciri mineral yang paling andal.
+
+73
+00:04:14,070 --> 00:04:16,340
+Warna mudah berubah karena pengotor.
+
+74
+00:04:16,500 --> 00:04:20,840
+Cerat, belahan, dan kekerasan jauh lebih andal untuk identifikasi.
+
+75
+00:04:21,590 --> 00:04:22,490
+Ringkasannya.
+
+76
+00:04:22,900 --> 00:04:28,530
+Mineral adalah zat padat anorganik, alami, berkomposisi tertentu, dan berkristal
+
+77
+00:04:28,580 --> 00:04:31,800
+teratur, sedangkan batuan adalah kumpulan mineral.
+
+78
+00:04:32,240 --> 00:04:35,230
+Lebih dari sembilan puluh persen kerak berupa silikat.
+
+79
+00:04:35,720 --> 00:04:40,380
+Skala Mohs mengurutkan kekerasan dari talk sampai intan, dengan kuarsa bernilai
+
+80
+00:04:40,430 --> 00:04:40,950
+tujuh.
+
+81
+00:04:41,490 --> 00:04:46,420
+Deret Bowen dimulai dari mineral mafik bersuhu tinggi seperti olivin sampai
+
+82
+00:04:46,470 --> 00:04:50,970
+mineral felsik bersuhu rendah seperti kuarsa, dan mineral yang membeku terakhir
+
+83
+00:04:51,020 --> 00:04:52,260
+paling tahan lapuk.
+
+84
+00:04:52,870 --> 00:04:55,450
+Latihan soalnya ada di OSNGEO.
+
+85
+00:04:55,480 --> 00:05:00,000
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+86
+00:05:00,050 --> 00:05:00,610
+Lahan.
+
+87
+00:05:00,950 --> 00:05:06,260
+Di video berikutnya, kita lihat bagaimana mineral dan batuan terus berubah
+
+88
+00:05:06,310 --> 00:05:08,420
+wujud dalam siklus batuan.
+

@@ -1,0 +1,23 @@
+Di banyak pantai, pasirnya berwarna putih kekuningan. Kalau diperiksa dengan kaca pembesar, sebagian besar butirnya adalah satu mineral yang sama, yaitu kuarsa. Padahal batuan asalnya bisa berupa campuran banyak mineral. Ke mana mineral-mineral lainnya? Jawabannya ada pada urutan mineral itu membeku dari magma. Kita bahas: mineral dan deret reaksi Bowen.
+
+Mineral adalah zat padat anorganik yang terbentuk secara alami, memiliki komposisi kimia tertentu, dan memiliki struktur kristal yang teratur. Keempat syarat ini harus terpenuhi semua. Batuan adalah kumpulan satu atau lebih mineral. Jadi mineral adalah bahan penyusun, sedangkan batuan adalah campurannya.
+
+Lebih dari sembilan puluh persen kerak Bumi tersusun atas mineral silikat, yaitu gabungan silikon dan oksigen. Contohnya kuarsa, feldspar, mika, amfibol, piroksen, dan olivin. Kelompok lainnya adalah karbonat seperti kalsit dan dolomit, oksida seperti hematit dan magnetit, sulfida seperti pirit dan galena, serta sulfat seperti gipsum.
+
+Untuk mengenali mineral, ahli geologi memakai sifat fisiknya: warna, cerat atau warna serbuknya, kilap, belahan dan pecahan, berat jenis, dan kekerasan. Kekerasan diukur dengan skala Mohs, dari satu sampai sepuluh: talk, gipsum, kalsit, fluorit, apatit, ortoklas, kuarsa, topaz, korundum, dan intan. Sebagai pembanding, kuku jari kekerasannya sekitar dua koma lima, koin tembaga sekitar tiga koma lima, dan kaca sekitar lima koma lima. Jadi mineral yang bisa digores kuku adalah talk dan gipsum, sedangkan kuarsa bisa menggores kaca.
+
+Sekarang deret reaksi Bowen (Bowen's reaction series). Saat magma mendingin, mineral tidak membeku bersamaan, tapi berurutan. Pada suhu tinggi, sekitar seribu dua ratus derajat Celsius, terbentuk mineral mafik yang kaya besi dan magnesium, dan warnanya gelap. Urutannya olivin, piroksen, amfibol, lalu biotit. Pada setiap tahap terbentuk mineral yang berbeda, sehingga cabang ini disebut seri tidak kontinu. Bersamaan dengan itu, mineral plagioklas berubah komposisi secara bertahap, dari kaya kalsium menjadi kaya natrium. Cabang ini disebut seri kontinu. Pada suhu paling rendah, sekitar tujuh ratus derajat, terbentuk mineral felsik yang berwarna terang: K-feldspar, muskovit, dan terakhir kuarsa.
+
+Bagian yang paling sering diuji adalah hubungan deret Bowen dengan pelapukan, yang disebut prinsip Goldich. Mineral yang membeku pada suhu paling tinggi paling tidak stabil di permukaan Bumi, karena kondisi permukaan sangat jauh dari kondisi saat ia terbentuk. Olivin paling mudah lapuk. Kuarsa yang membeku terakhir paling tahan lapuk. Itulah sebabnya pasir sungai dan pasir pantai umumnya didominasi kuarsa, dan batuan kaya kuarsa membentuk punggungan yang tahan erosi.
+
+Sekarang contoh soal OSN. Pasir di banyak pantai didominasi butiran kuarsa, walaupun batuan asalnya mengandung olivin, piroksen, dan feldspar. Penjelasan yang paling tepat adalah? Pilihannya kuarsa terbentuk pada suhu paling tinggi sehingga paling keras, kuarsa membeku paling akhir dalam deret Bowen sehingga paling stabil dan tahan lapuk, olivin terbawa angin ke laut lepas, kuarsa terbentuk dari cangkang organisme laut, atau feldspar berubah menjadi kuarsa di pantai. Coba jawab dulu.
+
+Jawabannya kuarsa membeku paling akhir dalam deret Bowen sehingga paling stabil dan tahan lapuk. Olivin dan piroksen lapuk lebih dulu, dan feldspar lapuk menjadi lempung yang terbawa air. Yang tersisa sebagai butiran pasir adalah kuarsa.
+
+Sekarang dua jebakan. Jebakan pertama: menganggap kuarsa terbentuk pada suhu paling tinggi. Kebalikannya. Olivin terbentuk paling awal pada suhu tertinggi, kuarsa paling akhir pada suhu terendah.
+
+Jebakan kedua: menganggap warna adalah ciri mineral yang paling andal. Warna mudah berubah karena pengotor. Cerat, belahan, dan kekerasan jauh lebih andal untuk identifikasi.
+
+Ringkasannya. Mineral adalah zat padat anorganik, alami, berkomposisi tertentu, dan berkristal teratur, sedangkan batuan adalah kumpulan mineral. Lebih dari sembilan puluh persen kerak berupa silikat. Skala Mohs mengurutkan kekerasan dari talk sampai intan, dengan kuarsa bernilai tujuh. Deret Bowen dimulai dari mineral mafik bersuhu tinggi seperti olivin sampai mineral felsik bersuhu rendah seperti kuarsa, dan mineral yang membeku terakhir paling tahan lapuk.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita lihat bagaimana mineral dan batuan terus berubah wujud dalam siklus batuan.
