@@ -1,0 +1,25 @@
+Lempeng tempat kamu berdiri sekarang sedang bergerak. Kecepatannya beberapa sentimeter per tahun, kira-kira secepat kuku jarimu tumbuh. Pelan sekali, tapi dalam puluhan juta tahun cukup untuk membuka samudra selebar Atlantik. Pertanyaan yang dulu tidak bisa dijawab Wegener adalah: apa mesinnya? Kita bahas: gaya penggerak lempeng.
+
+Mesin utamanya adalah panas dari dalam Bumi. Panas ini membuat mantel bergerak sangat lambat melalui arus konveksi (mantle convection). Prinsipnya sama seperti air yang direbus: bagian yang panas mengembang, menjadi lebih ringan, lalu naik, sedangkan bagian yang dingin lebih rapat, lalu turun. Di mantel, gerakan ini terjadi pada batuan padat yang bersifat plastis, dengan kecepatan hanya beberapa sentimeter per tahun. Arus konveksi membawa panas dari dalam ke atas, dan menjadi latar dari seluruh gerak lempeng.
+
+Tapi pemahaman modern menunjukkan bahwa lempeng tidak sekadar terbawa arus seperti rakit di sungai. Ada dua gaya lain yang bekerja langsung pada lempeng itu sendiri.
+
+Gaya pertama adalah tarikan lempeng (slab pull). Kerak samudra yang baru terbentuk di punggung masih panas. Makin lama dan makin jauh dari punggung, ia makin dingin, makin tebal, dan makin rapat. Akhirnya, kerak samudra tua menjadi lebih rapat daripada astenosfer di bawahnya, sehingga tenggelam di zona subduksi. Bagian yang tenggelam ini menarik sisa lempeng di belakangnya, seperti taplak meja yang ujungnya menjuntai dan menarik seluruh taplak ke bawah. Tarikan lempeng dianggap sebagai gaya penggerak terbesar.
+
+Gaya kedua adalah dorongan punggung (ridge push). Punggung tengah samudra berdiri lebih tinggi daripada dasar samudra di sekitarnya, karena batuannya masih panas dan mengembang. Akibatnya, lempeng di kedua sisinya cenderung meluncur menjauhi punggung karena gravitasi, seperti benda yang meluncur turun dari lereng yang sangat landai. Jadi dorongan punggung bukan magma yang mendorong dari bawah, melainkan gravitasi.
+
+Ketiga gaya ini menjelaskan kenapa laju lempeng berbeda-beda. Lempeng yang tepinya banyak menunjam di zona subduksi bergerak paling cepat. Lempeng Pasifik, yang dikelilingi zona subduksi, bergerak sekitar sepuluh sentimeter per tahun. Lempeng Eurasia, yang hampir tidak punya tepi yang menunjam, hanya bergerak sekitar dua sentimeter per tahun. Ini salah satu bukti bahwa tarikan lempeng memang gaya yang dominan.
+
+Ingat juga gagasan Wegener. Ia menduga benua bergerak karena gaya sentrifugal rotasi Bumi dan pasang surut. Kedua gaya itu nyata, tapi terlalu lemah untuk menggeser lempeng setebal puluhan kilometer. Karena itulah teorinya ditolak, sampai pemekaran dasar samudra dan konsep subduksi ditemukan.
+
+Sekarang contoh soal OSN. Lempeng Pasifik bergerak jauh lebih cepat daripada Lempeng Eurasia. Penjelasan yang paling tepat adalah? Pilihannya Lempeng Pasifik lebih dekat ke khatulistiwa sehingga gaya sentrifugalnya besar, Lempeng Pasifik banyak ditarik oleh lempeng samudra yang menunjam di tepinya, Lempeng Eurasia tersusun atas kerak samudra yang berat, pasang surut di Samudra Pasifik lebih kuat, atau Lempeng Pasifik tidak memiliki punggung tengah samudra. Coba jawab dulu.
+
+Jawabannya Lempeng Pasifik banyak ditarik oleh lempeng samudra yang menunjam di tepinya. Lempeng Pasifik dikelilingi zona subduksi, dari Jepang dan Mariana sampai Tonga, sehingga tarikan lempengnya besar. Gaya sentrifugal dan pasang surut terlalu lemah, dan Lempeng Eurasia sebagian besar adalah kerak benua.
+
+Sekarang dua jebakan. Jebakan pertama: menyebut arus konveksi mantel sebagai gaya penggerak terbesar. Konveksi adalah sumber panasnya, tapi gaya yang paling besar menurut pemahaman modern adalah tarikan lempeng.
+
+Jebakan kedua: mengira dorongan punggung berarti magma mendorong lempeng dari bawah. Dorongan punggung adalah gravitasi: lempeng meluncur menjauhi punggung yang lebih tinggi.
+
+Ringkasannya. Gerak lempeng digerakkan oleh tiga hal. Arus konveksi mantel membawa panas dari dalam. Tarikan lempeng terjadi saat kerak samudra tua yang rapat tenggelam di zona subduksi, dan ini gaya terbesar. Dorongan punggung terjadi karena gravitasi pada punggung tengah samudra yang tinggi. Lempeng yang banyak menunjam, seperti Lempeng Pasifik, bergerak paling cepat.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita lihat apa yang terjadi di batas-batas lempeng: saat lempeng saling menjauh dan saat lempeng saling bertabrakan.
