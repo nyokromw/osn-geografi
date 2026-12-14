@@ -5,7 +5,7 @@ import { History, Play, RotateCcw } from 'lucide-react'
 import { supabase } from '../../lib/supabase'
 import { getUserStatus } from '../../lib/checkAkses'
 import { bisaAkses, requiredAccess } from '../../lib/membership'
-import { PageLoading, WorkspaceHeader } from '../../components/atlas'
+import { Notice, PageLoading, WorkspaceHeader } from '../../components/atlas'
 import { ExamResults, ExamScreen, formatTime, type ExamScore, type Question, type SaveState } from '../../components/exam'
 import { UpgradeOffer } from '../../components/upgrade-offer'
 import { NextStep, RankCard, type Rank } from '../../components/next-step'
@@ -37,6 +37,7 @@ export default function TryoutPage() {
   const paketId = Number(params.id)
 
   const [loading, setLoading] = useState(true)
+  const [loadError, setLoadError] = useState(false)
   const [paket, setPaket] = useState<any>(null)
   const [soalList, setSoalList] = useState<Question[]>([])
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -62,10 +63,12 @@ export default function TryoutPage() {
       if (!user) { router.push('/login'); return }
       setUserId(user.id)
 
-      const { data: p } = await supabase.from('paket_to').select('*').eq('id', paketId).single()
+      const [{ data: p }, statusUser] = await Promise.all([
+        supabase.from('paket_to').select('*').eq('id', paketId).single(),
+        getUserStatus(user.id),
+      ])
       if (!p || p.status !== 'aktif') { router.push('/dashboard'); return }
 
-      const statusUser = await getUserStatus(user.id)
       if (!bisaAkses(statusUser, requiredAccess(p))) {
         router.push('/dashboard?akses=ditolak')
         return
@@ -73,11 +76,12 @@ export default function TryoutPage() {
       setAccess(statusUser)
       setPaket(p)
 
-      const [{ data: soal }, { data: saved }] = await Promise.all([
+      const [{ data: soal, error: soalError }, { data: saved }] = await Promise.all([
         supabase.from('soal').select('*').eq('paket_id', paketId).order('id'),
         supabase.from('progres_tryout').select('jawaban, nomor, sisa_detik, updated_at')
           .eq('user_id', user.id).eq('paket_id', paketId).maybeSingle(),
       ])
+      if (soalError) throw soalError
       setSoalList(soal || [])
 
       // Server progress wins (it follows the student across devices); this browser's copy is a fallback.
@@ -91,7 +95,7 @@ export default function TryoutPage() {
       }
       setLoading(false)
     }
-    init()
+    void init().catch(() => { setLoadError(true); setLoading(false) })
   }, [paketId]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const saveProgress = useCallback(async () => {
@@ -178,6 +182,10 @@ export default function TryoutPage() {
   }, [saveProgress, router, paketId])
 
   if (loading) return <PageLoading>Memuat soal…</PageLoading>
+  if (loadError) return <main className="atlas-container atlas-work-content">
+    <Notice error>Soal gagal dimuat. Periksa koneksi, lalu coba lagi.</Notice>
+    <button type="button" className="atlas-button mt-4" onClick={() => window.location.reload()}>Coba lagi</button>
+  </main>
 
   const title = paket?.nama || 'Tryout'
   if (submitted && hasil) return (

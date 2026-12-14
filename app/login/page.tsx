@@ -1,14 +1,15 @@
 'use client'
 
 import Link from 'next/link'
-import { useSearchParams } from 'next/navigation'
-import { Suspense, useState, type FormEvent } from 'react'
+import { useRouter, useSearchParams } from 'next/navigation'
+import { Suspense, useEffect, useState, type FormEvent } from 'react'
 import { AuthShell, Notice, PageLoading } from '../components/atlas'
 import { supabase } from '../lib/supabase'
 import { authHref, safePaymentReturn } from '../lib/checkout'
 import { loginEmail } from '../lib/kelas'
 
 function LoginForm() {
+  const router = useRouter()
   const searchParams = useSearchParams()
   const next = safePaymentReturn(searchParams.get('next'))
   const [email, setEmail] = useState('')
@@ -17,6 +18,8 @@ function LoginForm() {
   const [showForgot, setShowForgot] = useState(false)
   const [loading, setLoading] = useState(false)
   const [notice, setNotice] = useState<{ message: string; error: boolean } | null>(null)
+
+  useEffect(() => { router.prefetch(next) }, [next, router])
 
   const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
@@ -39,7 +42,7 @@ function LoginForm() {
       } else {
         const { error } = await supabase.auth.signInWithPassword({ email: loginEmail(email), password })
         if (error) setNotice({ message: 'Email/username atau kata sandi salah.', error: true })
-        else window.location.href = next
+        else router.replace(next)
       }
     } catch {
       setNotice({ message: 'Terjadi gangguan koneksi. Coba lagi.', error: true })
