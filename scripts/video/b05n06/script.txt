@@ -1,0 +1,29 @@
+Titik terdalam di permukaan Bumi ada di Palung Mariana, di Samudra Pasifik. Dalamnya hampir sebelas ribu meter. Kalau Gunung Everest dimasukkan ke sana, puncaknya masih terendam lebih dari dua kilometer. Palung sedalam itu tidak terbentuk oleh erosi. Ia terbentuk karena satu lempeng menukik ke bawah lempeng lain. Kita bahas: batas lempeng divergen dan konvergen.
+
+Teori tektonik lempeng (plate tectonics) menyatukan apungan benua dan pemekaran dasar samudra. Litosfer terbagi atas tujuh lempeng besar, yaitu Pasifik, Amerika Utara, Eurasia, Afrika, Antarktika, Indo-Australia, dan Amerika Selatan, ditambah lempeng-lempeng kecil seperti Filipina, Nazca, dan Karibia. Hampir semua gempa, gunung api, dan pegunungan muda berada di batas-batasnya.
+
+Batas pertama adalah batas divergen (divergent boundary), tempat lempeng saling menjauh. Di samudra, magma naik dan membentuk kerak baru di punggung tengah samudra, seperti Punggung Atlantik Tengah dan Islandia. Di benua, kerak benua retak dan amblas membentuk lembah retakan (rift valley), seperti Lembah Retak Afrika Timur. Kalau retakan terus melebar, laut masuk, seperti Laut Merah sekarang.
+
+Batas kedua adalah batas konvergen (convergent boundary), tempat lempeng saling mendekat. Hasilnya bergantung pada jenis kerak yang bertemu, jadi selalu tentukan jenis keraknya dulu.
+
+Kalau kerak samudra bertemu kerak benua, kerak samudra yang lebih rapat menunjam ke bawah. Ini disebut subduksi (subduction). Terbentuk palung di laut dan busur gunung api di daratan. Contohnya Palung Sunda dengan gunung api Sumatra, Jawa, Bali, sampai Lombok, serta Pegunungan Andes.
+
+Kalau kerak samudra bertemu kerak samudra, salah satunya menunjam, dan terbentuk palung serta busur kepulauan gunung api. Contohnya Palung Mariana, tempat Lempeng Pasifik menunjam di bawah Lempeng Filipina, serta busur kepulauan Jepang dan Aleut.
+
+Kalau kerak benua bertemu kerak benua, keduanya terlalu ringan untuk menunjam dalam. Keraknya terlipat, tersesarkan, dan menebal, membentuk pegunungan tinggi. Ini disebut kolisi (collision). Contohnya Himalaya dari tumbukan India dan Eurasia, Alpen, dan Pegunungan Tengah Papua.
+
+Sekarang lihat zona subduksi lebih dekat. Lempeng yang menunjam membentuk bidang miring tempat pusat-pusat gempa makin dalam ke arah daratan. Ini disebut zona Wadati–Benioff. Pada kedalaman sekitar seratus sampai seratus lima puluh kilometer, air yang terbawa lempeng menunjam menurunkan titik lebur mantel di atasnya. Mantel meleleh sebagian, magma naik, dan terbentuk busur gunung api yang sejajar palung.
+
+Susunan bentang lahannya dari laut ke darat selalu sama: palung, lalu prisma akresi atau punggung busur luar, lalu cekungan busur muka, lalu busur gunung api, dan terakhir cekungan busur belakang. Di barat Sumatra, Pulau Simeulue, Nias, dan Mentawai adalah punggung busur luar. Pulau-pulau itu terbentuk dari sedimen yang terkerok dan terlipat di depan lempeng yang menunjam, bukan dari gunung api.
+
+Sekarang contoh soal OSN. Pada penampang dari Samudra Hindia ke Pulau Sumatra, urutan bentang lahan yang benar adalah? Pilihannya palung, busur gunung api, prisma akresi, cekungan busur muka; atau palung, prisma akresi, cekungan busur muka, busur gunung api; atau prisma akresi, palung, busur gunung api, cekungan busur muka; atau busur gunung api, palung, prisma akresi, cekungan busur belakang; atau palung, cekungan busur belakang, busur gunung api, prisma akresi. Coba jawab dulu.
+
+Jawabannya palung, prisma akresi, cekungan busur muka, lalu busur gunung api. Busur gunung api berada jauh di daratan, karena magma baru terbentuk setelah lempeng menunjam sampai kedalaman seratus kilometer lebih.
+
+Sekarang dua jebakan. Jebakan pertama: menyebut Palung Mariana hasil pertemuan samudra dengan benua. Palung Mariana hasil subduksi samudra dengan samudra, jadi yang terbentuk adalah busur kepulauan.
+
+Jebakan kedua: mencari gunung api di Himalaya. Kerak benua yang bertumbukan tidak menunjam dalam, sehingga tidak ada magma busur. Himalaya adalah pegunungan lipatan tanpa gunung api aktif.
+
+Ringkasannya. Batas divergen membentuk punggung tengah samudra dan lembah retakan. Batas konvergen samudra dengan benua membentuk palung dan busur gunung api, samudra dengan samudra membentuk palung dan busur kepulauan, dan benua dengan benua membentuk pegunungan lipatan tanpa gunung api. Zona Wadati–Benioff menandai lempeng yang menunjam, dan susunan dari laut ke darat adalah palung, prisma akresi, cekungan busur muka, busur gunung api, dan cekungan busur belakang.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita lihat batas lempeng yang saling bergeser, gunung api yang muncul di tengah lempeng, dan siklus hidup sebuah samudra.

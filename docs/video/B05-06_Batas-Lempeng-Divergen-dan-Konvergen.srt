@@ -1,0 +1,368 @@
+1
+00:00:03,000 --> 00:00:07,380
+Titik terdalam di permukaan Bumi ada di Palung Mariana, di Samudra Pasifik.
+
+2
+00:00:07,760 --> 00:00:10,030
+Dalamnya hampir sebelas ribu meter.
+
+3
+00:00:10,420 --> 00:00:13,770
+Kalau Gunung Everest dimasukkan ke sana, puncaknya masih terendam lebih
+
+4
+00:00:13,820 --> 00:00:15,150
+dari dua kilometer.
+
+5
+00:00:15,610 --> 00:00:18,710
+Palung sedalam itu tidak terbentuk oleh erosi.
+
+6
+00:00:18,780 --> 00:00:21,880
+Ia terbentuk karena satu lempeng menukik ke bawah lempeng lain.
+
+7
+00:00:22,200 --> 00:00:23,100
+Kita bahas:
+
+8
+00:00:23,120 --> 00:00:25,220
+batas lempeng divergen dan konvergen.
+
+9
+00:00:26,100 --> 00:00:30,390
+Teori tektonik lempeng (plate tectonics) menyatukan apungan benua dan pemekaran
+
+10
+00:00:30,440 --> 00:00:31,460
+dasar samudra.
+
+11
+00:00:31,840 --> 00:00:37,120
+Litosfer terbagi atas tujuh lempeng besar, yaitu Pasifik, Amerika Utara,
+
+12
+00:00:37,170 --> 00:00:41,740
+Eurasia, Afrika, Antarktika, Indo-Australia, dan Amerika Selatan, ditambah
+
+13
+00:00:41,790 --> 00:00:45,300
+lempeng-lempeng kecil seperti Filipina, Nazca, dan Karibia.
+
+14
+00:00:45,580 --> 00:00:49,610
+Hampir semua gempa, gunung api, dan pegunungan muda berada di batas-batasnya.
+
+15
+00:00:49,950 --> 00:00:53,500
+Batas pertama adalah batas divergen (divergent boundary), tempat lempeng
+
+16
+00:00:53,550 --> 00:00:54,590
+saling menjauh.
+
+17
+00:00:54,820 --> 00:00:58,640
+Di samudra, magma naik dan membentuk kerak baru di punggung tengah samudra,
+
+18
+00:00:58,690 --> 00:01:01,230
+seperti Punggung Atlantik Tengah dan Islandia.
+
+19
+00:01:01,590 --> 00:01:05,970
+Di benua, kerak benua retak dan amblas membentuk lembah retakan (rift valley),
+
+20
+00:01:06,020 --> 00:01:07,900
+seperti Lembah Retak Afrika Timur.
+
+21
+00:01:08,130 --> 00:01:11,830
+Kalau retakan terus melebar, laut masuk, seperti Laut Merah sekarang.
+
+22
+00:01:12,200 --> 00:01:15,600
+Batas kedua adalah batas konvergen (convergent boundary), tempat lempeng
+
+23
+00:01:15,650 --> 00:01:16,610
+saling mendekat.
+
+24
+00:01:16,880 --> 00:01:20,370
+Hasilnya bergantung pada jenis kerak yang bertemu, jadi selalu tentukan
+
+25
+00:01:20,420 --> 00:01:21,530
+jenis keraknya dulu.
+
+26
+00:01:22,010 --> 00:01:25,390
+Kalau kerak samudra bertemu kerak benua, kerak samudra yang lebih rapat
+
+27
+00:01:25,440 --> 00:01:26,520
+menunjam ke bawah.
+
+28
+00:01:26,690 --> 00:01:29,120
+Ini disebut subduksi (subduction).
+
+29
+00:01:29,530 --> 00:01:32,450
+Terbentuk palung di laut dan busur gunung api di daratan.
+
+30
+00:01:32,620 --> 00:01:37,090
+Contohnya Palung Sunda dengan gunung api Sumatra, Jawa, Bali, sampai Lombok,
+
+31
+00:01:37,140 --> 00:01:38,830
+serta Pegunungan Andes.
+
+32
+00:01:39,190 --> 00:01:43,200
+Kalau kerak samudra bertemu kerak samudra, salah satunya menunjam, dan terbentuk
+
+33
+00:01:43,250 --> 00:01:45,420
+palung serta busur kepulauan gunung api.
+
+34
+00:01:45,750 --> 00:01:49,640
+Contohnya Palung Mariana, tempat Lempeng Pasifik menunjam di bawah Lempeng
+
+35
+00:01:49,690 --> 00:01:52,550
+Filipina, serta busur kepulauan Jepang dan Aleut.
+
+36
+00:01:53,020 --> 00:01:56,680
+Kalau kerak benua bertemu kerak benua, keduanya terlalu ringan untuk menunjam
+
+37
+00:01:56,730 --> 00:01:57,210
+dalam.
+
+38
+00:01:57,550 --> 00:02:02,260
+Keraknya terlipat, tersesarkan, dan menebal, membentuk pegunungan tinggi.
+
+39
+00:02:02,490 --> 00:02:04,780
+Ini disebut kolisi (collision).
+
+40
+00:02:05,110 --> 00:02:10,750
+Contohnya Himalaya dari tumbukan India dan Eurasia, Alpen, dan Pegunungan
+
+41
+00:02:10,800 --> 00:02:11,800
+Tengah Papua.
+
+42
+00:02:12,760 --> 00:02:15,170
+Sekarang lihat zona subduksi lebih dekat.
+
+43
+00:02:15,460 --> 00:02:19,630
+Lempeng yang menunjam membentuk bidang miring tempat pusat-pusat gempa makin
+
+44
+00:02:19,680 --> 00:02:21,400
+dalam ke arah daratan.
+
+45
+00:02:21,640 --> 00:02:23,990
+Ini disebut zona Wadati–Benioff.
+
+46
+00:02:24,160 --> 00:02:28,380
+Pada kedalaman sekitar seratus sampai seratus lima puluh kilometer, air
+
+47
+00:02:28,430 --> 00:02:32,680
+yang terbawa lempeng menunjam menurunkan titik lebur mantel di atasnya.
+
+48
+00:02:32,950 --> 00:02:37,400
+Mantel meleleh sebagian, magma naik, dan terbentuk busur gunung api yang
+
+49
+00:02:37,450 --> 00:02:38,620
+sejajar palung.
+
+50
+00:02:39,220 --> 00:02:42,400
+Susunan bentang lahannya dari laut ke darat selalu sama:
+
+51
+00:02:42,620 --> 00:02:47,990
+palung, lalu prisma akresi atau punggung busur luar, lalu cekungan busur
+
+52
+00:02:48,040 --> 00:02:52,370
+muka, lalu busur gunung api, dan terakhir cekungan busur belakang.
+
+53
+00:02:53,020 --> 00:02:57,940
+Di barat Sumatra, Pulau Simeulue, Nias, dan Mentawai adalah punggung busur
+
+54
+00:02:57,990 --> 00:02:58,600
+luar.
+
+55
+00:02:58,870 --> 00:03:04,380
+Pulau-pulau itu terbentuk dari sedimen yang terkerok dan terlipat di depan
+
+56
+00:03:04,430 --> 00:03:06,680
+lempeng yang menunjam, bukan dari gunung api.
+
+57
+00:03:06,700 --> 00:03:08,100
+Sekarang contoh soal OSN.
+
+58
+00:03:08,720 --> 00:03:15,380
+Pada penampang dari Samudra Hindia ke Pulau Sumatra, urutan bentang lahan
+
+59
+00:03:15,430 --> 00:03:16,830
+yang benar adalah?
+
+60
+00:03:16,890 --> 00:03:20,570
+Pilihannya palung, busur gunung api, prisma akresi, cekungan busur muka;
+
+61
+00:03:20,620 --> 00:03:25,390
+atau palung, prisma akresi, cekungan busur muka, busur gunung api; atau
+
+62
+00:03:25,440 --> 00:03:30,020
+prisma akresi, palung, busur gunung api, cekungan busur muka; atau busur
+
+63
+00:03:30,070 --> 00:03:34,460
+gunung api, palung, prisma akresi, cekungan busur belakang; atau palung,
+
+64
+00:03:34,510 --> 00:03:37,530
+cekungan busur belakang, busur gunung api, prisma akresi.
+
+65
+00:03:37,550 --> 00:03:38,630
+Coba jawab dulu.
+
+66
+00:03:43,010 --> 00:03:48,220
+Jawabannya palung, prisma akresi, cekungan busur muka, lalu busur gunung
+
+67
+00:03:48,270 --> 00:03:48,980
+api.
+
+68
+00:03:49,000 --> 00:03:53,250
+Busur gunung api berada jauh di daratan, karena magma baru terbentuk setelah
+
+69
+00:03:53,300 --> 00:03:57,700
+lempeng menunjam sampai kedalaman seratus kilometer lebih.
+
+70
+00:03:58,260 --> 00:03:59,500
+Sekarang dua jebakan.
+
+71
+00:03:59,910 --> 00:04:01,070
+Jebakan pertama:
+
+72
+00:04:01,340 --> 00:04:05,200
+menyebut Palung Mariana hasil pertemuan samudra dengan benua.
+
+73
+00:04:05,380 --> 00:04:09,810
+Palung Mariana hasil subduksi samudra dengan samudra, jadi yang terbentuk
+
+74
+00:04:09,860 --> 00:04:11,610
+adalah busur kepulauan.
+
+75
+00:04:12,030 --> 00:04:12,980
+Jebakan kedua:
+
+76
+00:04:13,100 --> 00:04:15,310
+mencari gunung api di Himalaya.
+
+77
+00:04:15,620 --> 00:04:19,630
+Kerak benua yang bertumbukan tidak menunjam dalam, sehingga tidak ada magma
+
+78
+00:04:19,680 --> 00:04:20,200
+busur.
+
+79
+00:04:20,430 --> 00:04:23,820
+Himalaya adalah pegunungan lipatan tanpa gunung api aktif.
+
+80
+00:04:24,550 --> 00:04:25,340
+Ringkasannya.
+
+81
+00:04:25,700 --> 00:04:29,330
+Batas divergen membentuk punggung tengah samudra dan lembah retakan.
+
+82
+00:04:29,450 --> 00:04:33,830
+Batas konvergen samudra dengan benua membentuk palung dan busur gunung api,
+
+83
+00:04:33,880 --> 00:04:37,960
+samudra dengan samudra membentuk palung dan busur kepulauan, dan benua dengan
+
+84
+00:04:38,010 --> 00:04:40,790
+benua membentuk pegunungan lipatan tanpa gunung api.
+
+85
+00:04:41,290 --> 00:04:44,970
+Zona Wadati–Benioff menandai lempeng yang menunjam, dan susunan dari laut
+
+86
+00:04:45,020 --> 00:04:48,160
+ke darat adalah palung, prisma akresi, cekungan busur muka, busur gunung
+
+87
+00:04:48,210 --> 00:04:49,590
+api, dan cekungan busur belakang.
+
+88
+00:04:49,680 --> 00:04:52,270
+Latihan soalnya ada di OSNGEO.
+
+89
+00:04:52,760 --> 00:04:56,870
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+90
+00:04:56,920 --> 00:04:57,230
+Lahan.
+
+91
+00:04:57,250 --> 00:05:00,320
+Di video berikutnya, kita lihat batas lempeng yang saling bergeser, gunung
+
+92
+00:05:00,370 --> 00:05:03,450
+api yang muncul di tengah lempeng, dan siklus hidup sebuah samudra.
+
