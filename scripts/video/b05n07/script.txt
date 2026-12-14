@@ -1,0 +1,23 @@
+Di tengah Samudra Pasifik, ribuan kilometer dari batas lempeng mana pun, berdiri Kepulauan Hawaii dengan gunung api yang masih aktif. Padahal hampir semua gunung api dunia berada di batas lempeng. Kenapa Hawaii berbeda? Dan kenapa pulau-pulaunya makin tua ke arah barat laut? Kita bahas: batas transform, titik panas, dan siklus Wilson.
+
+Kita mulai dari jenis batas lempeng yang ketiga, yaitu batas transform (transform boundary). Di sini dua lempeng saling bergeser mendatar. Kerak tidak dibuat dan tidak dimusnahkan. Karena tidak ada lempeng yang menunjam, batas transform tidak menghasilkan gunung api, tapi sering menghasilkan gempa dangkal. Contohnya Sesar San Andreas di Amerika Serikat dan Sesar Alpine di Selandia Baru. Punggung tengah samudra juga terpotong-potong oleh banyak sesar transform pendek, sehingga bentuknya seperti anak tangga.
+
+Sekarang Hawaii. Di bawahnya ada titik panas (hotspot), yaitu sumber magma dari mantel dalam yang naik seperti kolom panas yang disebut mantle plume. Posisi titik panas relatif tetap, sedangkan lempeng di atasnya terus bergerak. Gunung api terbentuk tepat di atas titik panas, lalu terbawa lempeng menjauh dan padam. Titik panas lalu membentuk gunung api baru. Hasilnya adalah rantai pulau gunung api yang umurnya makin tua menjauhi titik panas.
+
+Di Hawaii, pulau termuda dan masih aktif adalah Pulau Hawaii di ujung tenggara. Makin ke barat laut, pulaunya makin tua, makin tererosi, dan akhirnya tenggelam menjadi gunung bawah laut, yaitu rangkaian Gunung Bawah Laut Kaisar (Emperor Seamounts). Rantai Hawaii–Kaisar berbelok tajam pada umur sekitar empat puluh tujuh juta tahun. Belokan itu menunjukkan bahwa arah gerak Lempeng Pasifik pernah berubah.
+
+Gunung api titik panas disebut gunung api tengah lempeng (intraplate volcano). Ini berbeda dengan gunung api Indonesia yang terbentuk di zona subduksi. Contoh titik panas lain adalah Islandia, yang berada di atas punggung tengah samudra sekaligus titik panas, dan Yellowstone, yang berada di bawah kerak benua Amerika Utara.
+
+Konsep terakhir adalah siklus Wilson (Wilson cycle), yaitu siklus lahir dan matinya samudra selama ratusan juta tahun. Tahapannya enam. Pertama, benua retak karena panas mantel, seperti Lembah Retak Afrika Timur. Kedua, terbentuk laut sempit dengan punggung pemekaran, seperti Laut Merah. Ketiga, laut berkembang menjadi samudra luas dengan tepi benua pasif di kedua sisinya, seperti Samudra Atlantik. Keempat, kerak samudra yang tua dan rapat mulai menunjam, seperti di tepi Samudra Pasifik. Kelima, samudra menyempit, seperti Laut Tengah. Keenam, dua benua bertumbukan membentuk pegunungan lipatan, seperti Himalaya. Melalui siklus ini benua berkali-kali menyatu menjadi superbenua, yaitu Rodinia sekitar satu miliar tahun lalu dan Pangea sekitar tiga ratus juta tahun lalu. Para ahli memperkirakan superbenua baru akan terbentuk sekitar dua ratus lima puluh juta tahun lagi.
+
+Sekarang contoh soal OSN. Sebuah gunung bawah laut berumur dua belas juta tahun berjarak sembilan ratus enam puluh kilometer dari titik panas yang masih aktif. Berapa laju gerak lempengnya? Coba hitung dulu.
+
+Laju sama dengan jarak dibagi umur. Sembilan ratus enam puluh kilometer sama dengan sembilan puluh enam juta sentimeter. Dibagi dua belas juta tahun, hasilnya delapan sentimeter per tahun. Arah gerak lempeng sama dengan arah dari titik panas menuju gunung api yang lebih tua.
+
+Sekarang dua jebakan. Jebakan pertama: menganggap titik panasnya yang bergerak, sedangkan lempengnya diam. Titik panas relatif tetap. Lempengnya yang bergerak, sehingga gunung api yang lebih tua terbawa searah gerak lempeng.
+
+Jebakan kedua: menganggap batas transform menghasilkan gunung api. Di batas transform tidak ada lempeng yang menunjam dan tidak ada kerak baru, jadi yang terjadi adalah gempa, bukan gunung api.
+
+Ringkasannya. Di batas transform, lempeng bergeser mendatar tanpa membuat atau memusnahkan kerak, seperti Sesar San Andreas. Titik panas adalah sumber magma tetap dari mantel dalam, membentuk rantai pulau yang makin tua searah gerak lempeng, seperti Hawaii. Laju lempeng sama dengan jarak dibagi umur. Siklus Wilson menggambarkan samudra yang lahir, melebar, menyempit, lalu tertutup oleh tumbukan benua.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita pakai semua konsep ini untuk membaca negeri kita sendiri: kerangka tektonik Indonesia.

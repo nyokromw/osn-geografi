@@ -1,0 +1,356 @@
+1
+00:00:03,000 --> 00:00:08,800
+Di tengah Samudra Pasifik, ribuan kilometer dari batas lempeng mana pun,
+
+2
+00:00:08,850 --> 00:00:12,080
+berdiri Kepulauan Hawaii dengan gunung api yang masih aktif.
+
+3
+00:00:12,100 --> 00:00:14,750
+Padahal hampir semua gunung api dunia berada di batas lempeng.
+
+4
+00:00:14,800 --> 00:00:17,820
+Kenapa Hawaii berbeda?
+
+5
+00:00:18,010 --> 00:00:22,060
+Dan kenapa pulau-pulaunya makin tua ke arah barat laut?
+
+6
+00:00:22,290 --> 00:00:23,440
+Kita bahas:
+
+7
+00:00:23,650 --> 00:00:26,420
+batas transform, titik panas, dan siklus Wilson.
+
+8
+00:00:26,490 --> 00:00:32,840
+Kita mulai dari jenis batas lempeng yang ketiga, yaitu batas transform (transform
+
+9
+00:00:32,890 --> 00:00:33,560
+boundary).
+
+10
+00:00:33,580 --> 00:00:36,260
+Di sini dua lempeng saling bergeser mendatar.
+
+11
+00:00:36,460 --> 00:00:38,910
+Kerak tidak dibuat dan tidak dimusnahkan.
+
+12
+00:00:39,040 --> 00:00:44,670
+Karena tidak ada lempeng yang menunjam, batas transform tidak menghasilkan
+
+13
+00:00:44,720 --> 00:00:47,900
+gunung api, tapi sering menghasilkan gempa dangkal.
+
+14
+00:00:48,090 --> 00:00:51,890
+Contohnya Sesar San Andreas di Amerika Serikat dan Sesar Alpine di Selandia
+
+15
+00:00:51,940 --> 00:00:52,470
+Baru.
+
+16
+00:00:52,910 --> 00:00:56,400
+Punggung tengah samudra juga terpotong-potong oleh banyak sesar transform
+
+17
+00:00:56,450 --> 00:00:58,570
+pendek, sehingga bentuknya seperti anak tangga.
+
+18
+00:00:59,400 --> 00:01:00,370
+Sekarang Hawaii.
+
+19
+00:01:00,530 --> 00:01:05,000
+Di bawahnya ada titik panas (hotspot), yaitu sumber magma dari mantel dalam
+
+20
+00:01:05,050 --> 00:01:08,310
+yang naik seperti kolom panas yang disebut mantle plume.
+
+21
+00:01:08,570 --> 00:01:12,730
+Posisi titik panas relatif tetap, sedangkan lempeng di atasnya terus bergerak.
+
+22
+00:01:12,880 --> 00:01:17,540
+Gunung api terbentuk tepat di atas titik panas, lalu terbawa lempeng menjauh
+
+23
+00:01:17,590 --> 00:01:18,380
+dan padam.
+
+24
+00:01:18,760 --> 00:01:21,080
+Titik panas lalu membentuk gunung api baru.
+
+25
+00:01:21,340 --> 00:01:25,880
+Hasilnya adalah rantai pulau gunung api yang umurnya makin tua menjauhi
+
+26
+00:01:25,930 --> 00:01:26,840
+titik panas.
+
+27
+00:01:27,170 --> 00:01:31,870
+Di Hawaii, pulau termuda dan masih aktif adalah Pulau Hawaii di ujung tenggara.
+
+28
+00:01:32,130 --> 00:01:36,590
+Makin ke barat laut, pulaunya makin tua, makin tererosi, dan akhirnya tenggelam
+
+29
+00:01:36,640 --> 00:01:40,750
+menjadi gunung bawah laut, yaitu rangkaian Gunung Bawah Laut Kaisar (Emperor
+
+30
+00:01:40,800 --> 00:01:41,580
+Seamounts).
+
+31
+00:01:42,030 --> 00:01:46,120
+Rantai Hawaii–Kaisar berbelok tajam pada umur sekitar empat puluh tujuh
+
+32
+00:01:46,170 --> 00:01:47,010
+juta tahun.
+
+33
+00:01:47,270 --> 00:01:52,040
+Belokan itu menunjukkan bahwa arah gerak Lempeng Pasifik pernah berubah.
+
+34
+00:01:52,710 --> 00:01:57,210
+Gunung api titik panas disebut gunung api tengah lempeng (intraplate volcano).
+
+35
+00:01:57,490 --> 00:02:01,280
+Ini berbeda dengan gunung api Indonesia yang terbentuk di zona subduksi.
+
+36
+00:02:01,620 --> 00:02:05,810
+Contoh titik panas lain adalah Islandia, yang berada di atas punggung tengah
+
+37
+00:02:05,860 --> 00:02:10,230
+samudra sekaligus titik panas, dan Yellowstone, yang berada di bawah kerak
+
+38
+00:02:10,280 --> 00:02:11,760
+benua Amerika Utara.
+
+39
+00:02:12,880 --> 00:02:17,070
+Konsep terakhir adalah siklus Wilson (Wilson cycle), yaitu siklus lahir
+
+40
+00:02:17,120 --> 00:02:21,160
+dan matinya samudra selama ratusan juta tahun.
+
+41
+00:02:21,380 --> 00:02:22,340
+Tahapannya enam.
+
+42
+00:02:22,540 --> 00:02:27,750
+Pertama, benua retak karena panas mantel, seperti Lembah Retak Afrika Timur.
+
+43
+00:02:28,090 --> 00:02:32,730
+Kedua, terbentuk laut sempit dengan punggung pemekaran, seperti Laut Merah.
+
+44
+00:02:33,120 --> 00:02:37,170
+Ketiga, laut berkembang menjadi samudra luas dengan tepi benua pasif di
+
+45
+00:02:37,220 --> 00:02:39,730
+kedua sisinya, seperti Samudra Atlantik.
+
+46
+00:02:40,180 --> 00:02:44,670
+Keempat, kerak samudra yang tua dan rapat mulai menunjam, seperti di tepi
+
+47
+00:02:44,720 --> 00:02:45,750
+Samudra Pasifik.
+
+48
+00:02:46,250 --> 00:02:49,290
+Kelima, samudra menyempit, seperti Laut Tengah.
+
+49
+00:02:49,670 --> 00:02:54,500
+Keenam, dua benua bertumbukan membentuk pegunungan lipatan, seperti Himalaya.
+
+50
+00:02:54,920 --> 00:02:59,230
+Melalui siklus ini benua berkali-kali menyatu menjadi superbenua, yaitu
+
+51
+00:02:59,280 --> 00:03:03,480
+Rodinia sekitar satu miliar tahun lalu dan Pangea sekitar tiga ratus juta
+
+52
+00:03:03,530 --> 00:03:04,370
+tahun lalu.
+
+53
+00:03:04,660 --> 00:03:08,250
+Para ahli memperkirakan superbenua baru akan terbentuk sekitar dua ratus
+
+54
+00:03:08,300 --> 00:03:09,850
+lima puluh juta tahun lagi.
+
+55
+00:03:10,920 --> 00:03:12,550
+Sekarang contoh soal OSN.
+
+56
+00:03:13,170 --> 00:03:17,000
+Sebuah gunung bawah laut berumur dua belas juta tahun berjarak sembilan
+
+57
+00:03:17,050 --> 00:03:20,430
+ratus enam puluh kilometer dari titik panas yang masih aktif.
+
+58
+00:03:20,750 --> 00:03:22,560
+Berapa laju gerak lempengnya?
+
+59
+00:03:22,880 --> 00:03:24,500
+Coba hitung dulu.
+
+60
+00:03:28,870 --> 00:03:31,650
+Laju sama dengan jarak dibagi umur.
+
+61
+00:03:31,800 --> 00:03:35,810
+Sembilan ratus enam puluh kilometer sama dengan sembilan puluh enam juta
+
+62
+00:03:35,860 --> 00:03:36,740
+sentimeter.
+
+63
+00:03:36,900 --> 00:03:41,030
+Dibagi dua belas juta tahun, hasilnya delapan sentimeter per tahun.
+
+64
+00:03:41,600 --> 00:03:45,740
+Arah gerak lempeng sama dengan arah dari titik panas menuju gunung api yang
+
+65
+00:03:45,790 --> 00:03:46,680
+lebih tua.
+
+66
+00:03:46,990 --> 00:03:49,320
+Sekarang dua jebakan.
+
+67
+00:03:49,770 --> 00:03:50,930
+Jebakan pertama:
+
+68
+00:03:51,030 --> 00:03:56,070
+menganggap titik panasnya yang bergerak, sedangkan lempengnya diam.
+
+69
+00:03:56,090 --> 00:03:57,710
+Titik panas relatif tetap.
+
+70
+00:03:57,790 --> 00:04:02,180
+Lempengnya yang bergerak, sehingga gunung api yang lebih tua terbawa searah
+
+71
+00:04:02,230 --> 00:04:03,050
+gerak lempeng.
+
+72
+00:04:03,450 --> 00:04:04,890
+Jebakan kedua:
+
+73
+00:04:04,910 --> 00:04:07,690
+menganggap batas transform menghasilkan gunung api.
+
+74
+00:04:08,160 --> 00:04:12,500
+Di batas transform tidak ada lempeng yang menunjam dan tidak ada kerak baru,
+
+75
+00:04:12,550 --> 00:04:15,270
+jadi yang terjadi adalah gempa, bukan gunung api.
+
+76
+00:04:16,390 --> 00:04:17,750
+Ringkasannya.
+
+77
+00:04:18,240 --> 00:04:22,810
+Di batas transform, lempeng bergeser mendatar tanpa membuat atau memusnahkan
+
+78
+00:04:22,860 --> 00:04:25,130
+kerak, seperti Sesar San Andreas.
+
+79
+00:04:25,420 --> 00:04:29,920
+Titik panas adalah sumber magma tetap dari mantel dalam, membentuk rantai
+
+80
+00:04:29,970 --> 00:04:33,190
+pulau yang makin tua searah gerak lempeng, seperti Hawaii.
+
+81
+00:04:33,590 --> 00:04:36,190
+Laju lempeng sama dengan jarak dibagi umur.
+
+82
+00:04:36,640 --> 00:04:41,350
+Siklus Wilson menggambarkan samudra yang lahir, melebar, menyempit, lalu
+
+83
+00:04:41,400 --> 00:04:43,360
+tertutup oleh tumbukan benua.
+
+84
+00:04:43,670 --> 00:04:46,690
+Latihan soalnya ada di OSNGEO.
+
+85
+00:04:46,710 --> 00:04:51,840
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+86
+00:04:51,890 --> 00:04:52,500
+Lahan.
+
+87
+00:04:52,870 --> 00:04:56,730
+Di video berikutnya, kita pakai semua konsep ini untuk membaca negeri kita
+
+88
+00:04:56,780 --> 00:04:57,420
+sendiri:
+
+89
+00:04:57,730 --> 00:05:00,710
+kerangka tektonik Indonesia.
+
