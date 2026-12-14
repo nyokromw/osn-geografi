@@ -100,6 +100,21 @@ CFG = {
  "b04n12": dict(code="B04-12", acc="#7A5A1E", dark="#221808", t=["PENDUDUK &", "LINGKUNGAN"],
    pts=["Malthus vs Boserup", "Limits to Growth", "IPAT & kurva Kuznets", "Skenario Global Scenario Group"],
    line="Malthus atau Boserup, siapa benar?", img=(0, 1, 2)),
+ "b05n01": dict(code="B05-01", acc="#8A4B22", dark="#24140A", t=["ENDOGEN &", "EKSOGEN"],
+   pts=["Tenaga endogen membangun", "Tenaga eksogen mengikis", "Bahan · proses · waktu", "Peta 9 tahap Bab 5"],
+   line="Fosil laut di puncak Everest?", img=(0, 1, 2)),
+ "b05n02": dict(code="B05-02", acc="#B4472A", dark="#2A0F08", t=["LAPISAN", "BUMI"],
+   pts=["Kerak · mantel · inti", "Moho, Gutenberg, Lehmann", "Litosfer vs astenosfer", "Gradien panas bumi"],
+   line="Lubang terdalam baru 12 km", img=(0, 1, 2)),
+ "b05n03": dict(code="B05-03", acc="#2E5E9A", dark="#0C1A2C", t=["GELOMBANG", "SEISMIK"],
+   pts=["Gelombang P, S, permukaan", "Zona bayangan 104°–140°", "Inti luar cair", "Isostasi & pantai naik"],
+   line="Gempa membuktikan inti luar cair", img=(0, 1, 2)),
+ "b05n04": dict(code="B05-04", acc="#8A4B22", dark="#221808", t=["APUNGAN", "BENUA"],
+   pts=["Wegener & Pangea", "Bukti fosil dan batuan", "Pita magnetik simetris", "Laju = jarak ÷ umur"],
+   line="Teori yang ditertawakan 30 tahun", img=(0, 1, 2)),
+ "b05n05": dict(code="B05-05", acc="#8A4B22", dark="#1A1410", t=["GAYA", "PENGGERAK"],
+   pts=["Arus konveksi mantel", "Tarikan lempeng (slab pull)", "Dorongan punggung = gravitasi", "Pasifik 10 vs Eurasia 2 cm/th"],
+   line="Apa mesin penggerak lempeng?", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():
@@ -108,7 +123,7 @@ for film, c in CFG.items():
     for k, i in zip("afu", c["img"]):
         shutil.copy(f"{V}/out/{film}/stills/t{dur + 100 + i + 0.5:.3f}.png", f"{B}/thumb_{k}.png")
     acc, dark = c["acc"], c["dark"]; t1, t2 = c["t"]
-    bab = c["code"][2]; babn = {"2": "KEBENCANAAN DAN MANAJEMEN BENCANA", "3": "SUMBER DAYA DAN MANAJEMEN SUMBER DAYA", "4": "LINGKUNGAN DAN PEMBANGUNAN BERKELANJUTAN"}[bab]; babs = {"2": "KEBENCANAAN", "3": "MANAJEMEN SUMBER DAYA", "4": "GEOGRAFI LINGKUNGAN"}[bab]
+    bab = c["code"][2]; babn = {"2": "KEBENCANAAN DAN MANAJEMEN BENCANA", "3": "SUMBER DAYA DAN MANAJEMEN SUMBER DAYA", "4": "LINGKUNGAN DAN PEMBANGUNAN BERKELANJUTAN", "5": "GEOLOGI, GEOMORFOLOGI, DAN PENGGUNAAN LAHAN"}[bab]; babs = {"2": "KEBENCANAAN", "3": "MANAJEMEN SUMBER DAYA", "4": "GEOGRAFI LINGKUNGAN", "5": "GEOLOGI &amp; GEOMORFOLOGI"}[bab]
     big = 104 if max(len(t1), len(t2)) <= 8 else (88 if max(len(t1), len(t2)) <= 10 else 76)
     pts = "".join(f"<li><b></b>{p}</li>" for p in c["pts"])
     html = f"""<!doctype html><html><head><meta charset="utf-8"><style>
