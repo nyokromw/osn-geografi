@@ -96,7 +96,10 @@ export function MateriSection({ topikId, onUpgrade, paketView }: {
                 <h3>{m.nama}</h3>
                 {m.bentuk && <p className="materi-bentuk">{m.bentuk}</p>}
                 <p className="materi-count">
-                  {m.terbuka ? `${m.terbuka} soal siap dikerjakan` : 'Belum ada soal di paketmu'}
+                  {m.terbuka ? `${m.terbuka} soal siap dikerjakan`
+                    : m.akses_berikut && m.tambahan?.[m.akses_berikut]
+                      ? `${m.tambahan[m.akses_berikut]} soal + pembahasan menunggu di ${accessLabels[m.akses_berikut]}`
+                      : 'Belum ada soal di paketmu'}
                   {extras.length > 0 && <span className="materi-extra">
                     Terkunci: {extras.map(([level, n]) => `${accessLabels[level]} +${n}`).join(' · ')} soal
                   </span>}
@@ -108,7 +111,7 @@ export function MateriSection({ topikId, onUpgrade, paketView }: {
                     </Link>
                   ) : m.akses_berikut ? (
                     <button type="button" className="atlas-button" onClick={() => onUpgrade(m.akses_berikut!)}>
-                      <Lock size={15} aria-hidden="true" /> Buka dengan {accessLabels[m.akses_berikut]}
+                      <Lock size={15} aria-hidden="true" /> Buka {m.tambahan?.[m.akses_berikut] ? `${m.tambahan[m.akses_berikut]} soal` : 'materi ini'} dengan {accessLabels[m.akses_berikut]}
                     </button>
                   ) : null}
                   {modulId && m.halaman_modul && (
