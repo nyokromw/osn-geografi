@@ -115,6 +115,21 @@ CFG = {
  "b05n05": dict(code="B05-05", acc="#8A4B22", dark="#1A1410", t=["GAYA", "PENGGERAK"],
    pts=["Arus konveksi mantel", "Tarikan lempeng (slab pull)", "Dorongan punggung = gravitasi", "Pasifik 10 vs Eurasia 2 cm/th"],
    line="Apa mesin penggerak lempeng?", img=(0, 1, 2)),
+ "b05n06": dict(code="B05-06", acc="#1F4E8C", dark="#0C1A2C", t=["BATAS", "LEMPENG"],
+   pts=["Divergen: punggung & rift", "Subduksi samudra–benua", "Busur kepulauan & Himalaya", "Zona Wadati–Benioff"],
+   line="Dari palung ke busur gunung api", img=(0, 1, 2)),
+ "b05n07": dict(code="B05-07", acc="#B4472A", dark="#1E120C", t=["TITIK", "PANAS"],
+   pts=["Sesar transform San Andreas", "Hotspot Hawaii–Kaisar", "Laju = jarak ÷ umur", "Siklus Wilson 6 tahap"],
+   line="Rantai pulau yang makin tua", img=(1, 0, 2)),
+ "b05n08": dict(code="B05-08", acc="#1F4E8C", dark="#0C1A2C", t=["TEKTONIK", "INDONESIA"],
+   pts=["Tiga lempeng besar", "Penunjaman miring & Semangko", "Busur Banda & Timor", "Subduksi ganda Laut Maluku"],
+   line="Aceh 2004 vs Palu 2018", img=(0, 1, 2)),
+ "b05n09": dict(code="B05-09", acc="#6A4FB0", dark="#160F26", t=["DERET", "BOWEN"],
+   pts=["Syarat mineral & silikat", "Skala Mohs 1–10", "Olivin → kuarsa", "Prinsip Goldich (pelapukan)"],
+   line="Kenapa pasir pantai = kuarsa?", img=(0, 1, 2)),
+ "b05n10": dict(code="B05-10", acc="#2F7A6A", dark="#0C1E1A", t=["SIKLUS", "BATUAN"],
+   pts=["Beku · sedimen · metamorf", "Litifikasi & metamorfisme", "Banyak jalan pintas", "Energi endogen + eksogen"],
+   line="Batuan tidak abadi", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():
