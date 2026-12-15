@@ -1,6 +1,7 @@
 // Beli tanpa akun: helpers for guest orders. The account is created only after a verified settlement.
 // deno-lint-ignore-file no-explicit-any
 import { generatePassword, STUDENT_EMAIL_DOMAIN } from './kelas.ts'
+import { provinces } from './provinces.ts'
 
 type Db = any
 
@@ -34,7 +35,7 @@ export function clientIp(headers: Headers) {
   return ip && ip.length <= 64 ? ip : null
 }
 
-export type GuestInput = { nama: string; email: string; nomor_hp: string; sekolah: string | null }
+export type GuestInput = { nama: string; email: string; nomor_hp: string; provinsi: string; sekolah: string | null }
 
 /** Client-side style validation; the database function validates again. Returns an error message or the cleaned input. */
 export function parseGuestInput(body: Record<string, unknown>): GuestInput | string {
@@ -43,6 +44,7 @@ export function parseGuestInput(body: Record<string, unknown>): GuestInput | str
   const nama = typeof body.nama === 'string' ? body.nama.trim().replace(/\s+/g, ' ') : ''
   const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : ''
   let hp = typeof body.nomor_hp === 'string' ? body.nomor_hp.replace(/[\s.()-]/g, '') : ''
+  const provinsi = typeof body.provinsi === 'string' ? body.provinsi.trim() : ''
   const sekolah = typeof body.sekolah === 'string' && body.sekolah.trim() ? body.sekolah.trim().replace(/\s+/g, ' ') : null
   if (nama.length < 2 || nama.length > 100) return 'Isi nama lengkap (2–100 huruf).'
   if (email.length > 254 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return 'Alamat email tidak valid.'
@@ -50,8 +52,9 @@ export function parseGuestInput(body: Record<string, unknown>): GuestInput | str
   if (hp.startsWith('+62')) hp = '0' + hp.slice(3)
   else if (hp.startsWith('62')) hp = '0' + hp.slice(2)
   if (!/^08[0-9]{7,13}$/.test(hp)) return 'Nomor WhatsApp tidak valid. Contoh: 081234567890.'
+  if (!provinces.includes(provinsi)) return 'Pilih provinsi asal.'
   if (sekolah && sekolah.length > 120) return 'Nama sekolah terlalu panjang.'
-  return { nama, email, nomor_hp: hp, sekolah }
+  return { nama, email, nomor_hp: hp, provinsi, sekolah }
 }
 
 /** True for a verified, accepted settlement of the full amount: the only case that may create an account. */
@@ -81,15 +84,16 @@ export async function provisionGuestAccount(db: Db, order: { id: string; user_id
     const password = generatePassword(10)
     const { data: account, error: createError } = await db.auth.admin.createUser({
       email: guest.email, password, email_confirm: true,
-      user_metadata: { nama: guest.nama, nomor_hp: guest.nomor_hp },
+      user_metadata: { nama: guest.nama, nomor_hp: guest.nomor_hp, provinsi: guest.provinsi ?? undefined },
     })
     if (account?.user) {
       userId = account.user.id as string
       const { error: saveError } = await db.from('pembayaran_tamu').update({ akun_baru: true, password_awal: password })
         .eq('pembayaran_id', order.id).is('password_awal', null)
       if (saveError) throw saveError
-      if (guest.sekolah) {
-        const { error: profileError } = await db.from('profiles').update({ sekolah: guest.sekolah }).eq('id', userId)
+      const extra = { ...(guest.sekolah ? { sekolah: guest.sekolah } : {}), ...(guest.provinsi ? { provinsi: guest.provinsi } : {}) }
+      if (Object.keys(extra).length) {
+        const { error: profileError } = await db.from('profiles').update(extra).eq('id', userId)
         if (profileError) throw profileError
       }
     } else {

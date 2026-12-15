@@ -1,8 +1,8 @@
 'use client'
 
 import { useId, useRef, useState } from 'react'
-import { ChevronDown, Clock3, ExternalLink, Play, Sparkles, X } from 'lucide-react'
-import { accessLabels, requiredAccess } from '../lib/membership'
+import { ChevronDown, Clock3, ExternalLink, Lock, Play, Sparkles, X } from 'lucide-react'
+import { accessLabels, accessRank, requiredAccess, type AccessLevel } from '../lib/membership'
 import { parseVideoSource, videoProviderName, videoWatchUrl, type VideoSource } from '../lib/video-source'
 import { VideoEmbed, VideoThumb } from '../components/video-embed'
 
@@ -21,12 +21,16 @@ export type LearningVideo = {
   tahap?: string | null
   level?: string | null
   prasyarat?: string | null
+  /** Tier that unlocks this video (from katalog_video). */
+  akses_video?: AccessLevel | null
+  /** Published, but the account's plan does not include it yet; the link is withheld. */
+  terkunci?: boolean | null
 }
 
 type Topic = { id: number; nama: string; urutan?: number | null }
 
 /** A video row is "coming soon" while it has no valid YouTube or Google Drive link yet. */
-export const isComingSoon = (video: LearningVideo) => !parseVideoSource(video.youtube_id)
+export const isComingSoon = (video: LearningVideo) => !video.terkunci && !parseVideoSource(video.youtube_id)
 
 const isConcept = (video: LearningVideo) => /-V00$/.test(video.kode ?? '') || /^konsep dasar/i.test(video.judul)
 const seqNo = (video: LearningVideo) => { const m = /^B\d{2}-(\d{2})$/.exec(video.kode ?? ''); return m ? Number(m[1]) : null }
@@ -86,10 +90,10 @@ export function VideoChip({ video }: { video: LearningVideo }) {
   )
 }
 
-export function LearningVideoCard({ video, lookup }: { video: LearningVideo; lookup?: Map<string, LearningVideo> }) {
+export function LearningVideoCard({ video, lookup, onUpgrade }: { video: LearningVideo; lookup?: Map<string, LearningVideo>; onUpgrade?: () => void }) {
   const player = usePlayer()
   const source = parseVideoSource(video.youtube_id)
-  const access = requiredAccess(video, true)
+  const access = video.akses_video ?? requiredAccess(video, true)
   const concept = isConcept(video)
   const no = seqNo(video)
   const prereq = (video.prasyarat ?? '').split(',').map(s => s.trim()).filter(Boolean)
@@ -107,6 +111,26 @@ export function LearningVideoCard({ video, lookup }: { video: LearningVideo; loo
       )}
     </>
   )
+
+  if (video.terkunci) {
+    return (
+      <article className="learn-card video-locked" aria-label={video.judul + ' — terkunci'}>
+        <div className="video-thumb video-soon-thumb" aria-hidden="true">
+          <span className="video-soon-code">{no !== null ? '#' + no : video.kode ?? 'Video'}</span>
+          <span className="video-soon-badge"><Lock size={14} /> Terkunci</span>
+        </div>
+        <div className="learn-card-body">
+          {meta}
+          <div className="learn-card-foot">
+            <span className="access-badge" data-access={access}>{accessLabels[access]}</span>
+            {onUpgrade
+              ? <button type="button" onClick={onUpgrade} className="atlas-link inline-flex items-center gap-1 text-sm"><Lock size={14} aria-hidden="true" /> Buka dengan {accessLabels[access]}</button>
+              : <span className="video-soon-note">Buka dengan {accessLabels[access]}</span>}
+          </div>
+        </div>
+      </article>
+    )
+  }
 
   if (!source) {
     return (
@@ -182,7 +206,7 @@ function groupByStage(items: LearningVideo[]): [string, LearningVideo[]][] {
 }
 
 /** Student video library: grouped per chapter, live videos first-class, the rest shown as "segera tayang". */
-export function VideoLibrary({ videos, topics, initialBab }: { videos: LearningVideo[]; topics: Topic[]; initialBab?: number }) {
+export function VideoLibrary({ videos, topics, initialBab, onUpgrade }: { videos: LearningVideo[]; topics: Topic[]; initialBab?: number; onUpgrade?: () => void }) {
   const [bab, setBab] = useState<number | 'semua'>(() => initialBab && videos.some(v => v.topik_id === initialBab) ? initialBab : 'semua')
   const [liveOnly, setLiveOnly] = useState(false)
 
@@ -195,7 +219,12 @@ export function VideoLibrary({ videos, topics, initialBab }: { videos: LearningV
   const chapterIds = [...groups.keys()].sort((a, b) => (order.get(a) ?? 999) - (order.get(b) ?? 999))
   const topicName = (id: number) => topics.find(t => t.id === id)?.nama ?? groups.get(id)?.[0]?.topik_materi?.nama ?? 'Lainnya'
   const live = videos.filter(v => !isComingSoon(v))
-  const newest = [...live].sort((a, b) => b.id - a.id)[0]
+  const newest = live.filter(v => !v.terkunci).sort((a, b) => b.id - a.id)[0]
+  const locked = live.filter(v => v.terkunci)
+  const lockedTier = locked.reduce<AccessLevel | null>((low, v) => {
+    const tier = v.akses_video ?? 'platinum'
+    return !low || accessRank[tier] < accessRank[low] ? tier : low
+  }, null)
   const shownIds = bab === 'semua' ? chapterIds : chapterIds.filter(id => id === bab)
   const lookup = new Map(videos.filter(v => v.kode).map(v => [v.kode as string, v]))
 
@@ -210,6 +239,14 @@ export function VideoLibrary({ videos, topics, initialBab }: { videos: LearningV
           <span style={{ width: `${videos.length ? Math.max(2, (live.length / videos.length) * 100) : 0}%` }} />
         </div>
       </div>
+
+      {locked.length > 0 && (
+        <div className="video-locked-note">
+          <Lock size={16} aria-hidden="true" />
+          <p><strong>{live.length - locked.length} dari {live.length} video tayang</strong> bisa kamu tonton. {locked.length} video lainnya terbuka mulai paket {accessLabels[lockedTier ?? 'platinum']}.</p>
+          {onUpgrade && <button type="button" className="atlas-button atlas-button--primary" onClick={onUpgrade}>Lihat paket</button>}
+        </div>
+      )}
 
       {newest && bab === 'semua' && <Spotlight video={newest} />}
 
@@ -257,7 +294,7 @@ export function VideoLibrary({ videos, topics, initialBab }: { videos: LearningV
               <div key={stage || 'semua'} className="video-stage">
                 {stage && <h4 className="video-stage-head">{stage}</h4>}
                 <div className="learn-grid video-grid">
-                  {vids.map(v => <LearningVideoCard key={v.id} video={v} lookup={lookup} />)}
+                  {vids.map(v => <LearningVideoCard key={v.id} video={v} lookup={lookup} onUpgrade={onUpgrade} />)}
                 </div>
               </div>
             ))}

@@ -170,7 +170,7 @@ Deno.serve(async (req: Request) => {
       const { data: created, error } = await db.rpc('midtrans_create_guest_order', {
         p_paket_id: body.paket_id, p_environment: environment, p_payment_method: method,
         p_nama: input.nama, p_email: input.email, p_nomor_hp: input.nomor_hp, p_sekolah: input.sekolah,
-        p_token_hash: await sha256Hex(token), p_ip_hash: ip ? await sha256Hex('osngeo-ip:' + ip) : null,
+        p_token_hash: await sha256Hex(token), p_ip_hash: ip ? await sha256Hex('osngeo-ip:' + ip) : null, p_provinsi: input.provinsi,
       })
       if (error) return json({ error: error.message, code: error.code === 'P0002' ? 'email_terdaftar' : undefined }, 400)
       const order = created.order

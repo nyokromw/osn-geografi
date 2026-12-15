@@ -224,12 +224,12 @@ export default function DashboardPage() {
     if (activeTab !== 'video' || !profile || videoList !== null) return
     let active = true
     setVideoError(false)
-    void supabase.from('video_pembelajaran').select('*, topik_materi(nama)').order('urutan')
+    // The catalogue lists every active video with its tier; locked ones come without their link.
+    void supabase.rpc('katalog_video')
       .then(({ data, error }) => {
         if (!active) return
-        const access = profile.role === 'admin' ? 'platinum' : activeAccess(profile)
         setVideoError(!!error)
-        setVideoList((data ?? []).filter(item => !hasVideo(item.youtube_id) || (item.aktif !== false && bisaAkses(access, requiredAccess(item, true)))))
+        setVideoList((data ?? []) as LearningVideo[])
       }, () => {
         if (active) { setVideoError(true); setVideoList([]) }
       })
@@ -290,7 +290,7 @@ export default function DashboardPage() {
     tryoutByPackage.set(row.paket_id, [...(tryoutByPackage.get(row.paket_id) ?? []), row])
   }
 
-  const liveVideos = videoList?.filter(video => hasVideo(video.youtube_id)).length
+  const liveVideos = videoList?.filter(video => !video.terkunci && hasVideo(video.youtube_id)).length
 
   const navTo = (tab: Tab) => {
     setActiveTab(tab)
@@ -442,7 +442,7 @@ export default function DashboardPage() {
                   <div className="mt-3 grid gap-2">
                     <QuickLink icon={<ClipboardList size={18} />} label="Tryout" detail={catalogLoading ? 'Memuat paket…' : paketTO.length + ' paket'} onClick={() => navTo('tryout')} />
                     <QuickLink icon={<Layers3 size={18} />} label="Pendalaman materi" detail={catalogLoading ? 'Memuat topik…' : topikList.length + ' topik'} onClick={() => navTo('pendalaman')} />
-                    <QuickLink icon={<BookOpen size={18} />} label="Video pembelajaran" detail={liveVideos === undefined ? 'Konsep per bab' : liveVideos + ' video tayang'} onClick={() => navTo('video')} />
+                    <QuickLink icon={<BookOpen size={18} />} label="Video pembelajaran" detail={liveVideos === undefined ? 'Konsep per bab' : liveVideos + ' video bisa ditonton'} onClick={() => navTo('video')} />
                     <QuickLink icon={<FileText size={18} />} label="Modul" detail={catalogLoading ? 'Memuat modul…' : modulList.length + ' modul'} onClick={() => navTo('modul')} />
                   </div>
                 </section>
@@ -655,7 +655,7 @@ export default function DashboardPage() {
               detail={'Penjelasan konsep 2–3 menit per bab, ditutup materi yang paling sering muncul di OSN.'} />
             {videoList === null ? <LoadingSection /> : videoError ? (
               <Notice error>Video gagal dimuat. <button type="button" className="atlas-link" onClick={() => setVideoList(null)}>Coba lagi</button></Notice>
-            ) : <VideoLibrary key={videoBab ?? 'semua'} videos={videoList} topics={topikList} initialBab={videoBab} />}
+            ) : <VideoLibrary key={videoBab ?? 'semua'} videos={videoList} topics={topikList} initialBab={videoBab} onUpgrade={() => navTo('paket')} />}
           </div>
         )}
 

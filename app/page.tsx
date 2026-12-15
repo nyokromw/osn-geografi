@@ -66,7 +66,7 @@ export default async function Home() {
     ['Bayarnya pakai apa?', 'Lewat Midtrans: QRIS (bisa dari GoPay, OVO, DANA, ShopeePay, atau m-banking) dan Virtual Account bank. Metode yang aktif ditampilkan saat checkout.'],
     ['Apakah langganan diperpanjang otomatis?', 'Tidak. Sekali bayar untuk 1 tahun, tanpa tagihan otomatis.'],
     ['Bisa dikerjakan dari HP?', 'Bisa. Semua tryout, pendalaman, video, modul, dan simulasi dirancang untuk HP. Tryout bisa disimpan lalu dilanjutkan nanti.'],
-    ['Apa beda Pemula, Premium, dan Platinum?', 'Pemula membuka 1 paket pendalaman di setiap bab dan sebagian tryout. Premium membuka semua 158 materi (minimal 3 soal per materi) dan lebih banyak tryout. Platinum membuka semuanya: semua soal pendalaman, semua tryout, modul, dan video.'],
+    ['Apa beda Pemula, Premium, dan Platinum?', 'Pemula membuka 1 paket pendalaman dan video konsep dasar di setiap bab, plus sebagian tryout. Premium membuka semua 158 materi (minimal 3 soal per materi), lebih banyak tryout, dan video untuk sub bab yang sering keluar di OSN. Platinum membuka semuanya: semua soal pendalaman, semua tryout, 13 modul, dan semua video pembelajaran.'],
     ['Untuk guru atau sekolah?', 'Pilih Paket Kelas. Setelah lunas, akun guru dan akun siswa dibuat otomatis. Kartu login siswa bisa dicetak dari dashboard guru, dan nilai tiap siswa bisa dipantau.'],
   ]
 
@@ -251,7 +251,7 @@ export default async function Home() {
                 <PlayCircle size={44} aria-hidden="true" />
               </a>
               <div><h3><PlayCircle size={19} aria-hidden="true" />Ratusan video pembelajaran</h3>
-                <p>Video tersusun per bab dan terhubung ke sub bab yang sedang kamu pelajari. <a href="#video" className="atlas-link">Lihat contohnya</a>.</p></div>
+                <p>Video tersusun per bab dan terhubung ke sub bab yang sedang kamu pelajari. Video yang terbuka menyesuaikan paket, semuanya di Platinum. <a href="#video" className="atlas-link">Lihat contohnya</a>.</p></div>
             </article>
             <article className="sales-feature">
               <div className="sales-shot sales-shot--modul" aria-hidden="true">
