@@ -4,7 +4,8 @@ import { ArrowRight, BarChart3, BookOpen, Check, ChevronDown, Clock3, Compass, F
 import { Brand } from './components/atlas'
 import { LandingVideoCarousel } from './components/landing-video-carousel'
 import { LandingStickyCta } from './components/landing-sticky-cta'
-import type { LandingVideo } from './lib/landing-videos'
+import { landingThumbnail, type LandingVideo } from './lib/landing-videos'
+import { parseVideoSource } from './lib/video-source'
 import { accessLabels, adminWhatsApp, membershipFeatures, rupiah, type MembershipPlan } from './lib/membership'
 import { packageEntryHref } from './lib/checkout'
 import { featuredTestimonial, initials, testimonials } from './lib/testimonials'
@@ -37,6 +38,8 @@ export default async function Home() {
   const classPlan = memberships.find(plan => plan.jenis === 'kelas')
   const cheapest = personal[0]
   const videos = (featured.data ?? []) as LandingVideo[]
+  const firstSource = videos[0] ? parseVideoSource(videos[0].youtube_id) : null
+  const videoCover = videos[0] && firstSource ? landingThumbnail(videos[0], firstSource) : null
   const topics = (catalog.data ?? []) as Topic[]
   const materi = (subjects.data ?? []) as Materi[]
   const tryouts = (packages.data ?? []) as { jenis: string }[]
@@ -244,7 +247,7 @@ export default async function Home() {
             </article>
             <article className="sales-feature">
               <a href="#video" className="sales-shot sales-shot--img sales-shot--video" aria-label="Lihat contoh video">
-                {videos[0]?.thumbnail_url && <Image src={videos[0].thumbnail_url} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized />}
+                {videoCover && <Image src={videoCover} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized />}
                 <PlayCircle size={44} aria-hidden="true" />
               </a>
               <div><h3><PlayCircle size={19} aria-hidden="true" />Ratusan video pembelajaran</h3>
