@@ -2,6 +2,7 @@ import { createClient } from 'npm:@supabase/supabase-js@2.106.2'
 import { availablePaymentMethods, chargeMethod, configuredEnvironment, createSnapCheckout, gatewayRequest, hostedCheckoutMethod, isSnapOrder, midtransOrderTime, MidtransApiError, paymentInstructions, qrUrl, sandboxCheckoutEnabled, statusReference, usesHostedCheckout, usesSnap, validOrderId, validPaymentMethod, validSignature, validateGatewayStatus,
   type Environment, type GatewayStatus } from '../_shared/midtrans.ts'
 import { ensureClassForPayment } from '../_shared/kelas.ts'
+import { clientIp, guestAccountView, newGuestToken, parseGuestInput, provisionGuestAccount, sameHash, settledForAccount, sha256Hex, validGuestToken } from '../_shared/guest.ts'
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -20,7 +21,7 @@ function serverKey(environment: Environment) {
 
 function publicOrder(order: Record<string, unknown>) {
   // No customer information or provider payload is returned to the browser.
-  const keys = ['order_id', 'environment', 'nama_paket', 'akses', 'durasi_hari', 'nominal', 'status',
+  const keys = ['order_id', 'paket_id', 'environment', 'nama_paket', 'akses', 'durasi_hari', 'nominal', 'status',
     'payment_method', 'checkout_url', 'va_number', 'biller_code', 'qr_url', 'expires_at', 'paid_at', 'fulfilled_at', 'membership_ends_at', 'review_reason', 'created_at', 'kelas_id']
   return Object.fromEntries(keys.map(key => [key, order[key]]))
 }
@@ -61,6 +62,10 @@ Deno.serve(async (req: Request) => {
 
     async function reconcile(order: NonNullable<Awaited<ReturnType<typeof findOrder>>>, data: GatewayStatus) {
       const verified = validateGatewayStatus(data, order)
+      // Guest order: create (or find) the account only once a full, accepted settlement is verified.
+      if (!order.user_id && settledForAccount(verified, order)) {
+        order.user_id = await provisionGuestAccount(db, order)
+      }
       const instructions = isSnapOrder(order) ? null : paymentInstructions(verified, order.payment_method)
       // Store only validated provider-issued references, before fulfillment.
       if (instructions && !order.va_number) {
@@ -93,6 +98,23 @@ Deno.serve(async (req: Request) => {
         console.error('Class fulfilment failed:', classError instanceof Error ? classError.name : 'UnknownError')
       }
       return payment
+    }
+
+    // deno-lint-ignore no-explicit-any
+    async function snapCheckout(order: Record<string, any>, method: string, customerDetails: Record<string, unknown>, finishUrl: string) {
+      const checkoutUrl = await createSnapCheckout(order.environment, serverKey(order.environment), {
+        transaction_details: { order_id: order.order_id, gross_amount: order.nominal },
+        item_details: [{ id: String(order.paket_id), price: order.nominal, quantity: 1, name: order.nama_paket }],
+        customer_details: customerDetails, enabled_payments: [hostedCheckoutMethod(method as never)],
+        expiry: { start_time: midtransOrderTime(order.created_at), duration: 15, unit: 'minutes' },
+        page_expiry: { duration: 15, unit: 'minutes' },
+        callbacks: { finish: finishUrl },
+        ...(method === 'dana' ? { dana: { callback_url: finishUrl } } : {}),
+      })
+      const { data: saved, error: saveError } = await db.from('pembayaran_midtrans')
+        .update({ checkout_url: checkoutUrl }).eq('id', order.id).select('*').single()
+      if (saveError) throw saveError
+      return saved
     }
 
     // Midtrans notifications do not contain an action or Supabase user token.
@@ -134,6 +156,50 @@ Deno.serve(async (req: Request) => {
     if (body.action === 'config') return json({ available: live,
       test_available: sandboxTest,
       environment, methods: live || sandboxTest ? methods : [], booking_mode: 'midtrans' })
+
+    // Beli tanpa akun. The token proves the buyer started this order; only its hash is stored.
+    if (body.action === 'guest_create') {
+      if (!Number.isSafeInteger(body.paket_id) || Number(body.paket_id) <= 0) return json({ error: 'Paket tidak valid.' }, 400)
+      if (!live) return json({ error: 'Pembayaran online sedang disiapkan. Silakan coba kembali nanti.' }, 503)
+      const input = parseGuestInput(body)
+      if (typeof input === 'string') return json({ error: input }, 400)
+      const method = body.payment_method ?? 'qris'
+      if (!validPaymentMethod(method) || !methods.includes(method)) return json({ error: 'Metode pembayaran belum tersedia. Pilih metode lain.' }, 400)
+      const token = newGuestToken()
+      const ip = clientIp(req.headers)
+      const { data: created, error } = await db.rpc('midtrans_create_guest_order', {
+        p_paket_id: body.paket_id, p_environment: environment, p_payment_method: method,
+        p_nama: input.nama, p_email: input.email, p_nomor_hp: input.nomor_hp, p_sekolah: input.sekolah,
+        p_token_hash: await sha256Hex(token), p_ip_hash: ip ? await sha256Hex('osngeo-ip:' + ip) : null,
+      })
+      if (error) return json({ error: error.message, code: error.code === 'P0002' ? 'email_terdaftar' : undefined }, 400)
+      const order = created.order
+      if (order.checkout_url || (!created.is_new && Date.now() - Date.parse(order.created_at) < 30000)) {
+        return json({ order: publicOrder(order), token })
+      }
+      const finishUrl = 'https://www.osngeo.id/beli/selesai?pesanan=' + encodeURIComponent(order.order_id) + '&t=' + token
+      const saved = await snapCheckout(order, method, { first_name: input.nama.slice(0, 100), email: input.email, phone: input.nomor_hp }, finishUrl)
+      return json({ order: publicOrder(saved), token })
+    }
+    if (body.action === 'guest_status') {
+      if (!validGuestToken(body.token)) return json({ error: 'Pesanan tidak ditemukan.' }, 404)
+      const order = await findOrder(body.order_id)
+      const { data: guest, error } = order ? await db.from('pembayaran_tamu').select('*').eq('pembayaran_id', order.id).maybeSingle()
+        : { data: null, error: null }
+      if (error) throw error
+      if (!order || !guest || !sameHash(guest.token_hash, await sha256Hex(body.token))) return json({ error: 'Pesanan tidak ditemukan.' }, 404)
+      const status = order.environment === 'production' ? await gatewayStatus(order) : null
+      let current = status ? await reconcile(order, status) : order
+      if (!status && current.status === 'created' && Date.parse(current.expires_at) <= Date.now()) {
+        const { data: expired, error: expireError } = await db.from('pembayaran_midtrans').update({ status: 'expired' })
+          .eq('id', order.id).eq('status', 'created').select('*').maybeSingle()
+        if (expireError) throw expireError
+        current = expired ?? current
+      }
+      const { data: account, error: accountError } = await db.from('pembayaran_tamu').select('*').eq('pembayaran_id', order.id).single()
+      if (accountError) throw accountError
+      return json({ order: publicOrder(current), akun: guestAccountView(account, current) })
+    }
     if (!user) return json({ error: 'Silakan masuk ke akun OSNGEO.id.' }, 401)
 
     if (body.action === 'create') {
@@ -166,19 +232,7 @@ Deno.serve(async (req: Request) => {
         email: user.email, ...(customer?.nomor_hp ? { phone: customer.nomor_hp } : {}) }
       if (usesHostedCheckout(method)) {
         const finishUrl = 'https://www.osngeo.id/pembayaran?pesanan=' + encodeURIComponent(order.order_id)
-        const checkoutUrl = await createSnapCheckout(environment, key, {
-          transaction_details: { order_id: order.order_id, gross_amount: order.nominal },
-          item_details: [{ id: String(order.paket_id), price: order.nominal, quantity: 1, name: order.nama_paket }],
-          customer_details: customerDetails, enabled_payments: [hostedCheckoutMethod(method)],
-          expiry: { start_time: midtransOrderTime(order.created_at), duration: 15, unit: 'minutes' },
-          page_expiry: { duration: 15, unit: 'minutes' },
-          callbacks: { finish: finishUrl },
-          ...(method === 'dana' ? { dana: { callback_url: finishUrl } } : {}),
-        })
-        const { data: saved, error: saveError } = await db.from('pembayaran_midtrans')
-          .update({ checkout_url: checkoutUrl }).eq('id', order.id).select('*').single()
-        if (saveError) throw saveError
-        return json({ order: publicOrder(saved) })
+        return json({ order: publicOrder(await snapCheckout(order, method, customerDetails, finishUrl)) })
       }
       const status = await gatewayRequest(environment, key, '/v2/charge', {
         ...chargeMethod(method),
