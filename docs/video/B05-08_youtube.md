@@ -40,13 +40,13 @@ https://osngeo.id
 ▶️ Sebelumnya: B05-07 · Batas Transform, Titik Panas, dan Siklus Wilson
 ▶️ Berikutnya: B05-09 · Mineral dan Deret Reaksi Bowen
 
-Sumber: Modul OSNGEO Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Grafik, peta, dan model 3D disederhanakan.
+Sumber: Modul OSNGEO Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
 #OSNGeografi #OSNGeografi2027 #Geologi #OSNGEO
 ```
 
 ## Tag
 ```
-tektonik indonesia, lempeng indo-australia, lempeng eurasia, lempeng pasifik, lempeng filipina, palung sunda, megathrust, subduksi miring, oblique subduction, sesar semangko, sesar besar sumatra, strike-slip fault, sesar palu koro, gempa palu 2018, gempa aceh 2004, busur banda, busur luar nonvulkanik, timor, laut maluku, subduksi ganda, double subduction, papua, puncak jaya, kalimantan, paparan sunda, osn geografi, osn geografi 2027, olimpiade geografi, materi osn geografi, osngeo
+tektonik indonesia, lempeng indo-australia, lempeng eurasia, lempeng pasifik, lempeng filipina, palung sunda, megathrust, subduksi miring, sesar semangko, sesar besar sumatra, strike-slip fault, sesar palu koro, gempa palu 2018, gempa aceh 2004, busur banda, busur luar nonvulkanik, timor, laut maluku, subduksi ganda, double subduction, papua, puncak jaya, kalimantan, paparan sunda, osn geografi, osn geografi 2027, olimpiade geografi, materi osn geografi, osngeo
 ```
 
 ## Thumbnail (3 opsi)

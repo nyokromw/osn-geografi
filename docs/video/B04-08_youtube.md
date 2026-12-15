@@ -35,7 +35,7 @@ https://osngeo.id
 • PM2,5 paling berbahaya karena masuk jauh ke paru-paru sampai aliran darah.
 • Ozon stratosfer melindungi dari ultraviolet; ozon permukaan adalah pencemar.
 • ISPU (air quality index) = indeks tertinggi di antara parameter, disebut parameter kritis; bukan rata-rata.
-• Kategori ISPU: 0–50 baik, 51–100 sedang, 101–200 tidak sehat, 201–300 sangat tidak sehat, > 300 berbahaya.
+• Kategori ISPU: 0–50 baik, 51–100 sedang, 101–200 tidak sehat, 201–300 sangat tidak sehat, di atas 300 berbahaya.
 • Inversi suhu (temperature inversion): udara hangat di atas udara dingin memerangkap asap, sering pada pagi cerah dan di kota cekungan.
 • Smog klasik = asap batu bara + kabut (London); smog fotokimia (photochemical smog) = NOₓ + hidrokarbon + matahari (Los Angeles).
 • Kabut asap lintas batas (transboundary haze) diatur ASEAN Agreement on Transboundary Haze Pollution.

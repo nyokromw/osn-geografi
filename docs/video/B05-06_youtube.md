@@ -42,7 +42,7 @@ https://osngeo.id
 ▶️ Sebelumnya: B05-05 · Gaya Penggerak Lempeng
 ▶️ Berikutnya: B05-07 · Batas Transform, Titik Panas, dan Siklus Wilson
 
-Sumber: Modul OSNGEO Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Grafik, peta, dan model 3D disederhanakan.
+Sumber: Modul OSNGEO Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
 #OSNGeografi #OSNGeografi2027 #Geologi #OSNGEO
 ```
 

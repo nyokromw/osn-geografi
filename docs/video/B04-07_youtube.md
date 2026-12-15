@@ -47,7 +47,7 @@ Sumber: Modul OSNGEO Bab 4 Geografi Lingkungan dan Pembangunan Berkelanjutan. Gr
 
 ## Tag
 ```
-pencemaran air, water pollution, sumber titik, point source, sumber tersebar, non-point source, ppm, part per million, oksigen terlarut, DO, dissolved oxygen, BOD, biochemical oxygen demand, COD, chemical oxygen demand, eutrofikasi, eutrophication, algal bloom, eceng gondok, zona mati, dead zone, keramba jaring apung, danau maninjau, danau toba, waduk cirata, sungai amazon, rio negro, kualitas air, osn geografi, osn geografi 2027, olimpiade geografi, materi osn geografi, osngeo
+pencemaran air, water pollution, sumber titik, point source, sumber tersebar, non-point source, ppm, oksigen terlarut, DO, dissolved oxygen, BOD, biochemical oxygen demand, COD, chemical oxygen demand, eutrofikasi, eutrophication, algal bloom, eceng gondok, zona mati, dead zone, keramba jaring apung, danau maninjau, danau toba, waduk cirata, sungai amazon, rio negro, kualitas air, osn geografi, osn geografi 2027, olimpiade geografi, materi osn geografi, osngeo
 ```
 
 ## Thumbnail (3 opsi)

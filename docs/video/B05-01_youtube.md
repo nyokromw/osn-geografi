@@ -39,7 +39,7 @@ https://osngeo.id
 ▶️ Sebelumnya: B04-12 · Teori Penduduk–Lingkungan dan Skenario Masa Depan
 ▶️ Berikutnya: B05-02 · Lapisan Bumi dan Litosfer–Astenosfer
 
-Sumber: Modul OSNGEO Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Grafik, peta, dan model 3D disederhanakan.
+Sumber: Modul OSNGEO Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Grafik, peta, dan model 3D disederhanakan. Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.
 #OSNGeografi #OSNGeografi2027 #Geologi #OSNGEO
 ```
 

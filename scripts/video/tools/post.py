@@ -495,7 +495,7 @@ https://osngeo.id
 ▶️ Sebelumnya: {c['prev']}
 ▶️ Berikutnya: {c['next']}
 
-Sumber: Modul OSNGEO {c.get('bab', 'Bab 1 Iklim')}. Grafik, peta, dan model 3D disederhanakan.{' Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.' if (c.get('hash') in ('#SumberDaya', '#Lingkungan') or (c['no'] >= 5 and c.get('hash') == '#MitigasiBencana')) else ''}
+Sumber: Modul OSNGEO {c.get('bab', 'Bab 1 Iklim')}. Grafik, peta, dan model 3D disederhanakan.{' Medan 3D: data ketinggian AWS Terrain Tiles dan citra Copernicus Sentinel-2 (ESA); fenomena dianimasikan sebagai ilustrasi.' if (c.get('hash') in ('#SumberDaya', '#Lingkungan', '#Geologi') or (c['no'] >= 5 and c.get('hash') == '#MitigasiBencana')) else ''}
 #OSNGeografi #OSNGeografi2027 {c.get('hash', '#Iklim')} #OSNGEO
 ```
 

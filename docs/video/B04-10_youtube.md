@@ -32,7 +32,7 @@ https://osngeo.id
 • Sebagian besar sampah plastik laut berasal dari darat, terutama lewat sungai.
 • Gyre subtropis berputar searah jarum jam di belahan bumi utara dan berlawanan arah di selatan.
 • Transpor Ekman menggiring benda terapung ke pusat gyre; Great Pacific Garbage Patch ada di antara Hawaii dan California dan berupa 'sup' plastik kecil, bukan pulau padat.
-• Mikroplastik (microplastic) < 5 mm; primer sejak awal kecil, sekunder dari pecahan plastik besar.
+• Mikroplastik (microplastic) kurang dari 5 mm; primer sejak awal kecil, sekunder dari pecahan plastik besar.
 • Mangrove meredam gelombang, menahan abrasi, dan menjadi tempat asuhan ikan; Indonesia memiliki mangrove terluas di dunia.
 • Karbon biru (blue carbon) disimpan mangrove, lamun, dan rawa payau, terutama di sedimen.
 • Pemutihan karang (coral bleaching) terjadi saat suhu naik dan zooxanthellae keluar; karang belum tentu mati.
