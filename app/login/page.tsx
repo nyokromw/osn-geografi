@@ -12,7 +12,7 @@ function LoginForm() {
   const router = useRouter()
   const searchParams = useSearchParams()
   const next = safePaymentReturn(searchParams.get('next'))
-  const [email, setEmail] = useState('')
+  const [email, setEmail] = useState(() => (searchParams.get('email') ?? '').slice(0, 254))
   const [password, setPassword] = useState('')
   const [forgotEmail, setForgotEmail] = useState('')
   const [showForgot, setShowForgot] = useState(false)

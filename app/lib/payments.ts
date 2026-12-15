@@ -70,3 +70,17 @@ export function safeCheckoutUrl(value: string | null, environment: 'sandbox' | '
   } catch { return null }
 }
 
+
+/** Beli tanpa akun: what the success page may show once the order is paid. */
+export type GuestAccount = { email: string; nama: string; siap: boolean; akun_baru: boolean | null; password: string | null }
+
+const guestKey = (orderId: string) => 'osngeo-beli:' + orderId
+
+/** The order token stays on this device so the success page can show the new account's password. */
+export function saveGuestToken(orderId: string, token: string) {
+  try { window.localStorage.setItem(guestKey(orderId), token) } catch { /* Private mode: the finish URL still carries it. */ }
+}
+
+export function loadGuestToken(orderId: string) {
+  try { return window.localStorage.getItem(guestKey(orderId)) } catch { return null }
+}
