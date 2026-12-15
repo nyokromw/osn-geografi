@@ -1,320 +1,295 @@
 import Link from 'next/link'
-import { ArrowRight, BarChart3, CheckCircle2, ChevronDown, ClipboardCheck, Clock3, Compass, GraduationCap, MessageCircle, PlayCircle, Printer, Save, Sparkles, Target, UserPlus, Users } from 'lucide-react'
 import Image from 'next/image'
+import { ArrowRight, BarChart3, BookOpen, Check, ChevronDown, Clock3, Compass, FileQuestion, GraduationCap, Layers, LogIn, Map, MessageCircle, PlayCircle, Quote, ShieldCheck, Sparkles, Target, Users } from 'lucide-react'
 import { Brand } from './components/atlas'
 import { LandingVideoCarousel } from './components/landing-video-carousel'
 import { LandingStickyCta } from './components/landing-sticky-cta'
-import { MembershipPlans } from './components/membership-plans'
-import { TryoutComparison } from './components/tryout-comparison'
 import type { LandingVideo } from './lib/landing-videos'
-import { accessLabels, adminWhatsApp, rupiah, type MembershipPlan } from './lib/membership'
-import { supabase } from './lib/supabase'
+import { accessLabels, adminWhatsApp, membershipFeatures, rupiah, type MembershipPlan } from './lib/membership'
 import { packageEntryHref } from './lib/checkout'
-import { predictionYear, tryoutTargets, type TryoutCatalogEntry } from './lib/tryout-catalog'
+import { featuredTestimonial, initials, testimonials } from './lib/testimonials'
+import { supabase } from './lib/supabase'
+import './sales.css'
 
 // Rendered on the server and refreshed at most every 5 minutes, so the first paint already has prices and videos.
 export const revalidate = 300
 
-const sections = [
-  ['Prediksi 2027', '#prediksi'],
-  ['Simulasi', '/simulasi'],
-  ['Harga', '#paket'],
-  ['Paket Kelas', '#kelas'],
-  ['FAQ', '#faq'],
-]
-
+const nav = [['Masalah', '#masalah'], ['Video', '#video'], ['Harga', '#paket'], ['Testimoni', '#testimoni'], ['Fasilitas', '#fasilitas'], ['FAQ', '#faq']]
 const numberFormat = new Intl.NumberFormat('id-ID')
 type Stats = { siswa: number; tryout_selesai: number; jawaban: number; soal: number }
-
-type Topic = { id: number; nama: string }
-type Announcement = { id: number; judul: string; isi: string; created_at: string }
+type Topic = { id: number; nama: string; urutan: number }
+type Materi = { topik_id: number; urutan: number; nama: string; frekuensi: string | null }
+const frequency: Record<string, string> = { sangat_sering: 'Sangat sering', sering: 'Sering', kadang: 'Kadang', pendukung: 'Pendukung' }
+const storage = 'https://lhzlcaxlemlmjhfmichz.supabase.co/storage/v1/object/public/soal-images/pendalaman/v3'
+const simulations = [['banjir', 'Banjir'], ['longsor', 'Longsor'], ['gempa', 'Gempa bumi'], ['tsunami', 'Tsunami'], ['gunung-api', 'Gunung api'], ['lempeng', 'Lempeng tektonik']]
 
 export default async function Home() {
-  const [plans, news, catalog, featured, packages, statistics] = await Promise.all([
-    supabase.from('paket_membership').select('id, nama, harga, durasi_hari, deskripsi, fitur, akses, aktif, jenis, kuota_siswa').eq('aktif', true).order('harga'),
-    supabase.from('pengumuman').select('id, judul, isi, created_at').eq('aktif', true).order('created_at', { ascending: false }).limit(3),
-    supabase.from('topik_materi').select('id, nama').order('urutan'),
+  const [plans, featured, catalog, subjects, packages, statistics] = await Promise.all([
+    supabase.from('paket_membership').select('id, nama, harga, durasi_hari, deskripsi, fitur, akses, aktif, jenis, kuota_siswa').eq('aktif', true).gt('harga', 0).order('harga'),
     supabase.from('video_beranda').select('posisi, judul, youtube_id, thumbnail_url').order('posisi'),
-    supabase.from('paket_to').select('jenis, kategori, tahun, akses, is_premium').eq('status', 'aktif'),
+    supabase.from('topik_materi').select('id, nama, urutan').order('urutan'),
+    supabase.from('materi_pendalaman').select('topik_id, urutan, nama, frekuensi').order('urutan'),
+    supabase.from('paket_to').select('jenis').eq('status', 'aktif'),
     supabase.rpc('statistik_beranda'),
   ])
-  const memberships = (plans.data ?? []) as MembershipPlan[]
-  const announcements = (news.data ?? []) as Announcement[]
-  const topics = (catalog.data ?? []) as Topic[]
-  const videos = (featured.data ?? []) as LandingVideo[]
-  const tryouts = (packages.data ?? null) as TryoutCatalogEntry[] | null
-  const stats = (statistics.data ?? null) as Stats | null
-
-  const predictionCount = tryouts?.filter(item => item.kategori === 'prediksi' && item.tahun === predictionYear).length ?? tryoutTargets.OSNK.platinum.prediksi
-  const tryoutCount = tryouts?.length ?? null
+  const memberships = ((plans.data ?? []) as MembershipPlan[]).filter(plan => plan.akses !== 'gratis')
+  const personal = memberships.filter(plan => plan.jenis !== 'kelas')
   const classPlan = memberships.find(plan => plan.jenis === 'kelas')
-  const cheapest = memberships.filter(plan => plan.jenis !== 'kelas' && plan.harga > 0).sort((a, b) => a.harga - b.harga)[0]
-  const soalCount = stats?.soal ? numberFormat.format(stats.soal) : 'Ribuan'
+  const cheapest = personal[0]
+  const videos = (featured.data ?? []) as LandingVideo[]
+  const topics = (catalog.data ?? []) as Topic[]
+  const materi = (subjects.data ?? []) as Materi[]
+  const tryouts = (packages.data ?? []) as { jenis: string }[]
+  const stats = (statistics.data ?? null) as Stats | null
+  const osnk = tryouts.filter(t => t.jenis === 'OSNK').length
+  const osnp = tryouts.filter(t => t.jenis === 'OSNP').length
+  const soal = stats?.soal ? numberFormat.format(stats.soal) : 'Ribuan'
+  const buyFirst = cheapest ? `Pilih paket · mulai ${rupiah(cheapest.harga)}` : 'Pilih paket'
+
+  const problems = [
+    { icon: Compass, title: 'Bingung mulai belajar dari mana', text: 'Cakupan OSN Geografi luas: geografi fisik, manusia, kebencanaan, sampai perpetaan dari materi kelas X–XII.',
+      answer: `13 bab dipecah jadi ${materi.length || 158} sub bab, dan tiap sub bab diberi tanda seberapa sering muncul di soal OSN. Kamu tahu mana yang harus didahulukan.` },
+    { icon: Map, title: 'Soalnya analitis, hafalan tidak cukup', text: 'Soal OSN meminta membaca peta, grafik, data, dan studi kasus. Banyak siswa hafal teori tapi kesulitan saat menganalisis.',
+      answer: 'Latihan dengan peta, grafik, dan foto asli, plus pembahasan langkah demi langkah di setiap soal.' },
+    { icon: Users, title: 'Belajar sendiri, pembina terbatas', text: 'Geografi termasuk bidang OSN SMA yang paling baru, sehingga tidak semua sekolah punya pembina yang berpengalaman membimbingnya.',
+      answer: 'Video, modul, dan pembahasan tersusun per bab, bisa dipelajari mandiri dari HP kapan saja.' },
+    { icon: Clock3, title: 'Belum terbiasa dengan waktu dan skor ujian', text: 'Banyak yang kehabisan waktu atau kehilangan nilai karena menebak, padahal jawaban salah dikurangi.',
+      answer: `${osnk + osnp || 39} paket tryout OSN-K dan OSN-P dengan timer dan skor +4 / −1 / 0 seperti ujian sungguhan.` },
+  ]
+
   const faq: [string, string][] = [
-    ['Apakah benar bisa mulai gratis?', 'Ya. Akun gratis langsung bisa mengerjakan 1 paket tryout latihan OSN-K dan 1 paket pendalaman materi lengkap dengan pembahasan, menonton video konsep, dan melihat grafik kemajuan. Tidak perlu memasukkan data pembayaran.'],
-    ['Bayarnya pakai apa?', 'Lewat Midtrans: QRIS (bisa dibayar dari e-wallet atau m-banking) dan Virtual Account bank seperti BNI, BRI, dan Mandiri. Metode yang sedang aktif ditampilkan saat checkout.'],
-    ['Kapan akses paket aktif?', 'Otomatis setelah pembayaran terverifikasi, tanpa perlu konfirmasi manual ke admin.'],
-    ['Apakah langganan diperpanjang otomatis?', 'Tidak. Paket berlaku 1 tahun dengan sekali bayar dan tidak ada tagihan otomatis. Kalau ingin lanjut, kamu bisa memperpanjang sendiri.'],
-    ['Bisa dikerjakan dari HP?', 'Bisa. Semua tryout, pendalaman, dan video dirancang untuk HP. Tryout bisa disimpan lalu dilanjutkan dari perangkat lain.'],
-    ['Kalau sudah punya Pemula lalu mau naik ke Premium?', 'Pilih paket Premium dari dashboard. Masa aktif Premium dimulai baru setelah pembayaran; sisa masa aktif paket sebelumnya tidak dikonversi.'],
+    ['Bagaimana cara beli dan dapat akun?', 'Pilih paket, isi nama, email, dan nomor WhatsApp, lalu bayar. Begitu pembayaran terverifikasi, akun otomatis dibuat dan email serta kata sandimu langsung tampil di layar. Tidak perlu daftar dulu.'],
+    ['Saya sudah punya akun OSNGEO.id. Bagaimana upgrade?', 'Tekan tombol Masuk, lalu pilih paket dari dashboard. Paket langsung ditambahkan ke akunmu, jadi riwayat latihanmu tetap utuh.'],
+    ['Bayarnya pakai apa?', 'Lewat Midtrans: QRIS (bisa dari GoPay, OVO, DANA, ShopeePay, atau m-banking) dan Virtual Account bank. Metode yang aktif ditampilkan saat checkout.'],
+    ['Apakah langganan diperpanjang otomatis?', 'Tidak. Sekali bayar untuk 1 tahun, tanpa tagihan otomatis.'],
+    ['Bisa dikerjakan dari HP?', 'Bisa. Semua tryout, pendalaman, video, modul, dan simulasi dirancang untuk HP. Tryout bisa disimpan lalu dilanjutkan nanti.'],
+    ['Apa beda Pemula, Premium, dan Platinum?', 'Pemula membuka 1 paket pendalaman di setiap bab dan sebagian tryout. Premium membuka semua 158 materi (minimal 3 soal per materi) dan lebih banyak tryout. Platinum membuka semuanya: semua soal pendalaman, semua tryout, modul, dan video.'],
+    ['Untuk guru atau sekolah?', 'Pilih Paket Kelas. Setelah lunas, akun guru dan akun siswa dibuat otomatis. Kartu login siswa bisa dicetak dari dashboard guru, dan nilai tiap siswa bisa dipantau.'],
   ]
-  const highlights = [
-    [String(predictionCount), `paket Prediksi OSN-K ${predictionYear}`],
-    [tryoutCount ? String(tryoutCount) : 'Puluhan', 'tryout latihan & prediksi'],
-    ['13 bab', 'video, modul & pendalaman'],
-    ['Rp0', 'untuk mulai berlatih'],
-  ]
-  const proof = stats ? [
-    [numberFormat.format(stats.siswa), 'siswa terdaftar'],
-    [numberFormat.format(stats.tryout_selesai), 'tryout selesai dikerjakan'],
-    [numberFormat.format(stats.jawaban), 'soal sudah dijawab'],
-  ] : []
 
   return (
     <>
       <header className="atlas-topbar">
         <div className="atlas-container atlas-topbar-inner">
           <Brand />
-          <nav aria-label="Navigasi utama" className="hidden items-center gap-6 text-sm font-medium text-gray-600 md:flex">
-            {sections.map(([name, href]) => (
-              <a key={href} className="hover:text-forest-700 hover:underline hover:underline-offset-4" href={href}>{name}</a>
-            ))}
+          <nav aria-label="Navigasi utama" className="hidden items-center gap-5 text-sm font-medium text-gray-600 lg:flex">
+            {nav.map(([name, href]) => <a key={href} className="hover:text-forest-700 hover:underline hover:underline-offset-4" href={href}>{name}</a>)}
           </nav>
           <div className="atlas-top-actions">
-            <Link href="/login" className="atlas-button">Masuk</Link>
-            <Link href="/register" className="atlas-button atlas-button--primary">Mulai Gratis</Link>
+            <Link href="/login" className="atlas-button sales-login"><LogIn size={17} aria-hidden="true" />Masuk</Link>
+            <a href="#paket" className="atlas-button atlas-button--primary sales-buy-top">Beli paket</a>
           </div>
         </div>
       </header>
-      <main className="landing-home">
-        <div className="landing-hero-background">
-          <section id="beranda-hero" className="atlas-container landing-hero">
-            <div className="atlas-hero-copy">
-              <a href="#prediksi" className="landing-hero-new">
-                <span>Baru</span> Soal Prediksi OSN-K {predictionYear} sudah terbit <ArrowRight size={14} aria-hidden="true" />
-              </a>
-              <h1>Lolos OSN Geografi dengan <span>Prediksi {predictionYear}</span></h1>
-              <p className="text-base leading-relaxed lg:text-lg">
-                Tryout OSN-K &amp; OSN-P, paket Prediksi {predictionYear}, dan {soalCount} soal dengan pembahasan,
-                plus video konsep per bab. Semua bisa dikerjakan dari HP.
-              </p>
-              <div className="flex flex-wrap gap-2.5">
-                <Link href="/register" className="atlas-button atlas-button--primary">
-                  Daftar gratis <ArrowRight size={17} aria-hidden="true" />
-                </Link>
-                <a href="#paket" className="atlas-button">Lihat harga{cheapest ? ` · mulai ${rupiah(cheapest.harga)}` : ''}</a>
-              </div>
-              <p className="landing-free-note">Tanpa kartu kredit. Akun gratis langsung bisa mengerjakan 1 tryout OSN-K dan 1 paket pendalaman lengkap dengan pembahasan.</p>
-              {proof.length > 0 && (
-                <dl className="landing-proof" aria-label="OSNGEO.id dalam angka">
-                  {proof.map(([value, label]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
-                </dl>
-              )}
+
+      <main className="landing-home sales">
+        <section id="beranda-hero" className="sales-hero">
+          <div className="atlas-container sales-hero-inner">
+            <span className="sales-kicker"><Sparkles size={14} aria-hidden="true" /> Persiapan OSN Geografi SMA</span>
+            <h1>Lolos OSN Geografi butuh latihan analisis, <span>bukan sekadar hafalan.</span></h1>
+            <p>{soal} soal berpembahasan, {osnk + osnp || 'puluhan'} paket tryout OSN-K &amp; OSN-P, ratusan video pembelajaran, 13 modul, dan simulasi interaktif. Semuanya dalam satu akun, bisa dari HP.</p>
+            <div className="sales-hero-cta">
+              <a href="#paket" className="atlas-button atlas-button--primary sales-cta-main">{buyFirst} <ArrowRight size={18} aria-hidden="true" /></a>
+              <Link href="/login" className="atlas-button sales-cta-login"><LogIn size={18} aria-hidden="true" /> Sudah punya akun? Masuk</Link>
             </div>
-            {videos.length ? <LandingVideoCarousel videos={videos} />
-              : <div className="landing-video-empty">
-                  <Image src="/brand/logo-mark.svg" width={48} height={48} alt="" unoptimized />
-                  Contoh video segera hadir.
-                </div>}
-          </section>
-          <div className="landing-highlights">
-            <ul className="atlas-container">
-              {highlights.map(([title, description]) => <li key={description}><strong>{title}</strong><span>{description}</span></li>)}
-            </ul>
-          </div>
-        </div>
-        <section id="cara-mulai" className="atlas-container atlas-section">
-          <span className="dash-eyebrow">Cara mulai</span>
-          <h2 className="atlas-subtitle">Tiga langkah, mulai hari ini</h2>
-          <ol className="landing-steps">
-            <li>
-              <span className="landing-step-icon"><UserPlus size={20} aria-hidden="true" /></span>
-              <div><strong>Daftar gratis</strong><p>Isi nama, email, provinsi, nomor HP, dan kata sandi. Langsung masuk ke ruang belajar.</p></div>
-            </li>
-            <li>
-              <span className="landing-step-icon"><ClipboardCheck size={20} aria-hidden="true" /></span>
-              <div><strong>Coba tryout &amp; pendalaman gratis</strong><p>Rasakan timer dan skor seperti OSN. Di pendalaman, periksa jawaban dan baca pembahasan langsung per soal.</p></div>
-            </li>
-            <li>
-              <span className="landing-step-icon"><Sparkles size={20} aria-hidden="true" /></span>
-              <div><strong>Buka semua paket saat siap</strong><p>{cheapest ? `Mulai ${rupiah(cheapest.harga)} untuk 1 tahun, sekali bayar.` : 'Pilih paket sesuai kebutuhan, sekali bayar.'} Bayar lewat QRIS atau Virtual Account.</p></div>
-            </li>
-          </ol>
-        </section>
-        <section id="keunggulan" className="atlas-container atlas-section">
-          <span className="dash-eyebrow">Kenapa OSNGEO.id</span>
-          <h2 className="atlas-subtitle">Tiga hal yang membuat persiapanmu beda</h2>
-          <div className="landing-pillars">
-            <article className="landing-pillar">
-              <span className="landing-pillar-num">01</span>
-              <span className="atlas-icon"><PlayCircle aria-hidden="true" /></span>
-              <h3>Video pembelajaran</h3>
-              <p>Pahami konsep tiap bab lewat video yang tersusun berurutan, dari dasar sampai siap mengerjakan soal OSN.</p>
-              <ul>
-                <li><CheckCircle2 size={15} aria-hidden="true" /> Gratis untuk semua akun</li>
-                <li><CheckCircle2 size={15} aria-hidden="true" /> Jalur belajar per bab</li>
-              </ul>
-            </article>
-            <article className="landing-pillar landing-pillar--hero">
-              <span className="landing-pillar-num">02</span>
-              <span className="atlas-icon"><Target aria-hidden="true" /></span>
-              <h3>Tryout latihan &amp; Prediksi {predictionYear}</h3>
-              <p>Simulasi ujian dengan waktu dan skor seperti OSN (+4 benar, −1 salah), pembahasan tiap soal, dan paket Prediksi {predictionYear}.</p>
-              <ul>
-                <li><CheckCircle2 size={15} aria-hidden="true" /> {tryoutCount ?? 'Puluhan'} paket OSN-K, OSN-P &amp; Prediksi</li>
-                <li><CheckCircle2 size={15} aria-hidden="true" /> Pembahasan langsung per soal di pendalaman</li>
-                <li><CheckCircle2 size={15} aria-hidden="true" /> Simpan &amp; lanjutkan kapan saja</li>
-                <li><CheckCircle2 size={15} aria-hidden="true" /> Analisis kemajuan otomatis</li>
-              </ul>
-              <a href="#prediksi" className="atlas-link mt-auto inline-flex items-center gap-1 text-sm">Lihat Prediksi {predictionYear} <ArrowRight size={14} aria-hidden="true" /></a>
-            </article>
-            <article className="landing-pillar">
-              <span className="landing-pillar-num">03</span>
-              <span className="atlas-icon"><Users aria-hidden="true" /></span>
-              <h3>Paket Kelas untuk guru</h3>
-              <p>Satu kali beli: 1 akun guru + 10 akun siswa langsung jadi. Guru tinggal bagikan kartu login dan memantau nilai tiap siswa.</p>
-              <ul>
-                <li><CheckCircle2 size={15} aria-hidden="true" /> Akses Platinum untuk semua akun</li>
-                <li><CheckCircle2 size={15} aria-hidden="true" /> Dashboard guru</li>
-              </ul>
-              <a href="#kelas" className="atlas-link mt-auto inline-flex items-center gap-1 text-sm">Cara kerja Paket Kelas <ArrowRight size={14} aria-hidden="true" /></a>
-            </article>
+            <p className="sales-hero-note"><ShieldCheck size={15} aria-hidden="true" /> Bayar sekali untuk 1 tahun. Akun dan kata sandi langsung tampil setelah pembayaran.</p>
+            {stats && <dl className="sales-proof" aria-label="OSNGEO.id dalam angka">
+              <div><dd>{numberFormat.format(stats.siswa)}</dd><dt>siswa terdaftar</dt></div>
+              <div><dd>{numberFormat.format(stats.tryout_selesai)}</dd><dt>tryout dikerjakan</dt></div>
+              <div><dd>{numberFormat.format(stats.jawaban)}</dd><dt>soal dijawab</dt></div>
+            </dl>}
           </div>
         </section>
-        <section id="prediksi" className="landing-prediction">
-          <div className="atlas-container landing-prediction-inner">
+
+        <section id="masalah" className="atlas-container sales-section">
+          <span className="dash-eyebrow">Kenapa persiapan OSN Geografi terasa berat?</span>
+          <h2 className="atlas-subtitle">Empat masalah yang paling sering dialami peserta, dan jawabannya</h2>
+          <div className="sales-problems">
+            {problems.map(({ icon: Icon, title, text, answer }) => (
+              <article key={title} className="sales-problem">
+                <span className="sales-problem-icon"><Icon size={20} aria-hidden="true" /></span>
+                <h3>{title}</h3>
+                <p>{text}</p>
+                <p className="sales-answer"><Check size={16} aria-hidden="true" /><span><strong>Di OSNGEO.id:</strong> {answer}</span></p>
+              </article>
+            ))}
+          </div>
+          <p className="sales-source">Cakupan materi mengacu pada panduan OSN SMA dari Puspresnas.</p>
+        </section>
+
+        <section id="video" className="sales-band">
+          <div className="atlas-container sales-video">
             <div>
-              <span className="landing-prediction-tag"><Sparkles size={14} aria-hidden="true" /> Prediksi OSN-K {predictionYear}</span>
-              <h2>Latihan dengan soal yang disiapkan untuk OSN {predictionYear}</h2>
-              <p>{predictionCount} paket Prediksi dengan 100 soal per paket, waktu dan penilaian seperti ujian sebenarnya, dan pembahasan di setiap soal, supaya kamu tahu letak salahmu sebelum hari H.</p>
-              <ul className="landing-prediction-points">
-                <li><Clock3 size={18} aria-hidden="true" /> Timer seperti ujian asli</li>
-                <li><ClipboardCheck size={18} aria-hidden="true" /> Skor +4 / −1 / 0</li>
-                <li><Save size={18} aria-hidden="true" /> Simpan, lanjutkan nanti</li>
-                <li><BarChart3 size={18} aria-hidden="true" /> Grafik kemajuan</li>
-              </ul>
-              <div className="mt-6 flex flex-wrap gap-2.5">
-                <a href="#paket" className="atlas-button atlas-button--primary">Pilih paket <ArrowRight size={17} aria-hidden="true" /></a>
-                <Link href="/register" className="atlas-button">Coba tryout gratis</Link>
-              </div>
+              <span className="dash-eyebrow">Contoh video pembelajaran</span>
+              <h2 className="atlas-subtitle">Lihat dulu cara kami menjelaskan</h2>
+              <p className="mt-3 text-sm leading-relaxed text-gray-600 sm:text-base">Ratusan video pembelajaran disusun berurutan per bab, dari konsep dasar sampai siap mengerjakan soal OSN. Ini beberapa contohnya.</p>
+              <a href="#paket" className="atlas-button atlas-button--primary mt-5 hidden lg:inline-flex">{buyFirst} <ArrowRight size={17} aria-hidden="true" /></a>
             </div>
-            <div className="landing-prediction-ladder" aria-label={`Jumlah paket Prediksi ${predictionYear} per paket akses`}>
-              {(['pemula', 'premium', 'platinum'] as const).map(level => {
-                const count = tryoutTargets.OSNK[level].prediksi
-                return (
-                  <div key={level} className="landing-ladder-row" data-access={level}>
-                    <span className="access-badge" data-access={level}>{accessLabels[level]}</span>
-                    <div className="landing-ladder-bar" aria-hidden="true">
-                      {Array.from({ length: tryoutTargets.OSNK.platinum.prediksi }, (_, i) => <span key={i} data-on={i < count} />)}
-                    </div>
-                    <strong>{count} paket</strong>
-                  </div>
-                )
-              })}
-              <p className="text-xs text-white/70">Setiap paket akses mencakup isi paket di bawahnya.</p>
+            {videos.length ? <LandingVideoCarousel videos={videos} /> : null}
+          </div>
+        </section>
+
+        <section id="paket" className="atlas-container sales-section">
+          <span className="dash-eyebrow">Pilih paket</span>
+          <h2 className="atlas-subtitle">Sekali bayar, berlaku 1 tahun</h2>
+          <p className="mt-2 text-sm text-gray-600">Tanpa tagihan otomatis. Akun langsung jadi setelah pembayaran.</p>
+          <div className="sales-plans">
+            {personal.map(plan => {
+              const best = plan.akses === 'premium'
+              return (
+                <article key={plan.id} className="sales-plan" data-access={plan.akses} data-best={best || undefined}>
+                  {best && <span className="sales-plan-flag">Paling pas untuk OSN-K</span>}
+                  <span className="access-badge self-start" data-access={plan.akses}>{accessLabels[plan.akses]}</span>
+                  <p className="sales-price">{rupiah(plan.harga)}<small>/ tahun</small></p>
+                  <p className="sales-month">±{rupiah(Math.ceil(plan.harga / 12 / 100) * 100)} per bulan</p>
+                  {plan.deskripsi && <p className="sales-plan-lead">{plan.deskripsi}</p>}
+                  <ul>{membershipFeatures(plan.fitur).filter(f => !/^berlaku/i.test(f)).map(f => <li key={f}><Check size={16} aria-hidden="true" />{f}</li>)}</ul>
+                  <Link href={packageEntryHref(plan.id, true)} className={`atlas-button w-full ${best || plan.akses === 'platinum' ? 'atlas-button--primary' : ''} sales-plan-cta`}>
+                    Beli {plan.nama} <ArrowRight size={17} aria-hidden="true" />
+                  </Link>
+                </article>
+              )
+            })}
+          </div>
+          {classPlan && <article id="kelas" className="sales-class">
+            <div>
+              <span className="dash-eyebrow"><GraduationCap size={14} aria-hidden="true" className="mr-1 inline" />Untuk guru, sekolah &amp; bimbel</span>
+              <h3>{classPlan.nama}: {rupiah(classPlan.harga)}</h3>
+              <p>1 akun guru + {classPlan.kuota_siswa ?? 10} akun siswa dengan akses {accessLabels[classPlan.akses]}, dibuat otomatis setelah lunas. Cetak kartu login siswa dan pantau nilai tiap siswa dari dashboard guru.</p>
+            </div>
+            <Link href={packageEntryHref(classPlan.id, true)} className="atlas-button atlas-button--primary">Beli Paket Kelas <ArrowRight size={17} aria-hidden="true" /></Link>
+          </article>}
+          <div className="sales-pay">
+            <span>Bayar dengan</span>
+            {['qris', 'bni', 'bri', 'mandiri', 'permata_bank', 'cimbniaga'].map(logo => <Image key={logo} src={`/payments/${logo}.png`} width={72} height={24} alt={logo.replace('_bank', '').toUpperCase()} />)}
+          </div>
+          <p className="sales-member">Sudah punya akun? <Link href="/login" className="atlas-link font-semibold">Masuk</Link>, lalu upgrade dari dashboard. Riwayat latihanmu tetap tersimpan.</p>
+        </section>
+
+        <section id="testimoni" className="sales-band">
+          <div className="atlas-container">
+            <span className="dash-eyebrow">Kata mereka</span>
+            <h2 className="atlas-subtitle">Cerita peserta yang berlatih di OSNGEO.id</h2>
+            <figure className="sales-featured">
+              <Quote size={28} aria-hidden="true" />
+              <blockquote>{featuredTestimonial.isi}</blockquote>
+              <figcaption><span className="sales-avatar">{initials(featuredTestimonial.nama)}</span>
+                <span><strong>{featuredTestimonial.nama}</strong>{featuredTestimonial.asal}</span>
+                {featuredTestimonial.lolos && <em>{featuredTestimonial.lolos}</em>}</figcaption>
+            </figure>
+            <div className="sales-testimonials" role="list" aria-label="Testimoni lain (geser)">
+              {testimonials.map(t => (
+                <figure key={t.nama} role="listitem" className="sales-testimonial">
+                  <blockquote>“{t.isi}”</blockquote>
+                  <figcaption><span className="sales-avatar">{initials(t.nama)}</span>
+                    <span><strong>{t.nama}</strong>{t.asal}</span>
+                    {t.lolos && <em>{t.lolos}</em>}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <p className="sales-swipe">Geser untuk melihat testimoni lain →</p>
+            <div className="sales-band-cta">
+              <a href="#paket" className="atlas-button atlas-button--primary sales-cta-main">Saya mau mulai juga <ArrowRight size={18} aria-hidden="true" /></a>
             </div>
           </div>
         </section>
-        <section id="paket" className="atlas-container atlas-section">
-          <span className="dash-eyebrow">Harga</span>
-          <h2 className="atlas-subtitle">Sekali bayar, berlaku 1 tahun</h2>
-          <p className="mt-2 text-sm text-gray-500">Mulai gratis. Naik level kapan saja; tidak ada tagihan otomatis.</p>
-          <MembershipPlans plans={memberships} requireRegistration />
-          <details className="landing-details">
-            <summary>Lihat rincian isi tiap paket (Latihan &amp; Prediksi {predictionYear}) <ChevronDown size={16} aria-hidden="true" /></summary>
-            <p className="mt-3 mb-4 max-w-prose text-sm text-gray-600">Setiap level mencakup isi level di bawahnya. Keterangan tersedia menunjukkan jumlah paket yang sudah bisa dikerjakan jika berbeda dari alokasi.</p>
-            <TryoutComparison catalog={tryouts} />
-          </details>
+
+        <section id="fasilitas" className="atlas-container sales-section">
+          <span className="dash-eyebrow">Fasilitas</span>
+          <h2 className="atlas-subtitle">Semua yang kamu dapat dalam satu akun</h2>
+          <div className="sales-features">
+            <article className="sales-feature">
+              <div className="sales-shot sales-shot--dash" aria-hidden="true">
+                <span className="sales-shot-label">Ilustrasi tampilan</span>
+                <div className="sales-dash-kpi"><b>72%</b><small>akurasi</small></div><div className="sales-dash-kpi"><b>14</b><small>tryout</small></div><div className="sales-dash-kpi"><b>860</b><small>soal dijawab</small></div>
+                <div className="sales-dash-bars">{[64, 82, 45, 71, 90, 38].map((v, i) => <span key={i} style={{ height: v + '%' }} />)}</div>
+                <p>Topik terlemah: <b>Perpetaan</b></p>
+              </div>
+              <div><h3><BarChart3 size={19} aria-hidden="true" />Dashboard kemajuan belajar</h3>
+                <p>Grafik nilai, akurasi per bab, topik terlemah, dan saran latihan berikutnya. Kamu tahu persis bagian mana yang perlu diulang.</p></div>
+            </article>
+            <article className="sales-feature">
+              <div className="sales-shot sales-shot--exam" aria-hidden="true">
+                <span className="sales-shot-label">Ilustrasi tampilan</span>
+                <div className="sales-exam-top"><span>Soal 23 / 100</span><b><Clock3 size={13} /> 74:12</b></div>
+                <p>Berdasarkan peta isohyet, wilayah yang paling berpotensi banjir adalah…</p>
+                <ol><li>A. Lereng utara</li><li data-on>B. Dataran aluvial</li><li>C. Punggungan</li></ol>
+              </div>
+              <div><h3><Target size={19} aria-hidden="true" />{osnk + osnp || 'Puluhan'} paket Try Out OSN-K &amp; OSN-P</h3>
+                <p>{osnk ? `${osnk} paket OSN-K dan ${osnp} paket OSN-P, ` : ''}lengkap dengan timer dan skor +4 / −1 / 0. Soal disusun mengacu pada cakupan materi OSN dari Puspresnas, termasuk paket Prediksi.</p></div>
+            </article>
+            <article className="sales-feature">
+              <div className="sales-shot sales-shot--img">
+                <Image src={`${storage}/bab01/b01_enso_x.png`} alt="Contoh gambar soal pendalaman: peta suhu muka laut saat ENSO" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized />
+              </div>
+              <div><h3><FileQuestion size={19} aria-hidden="true" />Latihan pendalaman materi</h3>
+                <p>Lebih dari 1.500 soal yang dikelompokkan per sub bab, dengan peta, grafik, dan foto asli. Cek jawaban langsung, baca pembahasannya, lalu ulangi soal yang salah.</p></div>
+            </article>
+            <article className="sales-feature sales-feature--wide">
+              <div><h3><Layers size={19} aria-hidden="true" />13 bab, {materi.length || 158} sub bab, lengkap dengan frekuensi kemunculan</h3>
+                <p>Setiap sub bab diberi tanda seberapa sering muncul di soal OSN, jadi kamu tahu bagian mana yang harus dikuasai lebih dulu. Ketuk sebuah bab untuk melihat isinya.</p></div>
+              <div className="sales-bab">
+                {topics.map(topic => {
+                  const list = materi.filter(m => m.topik_id === topic.id)
+                  const hot = list.filter(m => m.frekuensi === 'sangat_sering' || m.frekuensi === 'sering').length
+                  return (
+                    <details key={topic.id}>
+                      <summary><span className="sales-bab-no">{topic.urutan}</span><span className="sales-bab-name">{topic.nama}</span>
+                        <span className="sales-bab-meta">{list.length} sub bab · {hot} sering</span><ChevronDown size={16} aria-hidden="true" /></summary>
+                      <ul>{list.map(m => <li key={m.nama}><span>{m.nama}</span>{m.frekuensi && <em data-f={m.frekuensi}>{frequency[m.frekuensi] ?? m.frekuensi}</em>}</li>)}</ul>
+                    </details>
+                  )
+                })}
+              </div>
+            </article>
+            <article className="sales-feature">
+              <a href="#video" className="sales-shot sales-shot--img sales-shot--video" aria-label="Lihat contoh video">
+                {videos[0]?.thumbnail_url && <Image src={videos[0].thumbnail_url} alt="" fill sizes="(max-width: 768px) 100vw, 33vw" unoptimized />}
+                <PlayCircle size={44} aria-hidden="true" />
+              </a>
+              <div><h3><PlayCircle size={19} aria-hidden="true" />Ratusan video pembelajaran</h3>
+                <p>Video tersusun per bab dan terhubung ke sub bab yang sedang kamu pelajari. <a href="#video" className="atlas-link">Lihat contohnya</a>.</p></div>
+            </article>
+            <article className="sales-feature">
+              <div className="sales-shot sales-shot--modul" aria-hidden="true">
+                {topics.slice(0, 5).map((t, i) => <span key={t.id} style={{ ['--i' as string]: i }}><BookOpen size={14} />Modul {t.urutan}<small>{t.nama}</small></span>)}
+              </div>
+              <div><h3><BookOpen size={19} aria-hidden="true" />13 modul super lengkap</h3>
+                <p>Satu modul untuk setiap bab, total lebih dari 1.000 halaman, siap dibaca langsung dari HP lengkap dengan daftar isi.</p></div>
+            </article>
+            <article className="sales-feature">
+              <div className="sales-shot sales-shot--sim">
+                {simulations.map(([slug, name]) => <div key={slug}><Image src={`/simulasi/${slug}.jpg`} alt="" fill sizes="20vw" /><span>{name}</span></div>)}
+              </div>
+              <div><h3><Sparkles size={19} aria-hidden="true" />Simulasi animasi interaktif</h3>
+                <p>Ubah curah hujan, kemiringan lereng, atau kekuatan gempa, lalu lihat akibatnya di peta nyata. Konsep yang abstrak jadi mudah dipahami.</p></div>
+            </article>
+          </div>
+          <div className="sales-band-cta">
+            <a href="#paket" className="atlas-button atlas-button--primary sales-cta-main">{buyFirst} <ArrowRight size={18} aria-hidden="true" /></a>
+          </div>
         </section>
-        <section id="faq" className="atlas-container atlas-section">
+
+        <section id="faq" className="atlas-container sales-section">
           <span className="dash-eyebrow">Pertanyaan umum</span>
-          <h2 className="atlas-subtitle">Sebelum kamu daftar</h2>
+          <h2 className="atlas-subtitle">Sebelum kamu beli</h2>
           <div className="landing-faq">
             {faq.map(([q, a]) => (
-              <details key={q}>
-                <summary>{q} <ChevronDown size={18} aria-hidden="true" /></summary>
-                <p>{a}</p>
-              </details>
+              <details key={q}><summary>{q} <ChevronDown size={18} aria-hidden="true" /></summary><p>{a}</p></details>
             ))}
           </div>
           <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-link mt-4 inline-flex items-center gap-2 text-sm">
             <MessageCircle size={15} aria-hidden="true" /> Pertanyaan lain? Chat admin di WhatsApp
           </a>
         </section>
-        <section id="kelas" className="atlas-container atlas-section">
-          <div className="landing-class">
-            <div>
-              <span className="dash-eyebrow"><GraduationCap size={14} aria-hidden="true" className="mr-1 inline" />Untuk guru, sekolah &amp; bimbel</span>
-              <h2 className="atlas-subtitle">Paket Kelas: satu kali beli, satu kelas siap belajar</h2>
-              <p className="mt-2 max-w-prose text-sm leading-relaxed text-gray-600">
-                Tidak perlu mendaftarkan siswa satu per satu. Setelah pembayaran berhasil, akun siswa dibuat otomatis
-                dan langsung muncul di dashboard guru.
-              </p>
-              {classPlan && <p className="mt-4 text-2xl font-bold text-forest-900">{rupiah(classPlan.harga)}
-                <span className="ml-2 text-sm font-medium text-gray-600">/ {classPlan.durasi_hari} hari · {classPlan.kuota_siswa ?? 10} siswa + 1 guru</span></p>}
-              <div className="mt-5 flex flex-wrap gap-2.5">
-                {classPlan ? <Link href={packageEntryHref(classPlan.id, true)} className="atlas-button atlas-button--primary">Beli Paket Kelas <ArrowRight size={17} aria-hidden="true" /></Link>
-                  : <a href="#paket" className="atlas-button atlas-button--primary">Lihat paket</a>}
-                <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-button"><MessageCircle size={16} aria-hidden="true" /> Tanya dulu</a>
-              </div>
-            </div>
-            <ol className="landing-class-steps">
-              <li><span>1</span><div><strong>Beli dengan akun guru</strong><p>Daftar/masuk dengan email guru, pilih Paket Kelas, lalu bayar.</p></div></li>
-              <li><span>2</span><div><strong>{classPlan?.kuota_siswa ?? 10} akun siswa langsung jadi</strong><p>Username &amp; kata sandi dibuat sistem. <Printer size={13} aria-hidden="true" className="inline" /> Cetak kartu login atau salin ke grup WhatsApp.</p></div></li>
-              <li><span>3</span><div><strong>Pantau dari dashboard guru</strong><p>Lihat nilai tryout, topik terlemah, dan siapa yang belum mulai, per siswa.</p></div></li>
-            </ol>
-          </div>
-        </section>
-        <section id="topik" className="atlas-section border-y border-gray-200 bg-white">
-          <div className="atlas-container">
-            <h2 className="atlas-subtitle">13 bab materi OSN Geografi</h2>
-            {topics.length ? (
-              <ul className="landing-topics">
-                {topics.map(topic => (
-                  <li key={topic.id}><Compass size={15} className="shrink-0 text-forest-500" aria-hidden="true" /> {topic.nama}</li>
-                ))}
-              </ul>
-            ) : (
-              <p className="mt-3 text-sm text-gray-500">Daftar topik belum tersedia.</p>
-            )}
-          </div>
-        </section>
-        <section id="gratis" className="atlas-section border-y border-forest-200 bg-forest-100">
-          <div className="atlas-container flex flex-wrap items-center justify-between gap-5">
-            <div>
-              <h2 className="atlas-subtitle">{stats ? `Bergabung dengan ${numberFormat.format(stats.siswa)} siswa lain` : 'Coba latihan gratis'}</h2>
-              <p className="mt-2 max-w-prose text-sm text-gray-600">Mulai dari 1 tryout OSN-K dan 1 paket pendalaman gratis, lengkap dengan pembahasan. Butuh lebih banyak? Buka paket {cheapest ? `mulai ${rupiah(cheapest.harga)} per tahun` : 'Pemula, Premium, atau Platinum'}.</p>
-            </div>
-            <Link href="/register" className="atlas-button atlas-button--primary">
-              Buat akun gratis <ArrowRight size={17} aria-hidden="true" />
-            </Link>
-          </div>
-        </section>
-        {announcements.length > 0 && (
-          <section id="pengumuman" className="atlas-container atlas-section">
-            <h2 className="atlas-subtitle">Pengumuman</h2>
-            <div className="mt-5 grid gap-3 md:grid-cols-3">
-              {announcements.map(item => (
-                <article key={item.id} className="atlas-card p-5">
-                  <h3 className="font-bold">{item.judul}</h3>
-                  <p className="mt-2 whitespace-pre-line text-sm text-gray-600">{item.isi}</p>
-                  <time className="mt-3 block text-xs text-gray-500" dateTime={item.created_at}>
-                    {new Date(item.created_at).toLocaleDateString('id-ID')}
-                  </time>
-                </article>
-              ))}
-            </div>
-          </section>
-        )}
       </main>
       <footer className="landing-footer">
         <div className="atlas-container landing-footer-inner">
-          <div>
-            <Brand />
-            <p>Persiapan OSN Geografi · © {new Date().getFullYear()} OSNGEO.id</p>
-          </div>
+          <div><Brand /><p>Persiapan OSN Geografi · © {new Date().getFullYear()} OSNGEO.id</p></div>
           <nav aria-label="Tautan footer">
-            {sections.map(([name, href]) => <a key={href} className="hover:text-forest-700 hover:underline" href={href}>{name}</a>)}
+            {nav.map(([name, href]) => <a key={href} className="hover:text-forest-700 hover:underline" href={href}>{name}</a>)}
+            <Link className="hover:text-forest-700 hover:underline" href="/simulasi">Simulasi</Link>
+            <Link className="hover:text-forest-700 hover:underline" href="/login">Masuk</Link>
           </nav>
           <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-button justify-self-start">
             <MessageCircle size={16} aria-hidden="true" /> Hubungi admin

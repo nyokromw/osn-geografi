@@ -24,12 +24,14 @@ export function authHref(page: 'login' | 'register', next: string | null = null)
 }
 
 export function packageEntryHref(planId: number, requireRegistration = false): string {
-  if (!Number.isSafeInteger(planId) || planId <= 0) return requireRegistration ? '/register' : '/dashboard?tab=paket'
-  const checkout = '/pembayaran?paket=' + planId
-  return requireRegistration ? authHref('register', checkout) : checkout
+  if (!Number.isSafeInteger(planId) || planId <= 0) return requireRegistration ? '/beli' : '/dashboard?tab=paket'
+  // Visitors buy without an account first (/beli); signed-in users pay from their account.
+  return requireRegistration ? '/beli?paket=' + planId : '/pembayaran?paket=' + planId
 }
 
 export function guestCheckoutHref(search: string): string {
   const target = safePaymentReturn('/pembayaran' + search)
-  return authHref(target.startsWith('/pembayaran?pesanan=') ? 'login' : 'register', target)
+  if (target.startsWith('/pembayaran?pesanan=')) return authHref('login', target)
+  const plan = target.match(/^\/pembayaran\?paket=(\d+)$/)?.[1]
+  return plan ? '/beli?paket=' + plan : '/beli'
 }
