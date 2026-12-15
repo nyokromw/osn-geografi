@@ -1,0 +1,21 @@
+IKLAN "MATERI OSN KEBANYAKAN?" — narasi ±50 detik
+Voice: Finn - Expressive & Ads Indonesian · Eleven v4 (tag ekspresi di [ ] tidak dibaca)
+
+[frustrated] Materi OSN Geografi banyak banget... tiga belas bab! [confused] Bingung mulai dari mana?
+[reassuring] Tenang. Di OSNGEO titik id, soal pendalaman sudah dipecah per materi... [excited] dan dikasih label: sangat sering muncul, sering, sampai kadang.
+Jadi kamu tahu mana yang harus dikuasai duluan.
+[explaining] Belajarnya tahap demi tahap. Bingung konsepnya? Buka video pembelajarannya. Materi yang sering keluar, sudah ada video penjelasannya.
+[confident] Sudah paham? Tinggal eksekusi di tryout. Lengkap sama pembahasan dan analisis per bab.
+Tiap hari, pemanasan dulu lewat drill harian. Sepuluh soal, lima menit kelar.
+[excited] Dan yang paling penting... mulai dari sembilan belas ribu aja!
+Sudah dapat sembilan paket tryout, video konsep dasar di setiap bab, dan seratus tiga puluh soal pendalaman materi.
+Sekali bayar, berlaku setahun.
+[excited] Yuk, mulai sekarang di osngeo titik id!
+
+---
+Data (database 15 Des 2026):
+- 13 bab; 158 materi berlabel: 34 sangat sering, 97 sering, 23 kadang, 4 pendukung
+- Pemula Rp19.000: 9 paket tryout (5 OSN-K termasuk 1 gratis, 3 OSN-P, 1 Prediksi 2027), 13 paket pendalaman = 130 soal, video konsep dasar tiap bab, 1 tahun
+- Drill harian 10 soal (akun gratis hanya coba 3 hari; pemula ke atas tanpa batas)
+- Hasil tryout: skor, analisis per bab, pembahasan
+- Pendaftaran gratis sudah ditutup -> CTA bukan "daftar gratis"
