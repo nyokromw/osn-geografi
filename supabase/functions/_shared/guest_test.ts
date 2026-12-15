@@ -7,9 +7,11 @@ function assert(condition: unknown, message = 'assertion failed'): asserts condi
 const eq = (a: unknown, b: unknown) => assert(JSON.stringify(a) === JSON.stringify(b), `${JSON.stringify(a)} !== ${JSON.stringify(b)}`)
 
 Deno.test('guest input is cleaned and validated', () => {
-  eq(parseGuestInput({ nama: '  Budi   Santoso ', email: ' Budi@Mail.COM ', nomor_hp: '+62 812-3456-7890' }),
-    { nama: 'Budi Santoso', email: 'budi@mail.com', nomor_hp: '081234567890', sekolah: null })
-  eq((parseGuestInput({ nama: 'Ani', email: 'a@b.co', nomor_hp: '6281234567', sekolah: ' SMAN 1 ' }) as any).sekolah, 'SMAN 1')
+  eq(parseGuestInput({ nama: '  Budi   Santoso ', email: ' Budi@Mail.COM ', nomor_hp: '+62 812-3456-7890', provinsi: ' Jawa Barat ' }),
+    { nama: 'Budi Santoso', email: 'budi@mail.com', nomor_hp: '081234567890', provinsi: 'Jawa Barat', sekolah: null })
+  eq((parseGuestInput({ nama: 'Ani', email: 'a@b.co', nomor_hp: '6281234567', provinsi: 'Aceh', sekolah: ' SMAN 1 ' }) as any).sekolah, 'SMAN 1')
+  eq(parseGuestInput({ nama: 'Budi', email: 'a@b.co', nomor_hp: '081234567890' }), 'Pilih provinsi asal.')
+  eq(parseGuestInput({ nama: 'Budi', email: 'a@b.co', nomor_hp: '081234567890', provinsi: 'Atlantis' }), 'Pilih provinsi asal.')
   assert(typeof parseGuestInput({ nama: 'B', email: 'a@b.co', nomor_hp: '081234567890' }) === 'string')
   assert(typeof parseGuestInput({ nama: 'Budi', email: 'bukan-email', nomor_hp: '081234567890' }) === 'string')
   assert(typeof parseGuestInput({ nama: 'Budi', email: 'abc01@siswa.osngeo.id', nomor_hp: '081234567890' }) === 'string')
@@ -53,7 +55,7 @@ Deno.test('password is shown only after payment, for new accounts, for 7 days', 
 // Minimal in-memory stand-in for the Supabase client calls used by provisionGuestAccount.
 function fakeDb(opts: { existingEmail?: string; failCreate?: boolean } = {}) {
   const tables: Record<string, any[]> = {
-    pembayaran_tamu: [{ pembayaran_id: 'p1', email: 'budi@mail.com', nama: 'Budi', nomor_hp: '0812', sekolah: 'SMAN 1', akun_baru: null, password_awal: null }],
+    pembayaran_tamu: [{ pembayaran_id: 'p1', email: 'budi@mail.com', nama: 'Budi', nomor_hp: '0812', sekolah: 'SMAN 1', provinsi: 'Bali', akun_baru: null, password_awal: null }],
     pembayaran_midtrans: [{ id: 'p1', user_id: null }],
     profiles: opts.existingEmail ? [{ id: 'old', email: opts.existingEmail }] : [],
   }
@@ -95,6 +97,8 @@ Deno.test('provisioning creates a confirmed account and attaches the order', asy
   eq(db.tables.pembayaran_tamu[0].akun_baru, true)
   eq(db.tables.pembayaran_tamu[0].password_awal, db.created[0].password)
   eq(db.tables.pembayaran_midtrans[0].user_id, 'new')
+  eq(db.created[0].user_metadata.provinsi, 'Bali')
+  eq(db.tables.profiles[0].provinsi, 'Bali')
   // Second run (webhook after status check) changes nothing.
   eq(await provisionGuestAccount(db, { id: 'p1', user_id: null }), 'new')
   eq(db.created.length, 1)

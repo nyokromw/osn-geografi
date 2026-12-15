@@ -7,6 +7,7 @@ import { Check, CreditCard, LogIn, MessageCircle, ShieldCheck } from 'lucide-rea
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { accessLabels, adminWhatsApp, rupiah, type MembershipPlan } from '../lib/membership'
 import { paymentConfig, paymentMethodLabels, paymentRequest, safeCheckoutUrl, saveGuestToken, type PaymentConfig, type PaymentMethod, type PaymentOrder } from '../lib/payments'
+import { provinces } from '../lib/provinces'
 import { authHref } from '../lib/checkout'
 import { supabase } from '../lib/supabase'
 import styles from '../pembayaran/payment-methods.module.css'
@@ -27,7 +28,7 @@ export default function BuyPage() {
   const [plan, setPlan] = useState<MembershipPlan | null>(null)
   const [config, setConfig] = useState<PaymentConfig | null>(null)
   const [method, setMethod] = useState<PaymentMethod>('qris')
-  const [form, setForm] = useState({ nama: '', email: '', nomor_hp: '', sekolah: '', website: '' })
+  const [form, setForm] = useState({ nama: '', email: '', nomor_hp: '', provinsi: '', sekolah: '', website: '' })
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState('')
   const [registered, setRegistered] = useState(false)
@@ -145,6 +146,14 @@ export default function BuyPage() {
               Nomor WhatsApp
               <input className="atlas-field" type="tel" name="tel" autoComplete="tel" inputMode="tel" required
                 placeholder="0812 3456 7890" value={form.nomor_hp} onChange={set('nomor_hp')} disabled={busy} />
+            </label>
+            <label>
+              Provinsi asal{classPlan ? ' sekolah' : ''}
+              <select className="atlas-field" name="provinsi" autoComplete="address-level1" required
+                value={form.provinsi} onChange={set('provinsi')} disabled={busy}>
+                <option value="" disabled>Pilih provinsi</option>
+                {provinces.map(p => <option key={p} value={p}>{p}</option>)}
+              </select>
             </label>
             <label>
               {classPlan ? 'Nama sekolah / lembaga' : 'Asal sekolah (opsional)'}
