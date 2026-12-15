@@ -1,11 +1,12 @@
 'use client'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import { BarChart3, BellRing, ClipboardList, FileText, Images, LayoutDashboard, Layers3, LogOut, Megaphone, Menu, MessageCircle, Receipt, ShieldCheck, Ticket, UserRound, Users, Video, X } from 'lucide-react'
-import { Brand, PageLoading } from '../components/atlas'
+import { Brand, Notice, PageLoading } from '../components/atlas'
 import { accessLabels, membershipExpiry, membershipFeatures, requiredAccess, rupiah, type MembershipPlan } from '../lib/membership'
 import { supabase } from '../lib/supabase'
-import { getYouTubeVideoId } from '../lib/youtube'
+import { hasVideo, parseVideoSource, storedVideoSource } from '../lib/video-source'
 import { tryoutLevel, tryoutLevelLabels, tryoutLevelOptions, type TryoutLevelFilter } from '../lib/tryout-levels'
 import { predictionYear, tryoutCategories, tryoutCategory, tryoutCategoryLabel, tryoutCategoryLabels, type TryoutCategoryFilter } from '../lib/tryout-catalog'
 import { LandingVideoSettings } from './landing-videos'
@@ -34,7 +35,10 @@ const accessBadge = {
 }
 
 export default function AdminPage() {
+  const router = useRouter()
   const [loading, setLoading] = useState(true)
+  const [dataLoading, setDataLoading] = useState(true)
+  const [loadError, setLoadError] = useState(false)
   const [view, setView] = useState<View>('dashboard')
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
@@ -88,13 +92,14 @@ const [savingUser, setSavingUser] = useState(false)
   useEffect(() => {
     const init = async () => {
       const { data: { user } } = await supabase.auth.getUser()
-      if (!user) { window.location.href = '/login'; return }
+      if (!user) { router.replace('/login'); return }
       const { data: profile } = await supabase.from('profiles').select('role').eq('id', user.id).single()
-      if (profile?.role !== 'admin') { window.location.href = '/dashboard'; return }
-      await loadAll()
+      if (profile?.role !== 'admin') { router.replace('/dashboard'); return }
       setLoading(false)
+      await loadAll()
+      setDataLoading(false)
     }
-    init()
+    void init().catch(() => { setLoadError(true); setLoading(false) })
   }, [])
 
   useEffect(() => {
@@ -110,16 +115,28 @@ const [savingUser, setSavingUser] = useState(false)
       { data: pp }, { data: v }, { data: m }, { data: mb },
       { data: tr, count: totalTransaksi }, { data: pg }, { data: bn }
     ] = await Promise.all([
-      loadStudentOverview(),
+      loadStudentOverview().then(overview => {
+        setStats(current => ({ ...current, ...overview }))
+        return overview
+      }),
       supabase.from('hasil_to').select('*, profiles(nama), paket_to(nama)', { count: 'exact' })
-        .order('created_at', { ascending: false }).limit(50),
+        .order('created_at', { ascending: false }).limit(50).then(result => {
+          setHasil(result.data ?? [])
+          const rows = result.data ?? []
+          const rataRata = rows.length ? Math.round(rows.reduce((total, row) => total + row.total_poin, 0) / rows.length) : null
+          setStats(current => ({ ...current, totalTO: result.count, rataRata }))
+          return result
+        }),
       supabase.from('paket_to').select('*').order('urutan'),
       supabase.from('topik_materi').select('*').order('urutan'),
       supabase.from('paket_pendalaman').select('*, topik_materi(nama)').order('id'),
       supabase.from('video_pembelajaran').select('*, topik_materi(nama)').order('urutan'),
-      supabase.from('modul_materi').select('*, topik_materi(nama)').order('id'),
+      supabase.from('modul_materi').select('id, topik_id, judul, file_url, deskripsi, is_premium, urutan, aktif, akses, folder_halaman, jumlah_halaman, topik_materi(nama)').order('id'),
       supabase.from('paket_membership').select('*').order('id'),
-      supabase.from('transaksi').select('*, profiles(nama), paket_membership(nama)', { count: 'exact' }).order('created_at', { ascending: false }),
+      supabase.from('transaksi').select('*, profiles(nama), paket_membership(nama)', { count: 'exact' }).order('created_at', { ascending: false }).then(result => {
+        setStats(current => ({ ...current, totalTransaksi: result.count }))
+        return result
+      }),
       supabase.from('pengumuman').select('*').order('created_at', { ascending: false }),
       supabase.from('banner').select('*').order('id'),
     ])
@@ -288,6 +305,10 @@ const handleResetPassword = async (email: string) => {
   }
 
   if (loading) return <PageLoading>Memuat panel admin…</PageLoading>
+  if (loadError) return <main className="atlas-container atlas-work-content">
+    <Notice error>Panel admin gagal dimuat. Periksa koneksi, lalu coba lagi.</Notice>
+    <button type="button" className="atlas-button mt-4" onClick={() => window.location.reload()}>Coba lagi</button>
+  </main>
 
   const menuGroups = [
     { group: 'Manajemen', items: [
@@ -396,7 +417,7 @@ const handleResetPassword = async (email: string) => {
           </Link>
         </nav>
         <div className="border-t border-gray-200 p-3">
-          <button type="button" onClick={async () => { await supabase.auth.signOut(); window.location.href = '/login' }}
+          <button type="button" onClick={async () => { await supabase.auth.signOut(); router.replace('/login') }}
             className="atlas-button w-full justify-start">
             <LogOut size={17} aria-hidden="true" /> Keluar akun
           </button>
@@ -423,6 +444,7 @@ const handleResetPassword = async (email: string) => {
         </header>
 
         <main className="atlas-admin-content atlas-work-content">
+          {dataLoading && view !== 'dashboard' ? <p role="status" className="text-sm text-gray-500">Memuat data…</p> : <>
           {/* ── DASHBOARD ─────────────────────────────────────────── */}
           {view === 'dashboard' && (
             <div>
@@ -1217,10 +1239,10 @@ const handleResetPassword = async (email: string) => {
               {showForm && (
                 <div className="bg-white border border-gray-200 rounded-xl p-5 mb-5">
                   <h3 className="font-bold text-gray-800 mb-1">{editData ? `Edit video ${editData.kode ?? ''}` : 'Tambah Video'}</h3>
-                  <p className="mb-4 text-xs text-gray-500">Kosongkan tautan YouTube agar video tampil sebagai &ldquo;Segera tayang&rdquo; di halaman siswa. Begitu tautan diisi, video langsung bisa ditonton.</p>
+                  <p className="mb-4 text-xs text-gray-500">Tautan bisa dari YouTube atau Google Drive (file Drive harus dibagikan &ldquo;Siapa saja yang memiliki link&rdquo;). Kosongkan tautan agar video tampil sebagai &ldquo;Segera tayang&rdquo; di halaman siswa. Begitu tautan diisi, video langsung bisa ditonton.</p>
                   <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 mb-3">
                     <label className="grid gap-1 text-xs font-semibold text-gray-600">Judul video{inp('Judul video', 'judul')}</label>
-                    <label className="grid gap-1 text-xs font-semibold text-gray-600">Tautan atau ID YouTube{inp('https://youtu.be/…', 'youtube_id')}</label>
+                    <label className="grid gap-1 text-xs font-semibold text-gray-600">Tautan YouTube atau Google Drive{inp('https://youtu.be/… atau https://drive.google.com/file/d/…', 'youtube_id')}</label>
                     <label className="grid gap-1 text-xs font-semibold text-gray-600">Topik / bab{sel('topik_id', topikList.map(t => ({ value: t.id, label: t.nama })), 'Pilih topik (opsional)')}</label>
                     <label className="grid gap-1 text-xs font-semibold text-gray-600">Tipe akses{sel('akses', mediaAccessOptions, 'Gratis')}</label>
                     <label className="grid gap-1 text-xs font-semibold text-gray-600">Kode video{inp('mis. B01-V01', 'kode')}</label>
@@ -1232,10 +1254,11 @@ const handleResetPassword = async (email: string) => {
                   </div>
                   <FormBtns onSave={() => {
                     const raw = typeof formData.youtube_id === 'string' ? formData.youtube_id.trim() : ''
-                    const youtubeId = raw ? getYouTubeVideoId(raw) : null
+                    const source = raw ? parseVideoSource(raw) : null
+                    const youtubeId = source ? storedVideoSource(source) : null
                     const title = typeof formData.judul === 'string' ? formData.judul.trim() : ''
                     if (!title) { alert('Judul video wajib diisi.'); return }
-                    if (raw && !youtubeId) { alert('Tautan atau ID YouTube tidak valid. Kosongkan bila video belum tayang.'); return }
+                    if (raw && !youtubeId) { alert('Tautan YouTube atau Google Drive tidak valid. Kosongkan bila video belum tayang.'); return }
 
                     void handleSave('video_pembelajaran', {
                       judul: title,
@@ -1256,8 +1279,8 @@ const handleResetPassword = async (email: string) => {
                 </div>
               )}
               <div className="mb-3 flex flex-wrap items-center gap-2 text-xs">
-                <span className="rounded-full bg-forest-100 px-3 py-1 font-semibold text-forest-700">{videoList.filter(v => getYouTubeVideoId(v.youtube_id)).length} tayang</span>
-                <span className="rounded-full bg-amber-100 px-3 py-1 font-semibold text-amber-900">{videoList.filter(v => !getYouTubeVideoId(v.youtube_id)).length} segera tayang</span>
+                <span className="rounded-full bg-forest-100 px-3 py-1 font-semibold text-forest-700">{videoList.filter(v => hasVideo(v.youtube_id)).length} tayang</span>
+                <span className="rounded-full bg-amber-100 px-3 py-1 font-semibold text-amber-900">{videoList.filter(v => !hasVideo(v.youtube_id)).length} segera tayang</span>
                 <label className="ml-auto inline-flex items-center gap-2 text-gray-600">
                   <input type="checkbox" checked={videoPendingOnly} onChange={e => setVideoPendingOnly(e.target.checked)} /> Tampilkan yang belum ada tautan saja
                 </label>
@@ -1270,8 +1293,8 @@ const handleResetPassword = async (email: string) => {
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-gray-50">
-                    {videoList.filter(v => !videoPendingOnly || !getYouTubeVideoId(v.youtube_id)).map(v => {
-                      const live = !!getYouTubeVideoId(v.youtube_id)
+                    {videoList.filter(v => !videoPendingOnly || !hasVideo(v.youtube_id)).map(v => {
+                      const live = !!hasVideo(v.youtube_id)
                       return (
                         <tr key={v.id} className="hover:bg-gray-50">
                           <td className="px-5 py-3 text-gray-500 text-xs font-mono whitespace-nowrap">{v.kode || '—'}</td>
@@ -1714,6 +1737,7 @@ const handleResetPassword = async (email: string) => {
     </div>
   </div>
 )}
+          </>}
         </main>
 
         <footer className="text-center text-xs text-gray-400 py-4 border-t border-gray-100">

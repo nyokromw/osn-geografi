@@ -598,3 +598,31 @@ button[aria-current="step"] .sim-chapter-no { background: var(--color-forest-700
 .ls-svg { max-width: 680px; }
 .ls-svg--wide { max-width: 780px; }
 .ls-svg .sim-label, .ls-types .sim-label { paint-order: stroke; stroke: #fffefa; stroke-width: 3px; stroke-linejoin: round; }
+
+/* ---------- Phones: map first, its controls, then the lesson ---------- */
+@media (max-width: 760px) {
+  /* The map card's parts join the page grid so the lesson can sit between the map and its legend. */
+  .sim-page > .sim-map-card { display: contents; }
+  .sim-page > .sim-map-card > * { order: 1; background: var(--color-white); border-inline: 1px solid var(--color-gray-200); }
+  .sim-page > .sim-map-card > :first-child { border-top: 1px solid var(--color-gray-200); border-radius: 1rem 1rem 0 0; overflow: hidden; scroll-margin-top: 4.75rem; }
+  .sim-page > .sim-map-card > .sim-zoom-frame:not(:first-child) { margin-top: -1.25rem; }
+  .sim-page > .sim-map-card > .sim-zoom-frame { border-bottom: 1px solid var(--color-gray-200); border-radius: 0 0 1rem 1rem; overflow: hidden; }
+  .sim-page > .sim-map-card > .sim-zoom-frame:first-child { border-radius: 1rem; }
+  .sim-page > .sim-map-card > .sim-layer-bar { border-bottom: 0; }
+  .sim-page > .sim-controls { order: 2; margin-top: -.25rem; }
+  .sim-page > .sim-lesson { order: 3; }
+  .sim-page > .sim-map-card > :not(.sim-zoom-frame):not(.sim-layer-bar):not(:first-child) { order: 4; border: 1px solid var(--color-gray-200); border-radius: 1rem; }
+  .sim-page > .sim-map-card ~ * { order: 5; }
+
+  /* Segmented buttons fit the screen instead of pushing the page sideways. */
+  .sim-seg > div { flex-wrap: wrap; }
+  .sim-seg button { flex: 1 1 auto; padding: .45rem .55rem; font-size: .82rem; }
+
+  /* Wide diagrams scroll sideways: say so. */
+  .sim-diagram-scroll::before {
+    content: '← Geser gambar ke samping →'; position: sticky; left: 0; display: block; width: max-content; margin-bottom: .35rem;
+    padding: .2rem .6rem; border-radius: 99px; background: var(--color-forest-50, #eef5f1); color: var(--color-forest-800);
+    font-size: .72rem; font-weight: 700;
+  }
+  .sim-diagram-scroll { overscroll-behavior-x: contain; }
+}

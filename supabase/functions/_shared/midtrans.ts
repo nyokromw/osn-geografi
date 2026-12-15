@@ -8,16 +8,17 @@ export function usesSnap(method: string) {
 }
 
 export function usesHostedCheckout(method: PaymentMethod) {
-  // Bank methods use Snap to avoid requiring separate Core API Production activation.
-  return method !== 'qris'
+  // New orders use Snap; legacy direct orders remain identifiable by their stored references.
+  return validPaymentMethod(method)
 }
 
 export function hostedCheckoutMethod(method: PaymentMethod) {
-  return method === 'mandiri_va' ? 'echannel' : method
+  // Other QRIS keeps the QR visible on mobile as well as desktop, without a GoPay app redirect.
+  return method === 'qris' ? 'other_qris' : method === 'mandiri_va' ? 'echannel' : method
 }
 
 export function isSnapOrder(order: { payment_method: string; checkout_url?: string | null }) {
-  // Preserve status recovery for historical bank orders created directly through Core API.
+  // Preserve status recovery for historical bank and QRIS orders created through Core API.
   return !!order.checkout_url || usesSnap(order.payment_method)
 }
 

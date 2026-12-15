@@ -31,7 +31,7 @@ export function NextStep({ score }: { score: ExamScore }) {
 
 export type Rank = { peringkat: number; peserta: number; skor: number; rata_rata: number; tertinggi: number }
 
-/** Where this score stands among everyone's best score on the same package (aggregate only). */
+/** Where the caller's first attempt stands among everyone's first attempt on the same package. */
 export function RankCard({ rank }: { rank: Rank }) {
   const top = Math.max(1, Math.round(rank.peringkat / rank.peserta * 100))
   return (
@@ -42,7 +42,7 @@ export function RankCard({ rank }: { rank: Rank }) {
         <h2 id="rank-title" className="text-2xl font-bold">#{rank.peringkat} <span className="text-base font-semibold text-[#dfe9e2]">dari {rank.peserta} peserta</span></h2>
         <p className="mt-1 text-sm text-[#dfe9e2]">
           {rank.peserta > 1 ? `Kamu masuk top ${top}%. ` : 'Kamu peserta pertama di paket ini. '}
-          Skor terbaikmu {rank.skor} · rata-rata peserta {rank.rata_rata} · tertinggi {rank.tertinggi}.
+          Skor percobaan pertamamu {rank.skor} · rata-rata peserta {rank.rata_rata} · tertinggi {rank.tertinggi}.
         </p>
         <p className="mt-2 flex items-center gap-1.5 text-xs text-[#ffd9c7]"><Repeat size={13} aria-hidden="true" /> Soal yang salah otomatis masuk Drill Harian untuk diulang.</p>
       </div>

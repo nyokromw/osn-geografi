@@ -106,7 +106,42 @@ Deno.test('new bank checkouts use Snap and preserve the correct Mandiri method',
     assert.throws(() => validateGatewayStatus({ ...data, order_id: 'other' }, hosted))
     assert.throws(() => validateGatewayStatus({ ...data, payment_type: 'gopay' }, hosted))
   }
-  assert.equal(usesHostedCheckout('qris'), false)
+})
+
+Deno.test('QRIS uses QR-only Snap checkout while legacy direct QRIS keeps its status lookup', async () => {
+  assert.equal(usesHostedCheckout('qris'), true)
+  assert.equal(hostedCheckoutMethod('qris'), 'other_qris')
+  const token = '01234567-89ab-cdef-0123-456789abcdef'
+  const checkout_url = `https://app.sandbox.midtrans.com/snap/v4/redirection/${token}`
+  const hosted = { ...order, payment_method: 'qris', checkout_url }
+  assert.equal(isSnapOrder(hosted), true)
+  assert.equal(statusReference(hosted), order.order_id)
+  assert.equal(statusReference(hosted, status.transaction_id), status.transaction_id)
+  assert.equal(statusReference({ ...hosted, midtrans_transaction_id: 'known-tx' }), 'known-tx')
+  assert.equal(statusReference(hosted, '../../foreign'), null)
+  assert.equal(validateGatewayStatus(status, hosted).payment_type, 'qris')
+  for (const changes of [{ payment_type: 'gopay' }, { payment_type: 'bank_transfer' },
+    { gross_amount: '1.00' }, { order_id: 'other' }, { currency: 'USD' }]) {
+    assert.throws(() => validateGatewayStatus({ ...status, ...changes }, hosted))
+  }
+  const legacy = { ...order, payment_method: 'qris', midtrans_transaction_id: 'legacy-tx' }
+  assert.equal(isSnapOrder(legacy), false)
+  assert.equal(statusReference(legacy, 'notification-candidate'), order.order_id)
+  assert.equal(validateGatewayStatus(status, legacy).payment_type, 'qris')
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = ((url: string | URL | Request, init?: RequestInit) => {
+    assert.equal(String(url), 'https://app.sandbox.midtrans.com/snap/v1/transactions')
+    const body = JSON.parse(String(init?.body))
+    assert.deepEqual(body.enabled_payments, ['other_qris'])
+    assert.deepEqual(body.transaction_details, { order_id: order.order_id, gross_amount: order.nominal })
+    return Promise.resolve(Response.json({ token, redirect_url: checkout_url }))
+  }) as typeof fetch
+  try {
+    assert.equal(await createSnapCheckout('sandbox', 'test-key', {
+      transaction_details: { order_id: order.order_id, gross_amount: order.nominal },
+      enabled_payments: [hostedCheckoutMethod('qris')],
+    }), checkout_url)
+  } finally { globalThis.fetch = originalFetch }
 })
 
 Deno.test('Snap methods cannot use direct charge and require matching verified payment types', () => {

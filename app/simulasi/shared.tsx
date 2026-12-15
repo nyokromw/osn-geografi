@@ -92,19 +92,26 @@ export function LessonPanel({ chapter, step, steps, title, text, onTerm, onStep 
   chapter: number; step: number; steps: number; title: string; text: string; onTerm: (t: string) => void; onStep: (i: number) => void
 }) {
   const last = step === steps - 1
+  // On phones the map sits above this panel: bring it back into view so the change is visible.
+  const go = (i: number) => {
+    onStep(i)
+    if (!window.matchMedia('(max-width: 760px)').matches) return
+    const map = document.querySelector<HTMLElement>('.sim-page > .sim-map-card > :first-child')
+    if (map && map.getBoundingClientRect().top < 72) map.scrollIntoView({ block: 'start', behavior: 'smooth' })
+  }
   return (
     <section className="sim-lesson" aria-live="polite" aria-labelledby="sim-step-title">
       <div className="sim-lesson-progress" aria-hidden="true">
-        {Array.from({ length: steps }, (_, i) => <i key={i} data-on={i <= step} onClick={() => onStep(i)} />)}
+        {Array.from({ length: steps }, (_, i) => <i key={i} data-on={i <= step} onClick={() => go(i)} />)}
       </div>
       <span className="sim-lesson-count">Bab {chapter + 1} · Langkah {step + 1} dari {steps}</span>
       <h2 id="sim-step-title">{title}</h2>
       <p><Rich text={text} onTerm={onTerm} /></p>
       <div className="sim-lesson-nav">
-        <button type="button" className="atlas-button" disabled={step === 0} onClick={() => onStep(step - 1)}>
+        <button type="button" className="atlas-button" disabled={step === 0} onClick={() => go(step - 1)}>
           <ArrowLeft size={16} aria-hidden="true" /> Sebelumnya
         </button>
-        {!last && <button type="button" className="atlas-button atlas-button--primary" onClick={() => onStep(step + 1)}>
+        {!last && <button type="button" className="atlas-button atlas-button--primary" onClick={() => go(step + 1)}>
           Lanjut <ArrowRight size={16} aria-hidden="true" />
         </button>}
         {last && <a href="#sim-quiz" className="atlas-button atlas-button--primary">Cek pemahaman <ArrowRight size={16} aria-hidden="true" /></a>}

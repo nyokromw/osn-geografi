@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { CheckCircle2, CreditCard, RefreshCw } from 'lucide-react'
+import { Check, CheckCircle2, CreditCard, MessageCircle, RefreshCw, ShieldCheck } from 'lucide-react'
 import { Notice, PageLoading, WorkspaceHeader } from '../components/atlas'
 import { accessLabels, activeAccess, adminWhatsApp, membershipExpiry, rupiah, type MembershipPlan, accessRank } from '../lib/membership'
 import { paymentConfig, paymentDate, paymentMethodLabels, paymentRequest, paymentStatusLabels, safeCheckoutUrl, type PaymentConfig, type PaymentMethod, type PaymentOrder } from '../lib/payments'
@@ -24,9 +24,22 @@ const paymentBrands: Record<PaymentMethod, { name: string; logo?: string }> = {
   seabank_va: { name: 'SeaBank' },
 }
 
+const methodHints: Partial<Record<PaymentMethod, string>> = {
+  qris: 'Paling cepat. Scan dari GoPay, OVO, DANA, ShopeePay, atau m-banking',
+  shopeepay: 'Langsung dari aplikasi ShopeePay',
+  dana: 'Langsung dari aplikasi DANA',
+}
+const vaHint = 'Transfer dari m-banking, internet banking, atau ATM'
+
+const dateOnly = (ms: number) => new Intl.DateTimeFormat('id-ID', { dateStyle: 'long', timeZone: 'Asia/Jakarta' }).format(new Date(ms))
+const featureList = (fitur: unknown) => typeof fitur === 'string' ? fitur.split('\n').map(f => f.trim()).filter(Boolean)
+  : Array.isArray(fitur) ? fitur.filter((f): f is string => typeof f === 'string') : []
+
 export default function PaymentPage() {
   const [loading, setLoading] = useState(true)
   const [plan, setPlan] = useState<MembershipPlan | null>(null)
+  const [plans, setPlans] = useState<MembershipPlan[]>([])
+  const [openedAt] = useState(() => Date.now())
   const [config, setConfig] = useState<PaymentConfig | null>(null)
   const [order, setOrder] = useState<PaymentOrder | null>(null)
   const [method, setMethod] = useState<PaymentMethod>('qris')
@@ -57,15 +70,16 @@ export default function PaymentPage() {
           const result = await paymentRequest<{ order: PaymentOrder }>({ action: 'status', order_id: orderId })
           if (active) setOrder(result.order)
         } else if (Number.isSafeInteger(planId) && planId > 0) {
-          const [selection, account] = await Promise.all([
+          const [selection, account, all] = await Promise.all([
             supabase.from('paket_membership').select('*').eq('id', planId).eq('aktif', true).single(),
             supabase.from('profiles').select('status, status_expired').eq('id', user.id).single(),
+            supabase.from('paket_membership').select('*').eq('aktif', true).gt('harga', 0).order('harga'),
           ])
           if (!selection.data || selection.data.harga <= 0 || selection.data.akses === 'gratis') {
             throw new Error('Paket tidak tersedia. Pilih kembali paket di dashboard.')
           }
           if (account.error) throw new Error('Profil akun gagal dimuat. Muat ulang halaman untuk mencoba lagi.')
-          if (active) { setPlan(selection.data); setProfile(account.data) }
+          if (active) { setPlan(selection.data); setProfile(account.data); setPlans((all.data ?? []).filter(p => p.jenis !== 'kelas' && p.akses !== 'gratis')) }
         } else throw new Error('Pilih paket melalui halaman Paket dan akses.')
       } catch (error) {
         if (active) setNotice(error instanceof Error ? error.message : 'Pembayaran gagal dimuat.')
@@ -123,6 +137,12 @@ export default function PaymentPage() {
     } finally { setBusy(false) }
   }
 
+  function pickPlan(next: MembershipPlan) {
+    if (busy || next.id === plan?.id) return
+    setPlan(next); setNotice('')
+    window.history.replaceState({}, '', '/pembayaran?paket=' + next.id)
+  }
+
   async function copyPayment(value: string, label: string) {
     try { await navigator.clipboard.writeText(value); setCopied(label + ' disalin.') }
     catch { setCopied('Salin nomor yang ditampilkan secara manual.') }
@@ -136,6 +156,12 @@ export default function PaymentPage() {
   const renewing = !!plan && currentAccess === plan.akses && !!profile?.status_expired
   const upgraded = !!plan && currentAccess !== 'gratis' && accessRank[plan.akses] > accessRank[currentAccess]
   const paid = order?.status === 'paid'
+  const choices = plan && !classPlan ? plans.filter(p => accessRank[p.akses] >= accessRank[currentAccess]) : []
+  const features = plan ? featureList(plan.fitur).filter(f => !/^berlaku/i.test(f)) : []
+  const startMs = renewing ? Math.max(openedAt, membershipExpiry(profile!.status_expired!)) : openedAt
+  const endsLabel = plan?.durasi_hari ? dateOnly(startMs + plan.durasi_hari * 86400000) : null
+  const yearly = (order?.durasi_hari ?? plan?.durasi_hari) === 365
+  const helpHref = `${adminWhatsApp}?text=${encodeURIComponent(order ? 'Halo, saya butuh bantuan pembayaran OSNGEO.id pesanan ' + order.order_id : 'Halo, saya mau tanya soal pembayaran paket ' + (plan?.nama ?? '') + ' OSNGEO.id')}`
   const sandbox = order?.environment === 'sandbox' || (!order && config?.test_available)
   const checkoutUrl = order ? safeCheckoutUrl(order.checkout_url, order.environment) : null
   const imageAllowed = order?.qr_url && (() => {
@@ -160,8 +186,21 @@ export default function PaymentPage() {
             {paid ? 'Pembayaran berhasil' : order ? order.status === 'created' && checkoutUrl ? 'Selesaikan pembayaran' : paymentStatusLabels[order.status] : 'Pembayaran paket'}
           </h1>
           {!order && plan && <p className="mt-2 text-sm leading-relaxed text-gray-600">
-            Konfirmasi paket pilihanmu, pilih metode pembayaran, lalu selesaikan pembayaran melalui Midtrans.
+            Sekali bayar untuk {yearly ? '1 tahun' : `${plan.durasi_hari} hari`}, tanpa tagihan otomatis. Pilih metode, lalu selesaikan pembayaran lewat Midtrans.
           </p>}
+          {!order && choices.length > 1 && <fieldset className="pay-plans" disabled={busy}>
+            <legend>Paket</legend>
+            <div>{choices.map(p => (
+              <button key={p.id} type="button" aria-pressed={p.id === plan!.id} data-access={p.akses} onClick={() => pickPlan(p)}>
+                <strong>{p.nama}</strong><span>{rupiah(p.harga)}</span>
+                {p.akses === 'premium' && <em>Paling pas</em>}
+              </button>
+            ))}</div>
+          </fieldset>}
+          {!order && plan && features.length > 0 && <div className="pay-features">
+            <p>Yang kamu dapat{plan.deskripsi ? <> · <span>{plan.deskripsi}</span></> : null}</p>
+            <ul>{features.map(f => <li key={f}><Check size={16} aria-hidden="true" />{f}</li>)}</ul>
+          </div>}
           {!order && classPlan && <div className="mt-4 rounded-xl bg-forest-50 p-4 text-sm leading-relaxed text-forest-900">
             <p className="font-semibold">Cara kerja Paket Kelas</p>
             <ol className="mt-2 list-decimal space-y-1 pl-5">
@@ -173,7 +212,7 @@ export default function PaymentPage() {
           {sandbox && <div className="mt-4"><Notice>Mode uji admin. Gunakan simulator Midtrans; pembayaran simulasi tidak mengubah akses akun.</Notice></div>}
           {(order || plan) && <div className="my-6 space-y-2 border-y border-gray-200 py-5 text-sm">
             <div className="flex justify-between gap-4"><span>Paket</span><strong>{order?.nama_paket ?? plan?.nama}</strong></div>
-            <div className="flex justify-between gap-4"><span>Masa aktif</span><strong>{order?.durasi_hari ?? plan?.durasi_hari} hari</strong></div>
+            <div className="flex justify-between gap-4"><span>Masa aktif</span><strong className="text-right">{yearly ? '1 tahun' : `${order?.durasi_hari ?? plan?.durasi_hari} hari`}{!order && endsLabel ? <span className="block text-xs font-medium text-gray-500">sampai ±{endsLabel}</span> : null}</strong></div>
             {order && <div className="flex justify-between gap-4"><span>Metode</span><strong>{paymentMethodLabels[order.payment_method ?? 'qris']}</strong></div>}
             <div className="flex justify-between gap-4 text-lg"><span>Total pembayaran</span><strong>{rupiah(order?.nominal ?? plan?.harga ?? 0)}</strong></div>
           </div>}
@@ -193,7 +232,7 @@ export default function PaymentPage() {
                     return <label key={value} className={styles.option} data-selected={method === value}>
                       <input type="radio" name="payment-method" value={value} checked={method === value}
                         onChange={() => setMethod(value)} className={styles.radio} />
-                      <span className={styles.label}>{paymentMethodLabels[value]}</span>
+                      <span className={styles.label}>{paymentMethodLabels[value]}<small className={styles.hint}>{methodHints[value] ?? (value.endsWith('_va') ? vaHint : '')}</small></span>
                       <span className={styles.brand} aria-hidden="true">
                         {brand.logo ? <Image src={'/payments/' + brand.logo} width={96} height={32} alt="" className={styles.logo} />
                           : brand.name}
@@ -204,8 +243,13 @@ export default function PaymentPage() {
               </fieldset>
               <button type="button" disabled={busy} onClick={createPayment}
               className="atlas-button atlas-button--primary w-full">
-              <CreditCard size={18} aria-hidden="true" />{busy ? 'Menyiapkan pembayaran…' : sandbox ? 'Buat pembayaran uji' : 'Lanjutkan pembayaran'}
-            </button></> : <>
+              <CreditCard size={18} aria-hidden="true" />{busy ? 'Menyiapkan pembayaran…' : sandbox ? 'Buat pembayaran uji' : `Bayar ${rupiah(plan.harga)}`}
+            </button>
+            <ul className="pay-trust">
+              <li><ShieldCheck size={15} aria-hidden="true" />Pembayaran diproses oleh Midtrans</li>
+              <li><Check size={15} aria-hidden="true" />Akses aktif otomatis begitu pembayaran terverifikasi</li>
+              <li><Check size={15} aria-hidden="true" />Sekali bayar, tidak diperpanjang otomatis</li>
+            </ul></> : <>
               <Notice>Pembayaran online sedang disiapkan. Coba kembali nanti atau hubungi bantuan pembayaran.</Notice>
               <button type="button" disabled className="atlas-button atlas-button--primary mt-4 w-full">Pembayaran online belum aktif</button>
               <a className="atlas-link mt-4 inline-block text-sm" href={adminWhatsApp} target="_blank" rel="noreferrer">Bantuan pembayaran</a>
@@ -263,9 +307,16 @@ export default function PaymentPage() {
             </div>}
             {order.review_reason && <div className="my-5"><Notice>{order.review_reason}</Notice>
               <a className="atlas-button mt-4" href={`${adminWhatsApp}?text=${encodeURIComponent('Halo, mohon bantu tinjau pesanan OSNGEO.id ' + order.order_id)}`} target="_blank" rel="noreferrer">Hubungi admin</a></div>}
-            {['expired', 'failed'].includes(order.status) && <Link className="atlas-button mt-5 w-full" href="/dashboard?tab=paket">Pilih paket kembali</Link>}
+            {['expired', 'failed'].includes(order.status) && <>
+              <p className="mt-4 text-sm leading-relaxed text-gray-600">Belum ada uang yang terpotong untuk pesanan ini. Buat pesanan baru untuk membayar lagi; kamu bisa memilih metode lain.</p>
+              {order.paket_id ? <Link className="atlas-button atlas-button--primary mt-4 w-full" href={`/pembayaran?paket=${order.paket_id}`}>Bayar ulang {order.nama_paket}</Link> : null}
+              <Link className="atlas-button mt-3 w-full" href="/dashboard?tab=paket">Pilih paket lain</Link>
+            </>}
           </>}
           {!plan && !order && <Link className="atlas-button mt-5 w-full" href="/dashboard?tab=paket">Lihat paket</Link>}
+          {(plan || order) && !paid && <a className="pay-help" href={helpHref} target="_blank" rel="noreferrer">
+            <MessageCircle size={16} aria-hidden="true" /> Ada kendala atau pertanyaan? Chat admin di WhatsApp
+          </a>}
         </section>
       </main>
     </>

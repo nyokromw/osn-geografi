@@ -1,9 +1,10 @@
 'use client'
 
 import { useId, useRef, useState } from 'react'
-import { Clock3, ExternalLink, Play, Sparkles, X } from 'lucide-react'
-import { accessLabels, requiredAccess } from '../lib/membership'
-import { getYouTubeVideoId } from '../lib/youtube'
+import { ChevronDown, Clock3, ExternalLink, Lock, Play, Sparkles, X } from 'lucide-react'
+import { accessLabels, accessRank, requiredAccess, type AccessLevel } from '../lib/membership'
+import { parseVideoSource, videoProviderName, videoWatchUrl, type VideoSource } from '../lib/video-source'
+import { VideoEmbed, VideoThumb } from '../components/video-embed'
 
 export type LearningVideo = {
   id: number
@@ -20,20 +21,24 @@ export type LearningVideo = {
   tahap?: string | null
   level?: string | null
   prasyarat?: string | null
+  /** Tier that unlocks this video (from katalog_video). */
+  akses_video?: AccessLevel | null
+  /** Published, but the account's plan does not include it yet; the link is withheld. */
+  terkunci?: boolean | null
 }
 
 type Topic = { id: number; nama: string; urutan?: number | null }
 
-/** A video row is "coming soon" while it has no valid YouTube link yet. */
-export const isComingSoon = (video: LearningVideo) => !getYouTubeVideoId(video.youtube_id)
+/** A video row is "coming soon" while it has no valid YouTube or Google Drive link yet. */
+export const isComingSoon = (video: LearningVideo) => !video.terkunci && !parseVideoSource(video.youtube_id)
 
 const isConcept = (video: LearningVideo) => /-V00$/.test(video.kode ?? '') || /^konsep dasar/i.test(video.judul)
 const seqNo = (video: LearningVideo) => { const m = /^B\d{2}-(\d{2})$/.exec(video.kode ?? ''); return m ? Number(m[1]) : null }
 const codeNo = (kode: string) => { const m = /^B\d{2}-(\d{2})$/.exec(kode); return m ? Number(m[1]) : null }
 const cleanTitle = (judul: string) => judul.replace(/^konsep dasar:\s*/i, '')
 
-function VideoPlayer({ video, id, dialog, titleId, playing, onClose }: {
-  video: LearningVideo; id: string; dialog: React.RefObject<HTMLDialogElement | null>; titleId: string; playing: boolean; onClose: () => void
+function VideoPlayer({ video, source, dialog, titleId, playing, onClose }: {
+  video: LearningVideo; source: VideoSource; dialog: React.RefObject<HTMLDialogElement | null>; titleId: string; playing: boolean; onClose: () => void
 }) {
   return (
     <dialog ref={dialog} aria-labelledby={titleId} onClose={onClose}
@@ -44,19 +49,14 @@ function VideoPlayer({ video, id, dialog, titleId, playing, onClose }: {
           <button type="submit" className="atlas-button" aria-label="Tutup pemutar video"><X size={18} aria-hidden="true" /></button>
         </form>
       </div>
-      <div className="relative aspect-video min-h-[200px] bg-black">
-        {playing && (
-          <iframe className="absolute inset-0 size-full border-0"
-            src={'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0'}
-            title={'Video YouTube — ' + video.judul} referrerPolicy="strict-origin-when-cross-origin"
-            allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
-        )}
+      <div className="bg-black">
+        {playing && <VideoEmbed source={source} title={video.judul} />}
       </div>
       {video.deskripsi && <p className="px-4 pt-3 text-sm text-[#fff7e7]/80">{video.deskripsi}</p>}
       <div className="flex justify-end px-4 py-3">
-        <a href={'https://www.youtube.com/watch?v=' + id} target="_blank" rel="noreferrer"
+        <a href={videoWatchUrl(source)} target="_blank" rel="noreferrer"
           className="inline-flex items-center gap-1.5 text-sm font-semibold hover:underline">
-          Buka di YouTube <ExternalLink size={14} aria-hidden="true" />
+          Buka di {videoProviderName(source)} <ExternalLink size={14} aria-hidden="true" />
         </a>
       </div>
     </dialog>
@@ -75,10 +75,25 @@ function usePlayer() {
   return { dialog, titleId, playing, open, close: () => setPlaying(false) }
 }
 
-export function LearningVideoCard({ video, lookup }: { video: LearningVideo; lookup?: Map<string, LearningVideo> }) {
+/** Compact "play" button that opens the same player dialog, for linking a video from elsewhere. */
+export function VideoChip({ video }: { video: LearningVideo }) {
   const player = usePlayer()
-  const id = getYouTubeVideoId(video.youtube_id)
-  const access = requiredAccess(video, true)
+  const source = parseVideoSource(video.youtube_id)
+  if (!source) return null
+  return (
+    <>
+      <button type="button" className="video-chip" aria-haspopup="dialog" onClick={player.open}>
+        <Play size={13} fill="currentColor" aria-hidden="true" /> {cleanTitle(video.judul)}
+      </button>
+      <VideoPlayer video={video} source={source} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
+    </>
+  )
+}
+
+export function LearningVideoCard({ video, lookup, onUpgrade }: { video: LearningVideo; lookup?: Map<string, LearningVideo>; onUpgrade?: () => void }) {
+  const player = usePlayer()
+  const source = parseVideoSource(video.youtube_id)
+  const access = video.akses_video ?? requiredAccess(video, true)
   const concept = isConcept(video)
   const no = seqNo(video)
   const prereq = (video.prasyarat ?? '').split(',').map(s => s.trim()).filter(Boolean)
@@ -97,7 +112,27 @@ export function LearningVideoCard({ video, lookup }: { video: LearningVideo; loo
     </>
   )
 
-  if (!id) {
+  if (video.terkunci) {
+    return (
+      <article className="learn-card video-locked" aria-label={video.judul + ' — terkunci'}>
+        <div className="video-thumb video-soon-thumb" aria-hidden="true">
+          <span className="video-soon-code">{no !== null ? '#' + no : video.kode ?? 'Video'}</span>
+          <span className="video-soon-badge"><Lock size={14} /> Terkunci</span>
+        </div>
+        <div className="learn-card-body">
+          {meta}
+          <div className="learn-card-foot">
+            <span className="access-badge" data-access={access}>{accessLabels[access]}</span>
+            {onUpgrade
+              ? <button type="button" onClick={onUpgrade} className="atlas-link inline-flex items-center gap-1 text-sm"><Lock size={14} aria-hidden="true" /> Buka dengan {accessLabels[access]}</button>
+              : <span className="video-soon-note">Buka dengan {accessLabels[access]}</span>}
+          </div>
+        </div>
+      </article>
+    )
+  }
+
+  if (!source) {
     return (
       <article className="learn-card video-soon" aria-label={video.judul + ' — segera tayang'}>
         <div className="video-thumb video-soon-thumb" aria-hidden="true">
@@ -117,9 +152,7 @@ export function LearningVideoCard({ video, lookup }: { video: LearningVideo; loo
   return (
     <article className="learn-card">
       <button type="button" className="video-thumb" aria-label={'Putar ' + video.judul} aria-haspopup="dialog" onClick={player.open}>
-        {/* The thumbnail is loaded directly from YouTube. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={'https://img.youtube.com/vi/' + id + '/hqdefault.jpg'} alt="" loading="lazy" />
+        <VideoThumb source={source} alt="" loading="lazy" />
         <span className="video-thumb-play"><Play size={22} fill="currentColor" aria-hidden="true" /></span>
         {video.kode
           ? <span className="video-thumb-topic">{video.kode}</span>
@@ -134,20 +167,19 @@ export function LearningVideoCard({ video, lookup }: { video: LearningVideo; loo
           </button>
         </div>
       </div>
-      <VideoPlayer video={video} id={id} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
+      <VideoPlayer video={video} source={source} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
     </article>
   )
 }
 
 function Spotlight({ video }: { video: LearningVideo }) {
   const player = usePlayer()
-  const id = getYouTubeVideoId(video.youtube_id)
-  if (!id) return null
+  const source = parseVideoSource(video.youtube_id)
+  if (!source) return null
   return (
     <section className="video-spotlight" aria-label="Video terbaru">
       <button type="button" className="video-spotlight-thumb" onClick={player.open} aria-haspopup="dialog" aria-label={'Putar ' + video.judul}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={'https://img.youtube.com/vi/' + id + '/hqdefault.jpg'} alt="" />
+        <VideoThumb source={source} alt="" />
         <span className="video-thumb-play"><Play size={26} fill="currentColor" aria-hidden="true" /></span>
       </button>
       <div className="video-spotlight-body">
@@ -158,7 +190,7 @@ function Spotlight({ video }: { video: LearningVideo }) {
           <Play size={16} fill="currentColor" aria-hidden="true" /> Tonton sekarang
         </button>
       </div>
-      <VideoPlayer video={video} id={id} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
+      <VideoPlayer video={video} source={source} dialog={player.dialog} titleId={player.titleId} playing={player.playing} onClose={player.close} />
     </section>
   )
 }
@@ -174,8 +206,8 @@ function groupByStage(items: LearningVideo[]): [string, LearningVideo[]][] {
 }
 
 /** Student video library: grouped per chapter, live videos first-class, the rest shown as "segera tayang". */
-export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topics: Topic[] }) {
-  const [bab, setBab] = useState<number | 'semua'>('semua')
+export function VideoLibrary({ videos, topics, initialBab, onUpgrade }: { videos: LearningVideo[]; topics: Topic[]; initialBab?: number; onUpgrade?: () => void }) {
+  const [bab, setBab] = useState<number | 'semua'>(() => initialBab && videos.some(v => v.topik_id === initialBab) ? initialBab : 'semua')
   const [liveOnly, setLiveOnly] = useState(false)
 
   const order = new Map(topics.map((t, i) => [t.id, t.urutan ?? i + 1]))
@@ -187,7 +219,12 @@ export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topi
   const chapterIds = [...groups.keys()].sort((a, b) => (order.get(a) ?? 999) - (order.get(b) ?? 999))
   const topicName = (id: number) => topics.find(t => t.id === id)?.nama ?? groups.get(id)?.[0]?.topik_materi?.nama ?? 'Lainnya'
   const live = videos.filter(v => !isComingSoon(v))
-  const newest = [...live].sort((a, b) => b.id - a.id)[0]
+  const newest = live.filter(v => !v.terkunci).sort((a, b) => b.id - a.id)[0]
+  const locked = live.filter(v => v.terkunci)
+  const lockedTier = locked.reduce<AccessLevel | null>((low, v) => {
+    const tier = v.akses_video ?? 'platinum'
+    return !low || accessRank[tier] < accessRank[low] ? tier : low
+  }, null)
   const shownIds = bab === 'semua' ? chapterIds : chapterIds.filter(id => id === bab)
   const lookup = new Map(videos.filter(v => v.kode).map(v => [v.kode as string, v]))
 
@@ -203,6 +240,14 @@ export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topi
         </div>
       </div>
 
+      {locked.length > 0 && (
+        <div className="video-locked-note">
+          <Lock size={16} aria-hidden="true" />
+          <p><strong>{live.length - locked.length} dari {live.length} video tayang</strong> bisa kamu tonton. {locked.length} video lainnya terbuka mulai paket {accessLabels[lockedTier ?? 'platinum']}.</p>
+          {onUpgrade && <button type="button" className="atlas-button atlas-button--primary" onClick={onUpgrade}>Lihat paket</button>}
+        </div>
+      )}
+
       {newest && bab === 'semua' && <Spotlight video={newest} />}
 
       <div className="video-toolbar">
@@ -214,6 +259,15 @@ export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topi
             </button>
           ))}
         </div>
+        <label className="video-bab-select">
+          <span className="sr-only">Pilih bab</span>
+          <select value={String(bab)} onChange={e => setBab(e.target.value === 'semua' ? 'semua' : Number(e.target.value))}>
+            <option value="semua">Semua bab</option>
+            {chapterIds.map(id => (
+              <option key={id} value={id}>{order.has(id) ? `Bab ${order.get(id)} · ` : ''}{topicName(id)}</option>
+            ))}
+          </select>
+        </label>
         <label className="video-live-toggle">
           <input type="checkbox" checked={liveOnly} onChange={e => setLiveOnly(e.target.checked)} /> Sudah tayang saja
         </label>
@@ -223,6 +277,7 @@ export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topi
         const all = (groups.get(id) ?? []).slice().sort((a, b) => (a.urutan ?? 0) - (b.urutan ?? 0))
         const items = liveOnly ? all.filter(v => !isComingSoon(v)) : all
         const done = all.filter(v => !isComingSoon(v)).length
+        const soon = liveOnly ? [] : all.filter(isComingSoon)
         if (!items.length) return null
         return (
           <section key={id} className="video-chapter" aria-labelledby={'bab-' + id}>
@@ -235,14 +290,34 @@ export function VideoLibrary({ videos, topics }: { videos: LearningVideo[]; topi
                 {done}/{all.length} tayang
               </span>
             </header>
-            {groupByStage(items).map(([stage, vids]) => (
+            {groupByStage(items.filter(v => !isComingSoon(v))).map(([stage, vids]) => (
               <div key={stage || 'semua'} className="video-stage">
                 {stage && <h4 className="video-stage-head">{stage}</h4>}
-                <div className="learn-grid">
-                  {vids.map(v => <LearningVideoCard key={v.id} video={v} lookup={lookup} />)}
+                <div className="learn-grid video-grid">
+                  {vids.map(v => <LearningVideoCard key={v.id} video={v} lookup={lookup} onUpgrade={onUpgrade} />)}
                 </div>
               </div>
             ))}
+            {soon.length > 0 && (
+              <details className="video-soon-list" open={done === 0 && bab !== 'semua'}>
+                <summary>
+                  <Clock3 size={15} aria-hidden="true" />
+                  <span><strong>{soon.length} video segera tayang</strong> di bab ini</span>
+                  <ChevronDown size={16} className="video-soon-chevron" aria-hidden="true" />
+                </summary>
+                <ol>
+                  {soon.map(v => {
+                    const n = seqNo(v)
+                    return (
+                      <li key={v.id}>
+                        <span className="video-soon-no">{n !== null ? '#' + n : v.kode ?? '•'}</span>
+                        <span>{cleanTitle(v.judul)}{isConcept(v) && <em> · Konsep dasar</em>}</span>
+                      </li>
+                    )
+                  })}
+                </ol>
+              </details>
+            )}
           </section>
         )
       })}

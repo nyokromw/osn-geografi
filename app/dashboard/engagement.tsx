@@ -2,10 +2,9 @@
 
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { ArrowRight, BellRing, Flame, MessageCircle, Repeat, Zap } from 'lucide-react'
+import { ArrowRight, BellRing, Check, ClipboardList, Flame, MessageCircle, Repeat, Trophy, Zap } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import type { AccessLevel } from '../lib/membership'
-import { markStep, waJoinedKey } from '../components/starter-path'
 
 type Group = { id: number; nama: string; deskripsi: string | null; link: string }
 
@@ -23,7 +22,7 @@ export function WhatsAppGroups() {
       <ul className="mt-3 grid gap-2">
         {groups.map(group => (
           <li key={group.id}>
-            <a className="wa-group" href={group.link} target="_blank" rel="noreferrer" onClick={() => markStep(waJoinedKey)}>
+            <a className="wa-group" href={group.link} target="_blank" rel="noreferrer">
               <span className="grow"><strong>{group.nama}</strong>{group.deskripsi && <small>{group.deskripsi}</small>}</span>
               <span className="wa-join">Gabung <ArrowRight size={14} aria-hidden="true" /></span>
             </a>
@@ -36,7 +35,7 @@ export function WhatsAppGroups() {
 
 type Pending = { order_id: string; nama_paket: string }
 
-/** Nudges for things left unfinished: an unpaid order or saved tryouts. (Getting started lives in StarterPath.) */
+/** Nudges for things left unfinished: an unpaid order or saved tryouts. (Getting started is FirstSteps.) */
 export function Reminders({ userId, savedCount, onTryout }: { userId: string; savedCount: number; onTryout: () => void }) {
   const [pending, setPending] = useState<Pending | null>(null)
   useEffect(() => {
@@ -66,11 +65,12 @@ export function Reminders({ userId, savedCount, onTryout }: { userId: string; sa
 
 // Local calendar day (Indonesia), YYYY-MM-DD.
 export const dayKey = (d: Date) => d.toLocaleDateString('sv-SE')
-export const drillAllowed = (access: AccessLevel, lastDrill: string | null) => {
-  if (!lastDrill) return true
-  const today = dayKey(new Date())
-  if (access !== 'gratis') return lastDrill < today
-  return Date.parse(today) - Date.parse(lastDrill) >= 7 * 86400000
+/** Free accounts get a 3-day drill trial (enough to see yesterday's mistakes come back); paid plans drill every day. */
+export const FREE_DRILL_DAYS = 3
+/** `days`: the account's drill dates, newest first. */
+export const drillAllowed = (access: AccessLevel, days: string[]) => {
+  if (days.includes(dayKey(new Date()))) return false
+  return access !== 'gratis' || days.length < FREE_DRILL_DAYS
 }
 
 /** Daily drill: streak, today's status and how many mistakes are due for review. */
@@ -93,23 +93,74 @@ export function DrillCard({ access }: { access: AccessLevel }) {
   const cursor = new Date()
   if (!days.includes(today)) cursor.setDate(cursor.getDate() - 1)
   while (days.includes(dayKey(cursor))) { streak++; cursor.setDate(cursor.getDate() - 1) }
-  const allowed = drillAllowed(access, days[0] ?? null)
+  const allowed = drillAllowed(access, days)
+  const trialLeft = Math.max(FREE_DRILL_DAYS - days.length, 0)
   return (
     <section className="drill-card" aria-labelledby="drill-title">
       <div className="drill-card-icon"><Zap size={22} aria-hidden="true" /></div>
       <div className="grow">
         <h3 id="drill-title">Drill harian · 10 soal</h3>
         <p>
-          {days.includes(today) ? 'Drill hari ini selesai. Sampai besok!' : allowed ? 'Campuran soal acak + soal yang pernah kamu jawab salah.'
-            : 'Akun gratis: 1 drill per minggu. Upgrade untuk drill setiap hari.'}
+          {access === 'gratis' && trialLeft === 0
+            ? `Coba gratis ${FREE_DRILL_DAYS} hari sudah selesai. Paket Pemula ke atas bisa drill setiap hari.`
+            : days.includes(today) ? 'Drill hari ini selesai. Sampai besok!'
+            : 'Campuran soal acak + soal yang pernah kamu jawab salah.'}
+          {access === 'gratis' && trialLeft > 0 && ` Coba gratis: sisa ${trialLeft} dari ${FREE_DRILL_DAYS} hari.`}
         </p>
         <div className="drill-card-meta">
           <span><Flame size={14} aria-hidden="true" /> {streak} hari beruntun</span>
           <span><Repeat size={14} aria-hidden="true" /> {due} soal salah siap diulang</span>
         </div>
       </div>
-      {allowed && !days.includes(today) ? <Link href="/drill" className="atlas-button atlas-button--primary">Mulai drill <ArrowRight size={15} aria-hidden="true" /></Link>
+      {allowed ? <Link href="/drill" className="atlas-button atlas-button--primary">Mulai drill <ArrowRight size={15} aria-hidden="true" /></Link>
+        : access === 'gratis' && trialLeft === 0 ? <Link href="/dashboard?tab=paket" className="atlas-button atlas-button--primary">Lihat paket</Link>
         : <Link href="/drill" className="atlas-button">Lihat drill</Link>}
+    </section>
+  )
+}
+
+type FreeTryout = { id: number; nama: string; durasi_menit?: number | null }
+
+/**
+ * First-run guide for accounts that have not studied yet: a 10-question drill first (small, quick win),
+ * then the free tryout, then the result analysis and leaderboard. Hidden once the free tryout is done.
+ */
+export function FirstSteps({ tryoutDone, freeTryout }: { tryoutDone: boolean; freeTryout: FreeTryout | null }) {
+  const [drilled, setDrilled] = useState<boolean | null>(null)
+  useEffect(() => {
+    void supabase.from('drill_harian').select('tanggal', { count: 'exact', head: true })
+      .then(({ count }) => setDrilled((count ?? 0) > 0))
+  }, [])
+  if (tryoutDone || drilled === null) return null
+  const steps = [
+    { key: 'drill', icon: <Zap size={18} aria-hidden="true" />, done: drilled, title: 'Pemanasan: drill 10 soal',
+      detail: '±10 menit. Jawaban langsung dicek dan dijelaskan per soal.',
+      action: <Link href="/drill" className="atlas-button atlas-button--primary">Mulai drill <ArrowRight size={15} aria-hidden="true" /></Link> },
+    { key: 'tryout', icon: <ClipboardList size={18} aria-hidden="true" />, done: false,
+      title: freeTryout ? `Coba ${freeTryout.nama}` : 'Coba tryout gratis',
+      detail: `100 soal model OSN-K${freeTryout?.durasi_menit ? `, ${freeTryout.durasi_menit} menit` : ''}. Bisa disimpan dan dilanjutkan nanti.`,
+      action: freeTryout ? <Link href={`/tryout/${freeTryout.id}`} prefetch={false} className={`atlas-button${drilled ? ' atlas-button--primary' : ''}`}>
+        Mulai tryout <ArrowRight size={15} aria-hidden="true" /></Link> : null },
+    { key: 'hasil', icon: <Trophy size={18} aria-hidden="true" />, done: false, title: 'Lihat peringkat dan bab terlemahmu',
+      detail: 'Setelah tryout: posisimu di antara peserta, analisis per bab, dan pembahasan tiap soal.', action: null },
+  ]
+  const current = steps.findIndex(step => !step.done)
+  return (
+    <section className="first-steps" aria-labelledby="first-steps-title">
+      <p className="first-steps-eyebrow">Mulai di sini · {steps.filter(step => step.done).length}/3 selesai</p>
+      <h2 id="first-steps-title">{drilled ? 'Pemanasan selesai! Sekarang coba tryout pertamamu.' : 'Langkah pertamamu cukup 10 menit'}</h2>
+      <ol className="first-steps-list">
+        {steps.map((step, i) => (
+          <li key={step.key} data-done={step.done || undefined} data-current={i === current || undefined}>
+            <span className="first-steps-icon">{step.done ? <Check size={18} aria-label="Selesai" /> : step.icon}</span>
+            <span className="grow">
+              <strong>{step.title}</strong>
+              <small>{step.detail}</small>
+            </span>
+            {!step.done && step.action && <span className="first-steps-action">{step.action}</span>}
+          </li>
+        ))}
+      </ol>
     </section>
   )
 }

@@ -6,7 +6,7 @@ import { Check, Lock, Sparkles } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { accessLabels, accessRank, membershipFeatures, paidLevels, rupiah, type AccessLevel, type MembershipPlan } from '../lib/membership'
 
-type Offer = { plan: MembershipPlan; lockedTryouts: number }
+type Offer = { plan: MembershipPlan; lockedTryouts: number; lockedPractices: number }
 
 /** Shown on the result screen right after an exam: the moment a student most wants the next package. */
 export function UpgradeOffer({ access, mode }: { access: AccessLevel; mode: 'Tryout' | 'Latihan' }) {
@@ -18,23 +18,27 @@ export function UpgradeOffer({ access, mode }: { access: AccessLevel; mode: 'Try
     if (!target) return
     let active = true
     void (async () => {
-      const [plans, tryouts] = await Promise.all([
+      const [plans, tryouts, practices] = await Promise.all([
         supabase.from('paket_membership').select('*').eq('akses', target).eq('aktif', true).neq('jenis', 'kelas').order('harga'),
         supabase.from('paket_to').select('akses, is_premium').eq('status', 'aktif'),
+        supabase.from('paket_pendalaman').select('akses, is_premium').eq('status', 'aktif'),
       ])
       const plan = (plans.data as MembershipPlan[] | null)?.[0]
       if (!active || !plan) return
-      const lockedTryouts = (tryouts.data ?? []).filter(row => {
+      // Packages the target plan opens that this account cannot open yet.
+      const lockedUpTo = (rows: { akses: string | null; is_premium: boolean | null }[] | null) => (rows ?? []).filter(row => {
         const level = Math.max(accessRank[(row.akses ?? 'gratis') as AccessLevel] ?? 0, row.is_premium ? accessRank.premium : 0)
         return level > accessRank[access] && level <= accessRank[target]
       }).length
-      setOffer({ plan, lockedTryouts })
+      setOffer({ plan, lockedTryouts: lockedUpTo(tryouts.data), lockedPractices: lockedUpTo(practices.data) })
     })()
     return () => { active = false }
   }, [access])
 
   if (!offer || access === 'platinum') return null
-  const { plan, lockedTryouts } = offer
+  const { plan, lockedTryouts, lockedPractices } = offer
+  // After a practice, lead with more practice; after a tryout, with more tryouts.
+  const practiceFirst = mode === 'Latihan' && lockedPractices > 0
   const features = membershipFeatures(plan.fitur).filter(item => !/^seluruh akses/i.test(item)).slice(0, 3)
   const tierName = accessLabels[plan.akses]
 
@@ -42,10 +46,13 @@ export function UpgradeOffer({ access, mode }: { access: AccessLevel; mode: 'Try
     <aside className="upgrade-offer mt-6" aria-labelledby="upgrade-offer-title">
       <span className="upgrade-offer-eyebrow"><Sparkles size={14} aria-hidden="true" /> {mode === 'Tryout' ? 'Lanjutkan latihanmu' : 'Siap naik level?'}</span>
       <h2 id="upgrade-offer-title" className="upgrade-offer-title">
-        {lockedTryouts > 0
-          ? <>Masih ada <strong>{lockedTryouts} paket tryout</strong> lain dengan pembahasan di {tierName}.</>
-          : <>Buka materi {tierName} untuk persiapan yang lebih lengkap.</>}
+        {practiceFirst
+          ? <>Masih ada <strong>{lockedPractices} paket pendalaman</strong> lain dengan pembahasan di {tierName}.</>
+          : lockedTryouts > 0
+            ? <>Masih ada <strong>{lockedTryouts} paket tryout</strong> lain dengan pembahasan di {tierName}.</>
+            : <>Buka materi {tierName} untuk persiapan yang lebih lengkap.</>}
       </h2>
+      {plan.deskripsi && <p className="upgrade-offer-lead">{plan.deskripsi}</p>}
       {features.length > 0 && (
         <ul className="upgrade-offer-list">
           {features.map(feature => <li key={feature}><Check size={15} aria-hidden="true" />{feature}</li>)}
