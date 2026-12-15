@@ -314,7 +314,8 @@ button:not(:disabled) { cursor: pointer; }
   border: 1px solid #fffefa40; font-size: .75rem; font-weight: 650;
 }
 .landing-video-caption a:hover { background: #fffefa1a; }
-.landing-video-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin-top: .75rem; }
+.landing-video-tabs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(7.5rem, 30%); gap: .6rem; margin-top: .75rem; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: .4rem; scrollbar-width: thin; }
+.landing-video-tabs button { scroll-snap-align: start; }
 .landing-video-tabs button {
   display: grid; gap: .4rem; padding: .35rem; border: 1px solid var(--color-sand-200); border-radius: .65rem;
   background: var(--color-white); text-align: left; transition: border-color .2s ease, box-shadow .2s ease;

@@ -64,7 +64,7 @@ export function LandingVideoSettings() {
   return (
     <section className="max-w-3xl">
       <h2 className="text-xl font-black">Video beranda</h2>
-      <p className="mt-1 text-sm text-gray-600">Pilih tiga video (YouTube atau Google Drive) untuk karusel di halaman publik. Urutan mengikuti nomor slot. Pratinjau muncul otomatis setelah tautan ditempel.</p>
+      <p className="mt-1 text-sm text-gray-600">Pilih 10 video (YouTube atau Google Drive) untuk karusel di halaman publik. Urutan mengikuti nomor slot. Pratinjau muncul otomatis setelah tautan ditempel.</p>
       <a href="/" target="_blank" rel="noreferrer" className="atlas-link mt-2 inline-block text-sm">Lihat beranda ↗</a>
       {loading ? <p className="mt-4 text-sm text-gray-600">Memuat pengaturan…</p> : loadError ? (
         <p className="atlas-notice mt-4" data-error="true" role="alert">Pengaturan belum dapat dimuat. Muat ulang halaman untuk mencoba lagi.</p>
