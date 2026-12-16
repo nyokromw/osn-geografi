@@ -139,7 +139,7 @@ CFG = {
  "b05n13": dict(code="B05-13", acc="#6A4FB0", dark="#160F26", t=["BATUAN", "METAMORF"],
    pts=["Protolit", "Kontak: marmer, kuarsit", "Regional: sabak → gneis", "Dinamik: milonit"],
    line="Berubah tanpa melebur", img=(0, 1, 2)),
- "b05n14": dict(code="B05-14", acc="#2E5E9A", dark="#0B1626", t=["STRATIGRAFI", "& UNCONFORMITY"],
+ "b05n14": dict(code="B05-14", acc="#2E5E9A", dark="#0B1626", t=["STRATIGRAFI", "BATUAN"],
    pts=["6 prinsip stratigrafi", "Superposisi · potong-memotong", "3 jenis ketidakselarasan", "Urutan peristiwa penampang"],
    line="Membaca lapisan seperti buku", img=(0, 1, 2)),
  "b05n15": dict(code="B05-15", acc="#2F8A55", dark="#0B1F14", t=["UMUR", "BATUAN"],

@@ -1,0 +1,29 @@
+Dinding Grand Canyon di Amerika Serikat memperlihatkan lapisan batuan setebal lebih dari satu kilometer, bertumpuk seperti halaman buku. Tapi di bagian bawah ada satu bidang yang aneh. Di bawahnya, batuan berumur lebih dari satu miliar tahun. Tepat di atasnya, batuan berumur sekitar lima ratus juta tahun. Ratusan juta tahun sejarah hilang di satu garis tipis. Kita bahas: prinsip stratigrafi dan ketidakselarasan.
+
+Stratigrafi (stratigraphy) mempelajari urutan, hubungan, dan umur lapisan batuan. Dasarnya adalah enam prinsip. Hafalkan keenamnya, karena soal penampang OSN selalu memakainya.
+
+Prinsip pertama adalah superposisi (superposition), yang dirumuskan oleh Nicolas Steno. Pada urutan lapisan yang belum terganggu, lapisan di bawah lebih tua daripada lapisan di atasnya. Logikanya sederhana: lapisan bawah harus sudah ada sebelum lapisan atas bisa diendapkan di atasnya.
+
+Prinsip kedua adalah horizontalitas asal (original horizontality). Lapisan sedimen awalnya diendapkan mendatar. Jadi kalau sekarang kita melihat lapisan yang miring atau terlipat, artinya lapisan itu mengalami deformasi setelah diendapkan.
+
+Prinsip ketiga adalah kesinambungan lateral (lateral continuity). Lapisan menerus ke samping sampai menipis atau terpotong, misalnya oleh lembah. Karena itu, lapisan yang sama di kedua sisi lembah bisa dihubungkan.
+
+Prinsip keempat adalah hubungan potong-memotong (cross-cutting relationships). Intrusi atau sesar yang memotong lapisan lebih muda daripada lapisan yang dipotongnya. Sesuatu harus ada dulu sebelum bisa dipotong.
+
+Prinsip kelima adalah inklusi (inclusions). Fragmen batuan yang terkandung di dalam batuan lain lebih tua daripada batuan yang mengandungnya. Misalnya, kerikil granit di dalam konglomerat berarti granitnya sudah ada dan sudah tererosi sebelum konglomerat terbentuk.
+
+Prinsip keenam adalah suksesi fauna (faunal succession). Fosil berubah secara teratur dari lapisan tua ke lapisan muda, sehingga lapisan di tempat yang berjauhan bisa dikorelasikan.
+
+Sekarang ketidakselarasan (unconformity), yaitu bidang erosi atau rumpang pengendapan yang menunjukkan hilangnya rekaman waktu. Ada tiga jenis. Ketidakselarasan bersudut (angular unconformity): lapisan di bawah miring, lapisan di atas mendatar. Ceritanya, lapisan bawah diendapkan, dimiringkan, tererosi, lalu tertutup lapisan baru. Disconformity: lapisan atas dan bawah sejajar, tapi dipisahkan bidang erosi yang bergelombang. Nonconformity: lapisan sedimen terletak langsung di atas batuan beku atau metamorf yang tererosi. Bidang di Grand Canyon tadi adalah contoh ketidakselarasan besar.
+
+Sekarang contoh soal OSN. Pada sebuah penampang, lapisan A, B, C, dan D tersusun dari bawah ke atas dan semuanya miring. Lapisan-lapisan itu dipotong oleh intrusi E yang tegak dan tidak ikut miring. Di atasnya ada bidang erosi yang memotong bagian atas D dan E, lalu lapisan F diendapkan mendatar di atas bidang itu. Urutan peristiwa dari yang tertua adalah? Pilihannya E, A sampai D, pemiringan, erosi, F; atau A sampai D, pemiringan, intrusi E, erosi, F; atau A sampai D, erosi, pemiringan, E, F; atau A sampai D, F, pemiringan, E, erosi; atau F, erosi, E, pemiringan, A sampai D. Coba jawab dulu.
+
+Jawabannya A sampai D diendapkan, lalu pemiringan, lalu intrusi E, lalu erosi, lalu F. A sampai D tersusun menurut superposisi. Intrusi E memotong lapisan, jadi lebih muda, dan karena E tegak tidak ikut miring, ia menerobos setelah pemiringan. Bidang erosi memotong bagian atas E, jadi erosi terjadi setelah intrusi. Lapisan F mendatar di atas bidang erosi, jadi paling muda.
+
+Sekarang dua jebakan. Jebakan pertama: menganggap intrusi di bagian paling bawah penampang adalah batuan tertua. Posisi tidak menentukan umur intrusi. Kalau ia memotong lapisan, ia lebih muda daripada lapisan itu, di mana pun letaknya.
+
+Jebakan kedua: menerapkan superposisi pada lapisan yang terlipat rebah atau tersesarkan naik. Superposisi hanya berlaku pada urutan yang belum terganggu. Pada lipatan rebah, urutan lapisannya bisa terbalik.
+
+Ringkasannya. Enam prinsip stratigrafi adalah superposisi, horizontalitas asal, kesinambungan lateral, potong-memotong, inklusi, dan suksesi fauna. Ketidakselarasan menandai rekaman waktu yang hilang: bersudut jika lapisan bawah miring, disconformity jika sejajar, dan nonconformity jika sedimen menumpang di atas batuan beku atau metamorf. Untuk penampang, tulis urutannya dengan panah sebelum memilih jawaban.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita tidak hanya mengurutkan, tapi menghitung umur batuan dalam tahun, lalu menyusunnya menjadi skala waktu geologi.

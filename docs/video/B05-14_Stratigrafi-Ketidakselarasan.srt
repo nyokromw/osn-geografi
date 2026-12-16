@@ -1,0 +1,368 @@
+1
+00:00:03,000 --> 00:00:05,800
+Dinding Grand Canyon di Amerika Serikat memperlihatkan lapisan batuan setebal
+
+2
+00:00:05,850 --> 00:00:07,570
+lebih dari satu kilometer, bertumpuk seperti halaman buku.
+
+3
+00:00:07,590 --> 00:00:10,070
+Tapi di bagian bawah ada satu bidang yang aneh.
+
+4
+00:00:10,590 --> 00:00:14,970
+Di bawahnya, batuan berumur lebih dari satu miliar tahun.
+
+5
+00:00:15,570 --> 00:00:18,430
+Tepat di atasnya, batuan berumur sekitar lima ratus juta tahun.
+
+6
+00:00:18,450 --> 00:00:21,570
+Ratusan juta tahun sejarah hilang di satu garis tipis.
+
+7
+00:00:21,720 --> 00:00:22,540
+Kita bahas:
+
+8
+00:00:22,560 --> 00:00:25,860
+prinsip stratigrafi dan ketidakselarasan.
+
+9
+00:00:25,960 --> 00:00:30,230
+Stratigrafi (stratigraphy) mempelajari urutan, hubungan, dan umur lapisan
+
+10
+00:00:30,280 --> 00:00:31,070
+batuan.
+
+11
+00:00:31,540 --> 00:00:33,090
+Dasarnya adalah enam prinsip.
+
+12
+00:00:33,330 --> 00:00:39,220
+Hafalkan keenamnya, karena soal penampang OSN selalu memakainya.
+
+13
+00:00:39,290 --> 00:00:44,260
+Prinsip pertama adalah superposisi (superposition), yang dirumuskan oleh
+
+14
+00:00:44,310 --> 00:00:45,400
+Nicolas Steno.
+
+15
+00:00:45,920 --> 00:00:51,200
+Pada urutan lapisan yang belum terganggu, lapisan di bawah lebih tua daripada
+
+16
+00:00:51,250 --> 00:00:52,820
+lapisan di atasnya.
+
+17
+00:00:53,330 --> 00:00:54,710
+Logikanya sederhana:
+
+18
+00:00:54,860 --> 00:00:58,340
+lapisan bawah harus sudah ada sebelum lapisan atas bisa diendapkan di atasnya.
+
+19
+00:00:58,420 --> 00:01:02,080
+Prinsip kedua adalah horizontalitas asal (original horizontality).
+
+20
+00:01:02,320 --> 00:01:04,930
+Lapisan sedimen awalnya diendapkan mendatar.
+
+21
+00:01:04,950 --> 00:01:08,780
+Jadi kalau sekarang kita melihat lapisan yang miring atau terlipat, artinya
+
+22
+00:01:08,830 --> 00:01:12,340
+lapisan itu mengalami deformasi setelah diendapkan.
+
+23
+00:01:12,430 --> 00:01:17,400
+Prinsip ketiga adalah kesinambungan lateral (lateral continuity).
+
+24
+00:01:17,730 --> 00:01:21,030
+Lapisan menerus ke samping sampai menipis atau terpotong, misalnya oleh
+
+25
+00:01:21,080 --> 00:01:21,670
+lembah.
+
+26
+00:01:21,760 --> 00:01:25,260
+Karena itu, lapisan yang sama di kedua sisi lembah bisa dihubungkan.
+
+27
+00:01:25,400 --> 00:01:28,380
+Prinsip keempat adalah hubungan potong-memotong (cross-cutting relationships).
+
+28
+00:01:28,690 --> 00:01:33,350
+Intrusi atau sesar yang memotong lapisan lebih muda daripada lapisan yang
+
+29
+00:01:33,400 --> 00:01:34,350
+dipotongnya.
+
+30
+00:01:34,820 --> 00:01:38,410
+Sesuatu harus ada dulu sebelum bisa dipotong.
+
+31
+00:01:38,600 --> 00:01:41,500
+Prinsip kelima adalah inklusi (inclusions).
+
+32
+00:01:42,070 --> 00:01:45,600
+Fragmen batuan yang terkandung di dalam batuan lain lebih tua daripada batuan
+
+33
+00:01:45,650 --> 00:01:46,540
+yang mengandungnya.
+
+34
+00:01:46,660 --> 00:01:50,290
+Misalnya, kerikil granit di dalam konglomerat berarti granitnya sudah ada
+
+35
+00:01:50,340 --> 00:01:53,100
+dan sudah tererosi sebelum konglomerat terbentuk.
+
+36
+00:01:53,150 --> 00:01:57,470
+Prinsip keenam adalah suksesi fauna (faunal succession).
+
+37
+00:01:57,540 --> 00:02:02,770
+Fosil berubah secara teratur dari lapisan tua ke lapisan muda, sehingga
+
+38
+00:02:02,820 --> 00:02:06,780
+lapisan di tempat yang berjauhan bisa dikorelasikan.
+
+39
+00:02:06,930 --> 00:02:11,100
+Sekarang ketidakselarasan (unconformity), yaitu bidang erosi atau rumpang
+
+40
+00:02:11,150 --> 00:02:14,020
+pengendapan yang menunjukkan hilangnya rekaman waktu.
+
+41
+00:02:14,040 --> 00:02:15,670
+Ada tiga jenis.
+
+42
+00:02:16,140 --> 00:02:18,540
+Ketidakselarasan bersudut (angular unconformity):
+
+43
+00:02:18,680 --> 00:02:20,620
+lapisan di bawah miring, lapisan di atas mendatar.
+
+44
+00:02:20,750 --> 00:02:24,370
+Ceritanya, lapisan bawah diendapkan, dimiringkan, tererosi, lalu tertutup
+
+45
+00:02:24,420 --> 00:02:25,370
+lapisan baru.
+
+46
+00:02:25,650 --> 00:02:26,490
+Disconformity:
+
+47
+00:02:26,560 --> 00:02:30,850
+lapisan atas dan bawah sejajar, tapi dipisahkan bidang erosi yang bergelombang.
+
+48
+00:02:31,170 --> 00:02:31,900
+Nonconformity:
+
+49
+00:02:32,060 --> 00:02:38,750
+lapisan sedimen terletak langsung di atas batuan beku atau metamorf yang
+
+50
+00:02:38,800 --> 00:02:40,040
+tererosi.
+
+51
+00:02:40,060 --> 00:02:43,160
+Bidang di Grand Canyon tadi adalah contoh ketidakselarasan besar.
+
+52
+00:02:43,290 --> 00:02:45,320
+Sekarang contoh soal OSN.
+
+53
+00:02:45,960 --> 00:02:49,390
+Pada sebuah penampang, lapisan A, B, C, dan D tersusun dari bawah ke atas
+
+54
+00:02:49,440 --> 00:02:50,630
+dan semuanya miring.
+
+55
+00:02:51,040 --> 00:02:54,190
+Lapisan-lapisan itu dipotong oleh intrusi E yang tegak dan tidak ikut miring.
+
+56
+00:02:54,330 --> 00:02:59,310
+Di atasnya ada bidang erosi yang memotong bagian atas D dan E, lalu lapisan
+
+57
+00:02:59,360 --> 00:03:01,480
+F diendapkan mendatar di atas bidang itu.
+
+58
+00:03:01,500 --> 00:03:04,290
+Urutan peristiwa dari yang tertua adalah?
+
+59
+00:03:04,890 --> 00:03:08,800
+Pilihannya E, A sampai D, pemiringan, erosi, F; atau A sampai D, pemiringan,
+
+60
+00:03:08,850 --> 00:03:13,900
+intrusi E, erosi, F; atau A sampai D, erosi, pemiringan, E, F; atau A sampai
+
+61
+00:03:13,950 --> 00:03:16,880
+D, F, pemiringan, E, erosi; atau F, erosi, E, pemiringan, A sampai D.
+
+62
+00:03:17,170 --> 00:03:17,940
+Coba jawab dulu.
+
+63
+00:03:21,870 --> 00:03:25,150
+Jawabannya A sampai D diendapkan, lalu pemiringan, lalu intrusi E, lalu
+
+64
+00:03:25,200 --> 00:03:26,190
+erosi, lalu F.
+
+65
+00:03:26,290 --> 00:03:29,470
+A sampai D tersusun menurut superposisi.
+
+66
+00:03:30,040 --> 00:03:34,920
+Intrusi E memotong lapisan, jadi lebih muda, dan karena E tegak tidak ikut
+
+67
+00:03:34,970 --> 00:03:36,850
+miring, ia menerobos setelah pemiringan.
+
+68
+00:03:36,890 --> 00:03:40,250
+Bidang erosi memotong bagian atas E, jadi erosi terjadi setelah intrusi.
+
+69
+00:03:40,290 --> 00:03:43,310
+Lapisan F mendatar di atas bidang erosi, jadi paling muda.
+
+70
+00:03:43,330 --> 00:03:45,720
+Sekarang dua jebakan.
+
+71
+00:03:45,740 --> 00:03:47,120
+Jebakan pertama:
+
+72
+00:03:47,510 --> 00:03:51,320
+menganggap intrusi di bagian paling bawah penampang adalah batuan tertua.
+
+73
+00:03:51,340 --> 00:03:54,980
+Posisi tidak menentukan umur intrusi.
+
+74
+00:03:55,340 --> 00:03:58,320
+Kalau ia memotong lapisan, ia lebih muda daripada lapisan itu, di mana pun
+
+75
+00:03:58,370 --> 00:03:58,920
+letaknya.
+
+76
+00:03:59,050 --> 00:03:59,850
+Jebakan kedua:
+
+77
+00:03:59,870 --> 00:04:03,980
+menerapkan superposisi pada lapisan yang terlipat rebah atau tersesarkan
+
+78
+00:04:04,030 --> 00:04:04,570
+naik.
+
+79
+00:04:04,590 --> 00:04:09,040
+Superposisi hanya berlaku pada urutan yang belum terganggu.
+
+80
+00:04:09,110 --> 00:04:13,180
+Pada lipatan rebah, urutan lapisannya bisa terbalik.
+
+81
+00:04:13,400 --> 00:04:14,130
+Ringkasannya.
+
+82
+00:04:14,150 --> 00:04:19,210
+Enam prinsip stratigrafi adalah superposisi, horizontalitas asal, kesinambungan
+
+83
+00:04:19,260 --> 00:04:22,180
+lateral, potong-memotong, inklusi, dan suksesi fauna.
+
+84
+00:04:22,200 --> 00:04:25,520
+Ketidakselarasan menandai rekaman waktu yang hilang:
+
+85
+00:04:26,160 --> 00:04:29,980
+bersudut jika lapisan bawah miring, disconformity jika sejajar, dan nonconformity
+
+86
+00:04:30,030 --> 00:04:33,500
+jika sedimen menumpang di atas batuan beku atau metamorf.
+
+87
+00:04:33,520 --> 00:04:38,320
+Untuk penampang, tulis urutannya dengan panah sebelum memilih jawaban.
+
+88
+00:04:38,340 --> 00:04:40,340
+Latihan soalnya ada di OSNGEO.
+
+89
+00:04:40,950 --> 00:04:44,320
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+90
+00:04:44,370 --> 00:04:44,860
+Lahan.
+
+91
+00:04:45,030 --> 00:04:48,790
+Di video berikutnya, kita tidak hanya mengurutkan, tapi menghitung umur
+
+92
+00:04:48,840 --> 00:04:52,510
+batuan dalam tahun, lalu menyusunnya menjadi skala waktu geologi.
+
