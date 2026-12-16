@@ -130,6 +130,21 @@ CFG = {
  "b05n10": dict(code="B05-10", acc="#2F7A6A", dark="#0C1E1A", t=["SIKLUS", "BATUAN"],
    pts=["Beku · sedimen · metamorf", "Litifikasi & metamorfisme", "Banyak jalan pintas", "Energi endogen + eksogen"],
    line="Batuan tidak abadi", img=(0, 1, 2)),
+ "b05n11": dict(code="B05-11", acc="#B4552E", dark="#24120A", t=["BATUAN", "BEKU"],
+   pts=["Faneritik vs afanitik", "Gelas & porfiritik", "Felsik → ultramafik", "Batolit · sill · dike"],
+   line="Lambat atau cepat membeku?", img=(0, 1, 2)),
+ "b05n12": dict(code="B05-12", acc="#A8742A", dark="#21170A", t=["BATUAN", "SEDIMEN"],
+   pts=["Klastik · kimiawi · organik", "Ukuran butir & transportasi", "Struktur sedimen", "Cekungan sedimen"],
+   line="Batu yang menyimpan cerita", img=(0, 1, 2)),
+ "b05n13": dict(code="B05-13", acc="#6A4FB0", dark="#160F26", t=["BATUAN", "METAMORF"],
+   pts=["Protolit", "Kontak: marmer, kuarsit", "Regional: sabak → gneis", "Dinamik: milonit"],
+   line="Berubah tanpa melebur", img=(0, 1, 2)),
+ "b05n14": dict(code="B05-14", acc="#2E5E9A", dark="#0B1626", t=["STRATIGRAFI", "& UNCONFORMITY"],
+   pts=["6 prinsip stratigrafi", "Superposisi · potong-memotong", "3 jenis ketidakselarasan", "Urutan peristiwa penampang"],
+   line="Membaca lapisan seperti buku", img=(0, 1, 2)),
+ "b05n15": dict(code="B05-15", acc="#2F8A55", dark="#0B1F14", t=["UMUR", "BATUAN"],
+   pts=["Umur relatif vs absolut", "Fosil indeks", "Waktu paruh & C-14", "Skala waktu geologi"],
+   line="Jam alami di dalam batu", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():

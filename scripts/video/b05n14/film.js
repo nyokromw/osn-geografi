@@ -1,0 +1,138 @@
+// B05-14 · Prinsip Stratigrafi dan Ketidakselarasan · OSNGEO.id — Bab 5 (kit4): Grand Canyon 3-D + kolom Great Unconformity, enam prinsip sebagai animasi penampang (lapisan jatuh berurutan, lapisan mendatar lalu dimiringkan, lembah memotong lalu dikorelasikan, dike menerobos, kerakal granit dalam konglomerat, fosil yang dicocokkan), cerita angular unconformity empat babak, disconformity vs nonconformity.
+import * as M from './lib/motion.js';
+import * as G3 from './lib/gl.js';
+import * as EA from './lib/earth.js';
+import { tw } from './lib/common.js';
+import { run, SC, D, fS, fM, fF, pe, u, show, scene, PL, panel, headline, cap, pop, tag } from './lib/kit4.js';
+import { arrow, dot, pill } from './lib/geo5.js';
+import { R, mixC, rockTex, grain, LAY } from './lib/rock5.js';
+const { W, H, E, lerp, clamp, text, rrect } = M;
+const DUR = 298.8;
+const ACC = '#2E5E9A', RED = '#C8452B', BLU = '#2E5E9A', GRN = '#2F8A55', DARK = '#2A2418', BRN = '#7A4A20', PUR = '#6A4FB0', SKY = '#DCEBF3';
+const ease = E.inOutSine;
+const popAt = (ctx, t, t0, x, y, fn, d = 0.5) => pop(ctx, t, t0, x, y, () => { ctx.save(); ctx.translate(x, y); fn(); ctx.restore(); }, d);
+const pp = (t, t0, d = 0.5) => (pe(t, t0, d) <= 0 ? 0 : E.outBack(pe(t, t0, d)));
+let SG = null;
+const scr = (S, lon, lat, up = 0) => EA.screen(S, S.xyz(lon, lat, up));
+const PR = [['Superposisi', 'superposition'], ['Horizontalitas asal', 'original horizontality'], ['Kesinambungan lateral', 'lateral continuity'], ['Potong-memotong', 'cross-cutting relationships'], ['Inklusi', 'inclusions'], ['Suksesi fauna', 'faunal succession']];
+function badge(ctx, t, a, i) { const k = pp(t, a + 0.1); if (k <= 0 || PL.on) return; ctx.save(); ctx.globalAlpha *= Math.min(1, k); dot(ctx, 190, 135, 44, ACC); text(ctx, String(i + 1), 190, 151, fS(46, 700), '#fff', 'center'); text(ctx, PR[i][0], 260, 150, fS(54, 700), D.fg); ctx.font = fS(54, 700); text(ctx, PR[i][1], 260 + ctx.measureText(PR[i][0]).width + 24, 150, fF(32), PUR); ctx.restore(); }
+// flat layers in a box, k = how many layers deposited (fractional = falling)
+function stack(ctx, B, n, k, { cols = LAY, label = false, t = 0 } = {}) { const h = B.h / n; for (let i = 0; i < n; i++) { const f = clamp(k - i); if (f <= 0) break; const yT = B.y + B.h - (i + 1) * h; const y = lerp(B.y - h * 1.2, yT, ease(f)); ctx.fillStyle = cols[i % cols.length]; ctx.globalAlpha = Math.min(1, f * 3); ctx.fillRect(B.x, y, B.w, h + 1); ctx.strokeStyle = 'rgba(60,40,20,0.35)'; ctx.lineWidth = 2; ctx.strokeRect(B.x, y, B.w, h); ctx.globalAlpha = 1; if (label && f >= 1) text(ctx, String(i + 1), B.x + 30, yT + h / 2 + 10, fS(28, 700), DARK); } }
+// ---------------------------------------------------------------- hook: Grand Canyon 3-D + Great Unconformity column
+const GCOL = [['Kaibab', '#E8D9B0'], ['Coconino', '#F1E4C4'], ['Supai', '#C2745A'], ['Redwall', '#B5927A'], ['Muav', '#9E9480'], ['Bright Angel', '#7F8C76'], ['Tapeats', '#A8794E']];
+function gcColumn(ctx, x0, y0, w, h, t, glow) { const hs = h * 0.72 / GCOL.length; GCOL.forEach(([s, c], i) => { ctx.fillStyle = c; ctx.fillRect(x0, y0 + i * hs, w, hs + 1); ctx.strokeStyle = 'rgba(0,0,0,0.2)'; ctx.strokeRect(x0, y0 + i * hs, w, hs); text(ctx, s, x0 + w + 14, y0 + i * hs + hs / 2 + 7, fM(16, 700), D.muted); });
+  const yU = y0 + h * 0.72; ctx.save(); ctx.beginPath(); ctx.rect(x0, yU, w, h * 0.28); ctx.clip(); ctx.fillStyle = '#4A4448'; ctx.fillRect(x0, yU, w, h * 0.28); for (let i = 0; i < 12; i++) { ctx.strokeStyle = 'rgba(220,200,220,0.35)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(x0 - 40 + i * 30, yU + h * 0.28); ctx.lineTo(x0 + 60 + i * 30, yU); ctx.stroke(); } ctx.restore(); text(ctx, 'Sekis Vishnu', x0 + w + 14, yU + h * 0.14 + 7, fM(16, 700), D.muted);
+  if (glow > 0) { ctx.strokeStyle = `rgba(232,60,40,${0.6 + 0.4 * Math.sin(t * 5)})`; ctx.lineWidth = 8 * glow; ctx.beginPath(); for (let x = x0; x <= x0 + w; x += 6) ctx.lineTo(x, yU + 4 * Math.sin(x * 0.15)); ctx.stroke(); } return yU; }
+function sHook(ctx, t) {
+  scene(ctx, t, 'hook', () => { const a = SC.hook[0], b = SC.hook[1], k = ease(clamp((t - a) / (b - a + 1)));
+    EA.orbit(SG, -112.11, 36.085, 0.7, lerp(24, 15, k), lerp(150, 200, k), lerp(30, 20, k)); G3.renderSet(ctx, SG, t, 0); if (PL.on) return;
+    cap(ctx, t, a + 0.2, 'GRAND CANYON · ARIZONA, AS', 'Lapisan batuan seperti halaman buku');
+    show(ctx, t, a + 0.8, 1e9, () => { const P = scr(SG, -112.094, 36.103, 0.05); tag(ctx, 'Sungai Colorado', P[0], P[1], BLU, { size: 20, align: 'center' }); const Q = scr(SG, -112.14, 36.057, 0.05); dot(ctx, Q[0], Q[1], 7, '#fff'); tag(ctx, 'tepi selatan', Q[0] + 14, Q[1] - 12, DARK, { size: 18 }); });
+    const x0 = W - 560, y0 = 230; show(ctx, t, u(1), 1e9, () => { panel(ctx, x0 - 30, y0 - 30, 540, 780, { acc: RED }); const yU = gcColumn(ctx, x0, y0, 220, 640, t, pe(t, u(1) + 0.6, 0.6)); show(ctx, t, u(2), 1e9, () => { tag(ctx, '> 1 miliar tahun', x0 + 240, yU + 90, DARK, { size: 20 }); }); show(ctx, t, u(3), 1e9, () => { tag(ctx, '± 500 juta tahun', x0 + 240, yU - 70, BRN, { size: 20 }); }); });
+    show(ctx, t, u(4), 1e9, () => popAt(ctx, t, u(4), 640, 990, () => pill(ctx, 'ratusan juta tahun hilang di satu garis', 0, 0, RED, 30)));
+  }, { bg: false });
+}
+function sJudul(ctx, t) {
+  scene(ctx, t, 'judul', () => { const a = SC.judul[0];
+    show(ctx, t, u(7), 1e9, () => { panel(ctx, 140, 230, 1640, 150, { acc: ACC }); text(ctx, 'STRATIGRAFI · stratigraphy', 170, 290, fM(22, 700), ACC); text(ctx, ['urutan', 'hubungan', 'umur'].map((s) => s).join('  ·  ') + '  lapisan batuan', 170, 350, fS(36, 700), D.fg); });
+    PR.forEach(([s, en], i) => { const ti = u(8) + 0.3 + i * 0.25; const k = pp(t, ti); if (k <= 0) return; const x = 140 + (i % 3) * 555, y = 440 + Math.floor(i / 3) * 270; ctx.save(); ctx.translate(x + 260, y + 120); ctx.scale(k, k); ctx.translate(-x - 260, -y - 120); panel(ctx, x, y, 520, 240, { acc: ACC }); dot(ctx, x + 62, y + 70, 36, ACC); text(ctx, String(i + 1), x + 62, y + 84, fS(38, 700), '#fff', 'center'); text(ctx, s, x + 116, y + 84, fS(32, 700), D.fg); text(ctx, en, x + 30, y + 170, fF(26), PUR); ctx.restore(); });
+    show(ctx, t, u(9), 1e9, () => tag(ctx, 'dipakai di SEMUA soal penampang OSN', 1180, 410, RED, { size: 20 }));
+    if (PL.on) return; headline(ctx, 'Enam prinsip stratigrafi', 140, 150, 58, D.fg, t, a + 0.1);
+  });
+}
+// ---------------------------------------------------------------- P1 superposition
+function sP1(ctx, t) { scene(ctx, t, 'p1', () => { const a = SC.p1[0]; badge(ctx, t, a, 0); const B = { x: 200, y: 260, w: 900, h: 700 }; ctx.fillStyle = SKY; rrect(ctx, B.x - 20, B.y - 20, B.w + 40, B.h + 40, 18); ctx.fill();
+  const kk = clamp((t - a - 0.5) / 1.3); stack(ctx, B, 6, kk * 6 * 1.0, { label: true, t });
+  show(ctx, t, u(11), 1e9, () => { arrow(ctx, B.x + B.w + 70, B.y + B.h - 20, B.x + B.w + 70, B.y + 20, ACC, 8, 22); text(ctx, 'MUDA', B.x + B.w + 110, B.y + 40, fS(30, 700), GRN); text(ctx, 'TUA', B.x + B.w + 110, B.y + B.h - 10, fS(30, 700), RED); });
+  show(ctx, t, tw('Steno.', u(10)), 1e9, () => { panel(ctx, 1380, 260, 400, 130, { acc: BRN }); text(ctx, 'Nicolas Steno', 1400, 312, fS(30, 700), D.fg); text(ctx, 'abad ke-17', 1400, 356, fM(18, 700), D.muted); });
+  show(ctx, t, u(13), 1e9, () => { panel(ctx, 1380, 430, 400, 220, { acc: ACC }); text(ctx, 'bawah harus ADA DULU', 1400, 486, fS(26, 700), D.fg); text(ctx, 'sebelum atas bisa', 1400, 530, fS(26, 700), D.fg); text(ctx, 'diendapkan di atasnya', 1400, 574, fS(26, 700), D.fg); });
+  show(ctx, t, tw('belum', u(11)), 1e9, () => tag(ctx, 'syarat: belum terganggu', 1380, 700, RED, { size: 20 })); }); }
+// ---------------------------------------------------------------- P2 original horizontality
+function tiltStack(ctx, B, n, ang, fold, cols = LAY) { ctx.save(); rrect(ctx, B.x, B.y, B.w, B.h, 14); ctx.clip(); ctx.fillStyle = SKY; ctx.fillRect(B.x, B.y, B.w, B.h); const cx = B.x + B.w / 2, cy = B.y + B.h * 0.75; const h = B.h * 0.6 / n; ctx.translate(cx, cy); ctx.rotate(ang); for (let i = 0; i < n + 3; i++) { ctx.fillStyle = cols[i % cols.length]; ctx.beginPath(); for (let x = -B.w; x <= B.w; x += 10) ctx.lineTo(x, -(i - 2) * h - fold * 90 * Math.cos(x / B.w * Math.PI * 1.6)); for (let x = B.w; x >= -B.w; x -= 10) ctx.lineTo(x, -(i - 3) * h - fold * 90 * Math.cos(x / B.w * Math.PI * 1.6)); ctx.closePath(); ctx.fill(); ctx.strokeStyle = 'rgba(60,40,20,0.35)'; ctx.lineWidth = 2; ctx.stroke(); } ctx.restore(); ctx.strokeStyle = 'rgba(0,0,0,0.2)'; ctx.lineWidth = 2; rrect(ctx, B.x, B.y, B.w, B.h, 14); ctx.stroke(); }
+function sP2(ctx, t) { scene(ctx, t, 'p2', () => { const a = SC.p2[0]; badge(ctx, t, a, 1);
+  const B1 = { x: 160, y: 280, w: 760, h: 560 }; ctx.fillStyle = SKY; rrect(ctx, B1.x, B1.y, B1.w, B1.h, 14); ctx.fill(); ctx.save(); rrect(ctx, B1.x, B1.y, B1.w, B1.h, 14); ctx.clip(); ctx.fillStyle = '#7FB3D5'; ctx.fillRect(B1.x, B1.y + 80, B1.w, B1.h); stack(ctx, { x: B1.x, y: B1.y + 200, w: B1.w, h: 360 }, 5, clamp((t - u(15)) / 0.8) * 5); for (let q = 0; q < 30; q++) { const ph = (t * 0.5 + R(q)) % 1; dot(ctx, B1.x + R(q + 1) * B1.w, B1.y + 90 + ph * 120, 3, 'rgba(120,90,60,0.6)'); } ctx.restore(); text(ctx, 'awalnya diendapkan MENDATAR', B1.x, B1.y + B1.h + 50, fS(28, 700), ACC);
+  const k2 = pe(t, u(16), 0.5); if (k2 > 0) { const B2 = { x: 1000, y: 280, w: 760, h: 560 }; const d = ease(clamp((t - u(16) - 0.4) / 2.5)); ctx.globalAlpha = k2; tiltStack(ctx, B2, 5, -0.38 * d, 0.6 * clamp((t - u(16) - 3) / 2)); arrow(ctx, 940, 560, 990, 560, RED, 6, 16); text(ctx, 'miring / terlipat = DEFORMASI', B2.x, B2.y + B2.h + 50, fS(28, 700), RED); text(ctx, 'terjadi SETELAH pengendapan', B2.x, B2.y + B2.h + 94, fM(20, 700), D.muted); ctx.globalAlpha = 1; } }); }
+// ---------------------------------------------------------------- P3 lateral continuity
+function sP3(ctx, t) { scene(ctx, t, 'p3', () => { const a = SC.p3[0]; badge(ctx, t, a, 2); const B = { x: 140, y: 260, w: 1640, h: 680 }; ctx.save(); rrect(ctx, B.x, B.y, B.w, B.h, 16); ctx.clip(); ctx.fillStyle = SKY; ctx.fillRect(B.x, B.y, B.w, B.h); const n = 6, h = 80, top = B.y + 160; for (let i = 0; i < n; i++) { ctx.fillStyle = LAY[i]; ctx.fillRect(B.x, top + i * h, B.w, h + 1); ctx.strokeStyle = 'rgba(60,40,20,0.3)'; ctx.lineWidth = 2; ctx.strokeRect(B.x, top + i * h, B.w, h); } ctx.fillStyle = '#8C7A66'; ctx.fillRect(B.x, top + n * h, B.w, B.h);
+  const v = ease(pe(t, tw('lembah.', u(18)) - 1, 3)); if (v > 0) { const cx = B.x + B.w / 2; ctx.fillStyle = SKY; ctx.beginPath(); ctx.moveTo(cx - 360 * v, top - 2); ctx.quadraticCurveTo(cx, top + 520 * v, cx + 360 * v, top - 2); ctx.fill(); ctx.strokeStyle = '#5E9CC4'; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(cx - 30, top + 255 * v); ctx.lineTo(cx + 30, top + 255 * v); ctx.stroke(); }
+  ctx.restore(); show(ctx, t, tw('lembah.', u(18)), 1e9, () => tag(ctx, 'lembah memotong lapisan', B.x + B.w / 2, B.y + 60, BLU, { size: 22, align: 'center' }));
+  const c = pe(t, u(19), 1.5); if (c > 0) { for (let i = 0; i < 4; i++) { const y = top + i * h + h / 2; ctx.strokeStyle = RED; ctx.setLineDash([14, 10]); ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(B.x + 380, y); ctx.lineTo(lerp(B.x + 380, B.x + B.w - 380, c), y); ctx.stroke(); ctx.setLineDash([]); } text(ctx, 'lapisan sama di kedua sisi → dihubungkan', B.x + B.w / 2, B.y + B.h + 60, fS(30, 700), RED, 'center'); } }); }
+// ---------------------------------------------------------------- P4 cross-cutting
+function sP4(ctx, t) { scene(ctx, t, 'p4', () => { const a = SC.p4[0]; badge(ctx, t, a, 3); const B = { x: 140, y: 260, w: 1100, h: 700 }; ctx.save(); rrect(ctx, B.x, B.y, B.w, B.h, 16); ctx.clip(); const off = 70 * ease(pe(t, tw('sesar', u(21)), 1.5)); const fx = (y) => B.x + 800 + (y - B.y) * 0.3; const n = 7, h = B.h / n;
+  for (const side of [0, 1]) { ctx.save(); ctx.beginPath(); if (!side) { ctx.moveTo(B.x, B.y); ctx.lineTo(fx(B.y), B.y); ctx.lineTo(fx(B.y + B.h), B.y + B.h); ctx.lineTo(B.x, B.y + B.h); } else { ctx.moveTo(B.x + B.w, B.y); ctx.lineTo(fx(B.y), B.y); ctx.lineTo(fx(B.y + B.h), B.y + B.h); ctx.lineTo(B.x + B.w, B.y + B.h); } ctx.closePath(); ctx.clip(); for (let i = -1; i < n + 1; i++) { ctx.fillStyle = LAY[(i + 8) % LAY.length]; ctx.fillRect(B.x, B.y + i * h + (side ? off : 0), B.w, h + 1); ctx.strokeStyle = 'rgba(60,40,20,0.3)'; ctx.strokeRect(B.x, B.y + i * h + (side ? off : 0), B.w, h); } ctx.restore(); }
+  if (off > 0) { ctx.strokeStyle = DARK; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(fx(B.y), B.y); ctx.lineTo(fx(B.y + B.h), B.y + B.h); ctx.stroke(); }
+  const dk = ease(pe(t, tw('Intrusi', u(21)) - 0.2, 2)); if (dk > 0) { ctx.fillStyle = '#C2401C'; ctx.beginPath(); ctx.moveTo(B.x + 360, B.y + B.h); ctx.lineTo(B.x + 440, B.y + B.h); ctx.lineTo(B.x + 400 + 30, lerp(B.y + B.h, B.y + 30, dk)); ctx.lineTo(B.x + 360 + 10, lerp(B.y + B.h, B.y + 30, dk)); ctx.closePath(); ctx.fill(); }
+  ctx.restore(); show(ctx, t, tw('Intrusi', u(21)) + 1, 1e9, () => { tag(ctx, 'dike', B.x + 450, B.y + 200, RED, { size: 22 }); }); if (off > 0) tag(ctx, 'sesar', fx(B.y + 120) + 20, B.y + 120, DARK, { size: 22 });
+  show(ctx, t, tw('muda', u(21)), 1e9, () => { panel(ctx, 1320, 300, 460, 200, { acc: RED }); text(ctx, 'yang MEMOTONG', 1344, 360, fS(32, 700), RED); text(ctx, 'lebih MUDA', 1344, 410, fS(32, 700), RED); text(ctx, 'dari yang dipotong', 1344, 456, fM(20, 700), D.muted); });
+  show(ctx, t, u(22), 1e9, () => { panel(ctx, 1320, 540, 460, 150, { acc: ACC }); text(ctx, 'harus ada dulu', 1344, 600, fS(28, 700), D.fg); text(ctx, 'sebelum bisa dipotong', 1344, 646, fS(28, 700), D.fg); }); }); }
+// ---------------------------------------------------------------- P5 inclusions
+function sP5(ctx, t) { scene(ctx, t, 'p5', () => { const a = SC.p5[0]; badge(ctx, t, a, 4); const B = { x: 140, y: 260, w: 1100, h: 700 }; ctx.save(); rrect(ctx, B.x, B.y, B.w, B.h, 16); ctx.clip(); ctx.fillStyle = SKY; ctx.fillRect(B.x, B.y, B.w, B.h);
+  const er = ease(pe(t, a + 0.4, 2)); const surf = lerp(B.y + 140, B.y + 380, er); ctx.save(); ctx.beginPath(); ctx.rect(B.x, surf, B.w, B.h); ctx.clip(); rockTex(ctx, { x: B.x, y: B.y, w: B.w, h: B.h }, 'granit', 4, t, 1.2); ctx.restore();
+  const ck = ease(pe(t, u(25), 2.5)); if (ck > 0) { const yb = surf, yt = lerp(surf, surf - 200, ck); ctx.fillStyle = '#D9C9A4'; ctx.fillRect(B.x, yt, B.w, yb - yt); for (let q = 0; q < 40; q++) { const gx = B.x + R(q) * B.w, gy = lerp(yb - 10, yt + 20, R(q + 3)); if (gy < yt + 10) continue; const r = 14 + R(q + 5) * 16; ctx.save(); ctx.beginPath(); ctx.arc(gx, gy, r, 0, 7); ctx.clip(); rockTex(ctx, { x: gx - r, y: gy - r, w: 2 * r, h: 2 * r }, 'granit', q, t, 0.3); ctx.restore(); ctx.strokeStyle = 'rgba(0,0,0,0.3)'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(gx, gy, r, 0, 7); ctx.stroke(); } }
+  ctx.restore(); show(ctx, t, a + 0.6, 1e9, () => tag(ctx, 'granit tererosi', B.x + 40, surf + 60, '#fff', { size: 20, fg: DARK })); show(ctx, t, u(25) + 1, 1e9, () => tag(ctx, 'konglomerat berisi kerakal granit', B.x + 40, surf - 230, BRN, { size: 22 }));
+  show(ctx, t, u(24), 1e9, () => { panel(ctx, 1320, 300, 460, 260, { acc: ACC }); text(ctx, 'fragmen DI DALAM', 1344, 360, fS(30, 700), D.fg); text(ctx, 'lebih TUA dari', 1344, 410, fS(30, 700), ACC); text(ctx, 'batuan pembungkusnya', 1344, 460, fS(30, 700), D.fg); });
+  show(ctx, t, tw('konglomerat', u(25)) + 0.5, 1e9, () => { panel(ctx, 1320, 600, 460, 170, { acc: GRN }); text(ctx, 'granit → tererosi →', 1344, 660, fM(20, 700), D.fg); text(ctx, 'konglomerat', 1344, 710, fS(30, 700), GRN); }); }); }
+// ---------------------------------------------------------------- P6 faunal succession
+function trilobite(ctx, x, y, s) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#5A4A3A'; ctx.beginPath(); ctx.ellipse(0, 0, 16, 24, 0, 0, 7); ctx.fill(); ctx.strokeStyle = '#D9C9A4'; ctx.lineWidth = 2; for (let i = -2; i <= 3; i++) { ctx.beginPath(); ctx.moveTo(-14, i * 6); ctx.lineTo(14, i * 6); ctx.stroke(); } ctx.beginPath(); ctx.moveTo(-5, -22); ctx.lineTo(-5, 22); ctx.moveTo(5, -22); ctx.lineTo(5, 22); ctx.stroke(); ctx.restore(); }
+function ammonite(ctx, x, y, s) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#8A6A4A'; ctx.beginPath(); ctx.arc(0, 0, 22, 0, 7); ctx.fill(); ctx.strokeStyle = '#E8D9B0'; ctx.lineWidth = 2.5; ctx.beginPath(); for (let a2 = 0; a2 < 14; a2 += 0.2) { const r = 22 * a2 / 14; ctx.lineTo(Math.cos(a2) * r, Math.sin(a2) * r); } ctx.stroke(); ctx.restore(); }
+function shell(ctx, x, y, s) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = '#C9A879'; ctx.beginPath(); ctx.moveTo(0, 16); ctx.arc(0, 16, 26, Math.PI * 1.15, Math.PI * 1.85); ctx.closePath(); ctx.fill(); ctx.strokeStyle = '#7A5A3A'; ctx.lineWidth = 1.5; for (let i = -2; i <= 2; i++) { ctx.beginPath(); ctx.moveTo(0, 16); ctx.lineTo(i * 9, -8); ctx.stroke(); } ctx.restore(); }
+const FOS = [shell, ammonite, trilobite];
+function sP6(ctx, t) { scene(ctx, t, 'p6', () => { const a = SC.p6[0]; badge(ctx, t, a, 5); const cols = [{ x: 260, off: 0, n: 5 }, { x: 1300, off: 1, n: 6 }]; const h = 110, y0 = 280;
+  cols.forEach((c, ci) => { const k = pp(t, a + 0.3 + ci * 0.3); if (k <= 0) return; ctx.save(); ctx.globalAlpha *= Math.min(1, k); for (let i = 0; i < c.n; i++) { ctx.fillStyle = LAY[(i + ci * 2) % LAY.length]; ctx.fillRect(c.x, y0 + i * h, 360, h + 1); ctx.strokeStyle = 'rgba(60,40,20,0.3)'; ctx.strokeRect(c.x, y0 + i * h, 360, h); } ctx.restore(); text(ctx, ci ? 'tempat B · ratusan km' : 'tempat A', c.x + 180, y0 - 24, fM(20, 700), D.muted, 'center'); });
+  const FL = [[0, 1, 0], [1, 2, 1], [2, 3, 2]]; // fossil idx, row in A, row in B
+  FL.forEach(([f, ra, rb], i) => { const ti = tw('teratur', u(27)) + i * 0.4; const k = pp(t, ti); if (k <= 0) return; FOS[f](ctx, 260 + 180, y0 + ra * h + h / 2, 1.6 * k); FOS[f](ctx, 1300 + 180, y0 + (rb + 1) * h + h / 2, 1.6 * k); });
+  const c = pe(t, tw('dikorelasikan.', u(27)), 1.4); if (c > 0) FL.forEach(([f, ra, rb]) => { const ya = y0 + ra * h + h / 2, yb = y0 + (rb + 1) * h + h / 2; ctx.strokeStyle = GRN; ctx.setLineDash([12, 8]); ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(620, ya); ctx.lineTo(lerp(620, 1300, c), lerp(ya, yb, c)); ctx.stroke(); ctx.setLineDash([]); });
+  show(ctx, t, tw('tua', u(27)), 1e9, () => { arrow(ctx, 200, y0 + 5 * h - 10, 200, y0 + 10, ACC, 6, 16); text(ctx, 'muda', 160, y0 + 20, fM(16, 700), GRN, 'right'); text(ctx, 'tua', 160, y0 + 5 * h, fM(16, 700), RED, 'right'); });
+  show(ctx, t, tw('dikorelasikan.', u(27)) + 1, 1e9, () => tag(ctx, 'fosil sama → lapisan seumur (korelasi)', 700, 990, GRN, { size: 22 })); }); }
+// ---------------------------------------------------------------- angular unconformity story
+function angular(ctx, B, t, ph) { // ph: 0..4 continuous (deposit, tilt, erode, cover)
+  ctx.save(); rrect(ctx, B.x, B.y, B.w, B.h, 16); ctx.clip(); ctx.fillStyle = SKY; ctx.fillRect(B.x, B.y, B.w, B.h);
+  const dep = clamp(ph), tl = ease(clamp(ph - 1)), er = ease(clamp(ph - 2)), cov = clamp(ph - 3);
+  const yE = lerp(B.y + 120, B.y + B.h * 0.48, er); const n = 7, h = (B.h * 0.75) / n;
+  ctx.save(); if (er > 0) { ctx.beginPath(); ctx.rect(B.x, yE, B.w, B.h); ctx.clip(); } const cx = B.x + B.w / 2, cy = B.y + B.h; ctx.translate(cx, cy); ctx.rotate(-0.42 * tl); for (let i = -14; i < n + 6; i++) { if (i >= n * dep && i >= 0) break; ctx.fillStyle = LAY[(i + 8) % LAY.length]; const yy = -(i + 1) * h; ctx.fillRect(-B.w, yy, 2 * B.w, h + 1); ctx.strokeStyle = 'rgba(60,40,20,0.35)'; ctx.lineWidth = 2; ctx.strokeRect(-B.w, yy, 2 * B.w, h); } ctx.restore();
+  if (er > 0) { ctx.strokeStyle = RED; ctx.lineWidth = 6; ctx.beginPath(); for (let x = B.x; x <= B.x + B.w; x += 8) ctx.lineTo(x, yE + 5 * Math.sin(x * 0.05)); ctx.stroke(); }
+  if (cov > 0) { const m = Math.ceil(cov * 4); for (let i = 0; i < m; i++) { const f = clamp(cov * 4 - i); const yT = yE - (i + 1) * 70; ctx.fillStyle = ['#E6D3A6', '#CDAA6C', '#D6B072', '#B98B52'][i]; ctx.globalAlpha = f; ctx.fillRect(B.x, lerp(B.y - 80, yT, ease(f)), B.w, 71); ctx.globalAlpha = 1; } }
+  ctx.restore(); ctx.strokeStyle = 'rgba(0,0,0,0.2)'; ctx.lineWidth = 2; rrect(ctx, B.x, B.y, B.w, B.h, 16); ctx.stroke(); return yE; }
+function sAngular(ctx, t) { scene(ctx, t, 'angular', () => { const a = SC.angular[0];
+  const T = [tw('diendapkan,', u(32)), tw('dimiringkan,', u(32)), tw('tererosi,', u(32)), tw('tertutup', u(32))]; let ph = 0; if (t < u(30)) ph = 0; else if (t < T[0] - 0.4) ph = 4 * clamp((t - u(30)) / 2.2); else if (t < T[0]) ph = 0; else { ph = 0; T.forEach((x, i) => { if (t >= x) ph = i + clamp((t - x) / 1.1); }); }
+  const B = { x: 140, y: 280, w: 1080, h: 680 }; const yE = angular(ctx, B, t, ph);
+  if (t < u(30)) { show(ctx, t, a + 0.3, 1e9, () => { panel(ctx, 140, 280, 1080, 200, { acc: RED }); text(ctx, 'bidang erosi / rumpang pengendapan', 170, 350, fS(34, 700), D.fg); text(ctx, '= rekaman waktu yang HILANG', 170, 410, fS(34, 700), RED); }); show(ctx, t, u(29), 1e9, () => ['Angular unconformity', 'Disconformity', 'Nonconformity'].forEach((s, i) => popAt(ctx, t, u(29) + i * 0.25, 680, 560 + i * 110, () => pill(ctx, s, 0, 0, [RED, BRN, PUR][i], 30)))); }
+  ['1 diendapkan', '2 dimiringkan', '3 tererosi', '4 tertutup lapisan baru'].forEach((s, i) => { if (t < T[i]) return; popAt(ctx, t, T[i], 1500, 340 + i * 130, () => pill(ctx, s, 0, 0, i === 2 ? RED : ACC, 28)); });
+  show(ctx, t, u(31), 1e9, () => { tag(ctx, 'bawah MIRING · atas MENDATAR', B.x + 20, B.y + B.h + 20, RED, { size: 22 }); });
+  if (PL.on) return; headline(ctx, t < u(30) ? 'Ketidakselarasan' : 'Ketidakselarasan bersudut', 140, 150, 56, D.fg, t, a + 0.1); show(ctx, t, a + 0.5, 1e9, () => text(ctx, t < u(30) ? 'unconformity' : 'angular unconformity', t < u(30) ? 640 : 860, 150, fF(34), PUR)); }); }
+// ---------------------------------------------------------------- disconformity vs nonconformity
+function disc(ctx, B, t) { ctx.save(); rrect(ctx, B.x, B.y, B.w, B.h, 14); ctx.clip(); const n = 8, h = B.h / n; const yE = B.y + h * 4; for (let i = 0; i < n; i++) { ctx.fillStyle = LAY[i % LAY.length]; ctx.fillRect(B.x, B.y + i * h, B.w, h + 1); ctx.strokeStyle = 'rgba(60,40,20,0.3)'; ctx.strokeRect(B.x, B.y + i * h, B.w, h); } ctx.strokeStyle = RED; ctx.lineWidth = 6; ctx.beginPath(); for (let x = B.x; x <= B.x + B.w; x += 6) ctx.lineTo(x, yE + 14 * Math.sin((x - B.x) * 0.035) + 6 * Math.sin(x * 0.11)); ctx.stroke(); ctx.restore(); }
+function nonc(ctx, B, t) { ctx.save(); rrect(ctx, B.x, B.y, B.w, B.h, 14); ctx.clip(); const yE = B.y + B.h * 0.52; rockTex(ctx, { x: B.x, y: yE - 20, w: B.w, h: B.h }, 'granit', 6, t, 1); const n = 4, h = (yE - B.y) / n; for (let i = 0; i < n; i++) { ctx.fillStyle = LAY[(i + 2) % LAY.length]; ctx.beginPath(); ctx.moveTo(B.x, B.y + i * h); ctx.lineTo(B.x + B.w, B.y + i * h); for (let x = B.x + B.w; x >= B.x; x -= 6) ctx.lineTo(x, i === n - 1 ? yE + 10 * Math.sin(x * 0.04) : B.y + (i + 1) * h); ctx.closePath(); ctx.fill(); ctx.strokeStyle = 'rgba(60,40,20,0.3)'; ctx.stroke(); } ctx.strokeStyle = RED; ctx.lineWidth = 6; ctx.beginPath(); for (let x = B.x; x <= B.x + B.w; x += 6) ctx.lineTo(x, yE + 10 * Math.sin(x * 0.04)); ctx.stroke(); ctx.restore(); }
+function sDisnon(ctx, t) { scene(ctx, t, 'disnon', () => { const a = SC.disnon[0];
+  const k1 = pp(t, a + 0.2); if (k1 > 0) { ctx.save(); ctx.globalAlpha *= Math.min(1, k1); disc(ctx, { x: 140, y: 280, w: 780, h: 560 }, t); text(ctx, 'Disconformity', 140, 900, fS(36, 700), BRN); text(ctx, 'atas & bawah SEJAJAR · bidang erosi bergelombang', 140, 944, fM(20, 700), D.muted); ctx.restore(); }
+  const k2 = pp(t, u(35)); if (k2 > 0) { ctx.save(); ctx.globalAlpha *= Math.min(1, k2); nonc(ctx, { x: 1000, y: 280, w: 780, h: 560 }, t); text(ctx, 'Nonconformity', 1000, 900, fS(36, 700), PUR); text(ctx, 'sedimen di atas batuan BEKU / METAMORF', 1000, 944, fM(20, 700), D.muted); ctx.restore(); }
+  if (PL.on) return; headline(ctx, 'Dua jenis lainnya', 140, 150, 56, D.fg, t, a + 0.1); }); }
+function sGcBack(ctx, t) {
+  scene(ctx, t, 'gcback', () => { const a = SC.gcback[0], b = SC.gcback[1], k = ease(clamp((t - a) / (b - a + 1.5)));
+    EA.orbit(SG, -112.095, 36.1, 0.7, lerp(9, 7, k), lerp(230, 260, k), lerp(26, 22, k)); G3.renderSet(ctx, SG, t, 0); if (PL.on) return;
+    cap(ctx, t, a + 0.2, 'GRAND CANYON · INNER GORGE', 'Great Unconformity — ketidakselarasan besar');
+    const x0 = W - 520, y0 = 300; panel(ctx, x0 - 30, y0 - 30, 500, 740, { acc: RED }); gcColumn(ctx, x0, y0, 200, 640, t, 1);
+  }, { bg: false });
+}
+function sHero(ctx, ts) { const k = Math.round(ts - 1000); const t = 6 + k; ctx.fillStyle = D.bg; ctx.fillRect(0, 0, W, H);
+  if (k === 0) { angular(ctx, { x: 160, y: 140, w: 1600, h: 800 }, t, 4); return; }
+  if (k === 1) { disc(ctx, { x: 160, y: 140, w: 780, h: 800 }, t); nonc(ctx, { x: 980, y: 140, w: 780, h: 800 }, t); return; }
+  gcColumn(ctx, 760, 120, 400, 840, t, 1); }
+run({
+  DUR, plates: [['hero', 1000], ['hero', 1001], ['hero', 1002]], code: 'B05-14', title: 'Prinsip Stratigrafi dan Ketidakselarasan', sub: 'superposisi · horizontalitas · lateral · potong-memotong · inklusi · fauna · unconformity', accent: ACC,
+  lt: 'Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan · Tahap 4 · Waktu geologi', next: 'B05-15 · Umur Batuan dan Skala Waktu Geologi',
+  gl: (t) => ['hook', 'gcback'].some((n) => SC[n] && t >= SC[n][0] - 0.1 && t < SC[n][1] + 0.8),
+  SCN: [['hook', 0], ['judul', 5], ['p1', 10], ['p2', 14], ['p3', 17], ['p4', 20], ['p5', 23], ['p6', 26], ['angular', 28], ['disnon', 33], ['gcback', 37], ['soal', 38], ['jebakan', 50], ['ringkas', 59], ['outro', 64]],
+  TERMS: [['Stratigrafi', 'stratigraphy', '', 7], ['Superposisi', 'superposition', '', 10], ['Horizontalitas asal', 'original horizontality', '', 14], ['Potong-memotong', 'cross-cutting', '', 20], ['Suksesi fauna', 'faunal succession', '', 26], ['Ketidakselarasan', 'unconformity', '', 28]],
+  soal: {
+    q: 'Lapisan A, B, C, D tersusun dari bawah ke atas dan semuanya miring. Lapisan dipotong intrusi E yang tegak dan tidak ikut miring. Bidang erosi memotong bagian atas D dan E, lalu lapisan F diendapkan mendatar di atasnya. Urutan peristiwa dari yang tertua adalah …',
+    opts: ['E → A–D → pemiringan → erosi → F', 'A–D → pemiringan → intrusi E → erosi → F', 'A–D → erosi → pemiringan → E → F', 'A–D → F → pemiringan → E → erosi', 'F → erosi → E → pemiringan → A–D'], ans: 1, optFs: 26,
+    ansT: () => u(45),
+    steps: () => [[u(46), 'A–D: superposisi', 0, 28], [u(47), 'E memotong & tegak → setelah pemiringan', 1, 28], [u(48), 'erosi memotong E → setelah intrusi', 0, 28], [u(49), 'F mendatar di atas erosi → termuda', 0, 28]],
+  },
+  jebakan: { title: 'Dua jebakan', items: () => [[u(52), 'Intrusi di bagian bawah = batuan tertua', 'Memotong lapisan → lebih muda, di mana pun letaknya', u(54)], [u(56), 'Superposisi pada lipatan rebah / sesar naik', 'Hanya untuk urutan tak terganggu; lipatan rebah bisa terbalik', u(57)]] },
+  ringkas: { items: () => [[u(60), 'Enam prinsip: superposisi, horizontalitas, lateral, potong-memotong, inklusi, fauna'], [u(61), 'Ketidakselarasan = rekaman waktu yang hilang'], [u(62), 'Bersudut (bawah miring) · disconformity (sejajar) · nonconformity (di atas beku/metamorf)'], [u(63), 'Penampang: tulis urutan dengan panah sebelum memilih jawaban']] },
+  scenes: { hero: sHero, hook: sHook, judul: sJudul, p1: sP1, p2: sP2, p3: sP3, p4: sP4, p5: sP5, p6: sP6, angular: sAngular, disnon: sDisnon, gcback: sGcBack },
+  async init() { await G3.initGL({ exposure: 0.85 });
+    const Gd = await EA.loadEarth('gcanyon'); SG = EA.earthSet(Gd, { exag: 1.3, sunEl: 38, sunAz: 130, fogNear: 30, fogFar: 90, exposure: 1.05 }); },
+});
