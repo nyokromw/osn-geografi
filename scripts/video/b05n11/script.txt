@@ -1,0 +1,27 @@
+Granit dari Pulau Belitung dan obsidian dari lereng gunung api bisa berasal dari magma yang hampir sama. Tapi granit penuh kristal besar yang berkilau, sedangkan obsidian hitam mulus seperti kaca botol. Bahannya mirip, hasilnya sangat berbeda. Pembedanya cuma satu: seberapa cepat magma itu mendingin. Kita bahas: batuan beku.
+
+Batuan beku (igneous rock) terbentuk dari magma yang membeku. Untuk mengklasifikasikannya, OSN memakai dua sifat: tekstur, yaitu ukuran kristal, dan komposisi, yaitu kandungan silika.
+
+Kita mulai dari tekstur. Kalau magma membeku perlahan di dalam kerak, kristal punya waktu ribuan tahun untuk tumbuh. Kristalnya besar dan terlihat dengan mata. Tekstur ini disebut faneritik (phaneritic), dan batuannya disebut batuan beku intrusif atau plutonik. Contohnya granit, diorit, dan gabro.
+
+Kalau magma keluar ke permukaan sebagai lava, ia mendingin cepat sekali. Kristalnya halus dan tidak terlihat mata. Tekstur ini disebut afanitik (aphanitic), dan batuannya disebut batuan beku ekstrusif atau vulkanik. Contohnya riolit, andesit, dan basalt. Kalau pendinginannya sangat cepat, kristal tidak sempat terbentuk sama sekali dan hasilnya gelas vulkanik, yaitu obsidian. Kalau gas lepas saat lava membeku, batuannya penuh lubang dan sangat ringan, yaitu batu apung (pumice).
+
+Ada juga tekstur porfiritik (porphyritic), yaitu kristal besar yang tertanam dalam massa dasar halus. Tekstur ini menunjukkan dua tahap pendinginan. Mula-mula magma mendingin lambat di dalam sehingga sebagian kristal tumbuh besar. Lalu magma naik dan sisanya membeku cepat.
+
+Sekarang komposisi. Batuan felsik atau asam mengandung silika lebih dari enam puluh lima persen. Warnanya terang dan kaya kuarsa serta K-feldspar. Pasangan intrusif dan ekstrusifnya adalah granit dan riolit. Batuan intermediet mengandung silika lima puluh dua sampai enam puluh lima persen, pasangannya diorit dan andesit. Andesit inilah yang khas busur gunung api subduksi seperti di Indonesia. Batu Candi Borobudur adalah andesit. Batuan mafik atau basa mengandung silika empat puluh lima sampai lima puluh dua persen, berwarna gelap, dan kaya piroksen serta olivin, pasangannya gabro dan basalt. Terakhir, batuan ultramafik dengan silika di bawah empat puluh lima persen, contohnya peridotit, penyusun mantel. Peridotit yang lapuk di Soroako, Sulawesi Selatan, menjadi bijih nikel laterit.
+
+Perhatikan hubungannya dengan deret Bowen. Mineral mafik bersuhu tinggi menyusun batuan gelap, dan mineral felsik bersuhu rendah menyusun batuan terang.
+
+OSN juga sering menanyakan bentuk tubuh intrusi. Batolit adalah intrusi sangat besar, lebih dari seratus kilometer persegi. Lakolit berbentuk lensa yang cembung ke atas dan mengangkat lapisan di atasnya. Sill adalah lembaran yang sejajar perlapisan batuan. Dike, atau gang, adalah lembaran yang memotong perlapisan. Diatrema adalah pipa saluran magma menuju kawah.
+
+Sekarang contoh soal OSN. Sebuah batuan memiliki kristal plagioklas berukuran besar yang tertanam dalam massa dasar berbutir sangat halus. Kesimpulan yang paling tepat adalah? Pilihannya batuan membeku seluruhnya di dalam kerak, batuan mengalami dua tahap pendinginan, batuan terbentuk dari endapan butiran di laut, batuan mengalami metamorfisme regional, atau batuan terbentuk dari lava yang kaya gas. Coba jawab dulu.
+
+Jawabannya batuan mengalami dua tahap pendinginan. Ini tekstur porfiritik. Kristal besar tumbuh saat magma masih di dalam dan mendingin lambat, lalu massa dasar halus membeku cepat setelah magma naik.
+
+Sekarang dua jebakan. Jebakan pertama: menganggap obsidian yang hitam pasti batuan mafik. Obsidian umumnya berkomposisi felsik, sama seperti riolit. Warnanya hitam karena berupa gelas, bukan karena kaya besi dan magnesium. Pada batuan gelas, warna tidak bisa dipakai menentukan komposisi.
+
+Jebakan kedua: tertukar antara sill dan dike. Ingat kata kuncinya. Sill sejajar perlapisan, dike memotong perlapisan.
+
+Ringkasannya. Batuan beku dikelompokkan menurut tekstur dan komposisi. Pendinginan lambat di dalam kerak menghasilkan tekstur faneritik seperti granit, diorit, dan gabro, sedangkan pendinginan cepat di permukaan menghasilkan tekstur afanitik seperti riolit, andesit, dan basalt, atau gelas seperti obsidian. Porfiritik berarti dua tahap pendinginan. Felsik berwarna terang dan kaya silika, mafik berwarna gelap dan miskin silika, dan andesit khas gunung api Indonesia. Sill sejajar perlapisan, dike memotong perlapisan.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita pindah ke batuan yang terbentuk dari butiran demi butiran: batuan sedimen, dan cekungan tempat minyak dan batu bara terbentuk.
