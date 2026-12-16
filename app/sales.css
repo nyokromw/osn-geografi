@@ -14,19 +14,20 @@
 .sales-hero-inner { min-width: 0; }
 @media (min-width: 48rem) { .sales-hero-grid { padding-block: 4rem; } }
 @media (min-width: 64rem) { .sales-hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: 3.5rem; } }
-.sales-hero-visual { display: none; position: relative; }
-@media (min-width: 64rem) { .sales-hero-visual { display: block; padding: 1.2rem 0 1.6rem; } }
-.sales-hero-card { position: relative; display: grid; gap: .6rem; padding: 1rem; border-radius: 1.25rem; background: var(--color-white); border: 1px solid var(--color-gray-200); box-shadow: 0 30px 60px -36px #1b322b99; transform: rotate(1.2deg); }
-.sales-hero-map { position: relative; aspect-ratio: 16 / 9; border-radius: .7rem; overflow: hidden; background: #fff; border: 1px solid var(--color-gray-100); }
+.sales-hero-visual { position: relative; }
+@media (min-width: 64rem) { .sales-hero-visual { padding: 0 0 2rem 2.5rem; } }
+.sales-hero-photo { position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 1.25rem; background: var(--color-forest-100); box-shadow: 0 30px 60px -36px #1b322b99; }
+.sales-hero-photo img { object-fit: cover; object-position: 70% 40%; }
+.sales-hero-card { display: none; }
+@media (min-width: 64rem) {
+  .sales-hero-card { position: absolute; left: 0; bottom: 0; display: grid; gap: .45rem; width: 15.5rem; padding: .7rem; border-radius: 1rem; background: var(--color-white); border: 1px solid var(--color-gray-200); box-shadow: 0 24px 40px -24px #1b322b99; transform: rotate(-2deg); }
+}
+.sales-hero-map { position: relative; aspect-ratio: 16 / 9; border-radius: .55rem; overflow: hidden; background: #fff; border: 1px solid var(--color-gray-100); }
 .sales-hero-map img { object-fit: contain; }
-.sales-hero-card p { margin: 0; font-size: .9rem; font-weight: 650; color: var(--color-gray-800); }
-.sales-hero-card ol { display: grid; gap: .35rem; }
-.sales-hero-card li { padding: .45rem .7rem; border-radius: .55rem; border: 1px solid var(--color-gray-200); font-size: .82rem; }
-.sales-hero-card li[data-on] { border-color: var(--color-forest-600); background: var(--color-forest-50); font-weight: 700; }
-.sales-hero-card .sales-shot-label { position: static; justify-self: end; }
+.sales-hero-card ol { display: grid; }
+.sales-hero-card li { padding: .35rem .6rem; border-radius: .5rem; border: 1px solid var(--color-forest-600); background: var(--color-forest-50); font-size: .78rem; font-weight: 700; }
 .sales-hero-chip { position: absolute; display: inline-flex; align-items: center; gap: .35rem; padding: .45rem .8rem; border-radius: 99px; background: var(--color-forest-800); color: #fff; font-size: .78rem; font-weight: 700; box-shadow: 0 12px 24px -14px #0f1f18; }
-.sales-hero-chip[data-pos="a"] { top: -.6rem; left: -1.4rem; }
-.sales-hero-chip[data-pos="b"] { bottom: .2rem; right: -.6rem; background: var(--color-clay-600); }
+.sales-hero-chip[data-pos="b"] { top: .8rem; right: .8rem; background: var(--color-clay-600); }
 .sales-kicker { display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .7rem; border-radius: 99px; background: var(--color-white); border: 1px solid var(--color-forest-200); color: var(--color-forest-700); font-size: .78rem; font-weight: 700; }
 .sales-hero h1 { margin-top: 1rem; font-size: clamp(1.85rem, 8vw, 3.4rem); font-weight: 750; line-height: 1.08; letter-spacing: -.035em; color: var(--color-forest-900); text-wrap: balance; }
 .sales-hero h1 span { color: var(--color-clay-600); }
@@ -49,7 +50,8 @@
 @media (min-width: 64rem) { .sales-problems { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .sales-problem { display: flex; gap: .8rem; padding: .95rem 1rem; border-radius: 1rem; background: var(--color-white); border: 1px solid var(--color-gray-200); }
 @media (min-width: 64rem) { .sales-problem { flex-direction: column; padding: 1.15rem; } }
-.sales-problem-icon { display: inline-grid; place-items: center; flex: none; width: 2.4rem; height: 2.4rem; border-radius: .7rem; background: var(--color-sand-100); color: var(--color-clay-600); }
+.sales-problem-img { flex: none; width: 3rem; height: 3rem; object-fit: contain; }
+@media (min-width: 64rem) { .sales-problem-img { width: 3.5rem; height: 3.5rem; } }
 .sales-problem h3 { font-size: 1rem; font-weight: 700; line-height: 1.3; color: var(--color-forest-900); }
 .sales-problem p { display: flex; gap: .4rem; margin-top: .35rem; font-size: .88rem; line-height: 1.5; color: var(--color-gray-600); }
 .sales-problem p svg { flex: none; margin-top: .2rem; color: var(--color-forest-600); }
@@ -78,7 +80,9 @@
 .sales-class h3 { font-size: 1.25rem; font-weight: 750; }
 .sales-class p { margin-top: .4rem; font-size: .9rem; line-height: 1.5; color: rgb(255 254 250 / .85); }
 .sales-class .atlas-button { min-height: 3rem; background: var(--color-white); color: var(--color-forest-900); border-color: var(--color-white); }
-@media (min-width: 48rem) { .sales-class { grid-template-columns: 1fr auto; align-items: center; padding: 1.5rem 1.75rem; } }
+.sales-class-img { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: .8rem; background: var(--color-sand-100); }
+.sales-class-img img { object-fit: cover; }
+@media (min-width: 48rem) { .sales-class { grid-template-columns: 15rem 1fr auto; align-items: center; gap: 1.5rem; padding: 1.25rem 1.75rem 1.25rem 1.25rem; } }
 .sales-pay { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; margin-top: 1.4rem; font-size: .8rem; color: var(--color-gray-600); }
 .sales-pay img { height: 1.3rem; width: auto; object-fit: contain; }
 .sales-member { margin-top: 1rem; padding: .85rem 1rem; border-radius: .8rem; background: var(--color-gray-100); font-size: .9rem; color: var(--color-gray-700); }
@@ -171,3 +175,11 @@
 @media (min-width: 64rem) { .sales-faq { grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr); gap: 3rem; align-items: start; } .sales-faq-head { position: sticky; top: 6rem; } }
 .sales-faq .landing-faq { margin-top: 0; max-width: none; }
 @media (min-width: 40rem) { .sales-bab summary { min-height: 4.1rem; } }
+/* Phones: the photo opens the hero as a short banner. */
+@media (max-width: 63.99rem) {
+  .sales-hero-visual { order: -1; }
+  .sales-hero-grid { gap: 1.1rem; }
+  .sales-hero-photo { aspect-ratio: 16 / 9; }
+  .sales-hero-photo img { object-position: 65% 30%; }
+  .sales-hero-chip { display: none; }
+}
