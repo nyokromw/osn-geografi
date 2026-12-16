@@ -23,14 +23,21 @@ type LockableOrientation = ScreenOrientation & { lock?: (o: string) => Promise<v
  * YouTube player for studying: YouTube's own title bar, "more videos" panel and end screen
  * are cropped out of view, with our own controls (speed, ±10 s, fullscreen that turns landscape).
  */
-export function StudyPlayer({ videoId, title, thumbnail, autoPlay = true }: {
+export function StudyPlayer({ videoId, title, thumbnail, autoPlay = true, onStart }: {
   videoId: string; title: string; thumbnail?: string; autoPlay?: boolean
+  /** Called once playback first starts (e.g. so a carousel can hide its arrows). */
+  onStart?: () => void
 }) {
   const wrap = useRef<HTMLDivElement>(null)
   const host = useRef<HTMLDivElement>(null)
   const player = useRef<YTPlayer | null>(null)
   const hideTimer = useRef<number | undefined>(undefined)
   const tapTimer = useRef<number | undefined>(undefined)
+  // A tap on the cover before the player is ready: start as soon as it is.
+  const wantPlay = useRef(false)
+  const startedOnce = useRef(false)
+  const onStartRef = useRef(onStart)
+  useEffect(() => { onStartRef.current = onStart }, [onStart])
   const [phase, setPhase] = useState<Phase>('loading')
   const [playing, setPlaying] = useState(false)
   const [time, setTime] = useState(0)
@@ -62,7 +69,14 @@ export function StudyPlayer({ videoId, title, thumbnail, autoPlay = true }: {
             if (cancelled) return
             setDuration(p.getDuration() || 0)
             setPhase(current => current === 'loading' ? 'cover' : current)
-            if (autoPlay) p.playVideo()
+            if (autoPlay || wantPlay.current) p.playVideo()
+            if (wantPlay.current) {
+              // Same iPhone fallback as start(): let the next tap reach YouTube's own button.
+              tapTimer.current = window.setTimeout(() => {
+                const state = player.current?.getPlayerState()
+                if (state !== YTState.playing && state !== YTState.buffering) setPhase(c => c === 'cover' ? 'tap-video' : c)
+              }, 1200)
+            }
             poll = window.setInterval(() => {
               const pl = player.current
               if (!pl) return
@@ -77,6 +91,7 @@ export function StudyPlayer({ videoId, title, thumbnail, autoPlay = true }: {
             if (data === YTState.playing || data === YTState.buffering) {
               window.clearTimeout(tapTimer.current)
               setPhase('started')
+              if (!startedOnce.current) { startedOnce.current = true; onStartRef.current?.() }
             } else if (data === YTState.ended) setPhase('ended')
           },
           onError: () => { if (!cancelled) setPhase('failed') },
@@ -111,7 +126,7 @@ export function StudyPlayer({ videoId, title, thumbnail, autoPlay = true }: {
 
   const start = () => {
     const p = player.current
-    if (!p) return
+    if (!p || phase === 'loading') { wantPlay.current = true; return }
     p.playVideo()
     // Some phones (iPhone) only start a YouTube video from a tap inside the YouTube frame.
     // If nothing starts, let the next tap go straight to YouTube's own play button.
@@ -261,7 +276,7 @@ export function StudyPlayer({ videoId, title, thumbnail, autoPlay = true }: {
         )}
 
         {(phase === 'loading' || phase === 'cover') && (
-          <button type="button" className="sp-cover" onClick={start} disabled={phase === 'loading'} aria-label={'Putar ' + title}>
+          <button type="button" className="sp-cover" onClick={start} aria-busy={phase === 'loading'} aria-label={'Putar ' + title}>
             {thumbnail && (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={thumbnail} alt="" />
