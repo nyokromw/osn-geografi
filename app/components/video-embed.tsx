@@ -6,11 +6,11 @@ import { StudyPlayer } from './study-player'
 import { driveEmbedUrl, videoThumbnail, type VideoSource } from '../lib/video-source'
 
 /** Plays a YouTube video in our study player, or a Google Drive file in Drive's own player. */
-export function VideoEmbed({ source, title, thumbnail, autoPlay = true }: {
-  source: VideoSource; title: string; thumbnail?: string | null; autoPlay?: boolean
+export function VideoEmbed({ source, title, thumbnail, autoPlay = true, onStart }: {
+  source: VideoSource; title: string; thumbnail?: string | null; autoPlay?: boolean; onStart?: () => void
 }) {
   if (source.kind === 'youtube') {
-    return <StudyPlayer videoId={source.id} title={title} thumbnail={thumbnail || videoThumbnail(source)} autoPlay={autoPlay} />
+    return <StudyPlayer videoId={source.id} title={title} thumbnail={thumbnail || videoThumbnail(source)} autoPlay={autoPlay} onStart={onStart} />
   }
   return (
     <div className="drive-player">

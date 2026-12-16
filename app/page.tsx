@@ -50,14 +50,10 @@ export default async function Home() {
   const buyFirst = cheapest ? `Pilih paket · mulai ${rupiah(cheapest.harga)}` : 'Pilih paket'
 
   const problems = [
-    { icon: Compass, title: 'Bingung mulai belajar dari mana', text: 'Cakupan OSN Geografi luas: geografi fisik, manusia, kebencanaan, sampai perpetaan dari materi kelas X–XII.',
-      answer: `13 bab dipecah jadi ${materi.length || 158} sub bab, dan tiap sub bab diberi tanda seberapa sering muncul di soal OSN. Kamu tahu mana yang harus didahulukan.` },
-    { icon: Map, title: 'Soalnya analitis, hafalan tidak cukup', text: 'Soal OSN meminta membaca peta, grafik, data, dan studi kasus. Banyak siswa hafal teori tapi kesulitan saat menganalisis.',
-      answer: 'Latihan dengan peta, grafik, dan foto asli, plus pembahasan langkah demi langkah di setiap soal.' },
-    { icon: Users, title: 'Belajar sendiri, pembina terbatas', text: 'Geografi termasuk bidang OSN SMA yang paling baru, sehingga tidak semua sekolah punya pembina yang berpengalaman membimbingnya.',
-      answer: 'Video, modul, dan pembahasan tersusun per bab, bisa dipelajari mandiri dari HP kapan saja.' },
-    { icon: Clock3, title: 'Belum terbiasa dengan waktu dan skor ujian', text: 'Banyak yang kehabisan waktu atau kehilangan nilai karena menebak, padahal jawaban salah dikurangi.',
-      answer: `${osnk + osnp || 39} paket tryout OSN-K dan OSN-P dengan timer dan skor +4 / −1 / 0 seperti ujian sungguhan.` },
+    { icon: Compass, title: 'Bingung mulai dari mana', answer: `${materi.length || 158} sub bab diberi tanda seberapa sering keluar di OSN, jadi jelas mana yang didahulukan.` },
+    { icon: Map, title: 'Hafalan saja tidak cukup', answer: 'Latihan membaca peta, grafik, dan foto asli, dengan pembahasan langkah demi langkah.' },
+    { icon: Users, title: 'Pembina di sekolah terbatas', answer: 'Video, modul, dan pembahasan per bab untuk belajar mandiri dari HP.' },
+    { icon: Clock3, title: 'Kaget dengan waktu dan skor', answer: `${osnk + osnp || 39} tryout dengan timer dan skor +4 / −1 / 0 seperti ujian sungguhan.` },
   ]
 
   const faq: [string, string][] = [
@@ -87,7 +83,8 @@ export default async function Home() {
 
       <main className="landing-home sales">
         <section id="beranda-hero" className="sales-hero">
-          <div className="atlas-container sales-hero-inner">
+          <div className="atlas-container sales-hero-grid">
+          <div className="sales-hero-inner">
             <span className="sales-kicker"><Sparkles size={14} aria-hidden="true" /> Persiapan OSN Geografi SMA</span>
             <h1>Lolos OSN Geografi butuh latihan analisis, <span>bukan sekadar hafalan.</span></h1>
             <p>{soal} soal berpembahasan, {osnk + osnp || 'puluhan'} paket tryout OSN-K &amp; OSN-P, ratusan video pembelajaran, 13 modul, dan simulasi interaktif. Semuanya dalam satu akun, bisa dari HP.</p>
@@ -102,18 +99,31 @@ export default async function Home() {
               <div><dd>{numberFormat.format(stats.jawaban)}</dd><dt>soal dijawab</dt></div>
             </dl>}
           </div>
+          <div className="sales-hero-visual" aria-hidden="true">
+            <div className="sales-hero-card">
+              <div className="sales-exam-top"><span>Soal 7 / 100 · Iklim</span><b><Clock3 size={13} /> 74:12</b></div>
+              <div className="sales-hero-map">
+                <Image src={`${storage}/bab01/b01_enso_x.png`} alt="" fill sizes="(min-width: 64rem) 34vw, 1px" unoptimized priority />
+              </div>
+              <p>Peta anomali suhu muka laut di atas paling sesuai dengan kondisi…</p>
+              <ol><li>A. La Niña kuat</li><li data-on>B. El Niño kuat</li><li>C. IOD negatif</li></ol>
+              <span className="sales-shot-label">Ilustrasi tampilan</span>
+            </div>
+            <span className="sales-hero-chip" data-pos="a"><Check size={14} /> Pembahasan langkah demi langkah</span>
+            <span className="sales-hero-chip" data-pos="b"><Target size={14} /> Skor +4 / −1 / 0</span>
+          </div>
+          </div>
         </section>
 
         <section id="masalah" className="atlas-container sales-section">
           <span className="dash-eyebrow">Kenapa persiapan OSN Geografi terasa berat?</span>
-          <h2 className="atlas-subtitle">Empat masalah yang paling sering dialami peserta, dan jawabannya</h2>
+          <h2 className="atlas-subtitle">Masalah yang sering dialami, dan jawabannya</h2>
           <div className="sales-problems">
-            {problems.map(({ icon: Icon, title, text, answer }) => (
+            {problems.map(({ icon: Icon, title, answer }) => (
               <article key={title} className="sales-problem">
-                <span className="sales-problem-icon"><Icon size={20} aria-hidden="true" /></span>
-                <h3>{title}</h3>
-                <p>{text}</p>
-                <p className="sales-answer"><Check size={16} aria-hidden="true" /><span><strong>Di OSNGEO.id:</strong> {answer}</span></p>
+                <span className="sales-problem-icon"><Icon size={19} aria-hidden="true" /></span>
+                <div><h3>{title}</h3>
+                  <p><Check size={15} aria-hidden="true" />{answer}</p></div>
               </article>
             ))}
           </div>
@@ -273,17 +283,20 @@ export default async function Home() {
           </div>
         </section>
 
-        <section id="faq" className="atlas-container sales-section">
+        <section id="faq" className="atlas-container sales-section sales-faq">
+          <div className="sales-faq-head">
           <span className="dash-eyebrow">Pertanyaan umum</span>
           <h2 className="atlas-subtitle">Sebelum kamu beli</h2>
+          <p className="mt-2 text-sm leading-relaxed text-gray-600">Belum menemukan jawabannya? Admin siap membantu lewat WhatsApp.</p>
+          <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-button mt-4">
+            <MessageCircle size={16} aria-hidden="true" /> Chat admin di WhatsApp
+          </a>
+          </div>
           <div className="landing-faq">
             {faq.map(([q, a]) => (
               <details key={q}><summary>{q} <ChevronDown size={18} aria-hidden="true" /></summary><p>{a}</p></details>
             ))}
           </div>
-          <a href={adminWhatsApp} target="_blank" rel="noreferrer" className="atlas-link mt-4 inline-flex items-center gap-2 text-sm">
-            <MessageCircle size={15} aria-hidden="true" /> Pertanyaan lain? Chat admin di WhatsApp
-          </a>
         </section>
       </main>
       <footer className="landing-footer">
