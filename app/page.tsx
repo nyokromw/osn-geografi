@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { ArrowRight, BarChart3, BookOpen, Check, ChevronDown, Clock3, Compass, FileQuestion, GraduationCap, Layers, LogIn, Map, MessageCircle, PlayCircle, Quote, ShieldCheck, Sparkles, Target, Users } from 'lucide-react'
+import { ArrowRight, BarChart3, BookOpen, Check, ChevronDown, Clock3, FileQuestion, GraduationCap, Layers, LogIn, MessageCircle, PlayCircle, Quote, ShieldCheck, Sparkles, Target } from 'lucide-react'
 import { Brand } from './components/atlas'
 import { LandingVideoCarousel } from './components/landing-video-carousel'
 import { LandingStickyCta } from './components/landing-sticky-cta'
@@ -50,10 +50,10 @@ export default async function Home() {
   const buyFirst = cheapest ? `Pilih paket · mulai ${rupiah(cheapest.harga)}` : 'Pilih paket'
 
   const problems = [
-    { icon: Compass, title: 'Bingung mulai dari mana', answer: `${materi.length || 158} sub bab diberi tanda seberapa sering keluar di OSN, jadi jelas mana yang didahulukan.` },
-    { icon: Map, title: 'Hafalan saja tidak cukup', answer: 'Latihan membaca peta, grafik, dan foto asli, dengan pembahasan langkah demi langkah.' },
-    { icon: Users, title: 'Pembina di sekolah terbatas', answer: 'Video, modul, dan pembahasan per bab untuk belajar mandiri dari HP.' },
-    { icon: Clock3, title: 'Kaget dengan waktu dan skor', answer: `${osnk + osnp || 39} tryout dengan timer dan skor +4 / −1 / 0 seperti ujian sungguhan.` },
+    { icon: 'kompas', title: 'Bingung mulai dari mana', answer: `${materi.length || 158} sub bab diberi tanda seberapa sering keluar di OSN, jadi jelas mana yang didahulukan.` },
+    { icon: 'peta', title: 'Hafalan saja tidak cukup', answer: 'Latihan membaca peta, grafik, dan foto asli, dengan pembahasan langkah demi langkah.' },
+    { icon: 'mandiri', title: 'Pembina di sekolah terbatas', answer: 'Video, modul, dan pembahasan per bab untuk belajar mandiri dari HP.' },
+    { icon: 'waktu', title: 'Kaget dengan waktu dan skor', answer: `${osnk + osnp || 39} tryout dengan timer dan skor +4 / −1 / 0 seperti ujian sungguhan.` },
   ]
 
   const faq: [string, string][] = [
@@ -99,18 +99,19 @@ export default async function Home() {
               <div><dd>{numberFormat.format(stats.jawaban)}</dd><dt>soal dijawab</dt></div>
             </dl>}
           </div>
-          <div className="sales-hero-visual" aria-hidden="true">
-            <div className="sales-hero-card">
-              <div className="sales-exam-top"><span>Soal 7 / 100 · Iklim</span><b><Clock3 size={13} /> 74:12</b></div>
-              <div className="sales-hero-map">
-                <Image src={`${storage}/bab01/b01_enso_x.png`} alt="" fill sizes="(min-width: 64rem) 34vw, 1px" unoptimized priority />
-              </div>
-              <p>Peta anomali suhu muka laut di atas paling sesuai dengan kondisi…</p>
-              <ol><li>A. La Niña kuat</li><li data-on>B. El Niño kuat</li><li>C. IOD negatif</li></ol>
-              <span className="sales-shot-label">Ilustrasi tampilan</span>
+          <div className="sales-hero-visual">
+            <div className="sales-hero-photo">
+              <Image src="/landing/hero-siswa.webp" alt="Dua siswa SMA belajar geografi dengan HP, atlas, dan globe" fill priority
+                sizes="(min-width: 64rem) 40vw, 100vw" />
             </div>
-            <span className="sales-hero-chip" data-pos="a"><Check size={14} /> Pembahasan langkah demi langkah</span>
-            <span className="sales-hero-chip" data-pos="b"><Target size={14} /> Skor +4 / −1 / 0</span>
+            <div className="sales-hero-card" aria-hidden="true">
+              <div className="sales-exam-top"><span>Soal 7 · Iklim</span><b><Clock3 size={13} /> 74:12</b></div>
+              <div className="sales-hero-map">
+                <Image src={`${storage}/bab01/b01_enso_x.png`} alt="" fill sizes="16rem" unoptimized />
+              </div>
+              <ol><li data-on>B. El Niño kuat</li></ol>
+            </div>
+            <span className="sales-hero-chip" data-pos="b" aria-hidden="true"><Target size={14} /> Skor +4 / −1 / 0</span>
           </div>
           </div>
         </section>
@@ -119,9 +120,9 @@ export default async function Home() {
           <span className="dash-eyebrow">Kenapa persiapan OSN Geografi terasa berat?</span>
           <h2 className="atlas-subtitle">Masalah yang sering dialami, dan jawabannya</h2>
           <div className="sales-problems">
-            {problems.map(({ icon: Icon, title, answer }) => (
+            {problems.map(({ icon, title, answer }) => (
               <article key={title} className="sales-problem">
-                <span className="sales-problem-icon"><Icon size={19} aria-hidden="true" /></span>
+                <Image src={`/landing/ikon-${icon}.webp`} width={56} height={56} alt="" className="sales-problem-img" />
                 <div><h3>{title}</h3>
                   <p><Check size={15} aria-hidden="true" />{answer}</p></div>
               </article>
@@ -165,6 +166,7 @@ export default async function Home() {
             })}
           </div>
           {classPlan && <article id="kelas" className="sales-class">
+            <div className="sales-class-img"><Image src="/landing/paket-kelas.webp" alt="Ilustrasi guru menjelaskan peta Indonesia kepada siswa" fill sizes="(min-width: 48rem) 18rem, 100vw" /></div>
             <div>
               <span className="dash-eyebrow"><GraduationCap size={14} aria-hidden="true" className="mr-1 inline" />Untuk guru, sekolah &amp; bimbel</span>
               <h3>{classPlan.nama}: {rupiah(classPlan.harga)}</h3>
