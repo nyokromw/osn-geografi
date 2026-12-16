@@ -1,0 +1,372 @@
+1
+00:00:03,000 --> 00:00:05,170
+Lantai marmer yang mengilap di banyak gedung di Indonesia sebagian berasal
+
+2
+00:00:05,220 --> 00:00:06,290
+dari Tulungagung, Jawa Timur.
+
+3
+00:00:06,450 --> 00:00:10,210
+Dulu, batu itu adalah batu gamping biasa, yang tersusun dari sisa terumbu
+
+4
+00:00:10,260 --> 00:00:11,210
+dan cangkang laut.
+
+5
+00:00:11,490 --> 00:00:13,590
+Lalu ia terkena panas dari dalam Bumi.
+
+6
+00:00:13,640 --> 00:00:18,410
+Ia tidak meleleh, tapi kristalnya tumbuh ulang dan menjadi batu yang sama
+
+7
+00:00:18,460 --> 00:00:19,870
+sekali berbeda.
+
+8
+00:00:20,280 --> 00:00:21,070
+Kita bahas:
+
+9
+00:00:21,090 --> 00:00:22,810
+batuan metamorf.
+
+10
+00:00:23,510 --> 00:00:26,000
+Batuan metamorf (metamorphic rock) terbentuk dari perubahan batuan asal
+
+11
+00:00:26,050 --> 00:00:29,530
+akibat panas, tekanan, dan fluida kimia yang aktif, tanpa melebur.
+
+12
+00:00:29,550 --> 00:00:31,880
+Batuan asalnya disebut protolit (protolith).
+
+13
+00:00:31,900 --> 00:00:35,720
+Protolit bisa berupa batuan beku, sedimen, atau bahkan batuan metamorf lain.
+
+14
+00:00:36,300 --> 00:00:41,240
+Selama metamorfisme, mineral berubah atau tumbuh ulang dalam keadaan padat.
+
+15
+00:00:41,510 --> 00:00:46,690
+Jenis metamorfisme yang pertama adalah metamorfisme kontak, atau metamorfisme
+
+16
+00:00:46,740 --> 00:00:47,350
+termal.
+
+17
+00:00:47,630 --> 00:00:50,040
+Ini terjadi di sekitar tubuh intrusi magma.
+
+18
+00:00:50,110 --> 00:00:53,370
+Penyebab utamanya adalah panas, sedangkan tekanannya tidak terarah.
+
+19
+00:00:53,390 --> 00:00:59,600
+Karena itu mineral tidak tersusun sejajar, dan batuannya tidak berfoliasi
+
+20
+00:00:59,650 --> 00:01:01,040
+(non-foliated).
+
+21
+00:01:01,090 --> 00:01:04,180
+Pasangan yang wajib dihafal ada tiga.
+
+22
+00:01:04,330 --> 00:01:05,820
+Batu gamping berubah menjadi marmer.
+
+23
+00:01:05,840 --> 00:01:08,500
+Batupasir kuarsa berubah menjadi kuarsit.
+
+24
+00:01:08,520 --> 00:01:11,030
+Serpih berubah menjadi hornfels.
+
+25
+00:01:11,390 --> 00:01:15,220
+Zona batuan yang terpanggang di sekeliling intrusi disebut aureol kontak
+
+26
+00:01:15,270 --> 00:01:16,560
+(contact aureole).
+
+27
+00:01:16,960 --> 00:01:18,870
+Makin dekat ke intrusi, perubahannya makin kuat.
+
+28
+00:01:18,890 --> 00:01:23,850
+Jenis yang kedua adalah metamorfisme regional, atau dinamotermal.
+
+29
+00:01:23,870 --> 00:01:27,380
+Ini terjadi di wilayah yang sangat luas di zona tumbukan lempeng, akibat
+
+30
+00:01:27,430 --> 00:01:29,600
+panas dan tekanan tinggi sekaligus.
+
+31
+00:01:29,620 --> 00:01:32,680
+Tekanannya terarah, sehingga mineral pipih seperti mika berjajar tegak lurus
+
+32
+00:01:32,730 --> 00:01:33,290
+arah tekanan.
+
+33
+00:01:33,680 --> 00:01:40,110
+Hasilnya batuan berfoliasi (foliated), yaitu bertekstur lembaran atau berjalur.
+
+34
+00:01:40,500 --> 00:01:43,910
+Urutan batuan metamorf regional dari serpih, makin tinggi derajatnya, adalah
+
+35
+00:01:43,960 --> 00:01:46,180
+sabak (slate), filit (phyllite), sekis (schist), dan gneis (gneiss).
+
+36
+00:01:46,430 --> 00:01:50,140
+Sabak berbutir sangat halus dan mudah dibelah menjadi lembaran tipis, sehingga
+
+37
+00:01:50,190 --> 00:01:54,970
+di beberapa negara dipakai sebagai atap dan lantai.
+
+38
+00:01:55,120 --> 00:01:56,820
+Filit mulai berkilau seperti satin.
+
+39
+00:01:56,840 --> 00:01:59,580
+Sekis berkilau karena kristal mikanya sudah terlihat.
+
+40
+00:01:59,670 --> 00:02:02,290
+Gneis memiliki jalur terang dan gelap yang berselang-seling, dan terbentuk
+
+41
+00:02:02,340 --> 00:02:05,160
+pada suhu dan tekanan paling tinggi sebelum batuan melebur.
+
+42
+00:02:05,550 --> 00:02:09,170
+Jenis yang ketiga adalah metamorfisme dinamik, atau kataklastik, yang terjadi
+
+43
+00:02:09,220 --> 00:02:11,410
+di zona sesar akibat tekanan dan gesekan.
+
+44
+00:02:11,430 --> 00:02:14,230
+Batuan tergerus dan hasilnya disebut milonit (mylonite).
+
+45
+00:02:14,250 --> 00:02:17,200
+Di soal OSN, batuan sering ditampilkan dalam bentuk foto.
+
+46
+00:02:17,430 --> 00:02:19,690
+Gunakan strategi tekstur dulu, warna kemudian.
+
+47
+00:02:19,710 --> 00:02:24,210
+Kalau batuannya berkilau sejajar atau berjalur terang dan gelap, itu batuan
+
+48
+00:02:24,260 --> 00:02:26,270
+metamorf regional.
+
+49
+00:02:26,560 --> 00:02:31,710
+Kalau batuannya berupa mozaik kristal yang saling mengunci tanpa foliasi,
+
+50
+00:02:31,760 --> 00:02:36,410
+dan letaknya di dekat intrusi, itu batuan metamorf kontak.
+
+51
+00:02:36,500 --> 00:02:40,830
+Marmer akan berbuih jika ditetesi asam encer, sedangkan kuarsit tidak, dan
+
+52
+00:02:40,880 --> 00:02:43,490
+kuarsit cukup keras untuk menggores kaca.
+
+53
+00:02:43,890 --> 00:02:48,320
+Di Indonesia, batuan metamorf tersingkap di beberapa tempat, misalnya Karangsambung
+
+54
+00:02:48,370 --> 00:02:53,200
+di Kebumen dan Perbukitan Jiwo di Bayat, Klaten, yang menjadi laboratorium
+
+55
+00:02:53,250 --> 00:02:55,110
+lapangan para mahasiswa geologi.
+
+56
+00:02:55,340 --> 00:02:57,560
+Marmer juga ditambang di Tulungagung dan Lampung.
+
+57
+00:02:57,580 --> 00:02:59,390
+Sekarang contoh soal OSN.
+
+58
+00:02:59,540 --> 00:03:01,860
+Sebuah intrusi granit menerobos lapisan batu gamping.
+
+59
+00:03:02,270 --> 00:03:04,620
+Batuan yang paling mungkin ditemukan tepat di bidang kontak antara granit
+
+60
+00:03:04,670 --> 00:03:05,720
+dan batu gamping adalah?
+
+61
+00:03:06,030 --> 00:03:08,870
+Pilihannya sekis, kuarsit, marmer, gneis, atau sabak.
+
+62
+00:03:09,310 --> 00:03:10,080
+Coba jawab dulu.
+
+63
+00:03:14,980 --> 00:03:16,280
+Jawabannya marmer.
+
+64
+00:03:16,800 --> 00:03:19,980
+Panas dari intrusi granit memicu metamorfisme kontak pada batu gamping,
+
+65
+00:03:20,030 --> 00:03:21,320
+sehingga terbentuk marmer.
+
+66
+00:03:21,350 --> 00:03:25,900
+Kuarsit berasal dari batupasir kuarsa, bukan dari gamping.
+
+67
+00:03:26,170 --> 00:03:32,910
+Sekis, gneis, dan sabak adalah batuan berfoliasi hasil metamorfisme regional.
+
+68
+00:03:33,640 --> 00:03:34,840
+Sekarang dua jebakan.
+
+69
+00:03:35,110 --> 00:03:36,230
+Jebakan pertama:
+
+70
+00:03:36,280 --> 00:03:41,330
+menganggap batu sabak adalah batuan sedimen karena bisa dibelah berlembar
+
+71
+00:03:41,380 --> 00:03:42,570
+seperti serpih.
+
+72
+00:03:42,880 --> 00:03:45,870
+Belahan pada sabak mengikuti foliasi, yaitu susunan mineral baru akibat
+
+73
+00:03:45,920 --> 00:03:48,210
+tekanan, bukan bidang perlapisan sedimen.
+
+74
+00:03:48,900 --> 00:03:49,780
+Jebakan kedua:
+
+75
+00:03:49,840 --> 00:03:53,190
+menganggap semua batuan metamorf berfoliasi.
+
+76
+00:03:53,380 --> 00:03:57,180
+Batuan hasil metamorfisme kontak seperti marmer, kuarsit, dan hornfels tidak
+
+77
+00:03:57,230 --> 00:04:00,090
+berfoliasi, karena tekanannya tidak terarah.
+
+78
+00:04:00,780 --> 00:04:01,590
+Ringkasannya.
+
+79
+00:04:02,000 --> 00:04:04,970
+Batuan metamorf terbentuk dari protolit yang terkena panas, tekanan, dan
+
+80
+00:04:05,020 --> 00:04:06,280
+fluida tanpa melebur.
+
+81
+00:04:06,590 --> 00:04:09,950
+Metamorfisme kontak terjadi di sekitar intrusi dan menghasilkan batuan tak
+
+82
+00:04:10,000 --> 00:04:10,830
+berfoliasi:
+
+83
+00:04:10,850 --> 00:04:15,630
+gamping menjadi marmer, batupasir kuarsa menjadi kuarsit, dan serpih menjadi
+
+84
+00:04:15,680 --> 00:04:16,300
+hornfels.
+
+85
+00:04:16,760 --> 00:04:23,170
+Metamorfisme regional terjadi di zona tumbukan dan menghasilkan batuan berfoliasi
+
+86
+00:04:23,220 --> 00:04:26,140
+dengan urutan sabak, filit, sekis, dan gneis.
+
+87
+00:04:26,750 --> 00:04:30,100
+Metamorfisme dinamik di zona sesar menghasilkan milonit.
+
+88
+00:04:30,670 --> 00:04:33,310
+Latihan soalnya ada di OSNGEO.
+
+89
+00:04:33,330 --> 00:04:37,440
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+90
+00:04:37,490 --> 00:04:38,030
+Lahan.
+
+91
+00:04:38,620 --> 00:04:42,080
+Di video berikutnya, kita belajar membaca lapisan batuan seperti membaca
+
+92
+00:04:42,130 --> 00:04:43,380
+halaman buku sejarah:
+
+93
+00:04:43,450 --> 00:04:46,320
+prinsip stratigrafi dan ketidakselarasan.
+
