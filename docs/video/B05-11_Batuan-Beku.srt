@@ -1,0 +1,384 @@
+1
+00:00:03,000 --> 00:00:08,330
+Granit dari Pulau Belitung dan obsidian dari lereng gunung api bisa berasal
+
+2
+00:00:08,380 --> 00:00:10,360
+dari magma yang hampir sama.
+
+3
+00:00:10,720 --> 00:00:15,160
+Tapi granit penuh kristal besar yang berkilau, sedangkan obsidian hitam
+
+4
+00:00:15,210 --> 00:00:16,950
+mulus seperti kaca botol.
+
+5
+00:00:17,210 --> 00:00:20,510
+Bahannya mirip, hasilnya sangat berbeda.
+
+6
+00:00:21,010 --> 00:00:22,180
+Pembedanya cuma satu:
+
+7
+00:00:22,600 --> 00:00:24,530
+seberapa cepat magma itu mendingin.
+
+8
+00:00:25,080 --> 00:00:26,060
+Kita bahas:
+
+9
+00:00:26,080 --> 00:00:28,160
+batuan beku.
+
+10
+00:00:28,180 --> 00:00:33,200
+Batuan beku (igneous rock) terbentuk dari magma yang membeku.
+
+11
+00:00:33,520 --> 00:00:36,780
+Untuk mengklasifikasikannya, OSN memakai dua sifat:
+
+12
+00:00:37,040 --> 00:00:42,230
+tekstur, yaitu ukuran kristal, dan komposisi, yaitu kandungan silika.
+
+13
+00:00:42,540 --> 00:00:43,860
+Kita mulai dari tekstur.
+
+14
+00:00:44,660 --> 00:00:49,010
+Kalau magma membeku perlahan di dalam kerak, kristal punya waktu ribuan
+
+15
+00:00:49,060 --> 00:00:50,330
+tahun untuk tumbuh.
+
+16
+00:00:50,720 --> 00:00:53,080
+Kristalnya besar dan terlihat dengan mata.
+
+17
+00:00:53,530 --> 00:00:58,610
+Tekstur ini disebut faneritik (phaneritic), dan batuannya disebut batuan
+
+18
+00:00:58,660 --> 00:01:00,810
+beku intrusif atau plutonik.
+
+19
+00:01:01,070 --> 00:01:03,810
+Contohnya granit, diorit, dan gabro.
+
+20
+00:01:04,180 --> 00:01:09,030
+Kalau magma keluar ke permukaan sebagai lava, ia mendingin cepat sekali.
+
+21
+00:01:09,430 --> 00:01:11,720
+Kristalnya halus dan tidak terlihat mata.
+
+22
+00:01:12,160 --> 00:01:17,440
+Tekstur ini disebut afanitik (aphanitic), dan batuannya disebut batuan beku
+
+23
+00:01:17,490 --> 00:01:19,230
+ekstrusif atau vulkanik.
+
+24
+00:01:19,610 --> 00:01:22,460
+Contohnya riolit, andesit, dan basalt.
+
+25
+00:01:23,040 --> 00:01:27,330
+Kalau pendinginannya sangat cepat, kristal tidak sempat terbentuk sama sekali
+
+26
+00:01:27,380 --> 00:01:30,100
+dan hasilnya gelas vulkanik, yaitu obsidian.
+
+27
+00:01:30,570 --> 00:01:35,170
+Kalau gas lepas saat lava membeku, batuannya penuh lubang dan sangat ringan,
+
+28
+00:01:35,220 --> 00:01:37,230
+yaitu batu apung (pumice).
+
+29
+00:01:38,100 --> 00:01:42,570
+Ada juga tekstur porfiritik (porphyritic), yaitu kristal besar yang tertanam
+
+30
+00:01:42,620 --> 00:01:44,760
+dalam massa dasar halus.
+
+31
+00:01:45,190 --> 00:01:47,370
+Tekstur ini menunjukkan dua tahap pendinginan.
+
+32
+00:01:47,670 --> 00:01:51,170
+Mula-mula magma mendingin lambat di dalam sehingga sebagian kristal tumbuh
+
+33
+00:01:51,220 --> 00:01:51,480
+besar.
+
+34
+00:01:51,500 --> 00:01:54,980
+Lalu magma naik dan sisanya membeku cepat.
+
+35
+00:01:55,000 --> 00:01:56,730
+Sekarang komposisi.
+
+36
+00:01:56,950 --> 00:02:01,690
+Batuan felsik atau asam mengandung silika lebih dari enam puluh lima persen.
+
+37
+00:02:02,080 --> 00:02:05,560
+Warnanya terang dan kaya kuarsa serta K-feldspar.
+
+38
+00:02:05,950 --> 00:02:10,000
+Pasangan intrusif dan ekstrusifnya adalah granit dan riolit.
+
+39
+00:02:10,310 --> 00:02:14,390
+Batuan intermediet mengandung silika lima puluh dua sampai enam puluh lima
+
+40
+00:02:14,440 --> 00:02:16,360
+persen, pasangannya diorit dan andesit.
+
+41
+00:02:16,380 --> 00:02:21,670
+Andesit inilah yang khas busur gunung api subduksi seperti di Indonesia.
+
+42
+00:02:21,920 --> 00:02:24,430
+Batu Candi Borobudur adalah andesit.
+
+43
+00:02:24,590 --> 00:02:29,780
+Batuan mafik atau basa mengandung silika empat puluh lima sampai lima puluh
+
+44
+00:02:29,830 --> 00:02:33,980
+dua persen, berwarna gelap, dan kaya piroksen serta olivin, pasangannya
+
+45
+00:02:34,030 --> 00:02:35,410
+gabro dan basalt.
+
+46
+00:02:35,810 --> 00:02:40,400
+Terakhir, batuan ultramafik dengan silika di bawah empat puluh lima persen,
+
+47
+00:02:40,450 --> 00:02:43,050
+contohnya peridotit, penyusun mantel.
+
+48
+00:02:43,510 --> 00:02:48,860
+Peridotit yang lapuk di Soroako, Sulawesi Selatan, menjadi bijih nikel laterit.
+
+49
+00:02:49,400 --> 00:02:51,520
+Perhatikan hubungannya dengan deret Bowen.
+
+50
+00:02:51,910 --> 00:02:56,320
+Mineral mafik bersuhu tinggi menyusun batuan gelap, dan mineral felsik bersuhu
+
+51
+00:02:56,370 --> 00:02:58,260
+rendah menyusun batuan terang.
+
+52
+00:02:58,690 --> 00:03:01,610
+OSN juga sering menanyakan bentuk tubuh intrusi.
+
+53
+00:03:02,070 --> 00:03:06,320
+Batolit adalah intrusi sangat besar, lebih dari seratus kilometer persegi.
+
+54
+00:03:06,690 --> 00:03:11,380
+Lakolit berbentuk lensa yang cembung ke atas dan mengangkat lapisan di atasnya.
+
+55
+00:03:11,730 --> 00:03:15,020
+Sill adalah lembaran yang sejajar perlapisan batuan.
+
+56
+00:03:15,350 --> 00:03:19,000
+Dike, atau gang, adalah lembaran yang memotong perlapisan.
+
+57
+00:03:19,480 --> 00:03:23,130
+Diatrema adalah pipa saluran magma menuju kawah.
+
+58
+00:03:23,750 --> 00:03:25,600
+Sekarang contoh soal OSN.
+
+59
+00:03:25,930 --> 00:03:30,390
+Sebuah batuan memiliki kristal plagioklas berukuran besar yang tertanam
+
+60
+00:03:30,440 --> 00:03:32,950
+dalam massa dasar berbutir sangat halus.
+
+61
+00:03:33,300 --> 00:03:34,940
+Kesimpulan yang paling tepat adalah?
+
+62
+00:03:34,960 --> 00:03:40,450
+Pilihannya batuan membeku seluruhnya di dalam kerak, batuan mengalami dua
+
+63
+00:03:40,500 --> 00:03:44,910
+tahap pendinginan, batuan terbentuk dari endapan butiran di laut, batuan
+
+64
+00:03:44,960 --> 00:03:49,710
+mengalami metamorfisme regional, atau batuan terbentuk dari lava yang kaya
+
+65
+00:03:49,760 --> 00:03:50,160
+gas.
+
+66
+00:03:50,520 --> 00:03:51,340
+Coba jawab dulu.
+
+67
+00:03:55,860 --> 00:03:58,960
+Jawabannya batuan mengalami dua tahap pendinginan.
+
+68
+00:03:59,380 --> 00:04:00,970
+Ini tekstur porfiritik.
+
+69
+00:04:01,240 --> 00:04:05,250
+Kristal besar tumbuh saat magma masih di dalam dan mendingin lambat, lalu
+
+70
+00:04:05,300 --> 00:04:08,220
+massa dasar halus membeku cepat setelah magma naik.
+
+71
+00:04:08,790 --> 00:04:10,100
+Sekarang dua jebakan.
+
+72
+00:04:10,470 --> 00:04:11,590
+Jebakan pertama:
+
+73
+00:04:11,640 --> 00:04:14,810
+menganggap obsidian yang hitam pasti batuan mafik.
+
+74
+00:04:15,040 --> 00:04:19,100
+Obsidian umumnya berkomposisi felsik, sama seperti riolit.
+
+75
+00:04:19,450 --> 00:04:23,570
+Warnanya hitam karena berupa gelas, bukan karena kaya besi dan magnesium.
+
+76
+00:04:23,960 --> 00:04:28,080
+Pada batuan gelas, warna tidak bisa dipakai menentukan komposisi.
+
+77
+00:04:28,420 --> 00:04:29,350
+Jebakan kedua:
+
+78
+00:04:29,510 --> 00:04:31,630
+tertukar antara sill dan dike.
+
+79
+00:04:31,980 --> 00:04:33,090
+Ingat kata kuncinya.
+
+80
+00:04:33,190 --> 00:04:36,620
+Sill sejajar perlapisan, dike memotong perlapisan.
+
+81
+00:04:37,070 --> 00:04:37,940
+Ringkasannya.
+
+82
+00:04:37,980 --> 00:04:41,890
+Batuan beku dikelompokkan menurut tekstur dan komposisi.
+
+83
+00:04:41,990 --> 00:04:45,960
+Pendinginan lambat di dalam kerak menghasilkan tekstur faneritik seperti
+
+84
+00:04:46,010 --> 00:04:50,740
+granit, diorit, dan gabro, sedangkan pendinginan cepat di permukaan menghasilkan
+
+85
+00:04:50,790 --> 00:04:55,630
+tekstur afanitik seperti riolit, andesit, dan basalt, atau gelas seperti
+
+86
+00:04:55,680 --> 00:04:56,410
+obsidian.
+
+87
+00:04:56,600 --> 00:04:59,490
+Porfiritik berarti dua tahap pendinginan.
+
+88
+00:04:59,830 --> 00:05:04,310
+Felsik berwarna terang dan kaya silika, mafik berwarna gelap dan miskin
+
+89
+00:05:04,360 --> 00:05:07,270
+silika, dan andesit khas gunung api Indonesia.
+
+90
+00:05:07,590 --> 00:05:11,130
+Sill sejajar perlapisan, dike memotong perlapisan.
+
+91
+00:05:11,420 --> 00:05:13,620
+Latihan soalnya ada di OSNGEO.
+
+92
+00:05:13,640 --> 00:05:18,930
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+93
+00:05:18,980 --> 00:05:19,600
+Lahan.
+
+94
+00:05:20,470 --> 00:05:24,960
+Di video berikutnya, kita pindah ke batuan yang terbentuk dari butiran demi
+
+95
+00:05:25,010 --> 00:05:25,690
+butiran:
+
+96
+00:05:25,790 --> 00:05:30,000
+batuan sedimen, dan cekungan tempat minyak dan batu bara terbentuk.
+
