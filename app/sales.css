@@ -183,3 +183,10 @@
   .sales-hero-photo img { object-position: 65% 30%; }
   .sales-hero-chip { display: none; }
 }
+
+/* Free trial strip above the paid plans */
+.sales-free { display: grid; gap: .8rem; margin-top: 1.4rem; padding: 1rem 1.1rem; border-radius: 1rem; border: 1px dashed var(--color-forest-400); background: var(--color-forest-50); }
+.sales-free strong { font-size: 1rem; color: var(--color-forest-900); }
+.sales-free p { margin-top: .2rem; font-size: .9rem; line-height: 1.5; color: var(--color-gray-700); }
+.sales-free .atlas-button { min-height: 2.9rem; border: 2px solid var(--color-forest-600); color: var(--color-forest-800); font-weight: 700; background: var(--color-white); }
+@media (min-width: 48rem) { .sales-free { grid-template-columns: 1fr auto; align-items: center; padding: 1rem 1.4rem; } }

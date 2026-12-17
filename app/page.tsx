@@ -57,6 +57,7 @@ export default async function Home() {
   ]
 
   const faq: [string, string][] = [
+    ['Bisa coba gratis dulu?', 'Bisa. Daftar gratis dengan nama, email, provinsi, dan nomor HP. Akun gratis langsung bisa mengerjakan 1 tryout, 1 paket pendalaman, dan menonton 10 video pilihan. Kalau cocok, upgrade dari dashboard tanpa membuat akun baru.'],
     ['Bagaimana cara beli dan dapat akun?', 'Pilih paket, isi nama, email, dan nomor WhatsApp, lalu bayar. Begitu pembayaran terverifikasi, akun otomatis dibuat dan email serta kata sandimu langsung tampil di layar. Tidak perlu daftar dulu.'],
     ['Saya sudah punya akun OSNGEO.id. Bagaimana upgrade?', 'Tekan tombol Masuk, lalu pilih paket dari dashboard. Paket langsung ditambahkan ke akunmu, jadi riwayat latihanmu tetap utuh.'],
     ['Bayarnya pakai apa?', 'Lewat Midtrans: QRIS (bisa dari GoPay, OVO, DANA, ShopeePay, atau m-banking) dan Virtual Account bank. Metode yang aktif ditampilkan saat checkout.'],
@@ -90,9 +91,9 @@ export default async function Home() {
             <p>{soal} soal berpembahasan, {osnk + osnp || 'puluhan'} paket tryout OSN-K &amp; OSN-P, ratusan video pembelajaran, 13 modul, dan simulasi interaktif. Semuanya dalam satu akun, bisa dari HP.</p>
             <div className="sales-hero-cta">
               <a href="#paket" className="atlas-button atlas-button--primary sales-cta-main">{buyFirst} <ArrowRight size={18} aria-hidden="true" /></a>
-              <Link href="/login" className="atlas-button sales-cta-login"><LogIn size={18} aria-hidden="true" /> Sudah punya akun? Masuk</Link>
+              <Link href="/register" className="atlas-button sales-cta-login"><Sparkles size={18} aria-hidden="true" /> Coba gratis dulu</Link>
             </div>
-            <p className="sales-hero-note"><ShieldCheck size={15} aria-hidden="true" /> Bayar sekali untuk 1 tahun. Akun dan kata sandi langsung tampil setelah pembayaran.</p>
+            <p className="sales-hero-note"><ShieldCheck size={15} aria-hidden="true" /><span>Daftar gratis tanpa kartu atau pembayaran. Sudah punya akun? <Link href="/login" className="atlas-link font-semibold">Masuk</Link></span></p>
             {stats && <dl className="sales-proof" aria-label="OSNGEO.id dalam angka">
               <div><dd>{numberFormat.format(stats.siswa)}</dd><dt>siswa terdaftar</dt></div>
               <div><dd>{numberFormat.format(stats.tryout_selesai)}</dd><dt>tryout dikerjakan</dt></div>
@@ -147,6 +148,11 @@ export default async function Home() {
           <span className="dash-eyebrow">Pilih paket</span>
           <h2 className="atlas-subtitle">Sekali bayar, berlaku 1 tahun</h2>
           <p className="mt-2 text-sm text-gray-600">Tanpa tagihan otomatis. Akun langsung jadi setelah pembayaran.</p>
+          <div className="sales-free">
+            <div><strong>Belum yakin? Coba gratis dulu.</strong>
+              <p>Daftar tanpa bayar dan langsung dapat 1 tryout, 1 paket pendalaman, dan 10 video pembelajaran pilihan. Upgrade kapan saja, riwayat latihan tetap tersimpan.</p></div>
+            <Link href="/register" className="atlas-button"><Sparkles size={17} aria-hidden="true" /> Daftar gratis</Link>
+          </div>
           <div className="sales-plans">
             {personal.map(plan => {
               const best = plan.akses === 'premium'

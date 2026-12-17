@@ -2,9 +2,9 @@
 
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { ArrowRight, LogIn } from 'lucide-react'
+import { ArrowRight, Sparkles } from 'lucide-react'
 
-/** Phone-only bar that appears once the hero has scrolled away, so buying or signing in is always one tap away. */
+/** Phone-only bar that appears once the hero has scrolled away, so buying or a free trial is always one tap away. */
 export function LandingStickyCta({ priceFrom }: { priceFrom?: string }) {
   const [show, setShow] = useState(false)
 
@@ -28,8 +28,8 @@ export function LandingStickyCta({ priceFrom }: { priceFrom?: string }) {
 
   return (
     <div className="landing-sticky" data-show={show || undefined} aria-hidden={!show}>
-      <Link href="/login" className="atlas-button" tabIndex={show ? 0 : -1}>
-        <LogIn size={16} aria-hidden="true" /> Masuk
+      <Link href="/register" className="atlas-button" tabIndex={show ? 0 : -1}>
+        <Sparkles size={16} aria-hidden="true" /> Coba gratis
       </Link>
       <a href="#paket" className="atlas-button atlas-button--primary" tabIndex={show ? 0 : -1}>
         <span className="landing-sticky-label">Beli paket{priceFrom ? <small>mulai {priceFrom}</small> : null}</span> <ArrowRight size={16} aria-hidden="true" />
