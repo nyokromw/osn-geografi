@@ -107,7 +107,7 @@ export default function BuyPage() {
           <p className="mt-2 text-sm leading-relaxed text-gray-600">
             Isi data, bayar, lalu email dan kata sandi akunmu langsung tampil di layar. Tidak perlu daftar dulu.
           </p>
-          <p className="buy-login">Sudah punya akun? <Link href={loginHref} className="atlas-link font-semibold">Masuk di sini</Link> untuk upgrade dari akunmu.</p>
+          <p className="buy-login">Sudah punya akun? <Link href={loginHref} className="atlas-link font-semibold">Masuk di sini</Link> untuk upgrade dari akunmu. Mau coba dulu? <Link href="/register" className="atlas-link font-semibold">Daftar gratis</Link>.</p>
 
           {plans.length > 0 && <fieldset className="pay-plans" disabled={busy}>
             <legend>1. Pilih paket</legend>

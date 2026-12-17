@@ -84,7 +84,7 @@ function LoginForm() {
         <button className="atlas-link" type="button" disabled={loading} onClick={toggleForgot}>
           {showForgot ? 'Kembali ke masuk' : 'Lupa kata sandi?'}
         </button>
-        {!showForgot && <Link href="/beli" className="atlas-link">Belum punya akun? Beli paket</Link>}
+        {!showForgot && <Link href={authHref('register', next)} className="atlas-link">Belum punya akun? Daftar gratis</Link>}
       </div>
     </AuthShell>
   )
