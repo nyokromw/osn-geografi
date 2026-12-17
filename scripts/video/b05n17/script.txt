@@ -1,0 +1,23 @@
+Bulan April tahun seribu delapan ratus lima belas, Gunung Tambora di Sumbawa meletus. Ledakannya terdengar sampai ratusan kilometer jauhnya, dan setahun kemudian Eropa dan Amerika Utara mengalami tahun tanpa musim panas. Sementara itu, di Hawaii, lava Kilauea bisa mengalir pelan seperti sungai pijar, dan orang bisa menontonnya dari jarak yang cukup dekat. Dua gunung api, dua watak yang bertolak belakang. Kita bahas: magma dan tipe erupsi.
+
+Vulkanisme (volcanism) adalah semua peristiwa yang berkaitan dengan naiknya magma ke permukaan Bumi. Watak sebuah erupsi terutama ditentukan oleh dua hal: kekentalan atau viskositas magma (viscosity), dan kandungan gasnya.
+
+Viskositas ditentukan oleh silika. Magma kaya silika, yaitu andesitik sampai riolitik, bersifat kental. Gas di dalamnya sulit lepas dan terperangkap, sehingga tekanan menumpuk sampai akhirnya dilepaskan dalam ledakan. Inilah erupsi eksplosif (explosive). Magma basaltik yang miskin silika bersifat encer. Gas mudah lepas, dan magmanya keluar sebagai aliran lava. Inilah erupsi efusif (effusive).
+
+Hubungkan dengan tektonik lempeng. Gunung api di zona subduksi seperti Indonesia umumnya andesitik dan eksplosif. Gunung api titik panas dan punggung tengah samudra, seperti Hawaii dan Islandia, umumnya basaltik dan efusif.
+
+Berdasarkan cara keluarnya, vulkanisme dibedakan menjadi intrusi magma, yaitu magma yang membeku di dalam kerak membentuk batolit, lakolit, sill, dan dike, serta ekstrusi magma, yaitu magma yang keluar ke permukaan. Ekstrusi bisa berupa erupsi sentral melalui satu kepundan, erupsi linier melalui celah panjang, seperti erupsi Laki di Islandia tahun seribu tujuh ratus delapan puluh tiga, atau erupsi areal yang meluas.
+
+Sekarang lima tipe erupsi, dari yang paling tenang sampai yang paling dahsyat. Tipe Hawaiian (Hawaiian eruption) bersifat efusif, dengan lava basaltik encer dan air mancur lava, dan membangun gunung api perisai. Contohnya Kilauea dan Mauna Loa. Tipe Strombolian berupa semburan lava pijar dan bom secara berkala dengan ledakan kecil. Contohnya Gunung Stromboli di Italia dan Anak Krakatau pada fase tertentu. Tipe Vulkanian berupa ledakan kuat yang membuka sumbat lava, melontarkan abu dan bom, dengan magma yang lebih kental. Contohnya Kelud dan Semeru pada fase tertentu. Tipe Pelean, atau tipe Merapi, terjadi saat kubah lava tumbuh di puncak lalu runtuh dan menghasilkan awan panas guguran (nuée ardente). Contohnya Merapi, Sinabung, dan Mont Pelée tahun seribu sembilan ratus dua. Tipe Plinian adalah yang paling eksplosif. Kolom erupsinya mencapai puluhan kilometer, magmanya kaya silika dan gas, dan sering membentuk kaldera. Contohnya Tambora seribu delapan ratus lima belas, Krakatau seribu delapan ratus delapan puluh tiga, Pinatubo seribu sembilan ratus sembilan puluh satu, dan Vesuvius tahun tujuh puluh sembilan Masehi.
+
+Sekarang contoh soal OSN. Sebuah gunung api andesitik memiliki kubah lava yang terus tumbuh di puncaknya. Sebagian kubah itu berkali-kali runtuh dan menghasilkan awan panas guguran yang meluncur menuruni lereng. Tipe erupsi gunung api ini adalah? Pilihannya Hawaiian, Strombolian, Pelean, Plinian, atau erupsi linier. Coba jawab dulu.
+
+Jawabannya Pelean, yang di Indonesia dikenal sebagai tipe Merapi. Ciri kuncinya adalah kubah lava yang tumbuh lalu runtuh menjadi awan panas guguran.
+
+Sekarang dua jebakan. Jebakan pertama: tertukar antara Pelean dan Plinian karena namanya mirip. Pelean berkaitan dengan kubah lava dan awan panas guguran. Plinian berkaitan dengan kolom erupsi yang menjulang puluhan kilometer.
+
+Jebakan kedua: menganggap erupsi eksplosif terjadi karena magmanya lebih panas. Justru magma basaltik yang efusif biasanya lebih panas. Erupsi menjadi eksplosif karena magmanya kental dan gasnya terperangkap.
+
+Ringkasannya. Sifat erupsi ditentukan oleh viskositas dan gas. Magma kaya silika kental dan eksplosif, khas zona subduksi, sedangkan magma basaltik encer dan efusif, khas titik panas dan punggung samudra. Ekstrusi bisa sentral, linier, atau areal. Tipe erupsinya Hawaiian, Strombolian, Vulkanian, Pelean atau tipe Merapi, dan Plinian.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita lihat bagaimana watak erupsi itu membentuk wajah gunung api: kerucut, perisai, sampai kaldera raksasa.

@@ -1,0 +1,328 @@
+1
+00:00:03,000 --> 00:00:07,480
+Bulan April tahun seribu delapan ratus lima belas, Gunung Tambora di Sumbawa
+
+2
+00:00:07,530 --> 00:00:08,280
+meletus.
+
+3
+00:00:08,390 --> 00:00:13,050
+Ledakannya terdengar sampai ratusan kilometer jauhnya, dan setahun kemudian
+
+4
+00:00:13,100 --> 00:00:17,480
+Eropa dan Amerika Utara mengalami tahun tanpa musim panas.
+
+5
+00:00:17,500 --> 00:00:22,600
+Sementara itu, di Hawaii, lava Kilauea bisa mengalir pelan seperti sungai
+
+6
+00:00:22,650 --> 00:00:25,860
+pijar, dan orang bisa menontonnya dari jarak yang cukup dekat.
+
+7
+00:00:25,880 --> 00:00:29,110
+Dua gunung api, dua watak yang bertolak belakang.
+
+8
+00:00:29,130 --> 00:00:29,860
+Kita bahas:
+
+9
+00:00:29,880 --> 00:00:31,900
+magma dan tipe erupsi.
+
+10
+00:00:31,920 --> 00:00:36,510
+Vulkanisme (volcanism) adalah semua peristiwa yang berkaitan dengan naiknya
+
+11
+00:00:36,560 --> 00:00:38,360
+magma ke permukaan Bumi.
+
+12
+00:00:38,750 --> 00:00:41,850
+Watak sebuah erupsi terutama ditentukan oleh dua hal:
+
+13
+00:00:41,970 --> 00:00:46,860
+kekentalan atau viskositas magma (viscosity), dan kandungan gasnya.
+
+14
+00:00:47,370 --> 00:00:49,330
+Viskositas ditentukan oleh silika.
+
+15
+00:00:49,630 --> 00:00:54,050
+Magma kaya silika, yaitu andesitik sampai riolitik, bersifat kental.
+
+16
+00:00:54,270 --> 00:00:58,150
+Gas di dalamnya sulit lepas dan terperangkap, sehingga tekanan menumpuk
+
+17
+00:00:58,200 --> 00:01:00,660
+sampai akhirnya dilepaskan dalam ledakan.
+
+18
+00:01:00,850 --> 00:01:03,740
+Inilah erupsi eksplosif (explosive).
+
+19
+00:01:04,070 --> 00:01:06,880
+Magma basaltik yang miskin silika bersifat encer.
+
+20
+00:01:07,110 --> 00:01:10,530
+Gas mudah lepas, dan magmanya keluar sebagai aliran lava.
+
+21
+00:01:10,700 --> 00:01:13,370
+Inilah erupsi efusif (effusive).
+
+22
+00:01:14,040 --> 00:01:15,630
+Hubungkan dengan tektonik lempeng.
+
+23
+00:01:15,910 --> 00:01:20,250
+Gunung api di zona subduksi seperti Indonesia umumnya andesitik dan eksplosif.
+
+24
+00:01:20,540 --> 00:01:24,860
+Gunung api titik panas dan punggung tengah samudra, seperti Hawaii dan Islandia,
+
+25
+00:01:24,910 --> 00:01:26,830
+umumnya basaltik dan efusif.
+
+26
+00:01:26,990 --> 00:01:31,790
+Berdasarkan cara keluarnya, vulkanisme dibedakan menjadi intrusi magma,
+
+27
+00:01:31,840 --> 00:01:36,430
+yaitu magma yang membeku di dalam kerak membentuk batolit, lakolit, sill,
+
+28
+00:01:36,480 --> 00:01:41,290
+dan dike, serta ekstrusi magma, yaitu magma yang keluar ke permukaan.
+
+29
+00:01:41,500 --> 00:01:45,710
+Ekstrusi bisa berupa erupsi sentral melalui satu kepundan, erupsi linier
+
+30
+00:01:45,760 --> 00:01:49,960
+melalui celah panjang, seperti erupsi Laki di Islandia tahun seribu tujuh
+
+31
+00:01:50,010 --> 00:01:53,610
+ratus delapan puluh tiga, atau erupsi areal yang meluas.
+
+32
+00:01:53,750 --> 00:01:58,140
+Sekarang lima tipe erupsi, dari yang paling tenang sampai yang paling dahsyat.
+
+33
+00:01:58,270 --> 00:02:03,070
+Tipe Hawaiian (Hawaiian eruption) bersifat efusif, dengan lava basaltik
+
+34
+00:02:03,120 --> 00:02:06,850
+encer dan air mancur lava, dan membangun gunung api perisai.
+
+35
+00:02:06,870 --> 00:02:08,940
+Contohnya Kilauea dan Mauna Loa.
+
+36
+00:02:09,260 --> 00:02:13,400
+Tipe Strombolian berupa semburan lava pijar dan bom secara berkala dengan
+
+37
+00:02:13,450 --> 00:02:14,460
+ledakan kecil.
+
+38
+00:02:14,480 --> 00:02:18,620
+Contohnya Gunung Stromboli di Italia dan Anak Krakatau pada fase tertentu.
+
+39
+00:02:18,790 --> 00:02:23,300
+Tipe Vulkanian berupa ledakan kuat yang membuka sumbat lava, melontarkan
+
+40
+00:02:23,350 --> 00:02:25,620
+abu dan bom, dengan magma yang lebih kental.
+
+41
+00:02:25,640 --> 00:02:28,200
+Contohnya Kelud dan Semeru pada fase tertentu.
+
+42
+00:02:28,280 --> 00:02:32,750
+Tipe Pelean, atau tipe Merapi, terjadi saat kubah lava tumbuh di puncak
+
+43
+00:02:32,800 --> 00:02:36,640
+lalu runtuh dan menghasilkan awan panas guguran (nuée ardente).
+
+44
+00:02:36,720 --> 00:02:40,660
+Contohnya Merapi, Sinabung, dan Mont Pelée tahun seribu sembilan ratus dua.
+
+45
+00:02:41,160 --> 00:02:43,810
+Tipe Plinian adalah yang paling eksplosif.
+
+46
+00:02:43,830 --> 00:02:47,960
+Kolom erupsinya mencapai puluhan kilometer, magmanya kaya silika dan gas,
+
+47
+00:02:48,010 --> 00:02:49,660
+dan sering membentuk kaldera.
+
+48
+00:02:49,700 --> 00:02:53,480
+Contohnya Tambora seribu delapan ratus lima belas, Krakatau seribu delapan
+
+49
+00:02:53,530 --> 00:02:56,790
+ratus delapan puluh tiga, Pinatubo seribu sembilan ratus sembilan puluh
+
+50
+00:02:56,840 --> 00:02:59,600
+satu, dan Vesuvius tahun tujuh puluh sembilan Masehi.
+
+51
+00:02:59,640 --> 00:03:01,160
+Sekarang contoh soal OSN.
+
+52
+00:03:01,180 --> 00:03:05,500
+Sebuah gunung api andesitik memiliki kubah lava yang terus tumbuh di puncaknya.
+
+53
+00:03:05,600 --> 00:03:09,330
+Sebagian kubah itu berkali-kali runtuh dan menghasilkan awan panas guguran
+
+54
+00:03:09,380 --> 00:03:11,030
+yang meluncur menuruni lereng.
+
+55
+00:03:11,310 --> 00:03:12,800
+Tipe erupsi gunung api ini adalah?
+
+56
+00:03:12,820 --> 00:03:18,530
+Pilihannya Hawaiian, Strombolian, Pelean, Plinian, atau erupsi linier.
+
+57
+00:03:18,690 --> 00:03:19,570
+Coba jawab dulu.
+
+58
+00:03:24,210 --> 00:03:28,070
+Jawabannya Pelean, yang di Indonesia dikenal sebagai tipe Merapi.
+
+59
+00:03:28,440 --> 00:03:32,910
+Ciri kuncinya adalah kubah lava yang tumbuh lalu runtuh menjadi awan panas
+
+60
+00:03:32,960 --> 00:03:33,730
+guguran.
+
+61
+00:03:34,320 --> 00:03:35,260
+Sekarang dua jebakan.
+
+62
+00:03:35,280 --> 00:03:36,460
+Jebakan pertama:
+
+63
+00:03:36,480 --> 00:03:41,930
+tertukar antara Pelean dan Plinian karena namanya mirip.
+
+64
+00:03:41,950 --> 00:03:45,570
+Pelean berkaitan dengan kubah lava dan awan panas guguran.
+
+65
+00:03:45,750 --> 00:03:50,020
+Plinian berkaitan dengan kolom erupsi yang menjulang puluhan kilometer.
+
+66
+00:03:50,490 --> 00:03:51,540
+Jebakan kedua:
+
+67
+00:03:51,560 --> 00:03:54,960
+menganggap erupsi eksplosif terjadi karena magmanya lebih panas.
+
+68
+00:03:54,980 --> 00:03:59,120
+Justru magma basaltik yang efusif biasanya lebih panas.
+
+69
+00:03:59,380 --> 00:04:03,360
+Erupsi menjadi eksplosif karena magmanya kental dan gasnya terperangkap.
+
+70
+00:04:04,060 --> 00:04:04,960
+Ringkasannya.
+
+71
+00:04:05,010 --> 00:04:08,020
+Sifat erupsi ditentukan oleh viskositas dan gas.
+
+72
+00:04:08,260 --> 00:04:12,820
+Magma kaya silika kental dan eksplosif, khas zona subduksi, sedangkan magma
+
+73
+00:04:12,870 --> 00:04:16,970
+basaltik encer dan efusif, khas titik panas dan punggung samudra.
+
+74
+00:04:17,400 --> 00:04:20,430
+Ekstrusi bisa sentral, linier, atau areal.
+
+75
+00:04:20,760 --> 00:04:26,520
+Tipe erupsinya Hawaiian, Strombolian, Vulkanian, Pelean atau tipe Merapi,
+
+76
+00:04:26,570 --> 00:04:27,320
+dan Plinian.
+
+77
+00:04:27,340 --> 00:04:29,220
+Latihan soalnya ada di OSNGEO.
+
+78
+00:04:29,240 --> 00:04:34,780
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+79
+00:04:34,830 --> 00:04:35,200
+Lahan.
+
+80
+00:04:35,220 --> 00:04:39,620
+Di video berikutnya, kita lihat bagaimana watak erupsi itu membentuk wajah
+
+81
+00:04:39,670 --> 00:04:40,530
+gunung api:
+
+82
+00:04:40,780 --> 00:04:44,410
+kerucut, perisai, sampai kaldera raksasa.
+
