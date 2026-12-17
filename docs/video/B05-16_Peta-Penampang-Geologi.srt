@@ -1,0 +1,356 @@
+1
+00:00:03,000 --> 00:00:06,910
+Selembar peta geologi sekilas terlihat seperti lukisan abstrak:
+
+2
+00:00:07,310 --> 00:00:12,150
+petak-petak warna yang berkelok, garis-garis tebal, dan simbol kecil berbentuk
+
+3
+00:00:12,200 --> 00:00:13,780
+huruf T yang bertebaran.
+
+4
+00:00:14,030 --> 00:00:19,610
+Tapi bagi yang bisa membacanya, peta itu menceritakan apa yang ada di bawah
+
+5
+00:00:19,660 --> 00:00:20,540
+kaki kita:
+
+6
+00:00:20,950 --> 00:00:26,360
+batuan apa, berapa umurnya, ke mana lapisannya miring, dan di mana Bumi
+
+7
+00:00:26,410 --> 00:00:27,350
+pernah patah.
+
+8
+00:00:27,890 --> 00:00:28,700
+Kita bahas:
+
+9
+00:00:28,800 --> 00:00:31,430
+membaca peta dan penampang geologi.
+
+10
+00:00:32,360 --> 00:00:38,070
+Peta geologi (geologic map) menggambarkan sebaran satuan batuan di permukaan.
+
+11
+00:00:38,330 --> 00:00:41,440
+Setiap satuan batuan diberi warna dan kode tersendiri.
+
+12
+00:00:42,020 --> 00:00:46,810
+Peta ini dilengkapi simbol jurus dan kemiringan lapisan, garis sesar, sumbu
+
+13
+00:00:46,860 --> 00:00:51,300
+lipatan, dan kolom stratigrafi yang mengurutkan satuan batuan dari yang
+
+14
+00:00:51,350 --> 00:00:54,450
+tertua di bawah sampai yang termuda di atas.
+
+15
+00:00:55,210 --> 00:00:59,570
+Dua istilah yang paling penting adalah jurus dan kemiringan (strike and
+
+16
+00:00:59,620 --> 00:01:00,060
+dip).
+
+17
+00:01:00,750 --> 00:01:04,730
+Bayangkan sebuah lapisan batuan yang miring, lalu sebuah bidang air yang
+
+18
+00:01:04,780 --> 00:01:06,170
+mendatar memotongnya.
+
+19
+00:01:06,670 --> 00:01:09,590
+Garis perpotongan kedua bidang itu adalah jurus.
+
+20
+00:01:10,050 --> 00:01:14,910
+Arahnya dinyatakan sebagai arah mata angin, misalnya utara empat puluh derajat
+
+21
+00:01:14,960 --> 00:01:15,570
+timur.
+
+22
+00:01:16,150 --> 00:01:20,480
+Kemiringan adalah sudut antara lapisan dan bidang horizontal, yang diukur
+
+23
+00:01:20,530 --> 00:01:22,360
+tegak lurus terhadap jurus.
+
+24
+00:01:22,860 --> 00:01:25,230
+Di peta, simbolnya seperti huruf T.
+
+25
+00:01:25,670 --> 00:01:30,660
+Garis panjang menunjukkan arah jurus, garis pendek menunjukkan arah lapisan
+
+26
+00:01:30,710 --> 00:01:34,120
+miring, dan angkanya menunjukkan besar sudut kemiringan.
+
+27
+00:01:34,830 --> 00:01:38,590
+Dengan jurus dan kemiringan, kita bisa mengenali lipatan dari peta.
+
+28
+00:01:39,040 --> 00:01:43,770
+Kalau satuan batuan yang sama muncul berulang di kedua sisi secara simetris,
+
+29
+00:01:43,820 --> 00:01:48,520
+dan lapisannya miring menjauhi garis tengah, strukturnya adalah antiklin.
+
+30
+00:01:49,090 --> 00:01:52,820
+Pada antiklin yang tererosi, batuan tertua berada di tengah.
+
+31
+00:01:53,360 --> 00:01:57,930
+Kalau lapisannya miring menuju garis tengah, strukturnya adalah sinklin,
+
+32
+00:01:57,980 --> 00:02:00,140
+dan batuan termuda berada di tengah.
+
+33
+00:02:00,700 --> 00:02:05,360
+Sesar dikenali dari satuan batuan yang tiba-tiba terputus atau tergeser
+
+34
+00:02:05,410 --> 00:02:07,170
+di sepanjang sebuah garis.
+
+35
+00:02:07,700 --> 00:02:12,670
+Sekarang penampang geologi (geologic cross-section), yaitu irisan tegak
+
+36
+00:02:12,720 --> 00:02:16,100
+yang memperlihatkan susunan batuan di bawah permukaan.
+
+37
+00:02:16,540 --> 00:02:19,140
+Untuk soal penampang, pakai lima langkah.
+
+38
+00:02:19,350 --> 00:02:24,390
+Satu, identifikasi lapisan sedimen dari bawah ke atas dengan prinsip superposisi.
+
+39
+00:02:24,700 --> 00:02:29,470
+Dua, cari tubuh yang memotong lapisan, seperti intrusi dan sesar, karena
+
+40
+00:02:29,520 --> 00:02:31,570
+keduanya lebih muda daripada yang dipotong.
+
+41
+00:02:32,030 --> 00:02:36,470
+Tiga, cari bidang erosi atau ketidakselarasan, karena lapisan di atasnya
+
+42
+00:02:36,520 --> 00:02:39,500
+lebih muda daripada semua yang terpotong di bawahnya.
+
+43
+00:02:40,000 --> 00:02:41,790
+Empat, perhatikan efek kontak.
+
+44
+00:02:42,000 --> 00:02:46,320
+Batuan di sekeliling intrusi yang berubah menjadi marmer atau hornfels menunjukkan
+
+45
+00:02:46,370 --> 00:02:49,030
+intrusi lebih muda daripada batuan itu.
+
+46
+00:02:49,560 --> 00:02:53,960
+Lima, tulis urutan peristiwa dengan panah, baru setelah itu pilih jawaban.
+
+47
+00:02:54,610 --> 00:02:56,440
+Sekarang contoh soal OSN.
+
+48
+00:02:56,900 --> 00:03:01,310
+Pada sebuah peta geologi, satuan batuan berumur Oligosen tersingkap di bagian
+
+49
+00:03:01,360 --> 00:03:04,790
+tengah, diapit satuan berumur Miosen di sisi barat dan timur.
+
+50
+00:03:05,090 --> 00:03:08,950
+Simbol kemiringan di kedua sisi menunjukkan lapisan miring menjauhi bagian
+
+51
+00:03:09,000 --> 00:03:09,530
+tengah.
+
+52
+00:03:09,850 --> 00:03:11,300
+Struktur geologi di daerah itu adalah?
+
+53
+00:03:11,320 --> 00:03:17,750
+Pilihannya sinklin, antiklin, graben, ketidakselarasan bersudut, atau sesar
+
+54
+00:03:17,800 --> 00:03:18,120
+geser.
+
+55
+00:03:18,140 --> 00:03:23,580
+Coba jawab dulu.
+
+56
+00:03:23,600 --> 00:03:25,600
+Jawabannya antiklin.
+
+57
+00:03:25,620 --> 00:03:28,190
+Oligosen lebih tua daripada Miosen.
+
+58
+00:03:28,290 --> 00:03:32,530
+Batuan tertua berada di tengah dan lapisan miring menjauhi tengah, yaitu
+
+59
+00:03:32,580 --> 00:03:35,120
+ciri antiklin yang puncaknya sudah tererosi.
+
+60
+00:03:35,550 --> 00:03:38,930
+Kalau yang di tengah adalah batuan termuda dengan lapisan miring menuju
+
+61
+00:03:38,980 --> 00:03:40,540
+tengah, jawabannya sinklin.
+
+62
+00:03:40,560 --> 00:03:41,580
+Sekarang dua jebakan.
+
+63
+00:03:41,600 --> 00:03:43,180
+Jebakan pertama:
+
+64
+00:03:43,200 --> 00:03:46,440
+tertukar antara aliran lava dan sill pada penampang.
+
+65
+00:03:46,480 --> 00:03:49,710
+Keduanya bisa berupa lembaran sejajar lapisan.
+
+66
+00:03:49,950 --> 00:03:54,340
+Sill menerobos di antara dua lapisan, sehingga memanggang lapisan di atas
+
+67
+00:03:54,390 --> 00:03:56,880
+dan di bawahnya, dan lebih muda daripada keduanya.
+
+68
+00:03:56,900 --> 00:04:01,540
+Aliran lava mengalir di permukaan, sehingga hanya memanggang lapisan di
+
+69
+00:04:01,590 --> 00:04:04,200
+bawahnya, dan lapisan di atasnya diendapkan kemudian.
+
+70
+00:04:04,220 --> 00:04:08,340
+Bahkan, lapisan di atas lava sering mengandung pecahan lava itu.
+
+71
+00:04:08,360 --> 00:04:09,440
+Jebakan kedua:
+
+72
+00:04:09,460 --> 00:04:11,840
+mengira kemiringan diukur searah jurus.
+
+73
+00:04:11,860 --> 00:04:16,470
+Kemiringan selalu diukur tegak lurus terhadap jurus, dan jurus sendiri adalah
+
+74
+00:04:16,520 --> 00:04:17,530
+garis horizontal.
+
+75
+00:04:18,020 --> 00:04:18,940
+Ringkasannya.
+
+76
+00:04:18,960 --> 00:04:23,390
+Peta geologi memperlihatkan sebaran satuan batuan dengan warna, simbol jurus
+
+77
+00:04:23,440 --> 00:04:27,320
+dan kemiringan, sesar, lipatan, dan kolom stratigrafi.
+
+78
+00:04:27,640 --> 00:04:32,280
+Jurus adalah garis perpotongan lapisan dengan bidang horizontal, dan kemiringan
+
+79
+00:04:32,330 --> 00:04:33,680
+diukur tegak lurus jurus.
+
+80
+00:04:33,700 --> 00:04:38,680
+Antiklin punya batuan tertua di tengah dengan lapisan miring menjauh, sinklin
+
+81
+00:04:38,730 --> 00:04:42,550
+punya batuan termuda di tengah dengan lapisan miring menuju tengah.
+
+82
+00:04:42,790 --> 00:04:47,570
+Untuk penampang, pakai superposisi, potong-memotong, ketidakselarasan, dan
+
+83
+00:04:47,620 --> 00:04:50,740
+efek kontak, lalu tulis urutannya dengan panah.
+
+84
+00:04:51,290 --> 00:04:52,800
+Latihan soalnya ada di OSNGEO.
+
+85
+00:04:52,820 --> 00:04:58,600
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+86
+00:04:58,650 --> 00:04:59,300
+Lahan.
+
+87
+00:04:59,810 --> 00:05:03,320
+Di video berikutnya, kita masuk ke tenaga endogen yang paling terlihat di
+
+88
+00:05:03,370 --> 00:05:04,310
+Indonesia:
+
+89
+00:05:04,590 --> 00:05:07,740
+magma dan tipe-tipe erupsi gunung api.
+
