@@ -145,6 +145,21 @@ CFG = {
  "b05n15": dict(code="B05-15", acc="#2F8A55", dark="#0B1F14", t=["UMUR", "BATUAN"],
    pts=["Umur relatif vs absolut", "Fosil indeks", "Waktu paruh & C-14", "Skala waktu geologi"],
    line="Jam alami di dalam batu", img=(0, 1, 2)),
+ "b05n16": dict(code="B05-16", acc="#A0522D", dark="#20130A", t=["PETA", "GEOLOGI"],
+   pts=["Simbol jurus & kemiringan", "Strike · dip", "Antiklin & sinklin di peta", "Urutan peristiwa penampang"],
+   line="Membaca selembar peta geologi", img=(0, 1, 2)),
+ "b05n17": dict(code="B05-17", acc="#C8452B", dark="#240B06", t=["TIPE", "ERUPSI"],
+   pts=["Magma asam vs basa", "Efusif vs eksplosif", "Intrusi: batolit, sill, dike", "Hawaii sampai Plinian"],
+   line="Kenapa ada yang meledak, ada yang meleleh", img=(0, 1, 2)),
+ "b05n18": dict(code="B05-18", acc="#7A4A20", dark="#1E1208", t=["BENTUK", "GUNUNG API"],
+   pts=["Strato & perisai", "Kerucut sinder", "Kubah lava", "Kaldera & maar"],
+   line="Dari Merapi sampai Danau Toba", img=(0, 1, 2)),
+ "b05n19": dict(code="B05-19", acc="#2F8A55", dark="#0B1F14", t=["PASCA", "VULKANIK"],
+   pts=["Lava, tefra, gas", "Awan panas & lahar", "Fumarol, solfatara, mofet", "Tipe A, B, C"],
+   line="Bahaya, gejala, dan manfaat gunung api", img=(0, 1, 2)),
+ "b05n20": dict(code="B05-20", acc="#A0522D", dark="#20130A", t=["LIPATAN", "BATUAN"],
+   pts=["Kompresi · tensional · geser", "Lentur vs getas", "Antiklin & sinklin", "Perangkap minyak"],
+   line="Lapisan batuan yang dibengkokkan lempeng", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():

@@ -1,7 +1,7 @@
 #!/bin/bash
 # detached sequential render + pack queue; progress lines in out/queue.log
 V=/tmp/claude-0/-home-user-osn-geografi/94d8461e-73a7-5f3c-8634-0bdceec582c0/scratchpad/video; cd $V
-for p in "b05n11 B05-11" "b05n12 B05-12" "b05n13 B05-13" "b05n14 B05-14" "b05n15 B05-15"; do
+for p in "b05n16 B05-16" "b05n17 B05-17" "b05n18 B05-18" "b05n19 B05-19" "b05n20 B05-20"; do
   set -- $p; f=$1; c=$2
   if ls FINAL | grep -q "OSNGEO_${c}_.*FINAL.mp4"; then echo "SKIP $c" >> out/queue.log; continue; fi
   while [ ! -f $f/READY ]; do sleep 60; done

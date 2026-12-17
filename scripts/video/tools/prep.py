@@ -33,6 +33,7 @@ sil = [tuple(map(float, l.split())) for l in open(f"{A}/sil.txt")]
 pu = next(u for u in units if re.match(r"(Sekarang, coba kerjakan|Coba (hitung|pikirkan|jawab) dulu)", u["text"]))
 nxt = next((s0, e0) for s0, e0 in sil if s0 >= pu["t1"] - 0.05)
 PAUSE_AT, PAUSE = round((nxt[0] + nxt[1]) / 2, 2), 4.0
+if os.path.exists(f"{A}/pause.txt"): PAUSE_AT = float(open(f"{A}/pause.txt").read())
 Vt = lambda t: t + 3.0 if t < PAUSE_AT else t + 3.0 + PAUSE
 syl = lambda w: max(1, len(re.findall(r"[aiueoAIUEO]", w)))
 words = []
