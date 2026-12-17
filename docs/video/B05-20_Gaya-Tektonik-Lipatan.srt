@@ -1,0 +1,340 @@
+1
+00:00:03,000 --> 00:00:08,770
+Di pegunungan Zagros, Iran, citra satelit memperlihatkan punggungan-punggungan
+
+2
+00:00:08,820 --> 00:00:12,760
+lonjong yang berderet rapi seperti ombak yang membeku.
+
+3
+00:00:12,780 --> 00:00:17,180
+Itu adalah lapisan batuan yang dulu mendatar, lalu dibengkokkan oleh tekanan
+
+4
+00:00:17,230 --> 00:00:17,800
+lempeng.
+
+5
+00:00:18,140 --> 00:00:21,310
+Di bawah banyak lengkungan seperti itu, tersimpan minyak bumi.
+
+6
+00:00:21,770 --> 00:00:22,540
+Kita bahas:
+
+7
+00:00:22,710 --> 00:00:24,820
+gaya tektonik dan lipatan.
+
+8
+00:00:24,840 --> 00:00:28,050
+Batuan yang dikenai gaya tektonik akan berubah bentuk.
+
+9
+00:00:28,380 --> 00:00:29,800
+Perubahan ini disebut deformasi.
+
+10
+00:00:29,820 --> 00:00:33,270
+Ada tiga jenis tegasan atau stress utama.
+
+11
+00:00:33,800 --> 00:00:38,670
+Tegasan kompresi (compression) bersifat menekan, dan khas batas konvergen.
+
+12
+00:00:38,820 --> 00:00:43,210
+Tegasan tensional (tension) bersifat menarik, dan khas batas divergen serta
+
+13
+00:00:43,260 --> 00:00:44,600
+zona retakan benua.
+
+14
+00:00:44,620 --> 00:00:49,450
+Tegasan geser (shear) bersifat menggeser, dan khas batas transform.
+
+15
+00:00:50,430 --> 00:00:53,370
+Respons batuan terhadap tegasan bergantung pada kondisinya.
+
+16
+00:00:53,790 --> 00:00:56,520
+Batuan yang lentur, atau ductile, cenderung terlipat.
+
+17
+00:00:56,540 --> 00:01:01,080
+Ini terjadi pada suhu dan tekanan tinggi di kedalaman, atau saat deformasinya
+
+18
+00:01:01,130 --> 00:01:01,890
+sangat lambat.
+
+19
+00:01:02,300 --> 00:01:06,000
+Batuan yang getas, atau brittle, cenderung retak atau patah.
+
+20
+00:01:06,490 --> 00:01:09,790
+Ini terjadi di dekat permukaan, saat suhu dan tekanannya rendah.
+
+21
+00:01:10,140 --> 00:01:13,790
+Jadi gaya yang sama bisa menghasilkan lipatan di kedalaman dan patahan di
+
+22
+00:01:13,840 --> 00:01:14,950
+dekat permukaan.
+
+23
+00:01:15,450 --> 00:01:19,060
+Lipatan (fold) terbentuk oleh gaya kompresi.
+
+24
+00:01:19,170 --> 00:01:22,600
+Bagian yang melengkung ke atas disebut antiklin (anticline).
+
+25
+00:01:22,620 --> 00:01:26,820
+Bagian yang melengkung ke bawah disebut sinklin (syncline).
+
+26
+00:01:27,180 --> 00:01:32,240
+Sisi-sisi lipatan disebut sayap (limb), dan garis yang membagi lipatan menjadi
+
+27
+00:01:32,290 --> 00:01:35,140
+dua disebut sumbu lipatan (fold axis).
+
+28
+00:01:35,160 --> 00:01:37,070
+Ada satu ciri yang sering diuji.
+
+29
+00:01:37,430 --> 00:01:41,630
+Kalau puncak antiklin tererosi, batuan tertua tersingkap di bagian tengah
+
+30
+00:01:41,680 --> 00:01:43,070
+atau inti lipatan.
+
+31
+00:01:43,280 --> 00:01:46,920
+Kalau sinklin tererosi, batuan termuda yang berada di inti.
+
+32
+00:01:47,220 --> 00:01:51,010
+Ini karena pada antiklin, lapisan terbawah yang paling tua ikut terangkat
+
+33
+00:01:51,060 --> 00:01:51,480
+ke puncak.
+
+34
+00:01:51,500 --> 00:01:55,790
+Berdasarkan kemiringan sayapnya, lipatan dibedakan menjadi empat.
+
+35
+00:01:56,150 --> 00:02:00,180
+Lipatan tegak atau simetris, jika kedua sayap miring sama besar.
+
+36
+00:02:00,540 --> 00:02:02,980
+Lipatan miring, jika satu sayap lebih curam.
+
+37
+00:02:03,270 --> 00:02:07,310
+Lipatan rebah, jika lipatan tertidur hampir mendatar sehingga satu sayapnya
+
+38
+00:02:07,360 --> 00:02:08,040
+terbalik.
+
+39
+00:02:08,410 --> 00:02:11,940
+Lipatan sesar, jika lipatan yang terus tertekan akhirnya patah.
+
+40
+00:02:12,390 --> 00:02:17,360
+Rangkaian antiklin dan sinklin membentuk pegunungan lipatan, seperti Himalaya,
+
+41
+00:02:17,410 --> 00:02:20,980
+Alpen, Zagros, dan di Indonesia, Pegunungan Kendeng di Jawa Timur dan Pegunungan
+
+42
+00:02:21,030 --> 00:02:22,080
+Tengah Papua.
+
+43
+00:02:22,530 --> 00:02:24,260
+Lipatan juga penting secara ekonomi.
+
+44
+00:02:24,590 --> 00:02:28,590
+Antiklin sering menjadi perangkap minyak dan gas bumi (anticlinal trap).
+
+45
+00:02:29,130 --> 00:02:32,550
+Minyak dan gas lebih ringan daripada air, sehingga bergerak naik melalui
+
+46
+00:02:32,600 --> 00:02:33,530
+batuan berpori.
+
+47
+00:02:33,970 --> 00:02:37,990
+Di puncak antiklin, keduanya tertahan oleh lapisan kedap di atasnya, misalnya
+
+48
+00:02:38,040 --> 00:02:38,590
+serpih.
+
+49
+00:02:38,820 --> 00:02:42,740
+Gas berkumpul paling atas, minyak di bawahnya, dan air paling bawah.
+
+50
+00:02:42,760 --> 00:02:45,110
+Sekarang contoh soal OSN.
+
+51
+00:02:45,520 --> 00:02:49,440
+Pada sebuah penampang lipatan, lapisan batupasir berpori ditutupi lapisan
+
+52
+00:02:49,490 --> 00:02:50,440
+serpih yang kedap.
+
+53
+00:02:50,740 --> 00:02:52,920
+Lokasi pengeboran minyak bumi yang paling tepat adalah?
+
+54
+00:02:52,940 --> 00:02:57,530
+Pilihannya di inti sinklin, di puncak antiklin, di sayap terbawah sinklin,
+
+55
+00:02:57,580 --> 00:03:04,000
+di lapisan serpih di sinklin, atau di permukaan lapisan serpih yang tersingkap.
+
+56
+00:03:04,480 --> 00:03:05,440
+Coba jawab dulu.
+
+57
+00:03:09,740 --> 00:03:12,020
+Jawabannya di puncak antiklin.
+
+58
+00:03:12,170 --> 00:03:16,050
+Minyak dan gas bergerak naik di dalam batupasir yang berpori, lalu terkumpul
+
+59
+00:03:16,100 --> 00:03:19,590
+di titik tertinggi lengkungan, tertahan oleh serpih yang kedap di atasnya.
+
+60
+00:03:19,860 --> 00:03:23,250
+Sinklin justru berada di bagian terendah, tempat air berkumpul.
+
+61
+00:03:23,610 --> 00:03:24,750
+Sekarang dua jebakan.
+
+62
+00:03:25,000 --> 00:03:26,200
+Jebakan pertama:
+
+63
+00:03:26,530 --> 00:03:32,340
+menganggap antiklin selalu menjadi bukit dan sinklin selalu menjadi lembah.
+
+64
+00:03:32,360 --> 00:03:37,710
+Puncak antiklin banyak retakan sehingga mudah tererosi, dan bisa berubah
+
+65
+00:03:37,760 --> 00:03:38,710
+menjadi lembah.
+
+66
+00:03:39,170 --> 00:03:42,710
+Sinklin yang batuannya lebih rapat bisa tersisa sebagai bukit.
+
+67
+00:03:43,200 --> 00:03:45,630
+Ini disebut pembalikan relief.
+
+68
+00:03:46,210 --> 00:03:47,350
+Jebakan kedua:
+
+69
+00:03:47,590 --> 00:03:50,270
+menganggap lipatan terbentuk oleh gaya tarik.
+
+70
+00:03:50,700 --> 00:03:52,910
+Lipatan terbentuk oleh gaya kompresi.
+
+71
+00:03:53,180 --> 00:03:57,740
+Gaya tarik menghasilkan sesar normal, graben, dan horst.
+
+72
+00:03:58,290 --> 00:03:59,240
+Ringkasannya.
+
+73
+00:03:59,560 --> 00:04:05,110
+Tegasan kompresi khas batas konvergen, tensional khas batas divergen, dan
+
+74
+00:04:05,160 --> 00:04:06,580
+geser khas batas transform.
+
+75
+00:04:06,600 --> 00:04:10,930
+Batuan lentur terlipat, batuan getas patah.
+
+76
+00:04:11,610 --> 00:04:16,630
+Antiklin melengkung ke atas dengan batuan tertua di inti, sinklin melengkung
+
+77
+00:04:16,680 --> 00:04:19,530
+ke bawah dengan batuan termuda di inti.
+
+78
+00:04:20,090 --> 00:04:25,230
+Lipatan bisa tegak, miring, rebah, atau patah menjadi lipatan sesar.
+
+79
+00:04:25,520 --> 00:04:29,190
+Puncak antiklin sering menjadi perangkap minyak dan gas.
+
+80
+00:04:29,620 --> 00:04:32,000
+Latihan soalnya ada di OSNGEO.
+
+81
+00:04:32,020 --> 00:04:37,650
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+82
+00:04:37,700 --> 00:04:38,340
+Lahan.
+
+83
+00:04:38,800 --> 00:04:42,690
+Di video berikutnya, kita lihat apa yang terjadi saat batuan getas tidak
+
+84
+00:04:42,740 --> 00:04:44,620
+bisa terlipat lagi dan akhirnya patah:
+
+85
+00:04:44,640 --> 00:04:48,480
+kekar, sesar, horst, dan graben.
+

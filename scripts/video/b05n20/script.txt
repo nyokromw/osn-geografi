@@ -1,0 +1,27 @@
+Di pegunungan Zagros, Iran, citra satelit memperlihatkan punggungan-punggungan lonjong yang berderet rapi seperti ombak yang membeku. Itu adalah lapisan batuan yang dulu mendatar, lalu dibengkokkan oleh tekanan lempeng. Di bawah banyak lengkungan seperti itu, tersimpan minyak bumi. Kita bahas: gaya tektonik dan lipatan.
+
+Batuan yang dikenai gaya tektonik akan berubah bentuk. Perubahan ini disebut deformasi. Ada tiga jenis tegasan atau stress utama. Tegasan kompresi (compression) bersifat menekan, dan khas batas konvergen. Tegasan tensional (tension) bersifat menarik, dan khas batas divergen serta zona retakan benua. Tegasan geser (shear) bersifat menggeser, dan khas batas transform.
+
+Respons batuan terhadap tegasan bergantung pada kondisinya. Batuan yang lentur, atau ductile, cenderung terlipat. Ini terjadi pada suhu dan tekanan tinggi di kedalaman, atau saat deformasinya sangat lambat. Batuan yang getas, atau brittle, cenderung retak atau patah. Ini terjadi di dekat permukaan, saat suhu dan tekanannya rendah. Jadi gaya yang sama bisa menghasilkan lipatan di kedalaman dan patahan di dekat permukaan.
+
+Lipatan (fold) terbentuk oleh gaya kompresi. Bagian yang melengkung ke atas disebut antiklin (anticline). Bagian yang melengkung ke bawah disebut sinklin (syncline). Sisi-sisi lipatan disebut sayap (limb), dan garis yang membagi lipatan menjadi dua disebut sumbu lipatan (fold axis).
+
+Ada satu ciri yang sering diuji. Kalau puncak antiklin tererosi, batuan tertua tersingkap di bagian tengah atau inti lipatan. Kalau sinklin tererosi, batuan termuda yang berada di inti. Ini karena pada antiklin, lapisan terbawah yang paling tua ikut terangkat ke puncak.
+
+Berdasarkan kemiringan sayapnya, lipatan dibedakan menjadi empat. Lipatan tegak atau simetris, jika kedua sayap miring sama besar. Lipatan miring, jika satu sayap lebih curam. Lipatan rebah, jika lipatan tertidur hampir mendatar sehingga satu sayapnya terbalik. Lipatan sesar, jika lipatan yang terus tertekan akhirnya patah.
+
+Rangkaian antiklin dan sinklin membentuk pegunungan lipatan, seperti Himalaya, Alpen, Zagros, dan di Indonesia, Pegunungan Kendeng di Jawa Timur dan Pegunungan Tengah Papua.
+
+Lipatan juga penting secara ekonomi. Antiklin sering menjadi perangkap minyak dan gas bumi (anticlinal trap). Minyak dan gas lebih ringan daripada air, sehingga bergerak naik melalui batuan berpori. Di puncak antiklin, keduanya tertahan oleh lapisan kedap di atasnya, misalnya serpih. Gas berkumpul paling atas, minyak di bawahnya, dan air paling bawah.
+
+Sekarang contoh soal OSN. Pada sebuah penampang lipatan, lapisan batupasir berpori ditutupi lapisan serpih yang kedap. Lokasi pengeboran minyak bumi yang paling tepat adalah? Pilihannya di inti sinklin, di puncak antiklin, di sayap terbawah sinklin, di lapisan serpih di sinklin, atau di permukaan lapisan serpih yang tersingkap. Coba jawab dulu.
+
+Jawabannya di puncak antiklin. Minyak dan gas bergerak naik di dalam batupasir yang berpori, lalu terkumpul di titik tertinggi lengkungan, tertahan oleh serpih yang kedap di atasnya. Sinklin justru berada di bagian terendah, tempat air berkumpul.
+
+Sekarang dua jebakan. Jebakan pertama: menganggap antiklin selalu menjadi bukit dan sinklin selalu menjadi lembah. Puncak antiklin banyak retakan sehingga mudah tererosi, dan bisa berubah menjadi lembah. Sinklin yang batuannya lebih rapat bisa tersisa sebagai bukit. Ini disebut pembalikan relief.
+
+Jebakan kedua: menganggap lipatan terbentuk oleh gaya tarik. Lipatan terbentuk oleh gaya kompresi. Gaya tarik menghasilkan sesar normal, graben, dan horst.
+
+Ringkasannya. Tegasan kompresi khas batas konvergen, tensional khas batas divergen, dan geser khas batas transform. Batuan lentur terlipat, batuan getas patah. Antiklin melengkung ke atas dengan batuan tertua di inti, sinklin melengkung ke bawah dengan batuan termuda di inti. Lipatan bisa tegak, miring, rebah, atau patah menjadi lipatan sesar. Puncak antiklin sering menjadi perangkap minyak dan gas.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita lihat apa yang terjadi saat batuan getas tidak bisa terlipat lagi dan akhirnya patah: kekar, sesar, horst, dan graben.
