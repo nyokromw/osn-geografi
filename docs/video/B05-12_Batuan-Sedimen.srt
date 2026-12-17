@@ -1,0 +1,380 @@
+1
+00:00:03,000 --> 00:00:07,860
+Di Sleman, Yogyakarta, ada sebuah tebing batu yang kini menjadi tempat wisata,
+
+2
+00:00:07,910 --> 00:00:09,590
+namanya Tebing Breksi.
+
+3
+00:00:09,880 --> 00:00:15,060
+Kalau didekati, batunya tersusun dari pecahan-pecahan batuan yang tajam
+
+4
+00:00:15,110 --> 00:00:16,540
+dan menyudut, terekat jadi satu.
+
+5
+00:00:16,560 --> 00:00:18,520
+Batuan ini menyimpan cerita:
+
+6
+00:00:18,540 --> 00:00:23,080
+dari mana pecahannya datang, seberapa jauh ia terbawa, dan di lingkungan
+
+7
+00:00:23,130 --> 00:00:24,340
+apa ia terendap.
+
+8
+00:00:24,360 --> 00:00:25,100
+Kita bahas:
+
+9
+00:00:25,120 --> 00:00:28,140
+batuan sedimen dan cekungan sedimen.
+
+10
+00:00:28,160 --> 00:00:33,490
+Batuan sedimen (sedimentary rock) volumenya kecil dibanding batuan beku
+
+11
+00:00:33,540 --> 00:00:37,180
+dan metamorf, tetapi menutupi sekitar tujuh puluh lima persen permukaan
+
+12
+00:00:37,230 --> 00:00:37,870
+daratan.
+
+13
+00:00:38,200 --> 00:00:40,220
+Ciri khasnya ada dua:
+
+14
+00:00:40,240 --> 00:00:42,490
+berlapis-lapis, dan sering mengandung fosil.
+
+15
+00:00:42,770 --> 00:00:45,930
+Berdasarkan asal bahannya, batuan sedimen dibagi tiga.
+
+16
+00:00:46,280 --> 00:00:51,120
+Pertama, sedimen klastik (clastic), yang tersusun dari butiran hasil rombakan
+
+17
+00:00:51,170 --> 00:00:52,130
+batuan lain.
+
+18
+00:00:52,370 --> 00:00:54,300
+Batuan ini dinamai menurut ukuran butirnya.
+
+19
+00:00:54,320 --> 00:00:58,950
+Butiran kerikil yang membulat membentuk konglomerat, sedangkan kerikil yang
+
+20
+00:00:59,000 --> 00:01:00,520
+menyudut membentuk breksi.
+
+21
+00:01:00,880 --> 00:01:03,230
+Butiran pasir membentuk batupasir.
+
+22
+00:01:03,420 --> 00:01:05,770
+Butiran lanau membentuk batulanau.
+
+23
+00:01:05,930 --> 00:01:10,040
+Butiran lempung yang paling halus membentuk serpih atau batulempung.
+
+24
+00:01:10,700 --> 00:01:15,230
+Kedua, sedimen kimiawi, yang terbentuk dari zat terlarut yang mengendap.
+
+25
+00:01:15,390 --> 00:01:20,510
+Contohnya batu gamping dari kalsium karbonat, dolomit, evaporit seperti
+
+26
+00:01:20,560 --> 00:01:25,020
+garam batu dan gipsum yang terbentuk saat air laut menguap, serta rijang.
+
+27
+00:01:25,460 --> 00:01:29,650
+Ketiga, sedimen organik, yang berasal dari sisa makhluk hidup.
+
+28
+00:01:29,700 --> 00:01:34,270
+Contohnya batu gamping terumbu dari koral, batu bara dari tumbuhan rawa
+
+29
+00:01:34,320 --> 00:01:37,480
+yang terkubur, dan diatomit dari cangkang diatom.
+
+30
+00:01:37,970 --> 00:01:41,030
+Butiran sedimen juga bisa dibaca seperti petunjuk perjalanan.
+
+31
+00:01:41,050 --> 00:01:46,850
+Butiran yang membulat dan terpilah baik, artinya ukurannya seragam, menunjukkan
+
+32
+00:01:46,900 --> 00:01:50,740
+transportasi jauh, karena sudut-sudutnya sudah terkikis selama perjalanan
+
+33
+00:01:50,790 --> 00:01:51,320
+panjang.
+
+34
+00:01:51,670 --> 00:01:55,490
+Butiran yang menyudut dan tidak terpilah menunjukkan transportasi dekat,
+
+35
+00:01:55,540 --> 00:01:59,600
+misalnya breksi di kaki tebing atau breksi vulkanik seperti Tebing Breksi
+
+36
+00:01:59,650 --> 00:02:00,230
+tadi.
+
+37
+00:02:00,820 --> 00:02:03,820
+Struktur sedimen menunjukkan lingkungan pengendapannya.
+
+38
+00:02:04,030 --> 00:02:08,260
+Perlapisan silang (cross-bedding) terbentuk oleh arus sungai atau angin.
+
+39
+00:02:08,540 --> 00:02:13,470
+Riak gelombang (ripple marks) terbentuk oleh arus atau ombak di air dangkal.
+
+40
+00:02:13,870 --> 00:02:17,530
+Retakan lumpur (mud cracks) menunjukkan lumpur yang pernah mengering di
+
+41
+00:02:17,580 --> 00:02:18,940
+udara terbuka.
+
+42
+00:02:19,430 --> 00:02:24,080
+Sedimen tebal hanya bisa menumpuk di cekungan sedimen (sedimentary basin),
+
+43
+00:02:24,130 --> 00:02:27,870
+yaitu daerah yang terus mengalami penurunan atau subsidence.
+
+44
+00:02:27,970 --> 00:02:30,980
+Di sinilah minyak, gas, dan batu bara terbentuk.
+
+45
+00:02:31,470 --> 00:02:32,350
+Bandingkan dua tempat.
+
+46
+00:02:32,370 --> 00:02:37,870
+Perisai Kanada (Canadian Shield) adalah kraton yang sangat tua dan stabil.
+
+47
+00:02:38,010 --> 00:02:42,410
+Selama ratusan juta tahun ia tererosi dan tidak turun, sehingga hampir tidak
+
+48
+00:02:42,460 --> 00:02:45,940
+ada sedimen tebal, dan batuan Prakambrium tersingkap luas.
+
+49
+00:02:46,250 --> 00:02:50,300
+Sebaliknya, Teluk Meksiko terus turun, sehingga sedimennya menumpuk sampai
+
+50
+00:02:50,350 --> 00:02:51,700
+belasan kilometer.
+
+51
+00:02:52,230 --> 00:02:56,560
+Salah satu tempat cekungan berkembang adalah batas benua pasif (passive
+
+52
+00:02:56,610 --> 00:03:00,620
+margin), yaitu bekas zona retakan benua yang kini berada di tengah lempeng,
+
+53
+00:03:00,670 --> 00:03:03,690
+seperti pantai timur Amerika dan pantai barat Afrika.
+
+54
+00:03:03,970 --> 00:03:08,050
+Di Indonesia, cekungan sedimen yang kaya minyak, gas, dan batu bara justru
+
+55
+00:03:08,100 --> 00:03:12,510
+berada di busur belakang, seperti Cekungan Sumatra Tengah, Sumatra Selatan,
+
+56
+00:03:12,560 --> 00:03:14,470
+dan Kutai di Kalimantan Timur.
+
+57
+00:03:15,070 --> 00:03:16,980
+Sekarang contoh soal OSN.
+
+58
+00:03:17,000 --> 00:03:21,860
+Pengeboran di batas benua pasif, dari garis pantai ke arah laut, kemungkinan
+
+59
+00:03:21,910 --> 00:03:23,620
+besar tidak akan menemukan?
+
+60
+00:03:24,070 --> 00:03:30,180
+Pilihannya batuan dasar yang tersesarkan bekas retakan benua, bidang ketidakselarasan,
+
+61
+00:03:30,230 --> 00:03:35,230
+lapisan sedimen laut yang tebal, kubah garam, atau busur gunung api aktif
+
+62
+00:03:35,280 --> 00:03:36,040
+dan palung.
+
+63
+00:03:36,550 --> 00:03:37,490
+Coba jawab dulu.
+
+64
+00:03:42,310 --> 00:03:45,190
+Jawabannya busur gunung api aktif dan palung.
+
+65
+00:03:45,500 --> 00:03:48,590
+Batas benua pasif tidak lagi berada di batas lempeng.
+
+66
+00:03:48,870 --> 00:03:52,730
+Tidak ada lempeng yang menunjam, sehingga tidak ada palung, busur gunung
+
+67
+00:03:52,780 --> 00:03:54,370
+api, atau gempa besar.
+
+68
+00:03:54,600 --> 00:03:59,840
+Yang ada adalah sesar tua bekas retakan, endapan rift, bidang ketidakselarasan,
+
+69
+00:03:59,890 --> 00:04:02,770
+sedimen laut tebal, dan kadang kubah garam.
+
+70
+00:04:03,280 --> 00:04:04,820
+Sekarang dua jebakan.
+
+71
+00:04:05,350 --> 00:04:06,350
+Jebakan pertama:
+
+72
+00:04:06,610 --> 00:04:08,820
+tertukar antara konglomerat dan breksi.
+
+73
+00:04:08,860 --> 00:04:10,940
+Keduanya berbutir kerikil.
+
+74
+00:04:11,050 --> 00:04:14,030
+Konglomerat membulat, artinya terangkut jauh.
+
+75
+00:04:14,070 --> 00:04:16,570
+Breksi menyudut, artinya terangkut dekat.
+
+76
+00:04:17,080 --> 00:04:18,180
+Jebakan kedua:
+
+77
+00:04:18,200 --> 00:04:21,900
+menganggap Perisai Kanada miskin sedimen karena batuannya muda.
+
+78
+00:04:22,230 --> 00:04:23,010
+Kebalikannya.
+
+79
+00:04:23,250 --> 00:04:24,610
+Batuannya sangat tua.
+
+80
+00:04:24,830 --> 00:04:28,980
+Sedimen tidak menumpuk karena wilayahnya stabil dan terus tererosi, tidak
+
+81
+00:04:29,030 --> 00:04:29,540
+turun.
+
+82
+00:04:30,270 --> 00:04:31,060
+Ringkasannya.
+
+83
+00:04:31,300 --> 00:04:33,780
+Batuan sedimen berlapis dan sering berfosil.
+
+84
+00:04:34,010 --> 00:04:38,010
+Sedimen klastik dinamai menurut ukuran butir, dari konglomerat dan breksi
+
+85
+00:04:38,060 --> 00:04:39,100
+sampai serpih.
+
+86
+00:04:39,400 --> 00:04:44,720
+Sedimen kimiawi meliputi gamping, dolomit, evaporit, dan rijang, sedangkan
+
+87
+00:04:44,770 --> 00:04:48,940
+sedimen organik meliputi gamping terumbu, batu bara, dan diatomit.
+
+88
+00:04:49,320 --> 00:04:52,180
+Butiran membulat berarti transportasi jauh.
+
+89
+00:04:52,430 --> 00:04:56,100
+Sedimen tebal menumpuk di cekungan yang terus turun, tempat terbentuknya
+
+90
+00:04:56,150 --> 00:04:57,740
+minyak, gas, dan batu bara.
+
+91
+00:04:58,480 --> 00:05:00,310
+Latihan soalnya ada di OSNGEO.
+
+92
+00:05:00,330 --> 00:05:05,590
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+93
+00:05:05,640 --> 00:05:06,260
+Lahan.
+
+94
+00:05:06,650 --> 00:05:10,630
+Di video berikutnya, kita lihat batuan yang berubah wujud tanpa melebur:
+
+95
+00:05:10,790 --> 00:05:12,310
+batuan metamorf.
+
