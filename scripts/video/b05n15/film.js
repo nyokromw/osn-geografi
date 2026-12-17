@@ -8,7 +8,7 @@ import { run, SC, D, fS, fM, fF, pe, u, show, scene, PL, panel, headline, cap, p
 import { arrow, dot, pill } from './lib/geo5.js';
 import { R, mixC, LAY } from './lib/rock5.js';
 const { W, H, E, lerp, clamp, text, rrect } = M;
-const DUR = 342.1;
+const DUR = 357.9;
 const ACC = '#2F8A55', RED = '#C8452B', BLU = '#2E5E9A', GRN = '#2F8A55', DARK = '#2A2418', BRN = '#7A4A20', PUR = '#6A4FB0', SUN = '#E9A520';
 const ease = E.inOutSine;
 const popAt = (ctx, t, t0, x, y, fn, d = 0.5) => pop(ctx, t, t0, x, y, () => { ctx.save(); ctx.translate(x, y); fn(); ctx.restore(); }, d);

@@ -1,0 +1,404 @@
+1
+00:00:03,000 --> 00:00:07,400
+Sekitar tujuh puluh empat ribu tahun lalu, Gunung Toba di Sumatra Utara
+
+2
+00:00:07,450 --> 00:00:08,550
+meletus dahsyat.
+
+3
+00:00:08,910 --> 00:00:12,510
+Abunya ditemukan sampai di India dan di dasar Laut Cina Selatan.
+
+4
+00:00:12,900 --> 00:00:17,170
+Pertanyaannya, dari mana kita tahu angka tujuh puluh empat ribu tahun itu?
+
+5
+00:00:17,570 --> 00:00:19,010
+Tidak ada orang yang mencatatnya.
+
+6
+00:00:19,450 --> 00:00:23,330
+Jawabannya ada di dalam batuannya sendiri, yang menyimpan jam alami.
+
+7
+00:00:23,720 --> 00:00:24,520
+Kita bahas:
+
+8
+00:00:24,560 --> 00:00:26,850
+umur batuan dan skala waktu geologi.
+
+9
+00:00:27,500 --> 00:00:29,300
+Ada dua cara menyatakan umur batuan.
+
+10
+00:00:29,320 --> 00:00:34,670
+Umur relatif (relative age) hanya menyatakan mana yang lebih tua dan mana
+
+11
+00:00:34,720 --> 00:00:36,660
+yang lebih muda, tanpa angka tahun.
+
+12
+00:00:36,680 --> 00:00:41,320
+Umur absolut (absolute age) menyatakan umur dalam satuan tahun.
+
+13
+00:00:41,570 --> 00:00:46,500
+Umur relatif ditentukan dengan prinsip stratigrafi yang sudah kita pelajari,
+
+14
+00:00:46,550 --> 00:00:49,800
+dan dengan fosil indeks (index fossil).
+
+15
+00:00:49,820 --> 00:00:53,790
+Fosil indeks adalah fosil makhluk yang hidup dalam rentang waktu singkat
+
+16
+00:00:53,840 --> 00:00:55,280
+tetapi tersebar luas.
+
+17
+00:00:55,300 --> 00:01:00,350
+Karena itu, lapisan yang berisi fosil indeks yang sama, walaupun berjauhan,
+
+18
+00:01:00,400 --> 00:01:01,610
+bisa dianggap seumur.
+
+19
+00:01:02,060 --> 00:01:07,020
+Contohnya trilobita untuk Paleozoikum dan amonit untuk Mesozoikum.
+
+20
+00:01:07,040 --> 00:01:12,580
+Umur absolut ditentukan dengan penanggalan radiometrik (radiometric dating).
+
+21
+00:01:13,110 --> 00:01:16,640
+Batuan dan bahan organik mengandung unsur radioaktif yang meluruh dengan
+
+22
+00:01:16,690 --> 00:01:17,510
+laju tetap.
+
+23
+00:01:17,850 --> 00:01:22,620
+Waktu yang dibutuhkan agar separuh unsur radioaktif meluruh disebut waktu
+
+24
+00:01:22,670 --> 00:01:23,810
+paruh (half-life).
+
+25
+00:01:24,260 --> 00:01:24,970
+Rumusnya:
+
+26
+00:01:25,180 --> 00:01:31,090
+sisa sama dengan jumlah awal dikali setengah pangkat n, dengan n sama dengan
+
+27
+00:01:31,140 --> 00:01:32,820
+umur dibagi waktu paruh.
+
+28
+00:01:32,840 --> 00:01:37,490
+Jadi setelah satu waktu paruh tersisa lima puluh persen, setelah dua waktu
+
+29
+00:01:37,540 --> 00:01:41,000
+paruh dua puluh lima persen, dan setelah tiga waktu paruh dua belas koma
+
+30
+00:01:41,050 --> 00:01:41,840
+lima persen.
+
+31
+00:01:42,120 --> 00:01:45,870
+Untuk batuan yang sangat tua, dipakai uranium-timbal dan kalium-argon, yang
+
+32
+00:01:45,920 --> 00:01:50,270
+waktu paruhnya mencapai jutaan sampai miliaran tahun.
+
+33
+00:01:50,600 --> 00:01:54,860
+Untuk bahan organik seperti kayu, arang, tulang, dan cangkang yang umurnya
+
+34
+00:01:54,910 --> 00:02:00,080
+kurang dari sekitar lima puluh ribu tahun, dipakai karbon-14, yang waktu
+
+35
+00:02:00,130 --> 00:02:02,900
+paruhnya sekitar lima ribu tujuh ratus tiga puluh tahun.
+
+36
+00:02:02,920 --> 00:02:08,610
+Dari umur-umur itu, disusunlah skala waktu geologi (geologic time scale),
+
+37
+00:02:08,660 --> 00:02:10,920
+yang dibagi menjadi empat bagian besar.
+
+38
+00:02:11,210 --> 00:02:15,320
+Prakambrium, dari empat koma enam miliar sampai lima ratus empat puluh satu
+
+39
+00:02:15,370 --> 00:02:18,580
+juta tahun lalu, mencakup hampir sembilan puluh persen sejarah Bumi:
+
+40
+00:02:18,750 --> 00:02:23,990
+pembentukan Bumi, kerak benua pertama, kehidupan bersel tunggal, dan munculnya
+
+41
+00:02:24,040 --> 00:02:26,180
+oksigen di atmosfer.
+
+42
+00:02:26,200 --> 00:02:29,440
+Paleozoikum, sampai dua ratus lima puluh dua juta tahun lalu:
+
+43
+00:02:29,460 --> 00:02:34,500
+ledakan kehidupan Kambrium, ikan, tumbuhan darat, hutan rawa pembentuk batu
+
+44
+00:02:34,550 --> 00:02:36,190
+bara, dan terbentuknya Pangea.
+
+45
+00:02:36,560 --> 00:02:41,220
+Era ini diakhiri kepunahan massal terbesar di akhir Perm.
+
+46
+00:02:41,240 --> 00:02:43,420
+Mesozoikum, sampai enam puluh enam juta tahun lalu:
+
+47
+00:02:43,440 --> 00:02:49,040
+zaman dinosaurus, yaitu Trias, Jura, dan Kapur, serta pecahnya Pangea.
+
+48
+00:02:49,240 --> 00:02:51,960
+Era ini diakhiri tumbukan meteor Chicxulub.
+
+49
+00:02:52,290 --> 00:02:54,410
+Kenozoikum, sampai sekarang:
+
+50
+00:02:54,510 --> 00:02:56,470
+zaman mamalia dan manusia.
+
+51
+00:02:56,710 --> 00:03:01,490
+Bagian Tersiernya mencakup terangkatnya Himalaya dan terbentuknya sebagian
+
+52
+00:03:01,540 --> 00:03:04,290
+besar batuan serta migas Indonesia.
+
+53
+00:03:04,420 --> 00:03:08,680
+Bagian Kuarternya mencakup zaman es dan manusia modern.
+
+54
+00:03:09,340 --> 00:03:12,560
+Ada satu peristiwa Kuarter yang penting untuk Indonesia.
+
+55
+00:03:12,950 --> 00:03:17,500
+Pada zaman es Pleistosen, muka laut turun sampai sekitar seratus dua puluh
+
+56
+00:03:17,550 --> 00:03:18,090
+meter.
+
+57
+00:03:18,560 --> 00:03:23,080
+Paparan Sunda, yang menghubungkan Sumatra, Jawa, Kalimantan, dan Semenanjung
+
+58
+00:03:23,130 --> 00:03:27,840
+Malaya, serta Paparan Sahul, yang menghubungkan Papua dan Australia, menjadi
+
+59
+00:03:27,890 --> 00:03:28,690
+daratan.
+
+60
+00:03:29,200 --> 00:03:33,840
+Inilah sebabnya fauna Indonesia barat mirip Asia, fauna Indonesia timur
+
+61
+00:03:33,890 --> 00:03:38,830
+mirip Australia, dan di dasar Laut Jawa masih ada jejak lembah sungai purba.
+
+62
+00:03:39,280 --> 00:03:41,530
+Sekarang contoh soal OSN.
+
+63
+00:03:41,890 --> 00:03:46,350
+Sisa kayu yang tertimbun endapan lahar mengandung dua puluh lima persen
+
+64
+00:03:46,400 --> 00:03:48,530
+karbon-14 dibandingkan kayu segar.
+
+65
+00:03:48,950 --> 00:03:53,480
+Jika waktu paruh karbon-14 adalah lima ribu tujuh ratus tiga puluh tahun,
+
+66
+00:03:53,530 --> 00:03:55,330
+berapa umur endapan lahar itu?
+
+67
+00:03:55,780 --> 00:04:00,240
+Pilihannya dua ribu delapan ratus enam puluh lima tahun, lima ribu tujuh
+
+68
+00:04:00,290 --> 00:04:04,510
+ratus tiga puluh tahun, sebelas ribu empat ratus enam puluh tahun, tujuh
+
+69
+00:04:04,560 --> 00:04:08,220
+belas ribu seratus sembilan puluh tahun, atau dua puluh dua ribu sembilan
+
+70
+00:04:08,270 --> 00:04:09,440
+ratus dua puluh tahun.
+
+71
+00:04:09,850 --> 00:04:10,740
+Coba hitung dulu.
+
+72
+00:04:15,310 --> 00:04:18,640
+Jawabannya sebelas ribu empat ratus enam puluh tahun.
+
+73
+00:04:19,110 --> 00:04:23,330
+Dua puluh lima persen sama dengan setengah pangkat dua, jadi sudah berlalu
+
+74
+00:04:23,380 --> 00:04:24,580
+dua waktu paruh.
+
+75
+00:04:24,870 --> 00:04:29,020
+Dua dikali lima ribu tujuh ratus tiga puluh sama dengan sebelas ribu empat
+
+76
+00:04:29,070 --> 00:04:31,970
+ratus enam puluh tahun, yaitu akhir Pleistosen.
+
+77
+00:04:32,510 --> 00:04:33,780
+Sekarang dua jebakan.
+
+78
+00:04:34,030 --> 00:04:35,060
+Jebakan pertama:
+
+79
+00:04:35,080 --> 00:04:39,430
+menganggap peluruhan berjalan lurus, sehingga setelah dua waktu paruh unsurnya
+
+80
+00:04:39,480 --> 00:04:39,950
+habis.
+
+81
+00:04:39,970 --> 00:04:43,750
+Setiap waktu paruh, yang hilang adalah separuh dari sisa.
+
+82
+00:04:43,940 --> 00:04:46,650
+Setelah dua waktu paruh masih tersisa seperempat.
+
+83
+00:04:46,870 --> 00:04:48,340
+Jebakan kedua:
+
+84
+00:04:48,360 --> 00:04:53,070
+memakai karbon-14 untuk menentukan umur batuan beku berumur jutaan tahun.
+
+85
+00:04:53,370 --> 00:04:57,880
+Karbon-14 hanya untuk bahan organik di bawah sekitar lima puluh ribu tahun.
+
+86
+00:04:58,200 --> 00:05:01,970
+Untuk batuan tua dipakai uranium-timbal atau kalium-argon.
+
+87
+00:05:02,600 --> 00:05:03,410
+Ringkasannya.
+
+88
+00:05:03,430 --> 00:05:08,110
+Umur relatif ditentukan dengan prinsip stratigrafi dan fosil indeks, seperti
+
+89
+00:05:08,160 --> 00:05:09,920
+trilobita dan amonit.
+
+90
+00:05:10,150 --> 00:05:13,460
+Umur absolut ditentukan dengan penanggalan radiometrik:
+
+91
+00:05:13,620 --> 00:05:18,340
+sisa sama dengan awal dikali setengah pangkat n, dan waktu paruh karbon-14
+
+92
+00:05:18,390 --> 00:05:21,760
+sekitar lima ribu tujuh ratus tiga puluh tahun.
+
+93
+00:05:22,010 --> 00:05:27,320
+Skala waktu geologi terdiri atas Prakambrium, Paleozoikum, Mesozoikum, dan
+
+94
+00:05:27,370 --> 00:05:28,540
+Kenozoikum.
+
+95
+00:05:28,830 --> 00:05:32,350
+Pada Pleistosen, Paparan Sunda dan Sahul menjadi daratan.
+
+96
+00:05:32,920 --> 00:05:35,020
+Latihan soalnya ada di OSNGEO.
+
+97
+00:05:35,040 --> 00:05:40,120
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+98
+00:05:40,170 --> 00:05:40,770
+Lahan.
+
+99
+00:05:41,460 --> 00:05:45,770
+Di video berikutnya, kita gabungkan semua ilmu batuan dan stratigrafi untuk
+
+100
+00:05:45,820 --> 00:05:49,190
+satu keterampilan yang sering keluar di OSN tingkat provinsi:
+
+101
+00:05:49,260 --> 00:05:51,630
+membaca peta dan penampang geologi.
+
