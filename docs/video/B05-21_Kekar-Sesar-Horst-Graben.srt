@@ -1,0 +1,364 @@
+1
+00:00:03,000 --> 00:00:06,970
+Di utara Kota Bandung, ada sebuah tebing curam yang memanjang hampir lurus
+
+2
+00:00:07,020 --> 00:00:11,230
+sejauh sekitar dua puluh sembilan kilometer, dari arah barat ke timur.
+
+3
+00:00:11,650 --> 00:00:16,530
+Dari udara, tebing itu terlihat seperti bekas sayatan pisau pada perbukitan.
+
+4
+00:00:16,720 --> 00:00:18,910
+Itu bukan hasil erosi biasa.
+
+5
+00:00:19,020 --> 00:00:23,500
+Itu adalah jejak Sesar Lembang, tempat kerak Bumi patah dan bergeser.
+
+6
+00:00:23,960 --> 00:00:24,830
+Kita bahas:
+
+7
+00:00:25,000 --> 00:00:27,780
+kekar, sesar, horst, dan graben.
+
+8
+00:00:28,410 --> 00:00:31,840
+Di video sebelumnya, batuan yang lentur terlipat.
+
+9
+00:00:32,120 --> 00:00:36,270
+Batuan yang getas, terutama di dekat permukaan, tidak bisa terlipat.
+
+10
+00:00:36,560 --> 00:00:37,410
+Ia retak.
+
+11
+00:00:37,500 --> 00:00:42,210
+Kalau retakannya tidak disertai pergeseran yang berarti, namanya kekar (joint).
+
+12
+00:00:42,540 --> 00:00:47,160
+Kalau blok batuan di kedua sisi retakan bergeser, namanya sesar atau patahan
+
+13
+00:00:47,210 --> 00:00:47,780
+(fault).
+
+14
+00:00:48,230 --> 00:00:52,300
+Bidang tempat blok bergeser disebut bidang sesar (fault plane).
+
+15
+00:00:52,320 --> 00:00:56,580
+Kalau bidangnya miring, blok yang berada di atas bidang disebut hanging
+
+16
+00:00:56,630 --> 00:00:59,200
+wall, dan blok di bawahnya disebut foot wall.
+
+17
+00:00:59,220 --> 00:01:00,520
+Cara mengingatnya:
+
+18
+00:01:00,540 --> 00:01:04,760
+bayangkan penambang berdiri di terowongan yang memotong bidang sesar.
+
+19
+00:01:05,050 --> 00:01:08,520
+Blok yang menggantung di atas kepalanya adalah hanging wall, dan blok yang
+
+20
+00:01:08,570 --> 00:01:10,490
+ia pijak adalah foot wall.
+
+21
+00:01:11,290 --> 00:01:13,460
+Ada tiga jenis sesar utama.
+
+22
+00:01:13,730 --> 00:01:17,690
+Pertama, sesar normal atau sesar turun (normal fault).
+
+23
+00:01:18,040 --> 00:01:20,530
+Hanging wall turun relatif terhadap foot wall.
+
+24
+00:01:20,950 --> 00:01:23,850
+Penyebabnya gaya tarik, sehingga kerak memanjang.
+
+25
+00:01:24,180 --> 00:01:26,770
+Kedua, sesar naik (reverse fault).
+
+26
+00:01:26,790 --> 00:01:31,210
+Hanging wall naik relatif terhadap foot wall, karena gaya tekan yang memendekkan
+
+27
+00:01:31,260 --> 00:01:31,800
+kerak.
+
+28
+00:01:31,950 --> 00:01:35,880
+Sesar naik dengan bidang yang sangat landai disebut sesar sungkup (thrust
+
+29
+00:01:35,930 --> 00:01:39,850
+fault), umum di zona tumbukan dan prisma akresi.
+
+30
+00:01:39,970 --> 00:01:42,940
+Contohnya Sesar Naik Flores di utara Nusa Tenggara.
+
+31
+00:01:43,410 --> 00:01:47,930
+Ketiga, sesar geser atau sesar mendatar (strike-slip fault).
+
+32
+00:01:48,270 --> 00:01:51,030
+Blok bergeser horizontal sejajar bidang sesar.
+
+33
+00:01:51,370 --> 00:01:55,450
+Untuk menamainya, berdirilah di salah satu blok dan lihat ke seberang sesar.
+
+34
+00:01:55,560 --> 00:01:59,600
+Kalau blok di seberang bergeser ke kanan, namanya dekstral atau menganan.
+
+35
+00:01:59,620 --> 00:02:02,510
+Kalau ke kiri, namanya sinistral atau mengiri.
+
+36
+00:02:02,740 --> 00:02:07,090
+Sesar San Andreas di Amerika Serikat dan Sesar Semangko di Sumatra adalah
+
+37
+00:02:07,140 --> 00:02:08,040
+sesar dekstral.
+
+38
+00:02:08,310 --> 00:02:11,560
+Sesar Palu-Koro di Sulawesi Tengah adalah sesar sinistral.
+
+39
+00:02:11,960 --> 00:02:14,140
+Sekarang horst dan graben.
+
+40
+00:02:14,500 --> 00:02:18,630
+Ketika gaya tarik bekerja, sering terbentuk sepasang sesar normal yang bidangnya
+
+41
+00:02:18,680 --> 00:02:19,840
+saling berhadapan.
+
+42
+00:02:20,270 --> 00:02:25,170
+Blok di antaranya turun menjadi lembah memanjang, disebut graben atau terban.
+
+43
+00:02:25,190 --> 00:02:27,810
+Blok yang tetap tinggi di sampingnya disebut horst.
+
+44
+00:02:28,230 --> 00:02:32,370
+Contoh graben yang terkenal adalah Lembah Retak Afrika Timur dan Laut Mati.
+
+45
+00:02:32,970 --> 00:02:36,430
+Bagaimana mengenali sesar di bentang lahan atau peta?
+
+46
+00:02:36,750 --> 00:02:41,430
+Cari gawir sesar (fault scarp), yaitu tebing yang lurus dan curam.
+
+47
+00:02:41,640 --> 00:02:46,460
+Di kaki gawir sering terbentuk faset segitiga (triangular facet), bidang
+
+48
+00:02:46,510 --> 00:02:49,020
+segitiga di ujung punggungan yang terpotong sesar.
+
+49
+00:02:49,660 --> 00:02:54,010
+Cari juga mata air yang berderet sejajar, lembah yang sangat lurus, dan
+
+50
+00:02:54,060 --> 00:02:57,830
+sungai yang tiba-tiba berbelok lalu kembali ke arah semula, yaitu sungai
+
+51
+00:02:57,880 --> 00:02:59,250
+tergeser (offset stream).
+
+52
+00:02:59,920 --> 00:03:01,670
+Sekarang contoh soal OSN.
+
+53
+00:03:02,040 --> 00:03:06,550
+Pada citra satelit, beberapa sungai yang mengalir ke selatan tiba-tiba berbelok
+
+54
+00:03:06,600 --> 00:03:10,830
+ke arah timur sejauh dua ratus meter tepat di sebuah garis lurus, lalu kembali
+
+55
+00:03:10,880 --> 00:03:12,000
+mengalir ke selatan.
+
+56
+00:03:12,370 --> 00:03:16,190
+Bagi pengamat di sisi utara garis itu, blok di seberang tampak bergeser
+
+57
+00:03:16,240 --> 00:03:16,920
+ke kanan.
+
+58
+00:03:17,160 --> 00:03:19,290
+Jenis sesar di daerah itu adalah?
+
+59
+00:03:19,310 --> 00:03:23,490
+Pilihannya sesar normal, sesar naik, sesar sungkup, sesar geser dekstral,
+
+60
+00:03:23,540 --> 00:03:25,720
+atau sesar geser sinistral.
+
+61
+00:03:26,000 --> 00:03:27,060
+Coba jawab dulu.
+
+62
+00:03:27,650 --> 00:03:34,330
+Jawabannya sesar geser dekstral.
+
+63
+00:03:34,430 --> 00:03:39,110
+Sungai yang tergeser menunjukkan blok bergeser horizontal, sehingga sesarnya
+
+64
+00:03:39,160 --> 00:03:39,910
+sesar geser.
+
+65
+00:03:39,930 --> 00:03:43,640
+Blok di seberang bergeser ke kanan dari sudut pandang pengamat, sehingga
+
+66
+00:03:43,690 --> 00:03:45,660
+namanya dekstral atau menganan.
+
+67
+00:03:45,680 --> 00:03:47,440
+Sekarang dua jebakan.
+
+68
+00:03:47,460 --> 00:03:48,920
+Jebakan pertama:
+
+69
+00:03:48,940 --> 00:03:53,970
+mengira nama dekstral atau sinistral bergantung pada sisi tempat kita berdiri.
+
+70
+00:03:53,990 --> 00:03:56,800
+Coba pindah ke blok seberang dan lihat ke arah sebaliknya.
+
+71
+00:03:56,820 --> 00:03:59,560
+Blok di depanmu tetap tampak bergeser ke kanan.
+
+72
+00:03:59,580 --> 00:04:02,500
+Jadi namanya sama dari kedua sisi.
+
+73
+00:04:02,520 --> 00:04:03,820
+Jebakan kedua:
+
+74
+00:04:03,840 --> 00:04:07,260
+mengira horst terbentuk karena didorong naik oleh gaya tekan.
+
+75
+00:04:07,280 --> 00:04:10,260
+Horst dan graben sama-sama terbentuk oleh gaya tarik.
+
+76
+00:04:10,280 --> 00:04:13,490
+Horst tinggi karena tidak ikut turun, bukan karena terangkat.
+
+77
+00:04:13,510 --> 00:04:14,620
+Ringkasannya.
+
+78
+00:04:14,640 --> 00:04:20,500
+Kekar adalah retakan tanpa pergeseran, sesar adalah retakan dengan pergeseran.
+
+79
+00:04:20,520 --> 00:04:23,980
+Sesar normal terbentuk oleh gaya tarik, hanging wall turun.
+
+80
+00:04:24,000 --> 00:04:29,080
+Sesar naik dan sesar sungkup terbentuk oleh gaya tekan, hanging wall naik.
+
+81
+00:04:29,100 --> 00:04:34,640
+Sesar geser bergeser mendatar, dekstral ke kanan dan sinistral ke kiri.
+
+82
+00:04:34,660 --> 00:04:39,270
+Graben adalah blok yang turun, horst adalah blok yang tetap tinggi, dan
+
+83
+00:04:39,320 --> 00:04:40,680
+keduanya hasil gaya tarik.
+
+84
+00:04:40,700 --> 00:04:46,720
+Sesar dikenali dari gawir, faset segitiga, mata air berderet, dan sungai
+
+85
+00:04:46,770 --> 00:04:47,420
+tergeser.
+
+86
+00:04:47,440 --> 00:04:49,800
+Latihan soalnya ada di OSNGEO.
+
+87
+00:04:49,820 --> 00:04:56,470
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+88
+00:04:56,520 --> 00:04:57,230
+Lahan.
+
+89
+00:04:57,290 --> 00:05:01,590
+Di video berikutnya, kita lihat apa yang terjadi saat sesar yang terkunci
+
+90
+00:05:01,640 --> 00:05:03,500
+akhirnya bergeser tiba-tiba:
+
+91
+00:05:03,520 --> 00:05:05,470
+gempa bumi dari sisi geologi.
+
