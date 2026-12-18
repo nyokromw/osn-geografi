@@ -1,0 +1,25 @@
+Di pantai Tanjung Tinggi, Belitung, batu granit raksasa sebesar rumah berserakan di atas pasir putih. Bentuknya membulat, seolah dipoles. Padahal tidak ada yang memolesnya. Batu-batu itu adalah sisa yang bertahan setelah batuan di sekitarnya hancur perlahan selama jutaan tahun. Kita bahas: pelapukan.
+
+Pelapukan (weathering) adalah penghancuran batuan di tempatnya, atau in situ, oleh proses fisik, kimia, dan biologi. Kata kuncinya di tempat. Pelapukan tidak memindahkan material. Yang memindahkan adalah erosi, dengan bantuan air, angin, atau es, dan gerakan massa, oleh gravitasi.
+
+Jenis pertama, pelapukan mekanis atau fisik (mechanical weathering). Batuan pecah menjadi kepingan kecil tanpa berubah komposisinya. Di daerah dingin, air masuk ke celah batuan, membeku, dan memuai. Membeku dan mencair berulang kali membuat celah makin lebar. Ini disebut frost wedging. Di batuan granit yang dulu terkubur dalam, beban di atasnya hilang karena erosi, sehingga batuan mengembang dan mengelupas lapis demi lapis seperti kulit bawang. Ini disebut pengelupasan atau eksfoliasi (exfoliation), yang membentuk kubah granit. Di gurun, suhu siang yang sangat panas dan malam yang dingin membuat batuan memuai dan menyusut berulang kali. Di pesisir dan gurun, kristal garam yang tumbuh di celah batuan juga ikut membelahnya. Di Indonesia, frost wedging hanya terjadi di puncak yang sangat tinggi, seperti Puncak Jaya di Papua.
+
+Jenis kedua, pelapukan kimia (chemical weathering). Di sini komposisi mineralnya berubah. Hidrolisis mengubah feldspar menjadi mineral lempung kaolinit. Oksidasi membuat mineral besi berkarat, sehingga tanah berwarna merah. Karbonasi atau pelarutan terjadi saat air hujan yang mengandung karbon dioksida melarutkan batu gamping. Proses inilah dasar terbentuknya bentang alam karst, seperti perbukitan Gunung Sewu di selatan Jawa, dengan gua, dolina, dan sungai bawah tanahnya.
+
+Jenis ketiga, pelapukan biologis atau organik (biological weathering). Akar tumbuhan menembus celah batuan dan membelahnya. Lumut kerak menghasilkan asam organik yang melarutkan permukaan batuan. Hewan penggali juga membantu membuka batuan. Lihat saja dinding candi tua yang ditumbuhi lumut dan akar pohon. Permukaan batunya perlahan rapuh dan mengelupas.
+
+Mineral mana yang paling cepat lapuk? Ingat deret Bowen. Mineral yang mengkristal pada suhu tinggi, seperti olivin, paling tidak stabil di permukaan Bumi, sehingga paling mudah lapuk. Kuarsa yang terbentuk terakhir paling tahan. Inilah prinsip Goldich.
+
+Intensitas pelapukan dikendalikan oleh iklim, jenis batuan, struktur batuan, topografi, dan vegetasi. Kekar mempercepat pelapukan karena membuka jalan bagi air. Itulah rahasia batu Belitung. Air meresap di sepanjang kekar, melapukkan sudut-sudut blok granit lebih cepat, sehingga blok yang tersisa membulat. Di Indonesia yang panas dan lembap, pelapukan kimia dominan, dan lapisan lapukan atau regolit bisa mencapai puluhan meter. Hubungan iklim dan pelapukan dijelaskan dengan diagram Peltier di Modul 4.
+
+Sekarang contoh soal OSN. Granit tersusun atas kuarsa, feldspar, dan biotit. Setelah granit di Belitung mengalami pelapukan kimia selama jutaan tahun di iklim tropis basah, mineral apa yang paling banyak tersisa sebagai pasir putih di pantainya? Pilihannya olivin, piroksen, biotit, feldspar, atau kuarsa. Coba jawab dulu.
+
+Jawabannya kuarsa. Feldspar terhidrolisis menjadi lempung, dan biotit yang kaya besi teroksidasi. Kuarsa yang terbentuk paling akhir di deret Bowen paling tahan lapuk, sehingga tersisa sebagai pasir. Olivin dan piroksen bahkan tidak ada di granit.
+
+Sekarang dua jebakan. Jebakan pertama: mengira karbonasi adalah pelapukan mekanis, karena batu gampingnya tampak hancur. Karbonasi melarutkan mineral kalsit secara kimia. Jadi ia termasuk pelapukan kimia.
+
+Jebakan kedua: mengira pelapukan ikut membawa material ke hilir. Pelapukan hanya menghancurkan batuan di tempatnya. Kalau material sudah berpindah, prosesnya adalah erosi atau gerakan massa.
+
+Ringkasannya. Pelapukan menghancurkan batuan di tempatnya, tanpa memindahkan. Pelapukan mekanis memecah tanpa mengubah komposisi, misalnya frost wedging, eksfoliasi, perubahan suhu, dan kristalisasi garam. Pelapukan kimia mengubah mineral melalui hidrolisis, oksidasi, dan karbonasi. Pelapukan biologis dilakukan akar, lumut kerak, dan hewan. Di iklim tropis lembap, pelapukan kimia dominan, dan kuarsa paling tahan lapuk.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, batuan yang sudah lapuk itu mulai bergerak menuruni lereng: gerakan massa.

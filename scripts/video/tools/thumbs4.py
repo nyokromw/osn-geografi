@@ -166,6 +166,12 @@ CFG = {
  "b05n22": dict(code="B05-22", acc="#C8452B", dark="#22100C", t=["GEMPA", "BUMI"],
    pts=["Bingkai elastis", "Hiposentrum & episentrum", "Gelombang P, S, permukaan", "Magnitudo vs intensitas"],
    line="Energi yang terkunci di sesar", img=(0, 1, 2)),
+ "b05n23": dict(code="B05-23", acc="#8A5A3B", dark="#1E140C", t=["PELAPUKAN", "BATUAN"],
+   pts=["Mekanis: beku-cair, eksfoliasi", "Kimia: hidrolisis, karbonasi", "Biologis: akar & lumut", "Kuarsa paling tahan"],
+   line="Mengapa batu Belitung membulat", img=(0, 1, 2)),
+ "b05n24": dict(code="B05-24", acc="#B5632E", dark="#20140A", t=["GERAKAN", "MASSA"],
+   pts=["Rayapan & solifluksi", "Aliran & longsoran", "Runtuhan & amblesan", "Pengontrol vs pemicu"],
+   line="Saat lereng menyerah pada gravitasi", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():

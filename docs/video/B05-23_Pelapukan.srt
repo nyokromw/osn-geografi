@@ -1,0 +1,384 @@
+1
+00:00:03,000 --> 00:00:07,630
+Di pantai Tanjung Tinggi, Belitung, batu granit raksasa sebesar rumah berserakan
+
+2
+00:00:07,680 --> 00:00:09,140
+di atas pasir putih.
+
+3
+00:00:09,290 --> 00:00:11,960
+Bentuknya membulat, seolah dipoles.
+
+4
+00:00:11,980 --> 00:00:13,920
+Padahal tidak ada yang memolesnya.
+
+5
+00:00:14,010 --> 00:00:17,950
+Batu-batu itu adalah sisa yang bertahan setelah batuan di sekitarnya hancur
+
+6
+00:00:18,000 --> 00:00:19,820
+perlahan selama jutaan tahun.
+
+7
+00:00:19,920 --> 00:00:20,710
+Kita bahas:
+
+8
+00:00:20,860 --> 00:00:21,590
+pelapukan.
+
+9
+00:00:22,210 --> 00:00:27,260
+Pelapukan (weathering) adalah penghancuran batuan di tempatnya, atau in
+
+10
+00:00:27,310 --> 00:00:30,360
+situ, oleh proses fisik, kimia, dan biologi.
+
+11
+00:00:30,440 --> 00:00:32,490
+Kata kuncinya di tempat.
+
+12
+00:00:32,790 --> 00:00:34,690
+Pelapukan tidak memindahkan material.
+
+13
+00:00:34,940 --> 00:00:39,780
+Yang memindahkan adalah erosi, dengan bantuan air, angin, atau es, dan gerakan
+
+14
+00:00:39,830 --> 00:00:41,250
+massa, oleh gravitasi.
+
+15
+00:00:41,680 --> 00:00:45,680
+Jenis pertama, pelapukan mekanis atau fisik (mechanical weathering).
+
+16
+00:00:46,080 --> 00:00:49,870
+Batuan pecah menjadi kepingan kecil tanpa berubah komposisinya.
+
+17
+00:00:49,950 --> 00:00:53,920
+Di daerah dingin, air masuk ke celah batuan, membeku, dan memuai.
+
+18
+00:00:54,270 --> 00:00:57,330
+Membeku dan mencair berulang kali membuat celah makin lebar.
+
+19
+00:00:57,560 --> 00:00:59,390
+Ini disebut frost wedging.
+
+20
+00:00:59,410 --> 00:01:03,930
+Di batuan granit yang dulu terkubur dalam, beban di atasnya hilang karena
+
+21
+00:01:03,980 --> 00:01:08,120
+erosi, sehingga batuan mengembang dan mengelupas lapis demi lapis seperti
+
+22
+00:01:08,170 --> 00:01:08,800
+kulit bawang.
+
+23
+00:01:08,820 --> 00:01:14,140
+Ini disebut pengelupasan atau eksfoliasi (exfoliation), yang membentuk kubah
+
+24
+00:01:14,190 --> 00:01:14,560
+granit.
+
+25
+00:01:14,580 --> 00:01:18,870
+Di gurun, suhu siang yang sangat panas dan malam yang dingin membuat batuan
+
+26
+00:01:18,920 --> 00:01:20,760
+memuai dan menyusut berulang kali.
+
+27
+00:01:20,780 --> 00:01:24,790
+Di pesisir dan gurun, kristal garam yang tumbuh di celah batuan juga ikut
+
+28
+00:01:24,840 --> 00:01:25,350
+membelahnya.
+
+29
+00:01:25,370 --> 00:01:29,290
+Di Indonesia, frost wedging hanya terjadi di puncak yang sangat tinggi,
+
+30
+00:01:29,340 --> 00:01:31,300
+seperti Puncak Jaya di Papua.
+
+31
+00:01:31,320 --> 00:01:35,260
+Jenis kedua, pelapukan kimia (chemical weathering).
+
+32
+00:01:35,280 --> 00:01:38,220
+Di sini komposisi mineralnya berubah.
+
+33
+00:01:38,240 --> 00:01:41,750
+Hidrolisis mengubah feldspar menjadi mineral lempung kaolinit.
+
+34
+00:01:41,770 --> 00:01:46,300
+Oksidasi membuat mineral besi berkarat, sehingga tanah berwarna merah.
+
+35
+00:01:46,320 --> 00:01:50,690
+Karbonasi atau pelarutan terjadi saat air hujan yang mengandung karbon dioksida
+
+36
+00:01:50,740 --> 00:01:51,900
+melarutkan batu gamping.
+
+37
+00:01:51,920 --> 00:01:56,110
+Proses inilah dasar terbentuknya bentang alam karst, seperti perbukitan
+
+38
+00:01:56,160 --> 00:02:00,720
+Gunung Sewu di selatan Jawa, dengan gua, dolina, dan sungai bawah tanahnya.
+
+39
+00:02:00,740 --> 00:02:05,150
+Jenis ketiga, pelapukan biologis atau organik (biological weathering).
+
+40
+00:02:05,170 --> 00:02:08,100
+Akar tumbuhan menembus celah batuan dan membelahnya.
+
+41
+00:02:08,120 --> 00:02:11,940
+Lumut kerak menghasilkan asam organik yang melarutkan permukaan batuan.
+
+42
+00:02:11,960 --> 00:02:14,420
+Hewan penggali juga membantu membuka batuan.
+
+43
+00:02:14,440 --> 00:02:17,920
+Lihat saja dinding candi tua yang ditumbuhi lumut dan akar pohon.
+
+44
+00:02:17,940 --> 00:02:20,810
+Permukaan batunya perlahan rapuh dan mengelupas.
+
+45
+00:02:20,970 --> 00:02:23,550
+Mineral mana yang paling cepat lapuk?
+
+46
+00:02:23,650 --> 00:02:25,140
+Ingat deret Bowen.
+
+47
+00:02:25,160 --> 00:02:28,640
+Mineral yang mengkristal pada suhu tinggi, seperti olivin, paling tidak
+
+48
+00:02:28,690 --> 00:02:31,590
+stabil di permukaan Bumi, sehingga paling mudah lapuk.
+
+49
+00:02:31,610 --> 00:02:33,990
+Kuarsa yang terbentuk terakhir paling tahan.
+
+50
+00:02:34,070 --> 00:02:35,780
+Inilah prinsip Goldich.
+
+51
+00:02:35,800 --> 00:02:40,760
+Intensitas pelapukan dikendalikan oleh iklim, jenis batuan, struktur batuan,
+
+52
+00:02:40,810 --> 00:02:42,460
+topografi, dan vegetasi.
+
+53
+00:02:42,480 --> 00:02:45,500
+Kekar mempercepat pelapukan karena membuka jalan bagi air.
+
+54
+00:02:45,520 --> 00:02:47,620
+Itulah rahasia batu Belitung.
+
+55
+00:02:47,640 --> 00:02:51,460
+Air meresap di sepanjang kekar, melapukkan sudut-sudut blok granit lebih
+
+56
+00:02:51,510 --> 00:02:53,660
+cepat, sehingga blok yang tersisa membulat.
+
+57
+00:02:53,680 --> 00:02:57,770
+Di Indonesia yang panas dan lembap, pelapukan kimia dominan, dan lapisan
+
+58
+00:02:57,820 --> 00:03:00,940
+lapukan atau regolit bisa mencapai puluhan meter.
+
+59
+00:03:01,140 --> 00:03:05,290
+Hubungan iklim dan pelapukan dijelaskan dengan diagram Peltier di Modul
+
+60
+00:03:05,340 --> 00:03:05,760
+4.
+
+61
+00:03:05,810 --> 00:03:07,600
+Sekarang contoh soal OSN.
+
+62
+00:03:07,700 --> 00:03:10,950
+Granit tersusun atas kuarsa, feldspar, dan biotit.
+
+63
+00:03:10,970 --> 00:03:14,950
+Setelah granit di Belitung mengalami pelapukan kimia selama jutaan tahun
+
+64
+00:03:15,000 --> 00:03:18,700
+di iklim tropis basah, mineral apa yang paling banyak tersisa sebagai pasir
+
+65
+00:03:18,750 --> 00:03:19,930
+putih di pantainya?
+
+66
+00:03:19,950 --> 00:03:24,130
+Pilihannya olivin, piroksen, biotit, feldspar, atau kuarsa.
+
+67
+00:03:24,370 --> 00:03:26,070
+Coba jawab dulu.
+
+68
+00:03:30,110 --> 00:03:31,360
+Jawabannya kuarsa.
+
+69
+00:03:31,650 --> 00:03:36,090
+Feldspar terhidrolisis menjadi lempung, dan biotit yang kaya besi teroksidasi.
+
+70
+00:03:36,110 --> 00:03:39,560
+Kuarsa yang terbentuk paling akhir di deret Bowen paling tahan lapuk, sehingga
+
+71
+00:03:39,610 --> 00:03:41,120
+tersisa sebagai pasir.
+
+72
+00:03:41,190 --> 00:03:44,470
+Olivin dan piroksen bahkan tidak ada di granit.
+
+73
+00:03:44,690 --> 00:03:46,110
+Sekarang dua jebakan.
+
+74
+00:03:46,160 --> 00:03:47,180
+Jebakan pertama:
+
+75
+00:03:47,240 --> 00:03:50,810
+mengira karbonasi adalah pelapukan mekanis, karena batu gampingnya tampak
+
+76
+00:03:50,860 --> 00:03:51,230
+hancur.
+
+77
+00:03:51,250 --> 00:03:54,610
+Karbonasi melarutkan mineral kalsit secara kimia.
+
+78
+00:03:54,650 --> 00:03:56,520
+Jadi ia termasuk pelapukan kimia.
+
+79
+00:03:56,740 --> 00:03:57,760
+Jebakan kedua:
+
+80
+00:03:57,840 --> 00:04:01,070
+mengira pelapukan ikut membawa material ke hilir.
+
+81
+00:04:01,480 --> 00:04:04,710
+Pelapukan hanya menghancurkan batuan di tempatnya.
+
+82
+00:04:04,730 --> 00:04:09,770
+Kalau material sudah berpindah, prosesnya adalah erosi atau gerakan massa.
+
+83
+00:04:09,790 --> 00:04:10,590
+Ringkasannya.
+
+84
+00:04:10,910 --> 00:04:15,260
+Pelapukan menghancurkan batuan di tempatnya, tanpa memindahkan.
+
+85
+00:04:15,360 --> 00:04:21,150
+Pelapukan mekanis memecah tanpa mengubah komposisi, misalnya frost wedging,
+
+86
+00:04:21,200 --> 00:04:25,040
+eksfoliasi, perubahan suhu, dan kristalisasi garam.
+
+87
+00:04:25,060 --> 00:04:31,280
+Pelapukan kimia mengubah mineral melalui hidrolisis, oksidasi, dan karbonasi.
+
+88
+00:04:31,300 --> 00:04:35,750
+Pelapukan biologis dilakukan akar, lumut kerak, dan hewan.
+
+89
+00:04:35,770 --> 00:04:41,370
+Di iklim tropis lembap, pelapukan kimia dominan, dan kuarsa paling tahan
+
+90
+00:04:41,420 --> 00:04:41,740
+lapuk.
+
+91
+00:04:41,760 --> 00:04:44,160
+Latihan soalnya ada di OSNGEO.
+
+92
+00:04:44,180 --> 00:04:51,160
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+93
+00:04:51,210 --> 00:04:51,680
+Lahan.
+
+94
+00:04:51,700 --> 00:04:55,810
+Di video berikutnya, batuan yang sudah lapuk itu mulai bergerak menuruni
+
+95
+00:04:55,860 --> 00:04:56,410
+lereng:
+
+96
+00:04:56,550 --> 00:04:57,940
+gerakan massa.
+
