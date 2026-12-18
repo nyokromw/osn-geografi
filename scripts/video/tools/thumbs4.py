@@ -160,6 +160,12 @@ CFG = {
  "b05n20": dict(code="B05-20", acc="#A0522D", dark="#20130A", t=["LIPATAN", "BATUAN"],
    pts=["Kompresi · tensional · geser", "Lentur vs getas", "Antiklin & sinklin", "Perangkap minyak"],
    line="Lapisan batuan yang dibengkokkan lempeng", img=(0, 1, 2)),
+ "b05n21": dict(code="B05-21", acc="#B5472E", dark="#22130C", t=["SESAR", "PATAHAN"],
+   pts=["Kekar vs sesar", "Normal · naik · sungkup", "Dekstral & sinistral", "Horst & graben"],
+   line="Retakan Bumi dari Lembang sampai Palu", img=(0, 1, 2)),
+ "b05n22": dict(code="B05-22", acc="#C8452B", dark="#22100C", t=["GEMPA", "BUMI"],
+   pts=["Bingkai elastis", "Hiposentrum & episentrum", "Gelombang P, S, permukaan", "Magnitudo vs intensitas"],
+   line="Energi yang terkunci di sesar", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():

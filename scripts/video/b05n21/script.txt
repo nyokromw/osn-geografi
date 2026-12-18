@@ -1,0 +1,25 @@
+Di utara Kota Bandung, ada sebuah tebing curam yang memanjang hampir lurus sejauh sekitar dua puluh sembilan kilometer, dari arah barat ke timur. Dari udara, tebing itu terlihat seperti bekas sayatan pisau pada perbukitan. Itu bukan hasil erosi biasa. Itu adalah jejak Sesar Lembang, tempat kerak Bumi patah dan bergeser. Kita bahas: kekar, sesar, horst, dan graben.
+
+Di video sebelumnya, batuan yang lentur terlipat. Batuan yang getas, terutama di dekat permukaan, tidak bisa terlipat. Ia retak. Kalau retakannya tidak disertai pergeseran yang berarti, namanya kekar (joint). Kalau blok batuan di kedua sisi retakan bergeser, namanya sesar atau patahan (fault).
+
+Bidang tempat blok bergeser disebut bidang sesar (fault plane). Kalau bidangnya miring, blok yang berada di atas bidang disebut hanging wall, dan blok di bawahnya disebut foot wall. Cara mengingatnya: bayangkan penambang berdiri di terowongan yang memotong bidang sesar. Blok yang menggantung di atas kepalanya adalah hanging wall, dan blok yang ia pijak adalah foot wall.
+
+Ada tiga jenis sesar utama. Pertama, sesar normal atau sesar turun (normal fault). Hanging wall turun relatif terhadap foot wall. Penyebabnya gaya tarik, sehingga kerak memanjang. Kedua, sesar naik (reverse fault). Hanging wall naik relatif terhadap foot wall, karena gaya tekan yang memendekkan kerak. Sesar naik dengan bidang yang sangat landai disebut sesar sungkup (thrust fault), umum di zona tumbukan dan prisma akresi. Contohnya Sesar Naik Flores di utara Nusa Tenggara.
+
+Ketiga, sesar geser atau sesar mendatar (strike-slip fault). Blok bergeser horizontal sejajar bidang sesar. Untuk menamainya, berdirilah di salah satu blok dan lihat ke seberang sesar. Kalau blok di seberang bergeser ke kanan, namanya dekstral atau menganan. Kalau ke kiri, namanya sinistral atau mengiri. Sesar San Andreas di Amerika Serikat dan Sesar Semangko di Sumatra adalah sesar dekstral. Sesar Palu-Koro di Sulawesi Tengah adalah sesar sinistral.
+
+Sekarang horst dan graben. Ketika gaya tarik bekerja, sering terbentuk sepasang sesar normal yang bidangnya saling berhadapan. Blok di antaranya turun menjadi lembah memanjang, disebut graben atau terban. Blok yang tetap tinggi di sampingnya disebut horst. Contoh graben yang terkenal adalah Lembah Retak Afrika Timur dan Laut Mati.
+
+Bagaimana mengenali sesar di bentang lahan atau peta? Cari gawir sesar (fault scarp), yaitu tebing yang lurus dan curam. Di kaki gawir sering terbentuk faset segitiga (triangular facet), bidang segitiga di ujung punggungan yang terpotong sesar. Cari juga mata air yang berderet sejajar, lembah yang sangat lurus, dan sungai yang tiba-tiba berbelok lalu kembali ke arah semula, yaitu sungai tergeser (offset stream).
+
+Sekarang contoh soal OSN. Pada citra satelit, beberapa sungai yang mengalir ke selatan tiba-tiba berbelok ke arah timur sejauh dua ratus meter tepat di sebuah garis lurus, lalu kembali mengalir ke selatan. Bagi pengamat di sisi utara garis itu, blok di seberang tampak bergeser ke kanan. Jenis sesar di daerah itu adalah? Pilihannya sesar normal, sesar naik, sesar sungkup, sesar geser dekstral, atau sesar geser sinistral. Coba jawab dulu.
+
+Jawabannya sesar geser dekstral. Sungai yang tergeser menunjukkan blok bergeser horizontal, sehingga sesarnya sesar geser. Blok di seberang bergeser ke kanan dari sudut pandang pengamat, sehingga namanya dekstral atau menganan.
+
+Sekarang dua jebakan. Jebakan pertama: mengira nama dekstral atau sinistral bergantung pada sisi tempat kita berdiri. Coba pindah ke blok seberang dan lihat ke arah sebaliknya. Blok di depanmu tetap tampak bergeser ke kanan. Jadi namanya sama dari kedua sisi.
+
+Jebakan kedua: mengira horst terbentuk karena didorong naik oleh gaya tekan. Horst dan graben sama-sama terbentuk oleh gaya tarik. Horst tinggi karena tidak ikut turun, bukan karena terangkat.
+
+Ringkasannya. Kekar adalah retakan tanpa pergeseran, sesar adalah retakan dengan pergeseran. Sesar normal terbentuk oleh gaya tarik, hanging wall turun. Sesar naik dan sesar sungkup terbentuk oleh gaya tekan, hanging wall naik. Sesar geser bergeser mendatar, dekstral ke kanan dan sinistral ke kiri. Graben adalah blok yang turun, horst adalah blok yang tetap tinggi, dan keduanya hasil gaya tarik. Sesar dikenali dari gawir, faset segitiga, mata air berderet, dan sungai tergeser.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita lihat apa yang terjadi saat sesar yang terkunci akhirnya bergeser tiba-tiba: gempa bumi dari sisi geologi.
