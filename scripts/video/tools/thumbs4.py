@@ -172,6 +172,12 @@ CFG = {
  "b05n24": dict(code="B05-24", acc="#B5632E", dark="#20140A", t=["GERAKAN", "MASSA"],
    pts=["Rayapan & solifluksi", "Aliran & longsoran", "Runtuhan & amblesan", "Pengontrol vs pemicu"],
    line="Saat lereng menyerah pada gravitasi", img=(0, 1, 2)),
+ "b05n25": dict(code="B05-25", acc="#7A5230", dark="#1C130B", t=["PEMBENTUKAN", "TANAH"],
+   pts=["Lima faktor: CLORPT", "Horizon O, A, E, B, C, R", "Eluviasi vs iluviasi", "Andosol sampai gambut"],
+   line="Hutan lebat, tanahnya miskin", img=(0, 1, 2)),
+ "b05n26": dict(code="B05-26", acc="#2E6E9A", dark="#0C1820", t=["DAS &", "KERJA SUNGAI"],
+   pts=["Igir: batas DAS", "Hidrograf & lag time", "Kerapatan aliran (Dd)", "Traksi, saltasi, suspensi"],
+   line="Dari Puncak sampai Jakarta", img=(0, 1, 2)),
 }
 ONLY = sys.argv[1:]
 for film, c in CFG.items():

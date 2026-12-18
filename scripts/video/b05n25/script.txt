@@ -1,0 +1,25 @@
+Di lereng Dieng dan Merapi, petani bisa menanam sayur hampir sepanjang tahun di tanah yang gembur dan hitam. Sementara di Kalimantan, hutan hujan tumbuh sangat lebat, tetapi begitu hutannya dibuka, lahannya cepat tidak subur. Hutan lebat, tanahnya miskin. Mengapa bisa begitu? Kita bahas: pembentukan tanah dan jenis tanah di Indonesia.
+
+Tanah (soil) adalah lapisan tipis di permukaan Bumi, hasil pelapukan batuan yang bercampur dengan bahan organik. Tanah yang baik untuk tanaman kira-kira tersusun atas empat puluh lima persen mineral, lima persen bahan organik, dua puluh lima persen air, dan dua puluh lima persen udara.
+
+Tanah terbentuk oleh lima faktor, yang dirumuskan Hans Jenny. Iklim, organisme, relief atau topografi, bahan induk, dan waktu. Dalam bahasa Inggris disingkat CLORPT: climate, organisms, relief, parent material, dan time. Iklim mengatur kecepatan pelapukan dan pencucian. Organisme menyumbang humus. Relief mengatur ketebalan tanah: di lereng curam tanah tipis karena terus tererosi, di lembah tanah tebal. Bahan induk menentukan mineralnya. Waktu menentukan seberapa matang tanah itu.
+
+Kalau tanah digali, terlihat lapisan-lapisan yang disebut horizon, dan seluruh irisannya disebut profil tanah (soil profile). Paling atas horizon O, berisi serasah dan bahan organik. Di bawahnya horizon A, tanah atas (topsoil) yang gelap dan kaya humus. Lalu horizon E, lapisan pucat tempat air hujan mencuci liat, besi, dan hara ke bawah. Proses pencucian ini disebut eluviasi. Bahan yang tercuci itu menumpuk di horizon B, sehingga horizon B disebut horizon penimbunan, dan prosesnya iluviasi. Di bawahnya horizon C, bahan induk yang baru setengah lapuk, lalu batuan dasar atau horizon R.
+
+Sifat fisik tanah ditentukan teksturnya, yaitu perbandingan pasir, debu, dan liat. Tanah pasir cepat meresapkan air tetapi cepat kering. Tanah liat menahan air tetapi mudah tergenang. Campuran yang seimbang disebut lempung (loam), paling ideal untuk pertanian.
+
+Sekarang jenis tanah di Indonesia. Andosol berkembang dari abu vulkanik, gembur, dan subur, di lereng gunung api seperti Dieng dan Merapi. Itu rahasia kebun sayur tadi. Latosol berwarna merah sampai kuning, tanah tua yang sangat tercuci di daerah tropis basah. Pencucian yang sangat kuat meninggalkan besi dan aluminium, dan proses ini disebut laterisasi. Podzolik merah kuning tersebar luas di Kalimantan dan Sumatra, juga miskin hara. Organosol atau tanah gambut terbentuk dari timbunan bahan organik di rawa, misalnya di Riau dan Kalimantan Tengah. Aluvial adalah endapan sungai di dataran banjir dan delta, cocok untuk sawah. Regosol adalah tanah pasir muda, seperti di pesisir Parangtritis. Grumusol kaya liat yang mengembang saat basah dan merekah saat kering, banyak di Jawa Timur dan Nusa Tenggara. Mediteran atau terra rossa berwarna merah, berkembang di atas batu gamping, misalnya di Gunungkidul.
+
+Jadi mengapa hutan Kalimantan lebat tetapi tanahnya miskin? Hara di hutan hujan tersimpan di tumbuhannya, bukan di tanahnya. Daun yang gugur cepat terurai dan langsung diserap kembali. Begitu hutan ditebang, siklus itu putus, dan hujan mencuci tanah yang tersisa.
+
+Sekarang contoh soal OSN. Pada profil tanah di daerah tropis basah, ditemukan lapisan berwarna pucat di bawah tanah atas, karena liat, besi, dan haranya tercuci ke lapisan di bawahnya. Lapisan ini adalah horizon apa? Pilihannya horizon O, horizon A, horizon E, horizon B, atau horizon C. Coba jawab dulu.
+
+Jawabannya horizon E. Huruf E berasal dari eluviasi, yaitu pencucian. Bahan yang tercuci itu kemudian menumpuk di horizon B.
+
+Sekarang dua jebakan. Jebakan pertama: mengira hutan yang lebat pasti tumbuh di tanah yang subur. Di hutan hujan tropis, hara disimpan di tumbuhan. Tanahnya sendiri justru sangat tercuci.
+
+Jebakan kedua: tertukar horizon E dan horizon B. Horizon E kehilangan bahan karena pencucian, atau eluviasi. Horizon B menerima bahan itu, atau iluviasi.
+
+Ringkasannya. Tanah dibentuk oleh iklim, organisme, relief, bahan induk, dan waktu. Profil tanah tersusun atas horizon O, A, E, B, C, dan R. Andosol dari abu vulkanik paling subur, latosol dan podzolik tropis sangat tercuci, organosol adalah gambut, dan aluvial adalah endapan sungai.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita ikuti air hujan yang jatuh di lereng itu menuju sungai: daerah aliran sungai dan kerja sungai.
