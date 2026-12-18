@@ -1,0 +1,388 @@
+1
+00:00:03,000 --> 00:00:05,590
+Hujan deras turun di kawasan Puncak, Bogor.
+
+2
+00:00:05,820 --> 00:00:10,680
+Beberapa jam kemudian, air Sungai Ciliwung naik di Jakarta, padahal di Jakarta
+
+3
+00:00:10,730 --> 00:00:12,250
+sendiri langit cerah.
+
+4
+00:00:12,440 --> 00:00:16,420
+Air dari pegunungan itu menempuh puluhan kilometer menuju kota.
+
+5
+00:00:16,550 --> 00:00:19,440
+Mengapa air dari Puncak bisa sampai ke Jakarta?
+
+6
+00:00:19,680 --> 00:00:22,690
+Karena keduanya berada di satu daerah aliran sungai.
+
+7
+00:00:22,870 --> 00:00:23,790
+Kita bahas:
+
+8
+00:00:23,970 --> 00:00:25,450
+DAS dan kerja sungai.
+
+9
+00:00:26,100 --> 00:00:31,290
+Daerah aliran sungai atau DAS (drainage basin, watershed, atau catchment
+
+10
+00:00:31,340 --> 00:00:35,950
+area) adalah wilayah daratan yang menampung air hujan lalu mengalirkannya
+
+11
+00:00:36,000 --> 00:00:40,800
+melalui satu sungai utama ke satu titik keluar, yang disebut outlet.
+
+12
+00:00:40,820 --> 00:00:45,610
+Batas DAS bukan sungai, melainkan punggung bukit, yang disebut igir atau
+
+13
+00:00:45,660 --> 00:00:48,130
+pemisah air (drainage divide).
+
+14
+00:00:48,210 --> 00:00:52,330
+Hujan yang jatuh di satu sisi igir mengalir ke DAS ini, dan hujan di sisi
+
+15
+00:00:52,380 --> 00:00:54,410
+lainnya mengalir ke DAS tetangga.
+
+16
+00:00:54,720 --> 00:00:58,740
+DAS dibagi menjadi bagian hulu, tengah, dan hilir.
+
+17
+00:00:59,190 --> 00:01:01,290
+Ke mana perginya air hujan?
+
+18
+00:01:01,490 --> 00:01:03,850
+Sebagian ditahan daun, atau intersepsi.
+
+19
+00:01:04,140 --> 00:01:07,160
+Sebagian meresap ke tanah, atau infiltrasi.
+
+20
+00:01:07,180 --> 00:01:11,930
+Sisanya mengalir di permukaan, disebut limpasan permukaan (surface runoff),
+
+21
+00:01:11,980 --> 00:01:13,080
+lalu masuk ke sungai.
+
+22
+00:01:13,260 --> 00:01:17,400
+Jumlah air yang mengalir di sungai disebut debit (discharge), yaitu luas
+
+23
+00:01:17,450 --> 00:01:21,850
+penampang sungai dikali kecepatan aliran, dalam meter kubik per detik.
+
+24
+00:01:22,400 --> 00:01:26,830
+Perubahan debit setelah hujan digambarkan dengan hidrograf (hydrograph).
+
+25
+00:01:26,850 --> 00:01:31,860
+Selang waktu dari puncak hujan sampai puncak debit disebut waktu tunda (lag
+
+26
+00:01:31,910 --> 00:01:32,300
+time).
+
+27
+00:01:32,320 --> 00:01:36,960
+Ketika lereng di hulu berubah menjadi permukiman dan jalan beraspal, air
+
+28
+00:01:37,010 --> 00:01:37,810
+sulit meresap.
+
+29
+00:01:38,120 --> 00:01:41,340
+Lag time menjadi pendek dan puncak debit menjadi tinggi.
+
+30
+00:01:41,630 --> 00:01:44,980
+Inilah sebabnya banjir datang lebih cepat dan lebih besar.
+
+31
+00:01:45,350 --> 00:01:49,600
+Seberapa rapat jaringan sungai dalam sebuah DAS diukur dengan kerapatan
+
+32
+00:01:49,650 --> 00:01:51,580
+aliran (drainage density), disingkat Dd.
+
+33
+00:01:51,600 --> 00:01:57,810
+Rumusnya panjang total semua sungai dibagi luas DAS, dalam kilometer per
+
+34
+00:01:57,860 --> 00:01:59,130
+kilometer persegi.
+
+35
+00:01:59,180 --> 00:02:04,800
+Dd tinggi berarti alur sungai rapat, sehingga air hujan cepat mencapai sungai
+
+36
+00:02:04,850 --> 00:02:06,390
+dan banjir cepat terjadi.
+
+37
+00:02:06,570 --> 00:02:09,720
+Biasanya batuannya kedap air dan vegetasinya jarang.
+
+38
+00:02:10,330 --> 00:02:15,030
+Dd rendah menandakan batuan yang mudah meresapkan air, seperti batu gamping
+
+39
+00:02:15,080 --> 00:02:16,300
+di kawasan karst.
+
+40
+00:02:16,560 --> 00:02:17,840
+Bentuk DAS juga berpengaruh.
+
+41
+00:02:17,860 --> 00:02:22,780
+DAS yang membulat mengumpulkan air dari banyak anak sungai hampir bersamaan,
+
+42
+00:02:22,830 --> 00:02:26,350
+sehingga banjir lebih cepat datang daripada di DAS yang memanjang.
+
+43
+00:02:26,890 --> 00:02:28,460
+Sekarang kerja sungai.
+
+44
+00:02:28,500 --> 00:02:30,400
+Sungai melakukan tiga kerja:
+
+45
+00:02:30,440 --> 00:02:33,180
+erosi, transportasi, dan sedimentasi.
+
+46
+00:02:33,200 --> 00:02:36,150
+Erosi sungai terjadi lewat empat cara.
+
+47
+00:02:36,270 --> 00:02:40,800
+Tenaga hidrolik (hydraulic action), yaitu tekanan air yang mencabut material
+
+48
+00:02:40,850 --> 00:02:42,240
+dari dasar dan tebing sungai.
+
+49
+00:02:42,260 --> 00:02:47,990
+Abrasi atau korasi, yaitu batu yang terbawa arus menggerus dasar sungai.
+
+50
+00:02:48,050 --> 00:02:53,010
+Atrisi, yaitu batu-batu saling bertumbukan sehingga makin kecil dan membulat.
+
+51
+00:02:53,060 --> 00:02:58,760
+Dan korosi atau pelarutan, yaitu air melarutkan batuan seperti batu gamping.
+
+52
+00:02:58,880 --> 00:03:02,370
+Di hulu, erosi vertikal dominan, membentuk lembah V.
+
+53
+00:03:02,500 --> 00:03:06,280
+Di hilir, erosi lateral atau ke samping lebih dominan.
+
+54
+00:03:06,810 --> 00:03:08,930
+Material diangkut dengan empat cara.
+
+55
+00:03:09,140 --> 00:03:12,990
+Bongkah besar menggelinding dan bergeser di dasar, disebut traksi.
+
+56
+00:03:13,010 --> 00:03:16,330
+Kerikil dan pasir meloncat-loncat, disebut saltasi.
+
+57
+00:03:16,660 --> 00:03:20,890
+Lumpur dan liat melayang di dalam air, disebut suspensi, dan inilah yang
+
+58
+00:03:20,940 --> 00:03:22,190
+membuat sungai keruh.
+
+59
+00:03:22,300 --> 00:03:25,260
+Mineral terlarut terbawa sebagai larutan.
+
+60
+00:03:25,570 --> 00:03:29,240
+Ketika kecepatan arus turun, material diendapkan, mulai dari yang paling
+
+61
+00:03:29,290 --> 00:03:29,750
+kasar.
+
+62
+00:03:30,450 --> 00:03:32,550
+Sekarang contoh soal OSN.
+
+63
+00:03:32,570 --> 00:03:37,400
+DAS P luasnya dua ratus kilometer persegi, dengan panjang total sungai enam
+
+64
+00:03:37,450 --> 00:03:38,460
+ratus kilometer.
+
+65
+00:03:38,490 --> 00:03:42,590
+DAS Q luasnya empat ratus kilometer persegi, dengan panjang total sungai
+
+66
+00:03:42,640 --> 00:03:43,820
+empat ratus kilometer.
+
+67
+00:03:43,840 --> 00:03:46,610
+DAS mana yang lebih cepat banjir setelah hujan lebat?
+
+68
+00:03:46,880 --> 00:03:53,420
+Pilihannya Q dengan Dd satu, P dengan Dd sepertiga, P dengan Dd tiga, Q
+
+69
+00:03:53,470 --> 00:03:55,700
+dengan Dd empat, atau keduanya sama.
+
+70
+00:03:55,720 --> 00:04:01,080
+Coba jawab dulu.
+
+71
+00:04:01,100 --> 00:04:03,400
+Jawabannya P, dengan Dd tiga.
+
+72
+00:04:03,420 --> 00:04:07,690
+Enam ratus dibagi dua ratus sama dengan tiga, sedangkan empat ratus dibagi
+
+73
+00:04:07,740 --> 00:04:09,370
+empat ratus sama dengan satu.
+
+74
+00:04:09,500 --> 00:04:14,370
+Jaringan sungai DAS P lebih rapat, sehingga air hujan lebih cepat terkumpul.
+
+75
+00:04:14,580 --> 00:04:16,420
+Sekarang dua jebakan.
+
+76
+00:04:16,660 --> 00:04:17,770
+Jebakan pertama:
+
+77
+00:04:17,830 --> 00:04:19,980
+mengira batas DAS adalah sungai.
+
+78
+00:04:20,170 --> 00:04:23,400
+Batas DAS adalah punggung bukit atau igir.
+
+79
+00:04:23,610 --> 00:04:25,810
+Sungai justru berada di tengah DAS.
+
+80
+00:04:26,070 --> 00:04:27,650
+Jebakan kedua:
+
+81
+00:04:27,720 --> 00:04:29,850
+tertukar traksi dan saltasi.
+
+82
+00:04:30,350 --> 00:04:33,240
+Traksi berarti menggelinding dan bergeser di dasar sungai.
+
+83
+00:04:33,260 --> 00:04:35,950
+Saltasi berarti meloncat-loncat.
+
+84
+00:04:36,420 --> 00:04:37,870
+Ringkasannya.
+
+85
+00:04:38,090 --> 00:04:43,070
+DAS adalah wilayah yang dibatasi igir dan mengalirkan air ke satu outlet.
+
+86
+00:04:43,500 --> 00:04:46,190
+Debit adalah luas penampang dikali kecepatan.
+
+87
+00:04:46,670 --> 00:04:50,210
+Lahan terbangun memperpendek lag time dan menaikkan puncak debit.
+
+88
+00:04:50,620 --> 00:04:55,700
+Kerapatan aliran sama dengan panjang total sungai dibagi luas DAS, dan Dd
+
+89
+00:04:55,750 --> 00:04:57,740
+tinggi berarti banjir cepat.
+
+90
+00:04:58,280 --> 00:05:04,100
+Sungai mengerosi, mengangkut melalui traksi, saltasi, suspensi, dan larutan,
+
+91
+00:05:04,150 --> 00:05:05,760
+lalu mengendapkan.
+
+92
+00:05:06,230 --> 00:05:08,000
+Latihan soalnya ada di OSNGEO.
+
+93
+00:05:08,020 --> 00:05:14,350
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+94
+00:05:14,400 --> 00:05:15,230
+Lahan.
+
+95
+00:05:15,510 --> 00:05:19,950
+Di video berikutnya, kita lihat seberapa cepat arus yang dibutuhkan untuk
+
+96
+00:05:20,000 --> 00:05:22,300
+mengangkat pasir, kerikil, dan lempung:
+
+97
+00:05:22,320 --> 00:05:24,270
+kurva Hjulström.
+

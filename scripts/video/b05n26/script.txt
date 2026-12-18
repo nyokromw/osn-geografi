@@ -1,0 +1,25 @@
+Hujan deras turun di kawasan Puncak, Bogor. Beberapa jam kemudian, air Sungai Ciliwung naik di Jakarta, padahal di Jakarta sendiri langit cerah. Air dari pegunungan itu menempuh puluhan kilometer menuju kota. Mengapa air dari Puncak bisa sampai ke Jakarta? Karena keduanya berada di satu daerah aliran sungai. Kita bahas: DAS dan kerja sungai.
+
+Daerah aliran sungai atau DAS (drainage basin, watershed, atau catchment area) adalah wilayah daratan yang menampung air hujan lalu mengalirkannya melalui satu sungai utama ke satu titik keluar, yang disebut outlet. Batas DAS bukan sungai, melainkan punggung bukit, yang disebut igir atau pemisah air (drainage divide). Hujan yang jatuh di satu sisi igir mengalir ke DAS ini, dan hujan di sisi lainnya mengalir ke DAS tetangga. DAS dibagi menjadi bagian hulu, tengah, dan hilir.
+
+Ke mana perginya air hujan? Sebagian ditahan daun, atau intersepsi. Sebagian meresap ke tanah, atau infiltrasi. Sisanya mengalir di permukaan, disebut limpasan permukaan (surface runoff), lalu masuk ke sungai. Jumlah air yang mengalir di sungai disebut debit (discharge), yaitu luas penampang sungai dikali kecepatan aliran, dalam meter kubik per detik.
+
+Perubahan debit setelah hujan digambarkan dengan hidrograf (hydrograph). Selang waktu dari puncak hujan sampai puncak debit disebut waktu tunda (lag time). Ketika lereng di hulu berubah menjadi permukiman dan jalan beraspal, air sulit meresap. Lag time menjadi pendek dan puncak debit menjadi tinggi. Inilah sebabnya banjir datang lebih cepat dan lebih besar.
+
+Seberapa rapat jaringan sungai dalam sebuah DAS diukur dengan kerapatan aliran (drainage density), disingkat Dd. Rumusnya panjang total semua sungai dibagi luas DAS, dalam kilometer per kilometer persegi. Dd tinggi berarti alur sungai rapat, sehingga air hujan cepat mencapai sungai dan banjir cepat terjadi. Biasanya batuannya kedap air dan vegetasinya jarang. Dd rendah menandakan batuan yang mudah meresapkan air, seperti batu gamping di kawasan karst. Bentuk DAS juga berpengaruh. DAS yang membulat mengumpulkan air dari banyak anak sungai hampir bersamaan, sehingga banjir lebih cepat datang daripada di DAS yang memanjang.
+
+Sekarang kerja sungai. Sungai melakukan tiga kerja: erosi, transportasi, dan sedimentasi. Erosi sungai terjadi lewat empat cara. Tenaga hidrolik (hydraulic action), yaitu tekanan air yang mencabut material dari dasar dan tebing sungai. Abrasi atau korasi, yaitu batu yang terbawa arus menggerus dasar sungai. Atrisi, yaitu batu-batu saling bertumbukan sehingga makin kecil dan membulat. Dan korosi atau pelarutan, yaitu air melarutkan batuan seperti batu gamping. Di hulu, erosi vertikal dominan, membentuk lembah V. Di hilir, erosi lateral atau ke samping lebih dominan.
+
+Material diangkut dengan empat cara. Bongkah besar menggelinding dan bergeser di dasar, disebut traksi. Kerikil dan pasir meloncat-loncat, disebut saltasi. Lumpur dan liat melayang di dalam air, disebut suspensi, dan inilah yang membuat sungai keruh. Mineral terlarut terbawa sebagai larutan. Ketika kecepatan arus turun, material diendapkan, mulai dari yang paling kasar.
+
+Sekarang contoh soal OSN. DAS P luasnya dua ratus kilometer persegi, dengan panjang total sungai enam ratus kilometer. DAS Q luasnya empat ratus kilometer persegi, dengan panjang total sungai empat ratus kilometer. DAS mana yang lebih cepat banjir setelah hujan lebat? Pilihannya Q dengan Dd satu, P dengan Dd sepertiga, P dengan Dd tiga, Q dengan Dd empat, atau keduanya sama. Coba jawab dulu.
+
+Jawabannya P, dengan Dd tiga. Enam ratus dibagi dua ratus sama dengan tiga, sedangkan empat ratus dibagi empat ratus sama dengan satu. Jaringan sungai DAS P lebih rapat, sehingga air hujan lebih cepat terkumpul.
+
+Sekarang dua jebakan. Jebakan pertama: mengira batas DAS adalah sungai. Batas DAS adalah punggung bukit atau igir. Sungai justru berada di tengah DAS.
+
+Jebakan kedua: tertukar traksi dan saltasi. Traksi berarti menggelinding dan bergeser di dasar sungai. Saltasi berarti meloncat-loncat.
+
+Ringkasannya. DAS adalah wilayah yang dibatasi igir dan mengalirkan air ke satu outlet. Debit adalah luas penampang dikali kecepatan. Lahan terbangun memperpendek lag time dan menaikkan puncak debit. Kerapatan aliran sama dengan panjang total sungai dibagi luas DAS, dan Dd tinggi berarti banjir cepat. Sungai mengerosi, mengangkut melalui traksi, saltasi, suspensi, dan larutan, lalu mengendapkan.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita lihat seberapa cepat arus yang dibutuhkan untuk mengangkat pasir, kerikil, dan lempung: kurva Hjulström.
