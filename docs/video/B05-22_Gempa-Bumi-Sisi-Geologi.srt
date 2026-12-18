@@ -1,0 +1,360 @@
+1
+00:00:03,000 --> 00:00:07,150
+Pada dua puluh delapan September dua ribu delapan belas, Kota Palu di Sulawesi
+
+2
+00:00:07,200 --> 00:00:10,060
+Tengah diguncang gempa bermagnitudo tujuh koma empat.
+
+3
+00:00:10,080 --> 00:00:13,740
+Sumbernya Sesar Palu-Koro, sesar geser yang membelah kota itu.
+
+4
+00:00:13,780 --> 00:00:17,080
+Selama puluhan tahun sesar itu tampak diam.
+
+5
+00:00:17,290 --> 00:00:21,410
+Lalu dalam hitungan detik, tanah di kedua sisinya bergeser beberapa meter.
+
+6
+00:00:21,620 --> 00:00:23,810
+Dari mana energi sebesar itu datang?
+
+7
+00:00:24,290 --> 00:00:25,000
+Kita bahas:
+
+8
+00:00:25,020 --> 00:00:26,820
+gempa bumi dari sisi geologi.
+
+9
+00:00:27,450 --> 00:00:31,580
+Jawabannya ada pada teori bingkai elastis (elastic rebound theory).
+
+10
+00:00:31,600 --> 00:00:35,780
+Dua blok di sepanjang sesar terus didorong oleh gerak lempeng, tetapi bidang
+
+11
+00:00:35,830 --> 00:00:37,470
+sesarnya terkunci oleh gesekan.
+
+12
+00:00:37,490 --> 00:00:41,860
+Batuan di sekitarnya melentur sedikit demi sedikit dan menyimpan energi
+
+13
+00:00:41,910 --> 00:00:44,630
+regangan, seperti penggaris plastik yang ditekuk.
+
+14
+00:00:44,650 --> 00:00:48,580
+Ketika tegasannya melampaui kekuatan batuan, sesar tiba-tiba bergeser dan
+
+15
+00:00:48,630 --> 00:00:50,520
+batuan kembali ke bentuk semula.
+
+16
+00:00:50,590 --> 00:00:54,770
+Energi yang tersimpan bertahun-tahun dilepaskan dalam beberapa detik sebagai
+
+17
+00:00:54,820 --> 00:00:55,830
+gelombang gempa.
+
+18
+00:00:56,000 --> 00:00:57,500
+Inilah gempa tektonik.
+
+19
+00:00:58,070 --> 00:01:01,900
+Titik awal pecahnya batuan di dalam Bumi disebut hiposentrum (hypocenter
+
+20
+00:01:01,950 --> 00:01:02,910
+atau focus).
+
+21
+00:01:02,930 --> 00:01:06,540
+Titik di permukaan tepat di atasnya disebut episentrum (epicenter).
+
+22
+00:01:06,560 --> 00:01:09,620
+Berdasarkan kedalaman hiposentrum, gempa dibagi tiga.
+
+23
+00:01:09,640 --> 00:01:11,960
+Gempa dangkal, kurang dari enam puluh kilometer.
+
+24
+00:01:11,980 --> 00:01:14,520
+Gempa menengah, enam puluh sampai tiga ratus kilometer.
+
+25
+00:01:14,540 --> 00:01:17,200
+Gempa dalam, lebih dari tiga ratus kilometer.
+
+26
+00:01:17,250 --> 00:01:21,350
+Gempa dalam hanya terjadi di zona subduksi, di sepanjang lempeng yang menunjam.
+
+27
+00:01:21,370 --> 00:01:26,140
+Karena itu, makin jauh dari palung ke arah daratan, hiposentrum gempa makin
+
+28
+00:01:26,190 --> 00:01:26,570
+dalam.
+
+29
+00:01:26,590 --> 00:01:30,050
+Gempa dangkal paling merusak, karena energinya belum banyak melemah saat
+
+30
+00:01:30,100 --> 00:01:30,900
+tiba di permukaan.
+
+31
+00:01:30,920 --> 00:01:34,640
+Dari hiposentrum, energi merambat sebagai gelombang.
+
+32
+00:01:34,660 --> 00:01:39,320
+Gelombang P atau primer (primary wave) paling cepat dan tiba paling awal.
+
+33
+00:01:39,340 --> 00:01:44,710
+Ia merapat dan meregang searah rambatannya, dan bisa melewati padatan maupun
+
+34
+00:01:44,760 --> 00:01:45,300
+cairan.
+
+35
+00:01:45,320 --> 00:01:49,730
+Gelombang S atau sekunder (secondary wave) lebih lambat, bergetar tegak
+
+36
+00:01:49,780 --> 00:01:53,180
+lurus arah rambatan, dan tidak bisa melewati cairan.
+
+37
+00:01:53,200 --> 00:01:57,620
+Dari selisih waktu tiba gelombang P dan S, jarak episentrum bisa dihitung
+
+38
+00:01:57,670 --> 00:02:00,420
+dengan rumus Laska, yang sudah kita bahas di Bab 2.
+
+39
+00:02:00,440 --> 00:02:05,010
+Setelah keduanya, datang gelombang permukaan (surface wave) yang paling
+
+40
+00:02:05,060 --> 00:02:07,460
+lambat tetapi paling merusak.
+
+41
+00:02:07,480 --> 00:02:10,560
+Sekarang dua ukuran yang sering tertukar.
+
+42
+00:02:10,580 --> 00:02:14,320
+Magnitudo (magnitude) mengukur energi yang dilepaskan di sumber gempa.
+
+43
+00:02:14,340 --> 00:02:16,820
+Satu gempa hanya punya satu magnitudo.
+
+44
+00:02:16,840 --> 00:02:21,540
+Kenaikan satu satuan magnitudo berarti amplitudo gelombang sepuluh kali,
+
+45
+00:02:21,590 --> 00:02:24,440
+tetapi energinya sekitar tiga puluh dua kali.
+
+46
+00:02:24,460 --> 00:02:29,340
+Intensitas (intensity) mengukur dampak yang dirasakan di suatu tempat, dengan
+
+47
+00:02:29,390 --> 00:02:31,910
+skala MMI dari satu sampai dua belas.
+
+48
+00:02:31,930 --> 00:02:37,400
+Satu gempa bisa punya banyak nilai intensitas, bergantung pada jarak, kedalaman,
+
+49
+00:02:37,450 --> 00:02:38,410
+dan jenis tanah.
+
+50
+00:02:38,430 --> 00:02:40,930
+Sekarang contoh soal OSN.
+
+51
+00:02:40,950 --> 00:02:46,240
+Gempa A bermagnitudo tujuh koma nol, sedangkan gempa B bermagnitudo lima
+
+52
+00:02:46,290 --> 00:02:46,830
+koma nol.
+
+53
+00:02:46,850 --> 00:02:50,080
+Energi gempa A kira-kira berapa kali energi gempa B?
+
+54
+00:02:50,100 --> 00:02:55,670
+Pilihannya dua kali, dua puluh kali, enam puluh empat kali, seribu kali,
+
+55
+00:02:55,720 --> 00:02:57,780
+atau seratus ribu kali.
+
+56
+00:02:57,800 --> 00:03:03,820
+Coba jawab dulu.
+
+57
+00:03:03,840 --> 00:03:05,480
+Jawabannya seribu kali.
+
+58
+00:03:05,500 --> 00:03:07,540
+Selisihnya dua satuan magnitudo.
+
+59
+00:03:07,560 --> 00:03:10,850
+Setiap satu satuan, energinya sekitar tiga puluh dua kali.
+
+60
+00:03:10,870 --> 00:03:14,720
+Tiga puluh dua dikali tiga puluh dua sama dengan seribu dua puluh empat,
+
+61
+00:03:14,770 --> 00:03:16,180
+atau sekitar seribu kali.
+
+62
+00:03:16,200 --> 00:03:20,860
+Pilihan enam puluh empat kali adalah jebakan, karena menjumlahkan, bukan
+
+63
+00:03:20,910 --> 00:03:21,780
+mengalikan.
+
+64
+00:03:21,800 --> 00:03:23,000
+Sekarang dua jebakan.
+
+65
+00:03:23,020 --> 00:03:24,640
+Jebakan pertama:
+
+66
+00:03:24,660 --> 00:03:28,160
+mengira kenaikan satu magnitudo berarti energi sepuluh kali.
+
+67
+00:03:28,180 --> 00:03:32,030
+Yang sepuluh kali adalah amplitudo gelombang di seismogram.
+
+68
+00:03:32,050 --> 00:03:34,750
+Energinya sekitar tiga puluh dua kali.
+
+69
+00:03:34,770 --> 00:03:36,280
+Jebakan kedua:
+
+70
+00:03:36,300 --> 00:03:40,240
+mengira gempa yang lebih besar magnitudonya pasti terasa lebih kuat di mana
+
+71
+00:03:40,290 --> 00:03:40,420
+pun.
+
+72
+00:03:40,440 --> 00:03:44,880
+Gempa bermagnitudo sedang yang dangkal dan dekat bisa lebih merusak daripada
+
+73
+00:03:44,930 --> 00:03:46,640
+gempa besar yang dalam dan jauh.
+
+74
+00:03:46,660 --> 00:03:50,400
+Yang menentukan dampak di suatu tempat adalah intensitas.
+
+75
+00:03:50,420 --> 00:03:51,400
+Ringkasannya.
+
+76
+00:03:51,420 --> 00:03:55,920
+Gempa tektonik terjadi karena energi regangan di sesar yang terkunci dilepaskan
+
+77
+00:03:55,970 --> 00:03:58,720
+tiba-tiba, sesuai teori bingkai elastis.
+
+78
+00:03:58,740 --> 00:04:02,860
+Hiposentrum ada di dalam Bumi, episentrum di permukaan tepat di atasnya.
+
+79
+00:04:02,880 --> 00:04:06,490
+Gempa dangkal kurang dari enam puluh kilometer dan paling merusak, sedangkan
+
+80
+00:04:06,540 --> 00:04:09,730
+gempa dalam hanya ada di zona subduksi.
+
+81
+00:04:09,750 --> 00:04:13,970
+Gelombang P tiba pertama, gelombang S tidak melewati cairan, dan gelombang
+
+82
+00:04:14,020 --> 00:04:15,480
+permukaan paling merusak.
+
+83
+00:04:15,500 --> 00:04:20,820
+Naik satu magnitudo, energinya sekitar tiga puluh dua kali, dan naik dua
+
+84
+00:04:20,870 --> 00:04:22,260
+magnitudo, sekitar seribu kali.
+
+85
+00:04:22,280 --> 00:04:24,600
+Latihan soalnya ada di OSNGEO.
+
+86
+00:04:24,620 --> 00:04:30,370
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+87
+00:04:30,420 --> 00:04:30,440
+Lahan.
+
+88
+00:04:30,460 --> 00:04:34,410
+Di video berikutnya, kita pindah dari tenaga di dalam Bumi ke tenaga di
+
+89
+00:04:34,460 --> 00:04:35,180
+permukaannya:
+
+90
+00:04:35,200 --> 00:04:38,740
+bagaimana batuan yang keras pun bisa hancur oleh pelapukan.
+
