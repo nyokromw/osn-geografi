@@ -1,0 +1,25 @@
+Pada dua belas Desember dua ribu empat belas, setelah hujan lebat berhari-hari, lereng bukit di atas Dusun Jemblung, Banjarnegara, runtuh dan menimbun hampir seluruh dusun. Sekitar seratus orang menjadi korban. Tidak ada sungai yang meluap dan tidak ada angin kencang. Tanah itu bergerak semata-mata karena tarikan gravitasi. Kita bahas: gerakan massa.
+
+Gerakan massa (mass wasting) adalah perpindahan material lereng ke bawah akibat gravitasi. Bedanya dengan erosi: erosi membutuhkan media pengangkut seperti air, angin, atau es. Gerakan massa digerakkan langsung oleh gravitasi. Air memang sering terlibat, tetapi perannya membuat material berat dan licin, bukan mengangkutnya.
+
+Jenis gerakan massa dibedakan menurut kecepatan dan cara bergeraknya. Kita mulai dari yang paling lambat. Rayapan (creep) bergerak hanya milimeter sampai sentimeter per tahun, sehingga sulit diamati langsung. Tandanya tiang listrik, pagar, dan pohon yang miring ke arah bawah lereng, serta retakan dinding rumah di lereng. Solifluksi adalah aliran lambat tanah jenuh air di atas lapisan tanah beku atau permafrost, khas daerah periglasial.
+
+Lebih cepat lagi, aliran tanah dan aliran lumpur (earthflow dan mudflow). Material yang jenuh air mengalir seperti cairan. Lahar di lereng gunung api termasuk jenis ini. Banjir bandang yang membawa lumpur, batu, dan kayu dari hulu juga sering berawal dari aliran seperti ini.
+
+Lalu longsoran (slide), yaitu massa yang meluncur pada bidang gelincir. Ada dua bentuk. Longsor rotasi (rotational slide) bergerak pada bidang gelincir yang cekung, seperti sendok, dan umum di tanah atau lapukan yang tebal. Bagian atasnya meninggalkan tebing berbentuk tapal kuda. Longsor translasi (translational slide) meluncur pada bidang yang relatif datar, misalnya bidang perlapisan batuan yang miring searah lereng.
+
+Yang paling cepat, runtuhan (fall). Batuan jatuh bebas dari tebing curam, seperti runtuhan batu di tebing jalan dan tebing pantai. Terakhir, amblesan (subsidence), yaitu permukaan tanah yang turun secara vertikal. Penyebabnya pengambilan air tanah berlebihan, runtuhnya rongga karst, atau pemadatan gambut. Pesisir utara Jakarta adalah contoh amblesan akibat pengambilan air tanah. Likuifaksi saat gempa Palu sudah kita bahas di Bab 2.
+
+Sebelum longsor besar, lereng sering memberi tanda. Muncul retakan melengkung di bagian atas lereng, air rembesan tiba-tiba keruh, pohon dan tiang mulai miring, dan pintu atau jendela rumah sulit ditutup. Mengapa sebuah lereng longsor? Bedakan dua kelompok faktor. Faktor pengontrol adalah kondisi yang membuat lereng rentan: kemiringan yang curam, batuan lapuk yang tebal atau berlempung, perlapisan batuan yang searah lereng, serta kekar dan sesar. Faktor pemicu adalah kejadian yang membuat lereng rentan itu akhirnya bergerak: hujan lebat atau berkepanjangan yang menjenuhkan tanah, gempa bumi, pemotongan kaki lereng untuk jalan, beban bangunan di puncak lereng, dan penggundulan vegetasi.
+
+Sekarang contoh soal OSN. Berikut ini termasuk faktor pemicu longsor, kecuali? Pilihannya hujan lebat berhari-hari, gempa bumi, pemotongan kaki lereng untuk jalan, perlapisan batuan yang searah lereng, atau penggundulan hutan di lereng. Coba jawab dulu.
+
+Jawabannya perlapisan batuan yang searah lereng. Perlapisan itu sudah ada sejak lama dan membuat lereng rentan, jadi ia faktor pengontrol. Empat pilihan lain adalah kejadian yang memicu lereng bergerak.
+
+Sekarang dua jebakan. Jebakan pertama: melihat tiang listrik miring di lereng lalu menyebutnya longsoran. Longsoran terjadi cepat dalam hitungan detik sampai menit. Tiang yang miring perlahan selama bertahun-tahun adalah tanda rayapan.
+
+Jebakan kedua: menyamakan longsor rotasi dan longsor translasi. Longsor rotasi meluncur pada bidang cekung di tanah yang tebal. Longsor translasi meluncur pada bidang datar, seperti bidang perlapisan.
+
+Ringkasannya. Gerakan massa adalah perpindahan material lereng oleh gravitasi, tanpa media pengangkut. Dari yang paling lambat: rayapan, solifluksi, aliran tanah dan lumpur, longsoran rotasi dan translasi, runtuhan, serta amblesan yang turun vertikal. Faktor pengontrol membuat lereng rentan, sedangkan faktor pemicu membuat lereng bergerak. Tiang miring di lereng adalah tanda rayapan.
+
+Latihan soalnya ada di OSNGEO.id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan Lahan. Di video berikutnya, kita lihat bagaimana batuan lapuk itu berubah menjadi tanah yang menghidupi kita: pembentukan tanah dan jenis tanah di Indonesia.

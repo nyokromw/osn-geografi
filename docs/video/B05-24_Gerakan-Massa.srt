@@ -1,0 +1,364 @@
+1
+00:00:03,000 --> 00:00:07,500
+Pada dua belas Desember dua ribu empat belas, setelah hujan lebat berhari-hari,
+
+2
+00:00:07,550 --> 00:00:12,020
+lereng bukit di atas Dusun Jemblung, Banjarnegara, runtuh dan menimbun hampir
+
+3
+00:00:12,070 --> 00:00:12,880
+seluruh dusun.
+
+4
+00:00:12,970 --> 00:00:15,300
+Sekitar seratus orang menjadi korban.
+
+5
+00:00:15,830 --> 00:00:19,400
+Tidak ada sungai yang meluap dan tidak ada angin kencang.
+
+6
+00:00:19,440 --> 00:00:23,040
+Tanah itu bergerak semata-mata karena tarikan gravitasi.
+
+7
+00:00:23,270 --> 00:00:24,010
+Kita bahas:
+
+8
+00:00:24,030 --> 00:00:25,660
+gerakan massa.
+
+9
+00:00:25,680 --> 00:00:30,170
+Gerakan massa (mass wasting) adalah perpindahan material lereng ke bawah
+
+10
+00:00:30,220 --> 00:00:31,720
+akibat gravitasi.
+
+11
+00:00:31,740 --> 00:00:33,280
+Bedanya dengan erosi:
+
+12
+00:00:33,300 --> 00:00:38,230
+erosi membutuhkan media pengangkut seperti air, angin, atau es.
+
+13
+00:00:38,250 --> 00:00:41,180
+Gerakan massa digerakkan langsung oleh gravitasi.
+
+14
+00:00:41,480 --> 00:00:45,490
+Air memang sering terlibat, tetapi perannya membuat material berat dan licin,
+
+15
+00:00:45,540 --> 00:00:46,560
+bukan mengangkutnya.
+
+16
+00:00:47,250 --> 00:00:51,690
+Jenis gerakan massa dibedakan menurut kecepatan dan cara bergeraknya.
+
+17
+00:00:52,040 --> 00:00:53,800
+Kita mulai dari yang paling lambat.
+
+18
+00:00:54,230 --> 00:00:59,620
+Rayapan (creep) bergerak hanya milimeter sampai sentimeter per tahun, sehingga
+
+19
+00:00:59,670 --> 00:01:01,220
+sulit diamati langsung.
+
+20
+00:01:01,240 --> 00:01:05,600
+Tandanya tiang listrik, pagar, dan pohon yang miring ke arah bawah lereng,
+
+21
+00:01:05,650 --> 00:01:07,870
+serta retakan dinding rumah di lereng.
+
+22
+00:01:08,250 --> 00:01:13,550
+Solifluksi adalah aliran lambat tanah jenuh air di atas lapisan tanah beku
+
+23
+00:01:13,600 --> 00:01:16,660
+atau permafrost, khas daerah periglasial.
+
+24
+00:01:16,680 --> 00:01:22,210
+Lebih cepat lagi, aliran tanah dan aliran lumpur (earthflow dan mudflow).
+
+25
+00:01:22,330 --> 00:01:25,190
+Material yang jenuh air mengalir seperti cairan.
+
+26
+00:01:25,390 --> 00:01:27,880
+Lahar di lereng gunung api termasuk jenis ini.
+
+27
+00:01:28,340 --> 00:01:32,280
+Banjir bandang yang membawa lumpur, batu, dan kayu dari hulu juga sering
+
+28
+00:01:32,330 --> 00:01:34,560
+berawal dari aliran seperti ini.
+
+29
+00:01:34,580 --> 00:01:39,700
+Lalu longsoran (slide), yaitu massa yang meluncur pada bidang gelincir.
+
+30
+00:01:39,720 --> 00:01:40,980
+Ada dua bentuk.
+
+31
+00:01:41,000 --> 00:01:45,720
+Longsor rotasi (rotational slide) bergerak pada bidang gelincir yang cekung,
+
+32
+00:01:45,770 --> 00:01:49,840
+seperti sendok, dan umum di tanah atau lapukan yang tebal.
+
+33
+00:01:50,090 --> 00:01:53,240
+Bagian atasnya meninggalkan tebing berbentuk tapal kuda.
+
+34
+00:01:53,260 --> 00:01:58,670
+Longsor translasi (translational slide) meluncur pada bidang yang relatif
+
+35
+00:01:58,720 --> 00:02:04,240
+datar, misalnya bidang perlapisan batuan yang miring searah lereng.
+
+36
+00:02:04,260 --> 00:02:06,430
+Yang paling cepat, runtuhan (fall).
+
+37
+00:02:06,610 --> 00:02:11,480
+Batuan jatuh bebas dari tebing curam, seperti runtuhan batu di tebing jalan
+
+38
+00:02:11,530 --> 00:02:12,910
+dan tebing pantai.
+
+39
+00:02:13,070 --> 00:02:17,780
+Terakhir, amblesan (subsidence), yaitu permukaan tanah yang turun secara
+
+40
+00:02:17,830 --> 00:02:18,680
+vertikal.
+
+41
+00:02:19,090 --> 00:02:22,930
+Penyebabnya pengambilan air tanah berlebihan, runtuhnya rongga karst, atau
+
+42
+00:02:22,980 --> 00:02:24,160
+pemadatan gambut.
+
+43
+00:02:24,400 --> 00:02:28,500
+Pesisir utara Jakarta adalah contoh amblesan akibat pengambilan air tanah.
+
+44
+00:02:29,080 --> 00:02:32,070
+Likuifaksi saat gempa Palu sudah kita bahas di Bab 2.
+
+45
+00:02:32,620 --> 00:02:36,630
+Sebelum longsor besar, lereng sering memberi tanda.
+
+46
+00:02:36,900 --> 00:02:41,110
+Muncul retakan melengkung di bagian atas lereng, air rembesan tiba-tiba
+
+47
+00:02:41,160 --> 00:02:45,710
+keruh, pohon dan tiang mulai miring, dan pintu atau jendela rumah sulit
+
+48
+00:02:45,760 --> 00:02:46,560
+ditutup.
+
+49
+00:02:46,810 --> 00:02:48,710
+Mengapa sebuah lereng longsor?
+
+50
+00:02:49,110 --> 00:02:50,930
+Bedakan dua kelompok faktor.
+
+51
+00:02:51,580 --> 00:02:54,840
+Faktor pengontrol adalah kondisi yang membuat lereng rentan:
+
+52
+00:02:55,100 --> 00:02:59,400
+kemiringan yang curam, batuan lapuk yang tebal atau berlempung, perlapisan
+
+53
+00:02:59,450 --> 00:03:02,220
+batuan yang searah lereng, serta kekar dan sesar.
+
+54
+00:03:03,010 --> 00:03:07,250
+Faktor pemicu adalah kejadian yang membuat lereng rentan itu akhirnya bergerak:
+
+55
+00:03:07,640 --> 00:03:12,390
+hujan lebat atau berkepanjangan yang menjenuhkan tanah, gempa bumi, pemotongan
+
+56
+00:03:12,440 --> 00:03:16,660
+kaki lereng untuk jalan, beban bangunan di puncak lereng, dan penggundulan
+
+57
+00:03:16,710 --> 00:03:17,420
+vegetasi.
+
+58
+00:03:17,440 --> 00:03:20,020
+Sekarang contoh soal OSN.
+
+59
+00:03:20,040 --> 00:03:23,660
+Berikut ini termasuk faktor pemicu longsor, kecuali?
+
+60
+00:03:23,680 --> 00:03:28,980
+Pilihannya hujan lebat berhari-hari, gempa bumi, pemotongan kaki lereng
+
+61
+00:03:29,030 --> 00:03:33,120
+untuk jalan, perlapisan batuan yang searah lereng, atau penggundulan hutan
+
+62
+00:03:33,170 --> 00:03:33,640
+di lereng.
+
+63
+00:03:33,660 --> 00:03:39,760
+Coba jawab dulu.
+
+64
+00:03:39,780 --> 00:03:43,120
+Jawabannya perlapisan batuan yang searah lereng.
+
+65
+00:03:43,360 --> 00:03:47,680
+Perlapisan itu sudah ada sejak lama dan membuat lereng rentan, jadi ia faktor
+
+66
+00:03:47,730 --> 00:03:48,450
+pengontrol.
+
+67
+00:03:48,850 --> 00:03:52,040
+Empat pilihan lain adalah kejadian yang memicu lereng bergerak.
+
+68
+00:03:53,250 --> 00:03:54,620
+Sekarang dua jebakan.
+
+69
+00:03:54,830 --> 00:03:55,740
+Jebakan pertama:
+
+70
+00:03:55,990 --> 00:03:59,280
+melihat tiang listrik miring di lereng lalu menyebutnya longsoran.
+
+71
+00:03:59,380 --> 00:04:03,230
+Longsoran terjadi cepat dalam hitungan detik sampai menit.
+
+72
+00:04:03,520 --> 00:04:07,220
+Tiang yang miring perlahan selama bertahun-tahun adalah tanda rayapan.
+
+73
+00:04:07,480 --> 00:04:08,410
+Jebakan kedua:
+
+74
+00:04:08,430 --> 00:04:11,530
+menyamakan longsor rotasi dan longsor translasi.
+
+75
+00:04:11,550 --> 00:04:14,700
+Longsor rotasi meluncur pada bidang cekung di tanah yang tebal.
+
+76
+00:04:14,720 --> 00:04:19,060
+Longsor translasi meluncur pada bidang datar, seperti bidang perlapisan.
+
+77
+00:04:20,080 --> 00:04:21,000
+Ringkasannya.
+
+78
+00:04:21,020 --> 00:04:25,190
+Gerakan massa adalah perpindahan material lereng oleh gravitasi, tanpa media
+
+79
+00:04:25,240 --> 00:04:25,880
+pengangkut.
+
+80
+00:04:25,900 --> 00:04:27,350
+Dari yang paling lambat:
+
+81
+00:04:27,390 --> 00:04:32,170
+rayapan, solifluksi, aliran tanah dan lumpur, longsoran rotasi dan translasi,
+
+82
+00:04:32,220 --> 00:04:35,600
+runtuhan, serta amblesan yang turun vertikal.
+
+83
+00:04:35,770 --> 00:04:39,270
+Faktor pengontrol membuat lereng rentan, sedangkan faktor pemicu membuat
+
+84
+00:04:39,320 --> 00:04:40,340
+lereng bergerak.
+
+85
+00:04:40,620 --> 00:04:43,120
+Tiang miring di lereng adalah tanda rayapan.
+
+86
+00:04:43,950 --> 00:04:45,600
+Latihan soalnya ada di OSNGEO.
+
+87
+00:04:45,620 --> 00:04:50,770
+id, menu Soal Pendalaman Materi, Bab 5 Geologi, Geomorfologi, dan Penggunaan
+
+88
+00:04:50,820 --> 00:04:51,390
+Lahan.
+
+89
+00:04:51,410 --> 00:04:55,240
+Di video berikutnya, kita lihat bagaimana batuan lapuk itu berubah menjadi
+
+90
+00:04:55,290 --> 00:04:56,900
+tanah yang menghidupi kita:
+
+91
+00:04:56,920 --> 00:04:59,550
+pembentukan tanah dan jenis tanah di Indonesia.
+
